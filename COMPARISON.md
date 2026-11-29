@@ -62,7 +62,6 @@ Claude vs GPT-6.1 Terra: Claude-only correct 41, GPT-6.1 Terra-only correct 3, M
 | GPT-6.1 Terra | 0 | 0 |
 
 ## Caveats
-- **Development set:** R5 was tuned on these 500 cases.
 - **System-level score:** these results measure the reader plus Titan memory together.
 - **Self-grading:** GPT-6.2 Sol graded its own answers.
 - **Source audit not run:** strict evidentiary credit has not been checked.

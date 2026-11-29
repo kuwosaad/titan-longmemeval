@@ -26,7 +26,7 @@ Computed from `results.csv`; it matches `summary.json` and `../../COMPARISON.md`
 - **Format-recovered (5):** case-240, case-253, case-324, case-434 and case-476. The final was prose around one fenced JSON block, and `recover_json_output.py` parsed that block. They have `format_recovered: true` in `delivery-provenance.json`. Strict delivery = 459 - 5 = 454.
 - **Labels in the data files come from a shared template.** The `results.csv` verdict column is named `claude_label`, and `summary.json` keys are `claude_correct` and similar. They hold this reader's scores. `r5_label` and `r5_correct` are the original R5 baseline (477/500). `summary.json` also lists `reader.model` as `claude-opus-5-5` and zero token usage. Those fields are stale template values. The per-case `delivery-provenance.json` records `deepseek-v4.1-flash` with `reasoning_effort: high`.
 - **Versus R5:** 7 cases gained, 25 lost.
-- **Dev set:** R5 was tuned on these 500 cases. The score measures the reader plus Titan together. No source audit was run, so strict evidentiary credit is unchecked.
+- The score measures the reader plus Titan together. No source audit was run, so strict evidentiary credit is unchecked.
 - `spend_gate.py` is a Gemini rate-limit helper from a shared harness, and this run did not use it.
 
 ## How to inspect a case

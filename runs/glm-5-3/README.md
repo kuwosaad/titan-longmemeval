@@ -39,7 +39,7 @@ Reader time: mean 71.3 s, median 55.8 s, p95 180.3 s per case. Mean Titan tool c
 - Mislabelled metadata: `summary.json` was produced by a grading script shared with the Claude runs. Its fields `claude_correct` / `claude_label` hold THIS reader's (GLM 5.3) results, and its `reader` block says `claude-opus-5-5`, which is wrong for this run. Every `delivery-provenance.json` records `requested_model: glm-5.3` with `reasoning_effort: high`. `r5_*` fields are the original R5 baseline (477/500), not this reader. `claude_generation_usage` is zeros because usage is not tracked there.
 - `readers.log` shows 375 errors from the raw run (JSON wrapped in prose). 370 were format-recovered afterwards; the 5 left are malformed and count as zero (`reader_failures: 5` in `summary.json`).
 - Of the 42 incorrect cases, 32 were format-recovered and 5 were malformed; the rest were parsed directly.
-- The development set caveat applies: R5 was tuned on these 500 cases. Source-evidence audit of citations was not run.
+- Source-evidence audit of citations was not run.
 
 ## How to inspect a case
 

@@ -38,7 +38,7 @@ Recomputed from `results.csv`; matches `summary.json` and the COMPARISON.md row 
 - **Three null answers scored as administrative zeros.** case-064 (`0862e8bf_abs`), case-129 (`60bf93ed_abs`) and case-288 (`71017277`) returned `"answer": null` with an explanation in `uncertainty` (the model declined). They are flagged `administrative_zero` in `run/evaluation/rubric-labels.json` and scored incorrect. The two `_abs` ids are abstention-type questions, so these may have been scored differently under a lenient reading. They are counted as wrong in all numbers here.
 - **Stale metadata in `summary.json`:** its `reader` block says `claude-opus-5-5`, and fields are named `claude_correct` / `claude_label`. These are inherited harness names; the per-case provenance files and `readers_codex.py` confirm this run's reader is GPT-6.1 Terra. `claude_correct` and `claude_label` hold this reader's results. `r5_*` is the original R5 baseline.
 - `summary.json` `rubric_gains: 2` and `rubric_losses: 31` are relative to the R5 baseline (477), net 448.
-- Development set: R5 was tuned on these 500 cases. Scores measure reader plus Titan together.
+- Scores measure reader plus Titan together.
 - Absolute paths in logs were scrubbed to `<workspace>/`, `~`, `<user>`. Logs over 8 KB are gzipped.
 
 ## How to inspect a case

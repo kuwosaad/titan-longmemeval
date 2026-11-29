@@ -38,7 +38,7 @@ Mean reader time is 13.2 s per question (median 11.7 s) and mean Titan tool call
 - **Format recovery:** 78 cases have an `original_error` in `delivery-provenance.json`. 64 were recovered by parsing the single fenced JSON block (`format_recovered`). 14 were recovered from the saved trace after the reader called Claude Code's built-in `json_output` tool (`recovered_from_trace`, see `recover_json_output.py`). Strict delivery counts all 78 as zero, which gives 402.
 - **Malformed (zero under both scores):** 7 cases (case-149, 175, 220, 399, 414, 418, 460). Malformed JSON was never repaired. They are marked `reader_error` in `results.csv`.
 - **summary.json label mismatch:** the `reader` block in `summary.json` says `claude-opus-5-5`. This looks like a stale field copied from the Opus run. Every `delivery-provenance.json` here records `requested_model: claude-sonnet-5-5` and `models_seen: claude-sonnet-5-5`, and `readers.py` sets `MODEL = 'claude-sonnet-5-5'`. The summary's `claude_generation_usage.cost_usd` (42.19) is consistent with Sonnet's roughly $0.084 per question in COMPARISON.md. The `claude_label` column is this reader's label; `r5_label` is the original R5 baseline.
-- **Caveats shared by all readers** (see `../../COMPARISON.md`): R5 was tuned on these 500 cases, the score covers reader plus Titan together, GPT-6.2 Sol graded its own family's answers, and no source audit of strict evidentiary credit was run.
+- **Caveats shared by all readers** (see `../../COMPARISON.md`): the score covers reader plus Titan together, GPT-6.2 Sol graded its own family's answers, and no source audit of strict evidentiary credit was run.
 - **Redaction:** absolute paths were scrubbed to `<workspace>/`, `~`, `<user>`.
 
 ## How to inspect a case

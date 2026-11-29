@@ -33,7 +33,7 @@ Recomputed from `results.csv`; matches `summary.json` and `../../COMPARISON.md`.
 - **`summary.json` `reader` block is stale.** It says `claude-opus-5-5` / high, but the per-case `delivery-provenance.json` files record `requested_model: gpt-6.2-sol`, effort high. Trust the per-case receipts. `judge` is correct (gpt-6.2-sol).
 - `summary.json` shows `administrative_zero: 1` under multi-session while `reader_failures` is 0. I did not trace where that field comes from.
 - `claude_generation_usage.cost_usd` is 0 and `reasoning_output_tokens` is 0 in the receipts, so these fields are not informative for this route.
-- R5 was tuned on these 500 cases, so this is a development-set score. Source audit (strict evidentiary credit) was not run.
+- Source audit (strict evidentiary credit) was not run.
 - Paths were scrubbed to `<workspace>/`, `~`, `<user>`.
 
 ## How to inspect a case

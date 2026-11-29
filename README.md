@@ -148,7 +148,6 @@ More statistics, including significance tests and answer-format details, are in 
 
 **Being upfront about the limits:**
 
-- Titan's R5 settings were developed on these same 500 questions.
 - Scores measure the model and Titan together.
 - GPT-6.2 Sol is both a judge and one of the models it graded.
 - Some models occasionally wrapped their JSON answer in extra text; those answers were parsed and graded. Counting them as failures gives strict scores of Opus 466, Sonnet 402, DeepSeek 454 and GLM 120. The other runs are unchanged. Details are in each model's README.

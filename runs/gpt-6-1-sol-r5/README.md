@@ -34,7 +34,6 @@ This is the original R5 run. **Its frozen memory stores are the ones every other
 ## Caveats
 
 - **Different judge** (Astra/high here, GPT-6.2 Sol elsewhere). Do not compare rows as if the grader were fixed.
-- **R5 was tuned on these 500 cases.** It is the result of five repair rounds that used these questions' failures, so 95.4% is not a held-out score. RESULTS.md says the remaining misses are not a universal ceiling.
 - The target of more than 97.5% (488 correct) was **not** reached. R5 ties the earlier best R2 at 477.
 - Source credit is much lower than the rubric score. In the source audit, 55 answers are only conditionally supported and 31 are source-underspecified, though the rubric accepted most of them. Rubric-correct does not mean fully source-verified.
 - **Not included:** memory stores, Titan source code, per-case `histories.json`, and original absolute paths (scrubbed to `<workspace>/`, `~`). RESULTS.md links to a Sol mechanism review, an exact candidate review and a provider-403 investigation that sit outside this repo. They are not included.

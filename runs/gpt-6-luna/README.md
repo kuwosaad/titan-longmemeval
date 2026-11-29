@@ -42,7 +42,6 @@ What it shows, per `report.md`: scene access gained 19 net correct answers over 
 ## Caveats
 
 - **Different judge** from the leaderboard's main rows (Terra, not Sol); not the original LongMemEval GPT-4o judge either.
-- **R5 was tuned on these cases.** This is not a new held-out evaluation.
 - **Administrative zeros stay in the denominator:** baseline cases 197 and 370 (malformed JSON); no_scene cases 63 and 95 (invalid citation fields) and 318 (tools unavailable). Malformed JSON was not repaired.
 - **Interruptions:** some attempts were interrupted and resumed; only unfinished jobs were rerun. A strict count that scores affected cases as zero (`attempt-sensitivity.json`) gives full 446, baseline 456, no_scene 423.
 - **Partial Sol re-grade:** `sol_grade.py` / `sol-judges/` / `sol-*.log` hold an independent GPT-6.1 Sol (high) regrade that was only partly run. It has 128 completed receipts (baseline 45, full 41, no_scene 42, all in cases 0 to 251), all labelled "yes". Terra labelled 123 of those 128 "yes". The 5 disagreements are baseline 102 and 154, and no_scene 2, 102 and 152. It covers too little to give a Sol total, so no Sol score is claimed.

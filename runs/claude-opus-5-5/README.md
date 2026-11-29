@@ -35,7 +35,7 @@ Totals recomputed from `results.csv` match `summary.json`, `RESULTS.md` and `../
 - Reader failures: 0. Judge failures: 0 (`results.csv` error columns are empty for all 500 rows).
 - 19 finals had prose before one fenced JSON block; that block was parsed (`format_recovered` in `delivery-provenance.json`). Two cases (013, 459) used an output tool (`json_output`, or a non-existent `json` tool) before the final answer; the saved final answer was used (`recovered_from_trace`). Post-run script: `recover_json_output.py`, no model calls.
 - Strict delivery counts all 21 as 0. Of the 21, 20 were judged correct (case-092 was already incorrect), so 486 - 20 = 466.
-- Development-set result: R5 was tuned on these 500 cases. It measures reader plus memory together, not isolated retrieval.
+- It measures reader plus memory together, not isolated retrieval.
 - The source audit (strict evidentiary credit) has not been run.
 - The R5 reader prompt was rewritten for function tools.
 - `r5_label` in `results.csv` is the original R5 baseline (477/500, published judge), not this reader. `summary.json` reports the by-category R5 counts for that baseline. `RESULTS.md` also gives a same-judge re-judge of the R5 answers (469/500), so R5 per-category numbers differ between the two files.

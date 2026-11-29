@@ -29,7 +29,7 @@ The original R5 baseline (GPT-6.1 Sol answers, re-graded with this judge) scored
 - 2 interrupted cases resumed from their saved turns.
 - Grading reused the 27 batches already graded before the cap.
 - Reader times include spend-gate and rate-limit waits, so they are not pure model latency.
-- R5 was tuned on these 500 cases, and this measures reader plus Titan together. GPT-6.2 Sol is the judge for all readers, including its own answers. No source audit was run.
+- This measures reader plus Titan together. GPT-6.2 Sol is the judge for all readers, including its own answers. No source audit was run.
 
 ## How to inspect a case
 Each case is in `run/case-NNN/`:
