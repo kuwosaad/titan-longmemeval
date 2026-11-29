@@ -1,0 +1,22 @@
+{
+  "answer": "You have been in your current role as Senior Marketing Specialist for approximately 1 year and 5 months (as of 2023-05-30). This is computed from two scene-grounded facts: you said on 2023-05-27 that you 'worked my way up to Senior Marketing Specialist after 2 years and 4 months', and on 2023-05-29 that you have '3 years and 9 months experience in the company'. Subtracting the promotion point (2y4m) from total company tenure (3y9m) yields ~1y5m in the Senior Marketing Specialist role. If by 'current role' you mean your tenure at the company overall rather than the specific Senior Marketing Specialist title, the answer is about 3 years and 9 months (nearly 3 years 10 months as of 2023-05-30).",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I've been in marketing for a while now, started as a Marketing Coordinator and worked my way up to Senior Marketing Specialist after 2 years and 4 months."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0003",
+      "event_id": "e0033_0002",
+      "quote": "I've been thinking about my 3 years and 9 months experience in the company and I've realized that I've built a strong understanding of our target audience."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "As a Senior Marketing Specialist in the company, I've been feeling a bit stuck."
+    }
+  ],
+  "uncertainty": "Moderate. Both duration figures are user-stated and scene-grounded, but the subtraction assumes the 2-year-4-month promotion milestone and the 3-year-9-month company tenure refer to the same employer. The 2023-05-27 statement says 'I've been in marketing for a while now' without explicitly naming the company, so the 2y4m could in principle refer to a broader marketing career at a prior employer; if so, the time in the current Senior Marketing Specialist role would be longer (up to 3y9m) and could not be determined precisely from memory alone. No memory gives an explicit start date or promotion date for the Senior Marketing Specialist role. The tenure figures were stated 2023-05-27/29 and projected forward only 1 day to the 2023-05-30 reference date, so day-level drift is negligible.",
+  "tool_failure_status": "none"
+}

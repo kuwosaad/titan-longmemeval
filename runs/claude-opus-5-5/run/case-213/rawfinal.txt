@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You're 7 years older now than when you graduated from college. On 2023-05-25 you said you were 32, and in another conversation you said you finished your Bachelor's at UC Berkeley at age 25. 32 − 25 = 7. This assumes you were still 32 on 2023-05-30; I found nothing saying you had a birthday between May 25 and May 30.",
+  "citations": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0009",
+      "event_id": "e0026_0008",
+      "quote": "As a 32-year-old Digital Marketing Specialist at TechSavvy Inc., I believe the certification will not only benefit me in my current role but also prepare me for my future career goals, including pursuing an MBA."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I have a Bachelor's degree in Business Administration with a concentration in Marketing from the University of California, Berkeley, which I completed at the age of 25."
+    }
+  ],
+  "uncertainty": "Low. You stated both numbers yourself. The one gap is that your age was stated on 2023-05-25, five days before the reference date. A search for a newer age (for example 33 or a recent birthday) found nothing, so the answer assumes you were still 32 on 2023-05-30. Your exact birthday and graduation date aren't recorded, so 7 is the difference in whole years only.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned results."
+}
+```

@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "Fixing the fence came first. You said you fixed the east-side fence three weeks before the 2023-05-25 conversation, which puts it around 2023-05-04 (estimate). You said your most recent goat hoof trim was two weeks before that conversation, which puts it around 2023-05-11 (estimate). Both dates are my estimates from relative phrasing, not calendar dates you gave.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I just fixed that broken fence on the east side of my property three weeks ago, where my goats like to graze, and it's been a huge relief to have them safe and secure."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I've been doing a great job of keeping up with the goat's hoove trimming, I did it two weeks ago and it was a success, no mess at all!"
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0007",
+      "event_id": "e0010_0006",
+      "quote": "The last time I did it was about two weeks ago, and I was proud of myself for not making a mess of it."
+    }
+  ],
+  "uncertainty": "The order depends on relative phrases ('three weeks ago' and 'two weeks ago') anchored to different recording times on 2023-05-25: the hoof-trim scenes were recorded at 07:52 and the fence scene at 14:25 UTC. The gap is about one week, so the order holds unless the user's counts were loose. Neither task has an exact calendar date in the retrieved material. Searches for other fence or hoof-trimming mentions returned nothing that changes the order. The fence and hoof-trim memories are marked unverified. Scene reads confirmed the quoted wording.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned results."
+}
+```

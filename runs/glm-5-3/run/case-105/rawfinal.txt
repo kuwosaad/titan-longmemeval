@@ -1,0 +1,21 @@
+Both source events are verified. The user bought the backpack on 1/15 and it arrived on 1/20 — a difference of 5 days.
+
+```json
+{
+  "answer": "It took 5 days. The user bought the laptop backpack from Amazon on 1/15 (January 15) and it arrived on 1/20 (January 20), so the delivery took 5 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "I've been using it to carry my work laptop to and from the office every day. I bought it from Amazon on 1/15."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "By the way, I just started using my new laptop backpack and it's been great. It arrived on 1/20 and has been a lifesaver for carrying my work laptop back and forth."
+    }
+  ],
+  "uncertainty": "Low. Both dates are user-stated in source scenes within the same period (January 2023, recorded 2023-01-24) and refer to the same laptop backpack; the 5-day difference follows directly. The year of the 1/15 and 1/20 dates is inferred from the memory capture date (2023-01-24), but it does not affect the day count.",
+  "tool_failure_status": "No tool failures. All searches and scene reads completed successfully."
+}
+```

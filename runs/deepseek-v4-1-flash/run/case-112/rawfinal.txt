@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "3 days. Across the conversations I can retrieve, the user describes participating in faith-related activities on three distinct days in December (December 2023, inferred from the Jan 10, 2024 reference date): (1) December 10 — volunteering at the church's annual holiday food drive, sorting donations and packing boxes; (2) December 17 — a Bible study at their church on faith and its application to daily life (the same Bible study group the user refers to again as having met that day); (3) December 24 (Christmas Eve) — the midnight mass at St. Mary's Church attended with family. No other December faith activity (e.g., a Lessons and Carols service, which is only raised as a plan/intention on Jan 10) is described as attended, and no additional December dates appear in retrieved evidence. If 'faith-related' is read narrowly as worship/devotional practice only (excluding church-based volunteering), the count would be 2 days (Dec 17 and Dec 24).",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I actually helped out at the church's annual holiday food drive on December 10th, sorting donations and packing boxes for families in need, and it was a really rewarding experience."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I actually just did a Bible study on this same topic at my church a few weeks ago, on December 17th, and it was really thought-provoking."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0005",
+      "event_id": "e0033_0004",
+      "quote": "I've been thinking about how faith applies to daily life a lot lately, especially after our Bible study group on December 17th"
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I just got back from a lovely midnight mass on Christmas Eve at St. Mary's Church, which was on December 24th, with my family."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0009",
+      "event_id": "e0022_0008",
+      "quote": "I think I'll definitely look into attending a Lessons and Carols service this holiday season."
+    }
+  ],
+  "uncertainty": "Moderate. (a) Scope of 'faith-related': the Dec 10 event was volunteering at a church's holiday food drive (church-affiliated service, not worship), so a narrow reading yields 2 days instead of 3. (b) The user never states the year for Dec 10, 17, or 24; 'December 2023' is inferred from the Jan 10, 2024 reference date and the user's framing of the activities as past. (c) In conversation0022 the assistant incorrectly disputed the Dec 24 midnight mass as impossible; the user's own statement is the evidence, and the date is consistent with the Jan 10, 2024 reference date. (d) Counting is over dates the user explicitly described; other December faith activities may exist that were never mentioned in these conversations (a retrieval miss is not proof of absence). Dec 24 midnight mass technically begins late Christmas Eve, still counted as one December day of participation.",
+  "tool_failure_status": "No tool failures; all searches and scene reads returned complete evidence (evidence_status: complete for every scene opened)."
+}
+```

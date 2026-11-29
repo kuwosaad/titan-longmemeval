@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You were about 27. You never stated this age directly; it comes from subtracting two things you said. In one conversation you said you are 32. In another you said you've lived in the US for the past five years on a work visa. 32 − 5 = 27. It could be off by a year depending on when your birthday falls.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "quote": "I'm 32-year-old male, and I'm trying to get a better understanding of the green card application process."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I've been living in the United States for the past five years on a work visa, sponsored by my company, and I'm planning to apply for a green card."
+    }
+  ],
+  "uncertainty": "Medium-low. 27 is a calculation from two separate statements, not something you said outright, and 'five years' is a rough figure. Both conversations were recorded on 2023-05-27, so your age should be the same in both. You also mention a master's degree from New York University, so it's possible you were in the US earlier as a student. Your 'five years on a work visa' may only count your time since then. Separately, a trip-planning conversation (conversation0008:scene:e0008_0003, e0008_0002) has you saying \"I'm 20\". That conflicts with 32, but it isn't about the US move or the green card, so I used 32.",
+  "tool_failure_status": "No tool failures. All searches and scene reads worked."
+}
+```

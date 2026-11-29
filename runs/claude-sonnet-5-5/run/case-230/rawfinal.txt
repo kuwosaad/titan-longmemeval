@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Most likely Harvard University. This is an inference from two separate conversations, and none of them states it directly. In one, you said you presented a poster on your education-technology research at your first research conference. In the other, you said your first research conference was at Harvard University.",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I actually just presented a poster on my thesis research on it at my first research conference over the summer."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education."
+    }
+  ],
+  "uncertainty": "The link between the two conversations rests on both calling it your 'first research conference' and both being about education technology and AI in education. No scene says 'I presented a poster at Harvard.' The Harvard scene says you attended and saw projects there, not that you presented. The poster scene calls the work 'thesis research' and doesn't name a university. Neither scene mentions an 'undergrad course' project, so that detail is unconfirmed. Several searches for other universities or an undergrad course poster found nothing else.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned normally."
+}
+```

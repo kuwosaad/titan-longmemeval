@@ -1,0 +1,28 @@
+{
+  "answer": "About 5 months ago (estimate). You said the Haight-Ashbury Airbnb was booked three months before the stay, and that the San Francisco wedding trip was exactly two months ago. Booking about 3 months before a stay that ended about 2 months ago puts the booking around 5 months before 2023-05-21.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0025",
+      "recorded": "2023-05-21T18:59:00+00:00",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0034",
+      "recorded": "2023-05-21T17:13:00+00:00",
+      "quote": "I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    }
+  ],
+  "uncertainty": [
+    "No passage gives an explicit booking date. The 5-month figure is derived: the 'three months in advance' lead time (conversation0025) added to the 'exactly two months ago' stay (conversation0034). It is an inference, not a stated date.",
+    "'Three months in advance' describes how far ahead the booking was made relative to the stay, not how long ago the booking happened. If the question means the lead time, the answer would be 3.",
+    "The two passages come from different sessions and disagree on framing. conversation0034 treats the wedding trip as past ('exactly two months ago'), while conversation0025 reads as if the wedding is upcoming (suit fittings, a gift for the couple). I linked the two Haight-Ashbury/wedding references as the same past stay, which may not be correct.",
+    "Retrieved memory entries are unverified assistant/user-derived summaries; the source passages above are the evidence used."
+  ],
+  "tool_failure_status": "none"
+}

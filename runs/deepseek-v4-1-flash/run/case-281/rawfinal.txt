@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "7 days ago. The user ran a 5K charity run on the same day they spoke with the assistant (Sunday 2023-03-19), finishing in 27 minutes 12 seconds; from the reference date of 2023-03-26 that is 7 days. Basis: the run date is taken from the user's own relative wording (\"did a 5K charity run today\") anchored to the capture timestamp of that conversation (2023-03-19T12:13Z); no explicit calendar date was ever stated by the user.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "[e0037_0000 user] I'm looking for some new running routes in my area. I just got back into running and did a 5K charity run today, finishing in 27 minutes and 12 seconds, which was a great motivator.",
+      "note": "Scene recorded 2023-03-19T12:13:00+00:00 (source_agent: benchmark); this is the only completed 5K charity run as a runner."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0003",
+      "event_id": "e0027_0002",
+      "quote": "[e0027_0002 user] I was also involved in a charity 5K run/walk recently, where I helped with registration and handed out water to the participants.",
+      "note": "Recorded 2023-03-14T14:17:00+00:00. Considered and excluded from the count: this is volunteering at registration/water station (not participating as a runner) and no date is given beyond \"recently\"."
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0007",
+      "event_id": "e0038_0006",
+      "quote": "[e0038_0006 user] I'm actually planning to participate in a 5K run at a local theme park soon, and I'm excited to explore the park's conservation efforts while I'm there.",
+      "note": "Recorded 2023-03-19T11:05:00+00:00. Considered and excluded: a future plan, not a completed run, and not described as a charity run."
+    }
+  ],
+  "uncertainty": "Moderate-low. The quoted run is explicitly a 5K charity run completed that day, but the calendar date (2023-03-19) is inferred from the memory capture timestamp rather than a user-stated date, and the reference clock is Sunday 2023-03-26 04:13 — so the answer is 7 days if the capture timestamp is local/reliable; if the conversation were captured just after midnight or in a different timezone the count could shift by one day (6 or 7). Also, a second, undated charity 5K run/walk involvement was mentioned on 2023-03-14, but it was volunteer work (registration/water distribution), so it is not counted as participating in the run. No memories exist after 2023-03-19 that would revise the run's date.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls (including 2-neighbor and 1-neighbor expansions) returned complete evidence with no missing source event IDs."
+}
+```

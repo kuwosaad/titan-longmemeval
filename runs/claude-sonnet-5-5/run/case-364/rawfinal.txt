@@ -1,0 +1,21 @@
+I've searched the memory store several ways and found no Porsche 991 Turbo S model. Here is the final answer.
+
+```json
+{
+  "answer": "I can't answer this as asked. Titan has no record of a Porsche 991 Turbo S model project, so there is nothing to compare the Ferrari against. The Ferrari 288 GTO build is documented: the user said they started it about three weeks before 2023-05-23, on a Sunday afternoon. The only other project in the records is a 1/48 Japanese Zero fighter plane, which the user said they started about a month before the same date. That would make the Zero the earlier of the two, but it isn't the Porsche. If the question means the Zero, it started before the Ferrari. If a Porsche project exists, it isn't in the retrieved memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0011",
+      "event_id": "e0000_0010",
+      "exact_quote": "I started building this model about three weeks ago, on a Sunday afternoon. It was a rainy day, and I spent around 5 hours working on it, getting the basic chassis and engine block assembled."
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "exact_quote": "I'm currently working on a Ferrari 288 GTO model, and in my spare time, I'm also building a 1/48 scale Japanese Zero fighter plane, which I started about a month ago."
+    }
+  ],
+  "uncertainty": "High for the Porsche half of the question. Searches for 'Porsche', '991', 'Turbo S' and '911' found no relevant memories, and a literal 'Porsche' filter on the Ferrari scene returned nothing. A retrieval miss doesn't prove the project never existed. The Ferrari and Zero start dates are the user's own relative statements ('about three weeks ago' and 'about a month ago'), so they are approximate. Both sessions are recorded on 2023-05-23.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded. One search ('991 Turbo S' in learnings mode) returned zero results."
+}
+```

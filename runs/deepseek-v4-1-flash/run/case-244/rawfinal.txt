@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "About 3 weeks ago (roughly 2 weeks and 6 days — ~2.9 weeks). The only Ibotta evidence is from the conversation dated 2023-04-16, where you said you had *just* downloaded Ibotta; counting from that session date to the reference date of 2023-05-06 (Sat) 09:18 gives about 20 days, i.e., just short of 3 weeks. Assumptions: (a) that session's recorded timestamp is treated as the in-world date you started using the app, and (b) 'just downloaded' is taken as the start of use — you never stated an explicit start date, so if you began using it before that session the elapsed time would be longer.",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I've just downloaded Ibotta, a cashback app that gives you rebates on certain grocery items, and I want to make sure I get the most out of it.",
+      "source_agent": "benchmark",
+      "session_id": "conversation0019",
+      "recorded": "2023-04-16T02:19:00+00:00"
+    }
+  ],
+  "uncertainty": "Moderate. The start-of-use date is inferred from 'I've just downloaded Ibotta' in the 2023-04-16 session; no event states a start date. The 20-day interval (2023-04-16 → 2023-05-06) is 2 weeks 6 days, so 'weeks ago' is approximate (~3 weeks) rather than exact. Related but non-supporting mentions in the same session ('FreshToDoor, which I tried a few weeks ago' in scene conversation0019:scene:e0019_0009) refer to a different grocery delivery service, not Ibotta. No memories exist after 2023-04-16, so no later restatement could refine the start date.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully."
+}
+```

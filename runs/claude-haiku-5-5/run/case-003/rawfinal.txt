@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "The Glass Menagerie (Tennessee Williams). The user said they attended a production of it, and this is most likely the play they saw at the local community theater. The link to the community theater is an inference from adjacent messages in the same conversation, not an explicit statement in one line.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "recorded": "2023-05-26T07:31:00+00:00",
+      "role": "user",
+      "exact_quote": "The play I attended was actually a production of The Glass Menagerie, have you heard of it?"
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "recorded": "2023-05-26T07:31:00+00:00",
+      "role": "user",
+      "exact_quote": "By the way, I recently went to a play at the local community theater and was impressed by the lead actress's performance - she reminded me of my friend Emily, who's also an aspiring actress."
+    }
+  ],
+  "uncertainty": "The community-theater mention (e0029_0002) and the Glass Menagerie mention (e0029_0004) are in the same conversation, two exchanges apart, and the Glass Menagerie line does not itself say 'community theater'. Treating them as the same play is an inference, though it is strongly supported by the wording 'The play I attended'. The Titan memory entry 'User attended a production of The Glass Menagerie' is marked unverified. Both source events are dated 2023-05-26, before the 2023-05-30 reference date. No later update contradicting this was found in two searches.",
+  "tool_failure_status": "No tool failures. Three searches and two scene reads (plus one neighbor-expanded read) completed successfully."
+}
+```

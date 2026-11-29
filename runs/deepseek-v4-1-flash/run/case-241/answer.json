@@ -1,0 +1,19 @@
+{
+  "answer": "4 days ago. You attended the Maundy Thursday service at the Episcopal Church on Thursday, April 6, 2023 — the same day you told the assistant about it (\"today\"), and Maundy Thursday 2023 did fall on April 6. Counting calendar days from Thursday April 6 to Monday April 10, 2023 gives 4 days (April 7, 8, 9, 10).",
+  "citations": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0007",
+      "event_id": "e0023_0006",
+      "quote": "By the way, I'm glad I got to attend the Maundy Thursday service at the Episcopal Church today, it was a beautiful and moving experience.",
+      "note": "User-stated event and date anchor: 'today' relative to this session recorded 2023-04-06T22:22:00+00:00 (source_agent: benchmark, session conversation0023)."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0007",
+      "event_id": "e0023_0007",
+      "quote": "And I'm glad to hear that the Maundy Thursday service at the Episcopal Church was a beautiful and moving experience for you.",
+      "note": "Assistant corroborates the same-day attendance; no different date is asserted."
+    }
+  ],
+  "uncertainty": "Low on the date, moderate on the exact elapsed measure. (1) The date rests on the user's same-day report ('today') captured at 2023-04-06T22:22:00Z; there is no independently recorded service timestamp, so the event time of day is unknown (Maundy Thursday services are typically evening, meaning the true elapsed interval is roughly 3.5 days, which conventionally rounds to 4 calendar days). (2) No timezone for 'today' is given; if the local date at 22:22 UTC was already April 7, the answer would be 3 days, but the liturgical anchor (Maundy Thursday = April 6, 2023) supports April 6. (3) Only one Maundy Thursday mention exists across retrieved memory, so there is no competing date or second service to reconcile. Unrelated conflict noted but not used: a separate session (conversation0014, recorded 2023-03-29) has the user referring to an 'Easter Sunday service ... today', which does not match the 2023 Easter date and was excluded as irrelevant to this question.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully; one date_basis=event filtered search returned zero results (filter limitation, not an error) and was superseded by a capture-date filtered search that returned the relevant scene."
+}

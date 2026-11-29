@@ -1,0 +1,23 @@
+```json
+{
+  "answer": "20 (approximately). This is 8 completed edX courses plus 12 completed Coursera courses, as you stated in May 2023. Both figures are self-reported, and I found no later update or other platform (Udemy, DataCamp, Khan Academy, etc.) with a completion claim.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "speaker": "user",
+      "recorded": "2023-05-21T17:49:00+00:00",
+      "exact_quote": "I'm glad I already have a solid foundation in data analysis from my previous 8 edX courses, so I'm confident that I can focus on machine learning concepts in this course."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0009",
+      "event_id": "e0037_0008",
+      "speaker": "user",
+      "recorded": "2023-05-27T15:53:00+00:00",
+      "exact_quote": "Since I've already completed 12 courses on Coursera, I'm confident that I have a solid foundation in data analysis, and I'm looking forward to building on that foundation with this course."
+    }
+  ],
+  "uncertainty": "(1) Both counts are user-stated in conversation, not verified against any platform record. (2) I am assuming the edX and Coursera sets do not overlap, since they are different platforms; the transcripts do not show any course counted under both. (3) The question's 'total' is read as the sum across platforms. If only one platform was intended, the answer would be 12 (Coursera, most recent statement, 2023-05-27) or 8 (edX, 2023-05-21). (4) Courses that are in progress or not started are excluded: the Andrew Ng Machine Learning course (enrolled, assignments not yet begun) and the DataCamp Matplotlib/Seaborn course (not started as of 2023-05-27). (5) The 'memory' items reading 'User has completed 12 Coursera courses' and 'completed eight edX courses' are derived summaries; I relied on the source user turns above. Search and scene reads were all within the 2023-05-30 reference date.",
+  "tool_failure_status": "No tool failures. All searches, scene reads, and recent-memory calls returned results."
+}
+```

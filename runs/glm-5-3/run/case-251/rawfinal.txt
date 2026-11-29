@@ -1,0 +1,47 @@
+All six lifecycle events are verified in source scenes with exact user quotes:
+
+- **The Nightingale** (reading): started 2022-01-01, finished 2022-01-15 → 14 days = **2 weeks**
+- **Sapiens** (listening): started 2022-02-01, finished 2022-03-01 → 28 days = **4 weeks**
+- **The Power** (listening): started 2022-03-06, finished 2022-03-20 → 14 days = **2 weeks**
+
+Total: 2 + 4 + 2 = **8 weeks**.
+
+```json
+{
+  "answer": "You spent 8 weeks in total on these three titles: 2 weeks reading 'The Nightingale' (started 2022-01-01, finished 2022-01-15), 4 weeks listening to 'Sapiens: A Brief History of Humankind' (started 2022-02-01, finished 2022-03-01), and 2 weeks listening to 'The Power' (started 2022-03-06, finished 2022-03-20).",
+  "citations": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "I started reading 'The Nightingale' by Kristin Hannah today"
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just finished reading \"The Nightingale\" by Kristin Hannah today"
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0007",
+      "event_id": "e0035_0006",
+      "quote": "I just started listening to 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari today"
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I just finished listening to 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari today"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "quote": "I started listening to \"The Power\" by Naomi Alderman today"
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I just finished listening to 'The Power' by Naomi Alderman today"
+    }
+  ],
+  "uncertainty": "Low. All start/finish dates are user-stated ('today') in scenes with matching recorded timestamps, and each duration is an exact whole number of weeks (14, 28, and 14 days). All events precede the reference date of 2022-04-30, so no activity extends past the reference time.",
+  "tool_failure_status": "none"
+}
+```

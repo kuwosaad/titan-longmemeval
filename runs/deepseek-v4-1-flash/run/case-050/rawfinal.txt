@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "Your new Samsung TV is a 55-inch 4K smart TV. The only Samsung TV in memory is described as a \"new Samsung 55-inch 4K smart TV\" that you said you had just set up the previous Saturday (reported 2023-05-21). No other screen size for a Samsung set appears anywhere in memory, so 55 inches stands as the answer as of the 2023-05-30 reference date.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0005",
+      "event_id": "e0008_0004",
+      "quote": "I actually just set up my new Samsung 55-inch 4K smart TV on Saturday, and I spent a lot of time hiding the cables behind the TV. I used a combination of cable ties and cable clips to keep everything organized and out of sight. It looks really clean and neat now. By the way, do you have any recommendations for good streaming services besides Netflix and Amazon Prime Video?"
+    }
+  ],
+  "uncertainty": "Size is stated only once, by the user, in a single scene recorded 2023-05-21 (user-sourced, reliability 0.9, unverified; the derived memory items are marked 'unverified'). No photo, receipt, model number, or later restatement confirms it. Note a possible ambiguity: a separate, later thread (conversation0043, recorded 2023-05-29) mentions 'my new smart TV' that the user says was set up 'last weekend, on Saturday, March 12th' — an internally inconsistent date given the May report time — and that set is never called Samsung or given a size. If conversation0043 refers to the same physical TV, the March 12 vs May 20 setup-date conflict is unresolved, but it does not supply any competing size. A same-day (2023-05-30) later statement about the TV was not found.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully; no truncated or missing source events were reported (evidence_status 'complete' for all cited scenes)."
+}
+```

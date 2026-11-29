@@ -1,0 +1,27 @@
+{
+  "answer": "Based on the most consistent, weekday-specific statements in memory, you wake up 30 minutes earlier on Fridays: 6:00 AM on Fridays versus 6:30 AM on other weekdays (Monday–Friday routine). Calculation: 6:30 AM − 6:00 AM = 30 minutes. Caveat that materially affects the number: in a later (2023-05-27) travel-planning conversation you said you have been 'waking up at 7:30 am every day,' which, if that is your accurate current baseline for non-Friday weekdays, would make Fridays 1.5 hours earlier rather than 30 minutes. No memory statement dated after 2023-05-27 gives a non-Friday weekday wake time, so the 6:30 AM weekday figure (2023-05-24, a confirmed Mon–Fri routine) versus the 7:30 AM 'every day' self-report (2023-05-27) cannot both be true; I weight the 6:30 AM weekday routine because it is explicitly weekday-scoped and corroborated by a planned routine with commute/gym timing, and because the 2023-05-29 Friday statement (6:00 AM) is the latest wake-time statement and is framed as a Friday-specific habit. Answer: 30 minutes earlier on Fridays (with a documented conflict implying up to 1.5 hours if the 7:30 AM daily figure is the correct baseline).",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, on Fridays, I like to get a head start, so I wake up at 6:00 AM."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I usually do them right after waking up at 6:30 AM on weekdays."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0005",
+      "event_id": "e0021_0005",
+      "quote": "**Monday to Friday**\n\n* 6:30 AM - Wake up\n* 6:40 AM - Meditation session (10-15 minutes)\n* 6:55 AM - Prepare lunch (20 minutes)\n* 7:15 AM - Get ready for the gym\n* 7:30 AM - Gym session"
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "quote": "I've been waking up at 7:30 am every day, and I want to make sure I can wake up on time even when I'm traveling."
+    }
+  ],
+  "uncertainty": "Moderate. Two conflicting baselines exist: 6:30 AM weekdays (2023-05-24, user statement plus accepted Mon–Fri routine recap) and 7:30 AM 'every day' (2023-05-27, user statement). Using 6:30 AM gives 30 minutes; using 7:30 AM gives 1.5 hours. The Friday 6:00 AM figure comes from a single 2023-05-29 statement describing a recurring Friday habit ('on Fridays... I wake up at 6:00 AM'), so it is treated as the Friday baseline. No memory explicitly compares Friday to other weekdays, and no post-2023-05-27 statement updates the non-Friday weekday wake time.",
+  "tool_failure_status": "No tool failures; all searches and scene reads completed successfully."
+}

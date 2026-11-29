@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "14 days. The 'Walk for Hunger' 5K walk was on February 21 and the 'Coastal Cleanup' volunteering event was on March 7, so the interval between them is 14 days (Feb 21 → Mar 7, 2023: 7 days remaining in February + 7 days in March). Note: the user stated only month/day in both statements, never a year; I inferred both are 2023 because each was described as recent/just-completed relative to the reference date 2023-03-14 (Walk for Hunger: 'I just did...', recorded 2023-03-14 03:59; Coastal Cleanup: 'I recently volunteered...', recorded 2023-03-14 16:33). If either event fell in a different year (e.g., a 2024 date would be impossible, but a year-boundary interpretation is not supported), the count would change. Order of events: Walk for Hunger (Feb 21) preceded Coastal Cleanup (Mar 7).",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I just did the \"Walk for Hunger\" 5K walk on February 21st and had a great time, so I'm looking for something similar."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "By the way, I recently volunteered at the Coastal Cleanup event on March 7th and it was amazing to see the impact we made on keeping our beaches clean."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0011",
+      "event_id": "e0018_0010",
+      "quote": "Since I volunteered at the Coastal Cleanup event on March 7th, I'm interested in projects that focus on marine debris and its impact on coral reefs."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0005",
+      "event_id": "e0022_0004",
+      "quote": "By the way, I participated in the \"Walk for Hunger\" 5K walk on February 21st, and I'm excited to learn about more events like this."
+    }
+  ],
+  "uncertainty": "Low-moderate. The day/month values (Feb 21 and Mar 7) are directly and repeatedly stated by the user and are consistent across sessions. The residual uncertainty is the year: neither statement specifies a year, and memory notes for the Coastal Cleanup explicitly flag 'the year is unspecified.' The 14-day figure assumes both events occurred in the year immediately preceding the reference date (2023), which is supported by the 'just did' / 'recently' phrasing and by both scenes being recorded on 2023-03-14.",
+  "tool_failure_status": "No tool failures; all search and scene reads succeeded."
+}
+```

@@ -1,0 +1,28 @@
+```json
+{
+  "answer": "Per your own account, you waited 'over a year' for a decision on your asylum application — more than a year of uncertainty before it was approved. That is the only level of precision recorded: you never stated the filing date or the exact approval date, so an exact number of months/days cannot be derived. The approval had already happened by the time you mentioned it on 2023-05-28 (i.e., the wait began no later than roughly early-to-mid 2022 and ended sometime on or before late May 2023, but those endpoints are inference, not stated). No other memory in this case contains a more specific duration, filing date, or decision date for the asylum case.",
+  "citations": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0005",
+      "event_id": "e0042_0004",
+      "quote": "By the way, speaking of waiting, it's crazy how long it took for my asylum application to get approved. Over a year of uncertainty was really tough. But at least it's behind me now, and I can focus on building my new life here.",
+      "source_agent": "benchmark",
+      "session_id": "conversation0042",
+      "recorded": "2023-05-28T18:12:00+00:00",
+      "speaker": "user"
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0005",
+      "event_id": "e0042_0005",
+      "quote": "I'm so glad to hear that your asylum application has been approved!",
+      "source_agent": "benchmark",
+      "session_id": "conversation0042",
+      "recorded": "2023-05-28T18:12:00+00:00",
+      "speaker": "assistant",
+      "note": "Assistant restatement confirming approval; not independent evidence of duration."
+    }
+  ],
+  "uncertainty": "High confidence that the only recorded duration is 'over a year' (>1 year) of uncertainty before approval. Low precision on the actual interval: no application/submission date and no explicit decision date appear anywhere in retrieved memory (searches for 'asylum', 'asylum application decision wait', 'asylum application submitted', 'applied for asylum years ago immigration lawyer', and session-scoped searches of conversation0042 all converge on this single scene). The implied bounds (applied ~2022 or earlier; approved on or before 2023-05-28) are inferences from the report date, not user-stated dates. The 'over a year' figure is the user's own approximate characterization, not a computed interval.",
+  "tool_failure_status": "No tool failures. All search/recent/scene calls succeeded; scene conversation0042:scene:e0042_0005 reported evidence_status 'complete' with no missing source event IDs."
+}
+```

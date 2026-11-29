@@ -1,0 +1,26 @@
+My investigation is complete. I searched for "Dr. Johnson" directly (zero results), "Johnson" (only matched "Randy Johnson" in an unrelated baseball passage), doctor/medical/dentist/therapy terms, and reviewed recent memories and full source scenes — no "Dr. Johnson" exists anywhere in the memory corpus. The only recurring doctor the user mentions is **Dr. Smith** (their therapist), with two conflicting user statements about frequency.
+
+```json
+{
+  "answer": "There is no record of you seeing any 'Dr. Johnson' — no person by that name appears anywhere in the stored memories or source conversations. The only doctor you mention seeing is Dr. Smith, your therapist. Regarding frequency, your statements conflict: on 2023-05-21 you said you see Dr. Smith every two weeks, but on 2023-05-24 (the most recent statement before the 2023-06-16 reference date) you said you see her every week. So as of the reference date, the best-supported answer is weekly, though this contradicts the earlier bi-weekly statement. If 'Dr. Johnson' was intended to be your therapist, the answer is roughly weekly (per your latest statement) or possibly every two weeks (per the earlier statement).",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "quote": "And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0011",
+      "event_id": "e0030_0010",
+      "quote": "It's been a helpful session with Dr. Smith this week, and I'm feeling more confident about setting those healthy boundaries."
+    }
+  ],
+  "uncertainty": "High regarding the name: no 'Dr. Johnson' exists in any memory or source text; the question most likely refers to Dr. Smith (therapist), but this is an inference, not a verified match. Moderate regarding frequency: the user gave conflicting statements (every two weeks on 2023-05-21 vs. every week on 2023-05-24); the later weekly statement is taken as current as of 2023-06-16, but no later conversation confirms or resolves the discrepancy. A retrieval miss is not proof of absence, but direct full-text search for 'Johnson' covered stored passages and returned only an unrelated baseball reference.",
+  "tool_failure_status": "none"
+}
+```

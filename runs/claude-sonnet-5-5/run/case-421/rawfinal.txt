@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Two free nights. The user's most recent statement, on 2023-05-30, says they have enough points for two free night's stays at any Hilton property. An earlier statement on 2023-05-29 said one free night. The later statement is treated as the updated count.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "quote": "I've accumulated enough points for a single free night's stay at any Hilton property."
+    }
+  ],
+  "uncertainty": "The count conflicts between two sessions. On 2023-05-29 (conversation0010) the user said one free night. On 2023-05-30 (conversation0028) the user said two. I took the later statement as the update. Neither statement gives a points balance, and both are the user's own unverified claims. A search of 2023-05-31 to 2023-06-16 found no later statement. A different, earlier balance would only matter if the 05-30 figure were itself wrong.",
+  "tool_failure_status": "No tool failures. The search restricted to 2023-05-31 through 2023-06-16 returned no results, which is a retrieval miss and not a tool error."
+}
+```

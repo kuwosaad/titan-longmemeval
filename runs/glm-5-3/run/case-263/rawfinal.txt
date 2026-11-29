@@ -1,0 +1,21 @@
+Both anchor events are scene-grounded: flu recovery on 2023-01-19 and the 10th outdoor jog on 2023-04-10. The interval is 81 days ≈ 11.57 weeks.
+
+```json
+{
+  "answer": "About 11.6 weeks (81 days), i.e., roughly 12 weeks, had passed. The user reported recovering from the flu on 2023-01-19 ('I finally recovered from the flu today') and reported the 10th outdoor jog on 2023-04-10 ('I went on my 10th jog outdoors today'). The interval between those two dates is 81 days, which is 11 full weeks plus 4 days (~11.57 weeks, approximately 12 weeks).",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I'm feeling much better now that I finally recovered from the flu today, and I was thinking about getting back into my exercise routine."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "Oh, and by the way, I went on my 10th jog outdoors today, and it feels great to be back in shape after a harsh winter."
+    }
+  ],
+  "uncertainty": "Both dates are user-stated same-day reports (event time matches capture timestamps of 2023-01-19 and 2023-04-10), so the interval is reliable. The exact figure is 81 days = 11 weeks + 4 days (~11.57 weeks); if rounded to whole weeks the answer is ~12 weeks.",
+  "tool_failure_status": "none - all search and scene calls returned complete evidence"
+}
+```

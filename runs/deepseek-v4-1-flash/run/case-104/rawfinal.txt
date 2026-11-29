@@ -1,0 +1,39 @@
+```json
+{
+  "answer": "Five fitness classes in a typical week: BodyPump on Monday (6:30 PM), Zumba on Tuesday (7:00 PM), Zumba on Thursday (7:00 PM), Hip Hop Abs on Saturday morning (10:00 AM, with instructor Mike), and yoga on Sunday (6:00 PM). That is 4 distinct class types across 5 weekly sessions, as stated by the user across sessions dated 2023-05-20 through 2023-05-30 (all before the 2023-05-30 20:00 reference time).",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "By the way, I usually take Zumba classes on Tuesdays and Thursdays at 7:00 PM, so something upbeat would be great."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I need something to motivate me during my weightlifting classes, like BodyPump on Mondays at 6:30 PM."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "Do you have any hip hop playlists that could get me pumped up for my Saturday morning Hip Hop Abs class with Mike at 10:00 AM?"
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "I was thinking of also making a playlist for my yoga classes on Sundays."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I'm not free on Sundays since I have my yoga class at 6:00 PM, so anything that can be done on other days would be great."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0011",
+      "event_id": "e0001_0010",
+      "quote": "I try to mix up my workout routine by attending different classes like Zumba, Hip Hop Abs, yoga, and BodyPump."
+    }
+  ],
+  "uncertainty": "Moderate-low. The count of 5 depends on combining separate user statements rather than a single explicit 'I attend N classes a week' claim. Recency of each anchor differs: Sunday yoga (6 PM) is confirmed 2023-05-29 and again 2023-05-30 10:51; Monday BodyPump is confirmed 2023-05-30 03:25; Saturday Hip Hop Abs is confirmed 2023-05-30 10:51; the Zumba Tuesday/Thursday schedule is last explicitly stated 2023-05-20 (no later contradiction, and a 2023-05-29 assistant message lists Monday/Tuesday/Thursday/Friday/Saturday as available days, consistent with Tuesday/Thursday being taken). If the question counts class types rather than weekly sessions, the answer would be 4 (Zumba counted once). Whether additional uncatalogued classes exist cannot be excluded, though the user's own enumeration of her classes matches the four types found.",
+  "tool_failure_status": "No tool failures; all search, recent, and scene calls succeeded. Some search results omitted inline summaries in compact mode, but scene reads and full-detail searches returned complete evidence."
+}
+```

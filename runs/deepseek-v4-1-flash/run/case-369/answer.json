@@ -1,0 +1,22 @@
+{
+  "answer": "The amount you were pre-approved for by Wells Fargo was $350,000. On 2023-08-11, while actively working out closing costs and a monthly payment for the $325,000 house you were buying, you stated you 'got pre-approved for $350,000 from Wells Fargo,' and the assistant then based its estimates on that $350,000 pre-approval, assuming a $325,000 purchase price and a $25,000 down payment (a $300,000 loan). Note one conflicting data point: in a later session on 2023-11-30, while arranging cable/TV services for the new home, you referred back to 'when I got pre-approved for $400,000 from Wells Fargo.' That later remark is a casual backward recollection made after the purchase, whereas $350,000 is the contemporaneous figure given during the actual mortgage/financing process, so $350,000 is the best-supported answer.",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "quote": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo. What would be the estimated closing costs for my situation?"
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0011",
+      "event_id": "e0002_0011",
+      "quote": "Based on your pre-approval for a $350,000 loan, let's assume you'll be financing $325,000 (purchase price) minus $25,000 (down payment) = $300,000."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "remember when I got pre-approved for $400,000 from Wells Fargo?"
+    }
+  ],
+  "uncertainty": "Moderate due to a conflicting self-report: $350,000 (2023-08-11, stated during the purchase/closing-cost process) vs. $400,000 (2023-11-30, a later conversational recollection after the home was secured). Both come from the same user; no loan document or third-party confirmation exists in memory. If the later $400,000 figure reflects a re-approval or a corrected memory, the effective pre-approval at purchase time is still recorded as $350,000. The 'when I got my mortgage' event date is not explicitly dated beyond the 2023-08-11 session context.",
+  "tool_failure_status": "No tool failures; all searches and scene reads succeeded."
+}

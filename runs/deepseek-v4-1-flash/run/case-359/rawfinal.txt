@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "7 days. The user bought the graduation gift for her brother (wireless headphones) on March 8, 2023 (she says \"on the 3/8\"), and bought the birthday gift for her best friend (a silver necklace with a tiny pendant) on March 15, 2023 (\"on the 15th of March\"). March 8 -> March 15 = 7 days. One caveat: it is possible the user's \"15th of March\" attaches to the birthday event rather than strictly the purchase day (the sentence reads \"got a silver necklace ... for my best friend's 30th birthday on the 15th of March\"), so if the necklace was bought slightly before the birthday the interval could be less than 7 days; taken at face value on the user-stated dates, the gap is 7 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I recently got a wireless headphone for my brother as a graduation gift on the 3/8, and it was a big hit."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0004",
+      "quote": "I recently got a silver necklace with a tiny pendant for my best friend's 30th birthday on the 15th of March, and it was a hit."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0011",
+      "event_id": "e0009_0010",
+      "quote": "Can you show me some options that are similar to the silver necklace I got for my best friend's 30th birthday on the 15th of March?"
+    }
+  ],
+  "uncertainty": "Both anchor dates come only from the user's own statements (assistant never restates them), so they are user-reported, not independently verified. Secondary ambiguity: (1) \"on the 15th of March\" may denote the birthday date rather than the purchase date, which would slightly shorten the interval; (2) a separate purchase log lists \"Wireless headphone (20% off) - 10th last month\" (i.e., Feb 10) in conversation0004:scene:e0004_0005/e0004_0002, which is a distinct headphone purchase and not the brother's graduation gift, but it is a potential date-confusion source (that date would give 33 days). Treating the explicit \"3/8\" and \"15th of March\" statements as the purchase days, the answer is 7 days. Session recording timestamps (2023-03-29) are retrieval times, not event dates.",
+  "tool_failure_status": "No tool failures; all search, scene, and neighboring-scene reads returned complete evidence."
+}
+```

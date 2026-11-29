@@ -1,0 +1,22 @@
+{
+  "answer": "7 days. You ordered the personalized Shutterfly photo album on April 15, and your best friend's 30th birthday party was on April 22 (both 2022, per the conversation context).",
+  "citations": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "exact_quote": "I just got a great deal on a personalized photo album from Shutterfly last month, I ordered it on the 15th of April for my best friend's birthday and it turned out amazing!"
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0007",
+      "event_id": "e0033_0006",
+      "exact_quote": "I ordered it on the 15th of April and it arrived on the 20th, just in time for her party."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0005",
+      "event_id": "e0024_0004",
+      "exact_quote": "I had a great time celebrating my best friend's 30th birthday party recently, it was on the 22nd of April, she loved the personalized photo album I got her."
+    }
+  ],
+  "uncertainty": "Both dates are user-stated and come from two separate sessions (conversation0033 and conversation0024), which agree. The year is not stated explicitly; 2022 is inferred from the reference date and the recording timestamps. The question asks about the order date, so I took the order date (April 15) rather than the arrival date (April 20). Counting from the April 15 order gives 7 days; counting from the April 20 arrival would give 2 days. No correction to either date was found in the searches.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}

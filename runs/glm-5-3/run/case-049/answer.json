@@ -1,0 +1,17 @@
+{
+  "answer": "There is no memory of you replacing a bulb in your bedside lamp — no replacement event is recorded anywhere in Titan. The only recorded fact about your bedside lamp is that you have been using a Philips LED bulb in it, which you praised for its warm tone. So if you replaced it, that act was never captured; the bulb known to be in the lamp is a Philips LED (warm-tone) bulb.",
+  "citations": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "Can you suggest some good floor lamps with a warm tone that would work well with the Philips LED bulb I have in my bedside lamp?"
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0011",
+      "event_id": "e0009_0010",
+      "quote": "I've been using a Philips LED bulb in my bedside lamp, and I really like the warm tone it provides."
+    }
+  ],
+  "uncertainty": "Moderate. The bulb type in the bedside lamp (Philips LED, warm tone) is scene-grounded from two user statements on 2023-05-22. However, the question's premise — that a replacement occurred — has no supporting evidence in any memory, scene, or source passage; the user only says they have been using the bulb, not that they installed or replaced it. If a replacement did happen, its details were never recorded in Titan.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully."
+}

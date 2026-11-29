@@ -1,0 +1,51 @@
+{
+  "caseid": "case-109",
+  "requested_model": "claude-opus-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 13,
+  "tool_calls": 12,
+  "models_seen": [
+    "claude-opus-5-5"
+  ],
+  "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 44271,
+    "cache_read_input_tokens": 122517,
+    "output_tokens": 2566,
+    "output_tokens_details": {
+      "thinking_tokens": 412
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44271,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1047,
+        "cache_read_input_tokens": 40910,
+        "cache_creation_input_tokens": 4349,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4349
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.4304141,
+  "subtype": "success",
+  "wall_seconds": 33.219,
+  "original_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "format_recovered": true
+}

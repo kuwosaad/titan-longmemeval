@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You raised $50 more than your goal. You first aimed for $200 and ended up raising $250, so $250 − $200 = $50.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0009",
+      "event_id": "e0000_0008",
+      "quote": "I recently participated in a charity cycling event where I initially aimed to raise $200 in donations for the local children's hospital."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I recently participated in a charity cycling event and raised $250 in donations, which was a great experience."
+    }
+  ],
+  "uncertainty": "Low. You stated both numbers yourself in two different conversations (May 20 and May 28, 2023). I'm assuming both refer to the same charity cycling event. I didn't find any other goal or total for a cycling event that contradicts them.",
+  "tool_failure_status": "No tool failures. One search and three scene reads all worked."
+}
+```

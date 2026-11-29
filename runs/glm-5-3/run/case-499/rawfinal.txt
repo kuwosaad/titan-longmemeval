@@ -1,0 +1,26 @@
+I have complete scene-grounded evidence. The full conversation chain is verified: the dish recommended to try first was **Escovitch Fish** — but the user's memory of "fruit" conflates it with a different dish from the same list. Escovitch Fish is topped with pickled *vegetables* (carrots, onion, bell peppers), not fruit; the fruity snapper dish was "Grilled Snapper with Mango Salsa," which was described as popular in many Caribbean countries, not specifically Jamaican.
+
+```json
+{
+  "answer": "The Jamaican snapper dish I recommended you try first was Escovitch Fish — crispy fried snapper topped with a spicy, tangy pickled vegetable sauce (carrots, onion, bell peppers, vinegar). One small correction to your recollection: Escovitch Fish does not actually have fruit in it. The dish from that list that featured fruit was 'Grilled Snapper with Mango Salsa' (grilled snapper topped with a fruity and spicy mango salsa), but that one was described as popular in many Caribbean countries generally, not specifically Jamaican. So if you're thinking of the Jamaican dish I recommended trying first, it's Escovitch Fish; if you're thinking of the one with fruit, that was Grilled Snapper with Mango Salsa.",
+  "citations": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0003",
+      "event_id": "e0047_0003",
+      "quote": "1. Escovitch Fish - a Jamaican dish where fried snapper is topped with a spicy pickled vegetable sauce. ... 4. Grilled Snapper with Mango Salsa - a popular dish in many Caribbean countries where grilled snapper is topped with a fruity and spicy salsa."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0005",
+      "quote": "escovitch fish is a classic and popular jamaican dish that many people love, so it might be a good one to try first. it's a combination of crispy fried snapper topped with a spicy and tangy pickled vegetable sauce, usually made with carrots, onion, bell peppers, and vinegar."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "quote": "I will definitely give Escovitch Fish a try and check out some Jamaican restaurants in my area."
+    }
+  ],
+  "uncertainty": "Low. The full conversation (session conversation0047, recorded 2023-05-30) was opened directly, confirming both the dish list and the recommendation. The only ambiguity is in the question itself: the user's memory conflates the Jamaican dish (Escovitch Fish, which has pickled vegetables, not fruit) with the fruity dish (Grilled Snapper with Mango Salsa, not labeled Jamaican). Both names are provided to cover either intent.",
+  "tool_failure_status": "none — all search and scene calls returned complete evidence with no missing source events."
+}
+```

@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "In the conversation where you asked about making a classic French omelette (session conversation0007, 2023-05-21), the recipe I gave listed the eggs as \"2-3 eggs\" — i.e., a range of two to three eggs, not a single fixed number. If you're looking for a firm single figure: pick 3 for a fuller omelette (the lower bound of that range meets the minimum). For clarity, a separate, differently-scoped request in another session (conversation0013, 2023-05-22), where you explicitly asked for \"an outstanding 3 egg omelette,\" returned exactly \"3 large eggs\" — but that was not the \"classic French omelette\" recipe, so don't confuse the two.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0001",
+      "quote": "[e0007_0001 assistant] Ingredients:\n-2-3 eggs\n-A pinch of salt\n-1 tablespoon of unsalted butter\n-1 tablespoon of finely chopped herbs (optional)"
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "[e0007_0000 user] What are the essential ingredients and steps to make a classic French omelette?"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "quote": "[e0013_0002 user] Give me a process and ingredients for an outstanding 3 egg omelette"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0003",
+      "quote": "[e0013_0003 assistant] Sure, here's a process and ingredients for making an outstanding 3 egg omelette:\n\nIngredients:\n\n* 3 large eggs"
+    }
+  ],
+  "uncertainty": "Low-moderate. The classic French omelette recipe states a range (\"2-3 eggs\"), so no single exact count was ever given for that recipe; any single number is a choice within the range. Moderate ambiguity from a second, separate omelette conversation in memory (conversation0013) that specifies exactly 3 eggs — it is a different session with a different framing (you requested a \"3 egg omelette\"), and it belongs to an unrelated multi-topic session that also discusses impellers and printing, so it should not be read as an update to the French omelette recipe. Within session conversation0007 (scenes e0007_0001 through e0007_0007, ending there), the egg quantity was never revised. All cited content is from the benchmark source agent and has not been verified against current/live state (no live recipe source available in this case).",
+  "tool_failure_status": "No tool failures. All search, scene, and recent operations executed successfully (no empty errors, no missing source events; all cited scenes reported evidence_status: complete)."
+}
+```

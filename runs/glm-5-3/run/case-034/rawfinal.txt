@@ -1,0 +1,16 @@
+The investigation is complete. The source scene confirms the user explicitly stated they tried a lavender gin fizz recipe "last weekend" — it didn't turn out as expected due to improvising with honey and water instead of simple syrup. The competing lead (Smokey Mango Mule, 2023-05-28) was only a request for a recipe, not a recipe actually tried.
+
+```json
+{
+  "answer": "A lavender gin fizz recipe — a gin-based, lavender-flavored cocktail. You tried it last weekend but it didn't turn out as expected, because you lacked simple syrup and had to improvise with a honey-and-water mixture. (This was mentioned in a conversation recorded 2023-05-22 while discussing gin-based cocktails for your summer dinner party, so the 'last weekend' you referred to was around May 20–21, 2023.)",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0003",
+      "event_id": "e0005_0002",
+      "quote": "Speaking of which, I tried a lavender gin fizz recipe last weekend, but it didn't quite turn out as expected - I didn't have simple syrup, so I had to improvise with honey and water."
+    }
+  ],
+  "uncertainty": "Low. The user's own direct statement confirms the cocktail type (lavender gin fizz). Note that the 'last weekend' anchor comes from the user's statement made in a conversation recorded 2023-05-22 (i.e., the weekend of ~May 20-21, 2023), not the weekend immediately before the 2023-05-30 reference date. A separate May 28 conversation (conversation0029) involved asking for details about a 'Smokey Mango Mule' recipe, but the user expressed interest in making it, not that they had tried it, so it does not compete as the answer.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned complete results (one date-filtered search returned zero results, but the unfiltered search provided the needed evidence)."
+}
+```

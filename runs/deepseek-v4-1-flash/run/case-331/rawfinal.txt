@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "About two months. The user said the open mic night happened 'last month' (i.e., roughly April 2023 relative to the 2023-05-20 reference date), and separately that they had been watching stand-up specials regularly for 'about 3 months' as of that same day (~late February 2023 start, beginning with a John Mulaney Netflix special). Subtracting the open mic (~1 month before the reference date) from the ~3-month viewing history (~3 months before) leaves roughly 2 months of regular stand-up-special watching at the time of the open mic. Because both anchors are approximate round statements ('last month', 'about 3 months'), the duration is approximate — plausibly anywhere from ~1.5 to ~2.5 months.",
+  "citations": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm looking for some advice on writing jokes. I've recently gotten into stand-up comedy and I'm trying to improve my craft. Last month, I finally worked up the courage to attend an open mic night at a local comedy club, and it was amazing to see people trying out their material in front of a live audience."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0009",
+      "event_id": "e0034_0008",
+      "quote": "Last month, I finally worked up the courage to attend an open mic night at a local comedy club, and it was amazing to see people trying out their material in front of a live audience."
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "quote": "I'm looking for some comedy recommendations. I've been really into stand-up lately - I think it started about 3 months ago when I watched that Netflix special by John Mulaney, and I've been watching stand-ups regularly ever since."
+    }
+  ],
+  "uncertainty": "Both operands are user-stated approximations, not exact dates: the open mic is only 'last month' (≈April 2023, could be any point in April or possibly late March/early May in loose usage), and the regular stand-up viewing began 'about 3 months ago' (≈late February 2023) and is prefixed by 'I think'. Hence 'about two months' is an estimate with roughly ±2–3 weeks of slack. The open-mic statement (09:41) precedes the '3 months' statement (12:45) on the same day, but both describe the same user history and are consistent. No memory gives an exact calendar date for either event, so the answer is inferred by arithmetic from self-reported intervals rather than a recorded timestamp.",
+  "tool_failure_status": "No tool failures. All searches and scene reads (conversation0034:scene:e0034_0001/e0034_0005/e0034_0007/e0034_0009, conversation0004:scene:e0004_0001) returned complete evidence; no missing source events were reported."
+}
+```

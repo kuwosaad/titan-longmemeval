@@ -1,0 +1,27 @@
+{
+  "answer": "The question contains a false premise: memory contains no record of a current (or former) job at Google. The user's stated current employer is NovaTech. In the same breath the user describes their career: 'I'm a software engineer, specifically a backend developer, and I've been in this field since I graduated with a degree in Computer Science from the University of California, Berkeley. I've been working at NovaTech for about 4 years and 3 months now.' Taken at face value, that means roughly 4 years 3 months of professional work experience as of 2023-05-30, essentially all of it at NovaTech — NovaTech is the only employer mentioned anywhere in memory, and no pre-NovaTech job or Google role is ever described. So if the intended question is 'how much work experience do I have before/at my current job?', the answer is about 4 years 3 months (user-stated as approximate, mid-2023). If the question strictly means 'how long did I work before joining Google?', it cannot be answered because no Google employment exists in memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "quote": "I'm a software engineer, specifically a backend developer, and I've been in this field since I graduated with a degree in Computer Science from the University of California, Berkeley. I've been working at NovaTech for about 4 years and 3 months now."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "quote": "I'll start by saying that I'm a software engineer, specifically a backend developer, and I've been in this field since I graduated with a degree in Computer Science from the University of California, Berkeley. I've been working at NovaTech for about 4 years and 3 months now."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0005",
+      "quote": "As a backend developer with 4+ years of experience, you'll appreciate the power of both New Relic and Datadog."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I'm working on a project at NovaTech and I need help with optimizing the API performance."
+    }
+  ],
+  "uncertainty": "High on the framing, low on the underlying fact. (1) False premise: no memory anywhere in Titan (searches for Google employment, job offers, interviews, employers, work history) mentions Google as the user's employer; the only Google references are Google Photos/Drive and a book title ('Software Engineering at Google'), so a 'current job at Google' is unsupported. (2) The 4 years 3 months is user-stated and approximate, spoken on 2023-05-30; the graduation year and any employment before NovaTech are never stated, so 'total work experience' equals NovaTech tenure only under the user's own phrasing ('in this field since I graduated'), which is an inference, not an independently verified date. (3) Memory aggregates multiple unrelated benchmark sessions with differing personas (e.g., a freelancer tracking project income in conversation0009, a Sheba Consulting executive in conversation0014); the software-engineer/NovaTech persona is the only one with employment detail, so career facts from other sessions were not treated as this user's. (4) No prior-employment record was found, but absence in retrieval is not proof that no earlier job existed.",
+  "tool_failure_status": "No tool failures. All searches, scene reads, and recent-memory reads returned successfully; no truncated or missing-evidence errors were encountered."
+}

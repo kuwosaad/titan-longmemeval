@@ -1,0 +1,19 @@
+{
+  "answer": "A wedding. Your cousin's wedding, in which you took part as a bridesmaid (walking down the aisle). The conversation where you described it is dated 2023-06-15, exactly one week before the reference date of 2023-06-22.",
+  "citations": [
+    {
+      "source_agent": "benchmark",
+      "scene_id": "conversation0045:scene:e0045_0007",
+      "event_id": "e0045_0006",
+      "quote": "I recently walked down the aisle as a bridesmaid at my cousin's wedding, and it got me thinking about how I want to create a similar atmosphere at my own wedding."
+    },
+    {
+      "source_agent": "benchmark",
+      "scene_id": "conversation0045:scene:e0045_0009",
+      "event_id": "e0045_0008",
+      "quote": "Yeah, being a bridesmaid at my cousin's wedding really made me think about the little details that can make a big difference."
+    }
+  ],
+  "uncertainty": "The exact date of the cousin's wedding is not stated. The user only says 'recently', and the session where they describe it was recorded 2023-06-15T10:02 UTC, so the one-week timing rests on the session date rather than the event date. A second candidate exists: a niece's kindergarten graduation with a reception hosted by the user's sister (conversation0011, scene e0011_0003, event e0011_0002, quote 'my niece's kindergarten graduation ceremony last week'). In scene e0011_0009 (event e0011_0008) the user says it was on June 10th, which is 12 days before the reference date, not a week. That session was recorded 2023-04-15, so its 'last week' wording points to early April. A kindergarten graduation is also less clearly a 'life event' than a wedding. I judge the wedding the better match, but the niece's graduation is a plausible alternative if the question means a different event.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results. One search with a restrictive phrasing ('cousin wedding ceremony attended last week', event-date filter 2023-06-01 to 2023-06-22) returned zero results, but the wider query found the relevant sessions, so this was not a failure."
+}

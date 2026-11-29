@@ -1,0 +1,31 @@
+The investigation is complete. Across multiple searches and original scene reads, exactly two sports are stated as played competitively in the past: tennis (high school) and swimming (college). Soccer appears only as a current recreational activity ("I've been playing soccer and tennis lately"), with no indication of competitive play.
+
+```json
+{
+  "answer": "You have played 2 sports competitively in the past: tennis (competitively in high school) and swimming (competitively in college). Soccer is mentioned as a current recreational activity but there is no evidence it was ever played competitively.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "Can you recommend some exercises that would be beneficial for my tennis game, considering I used to play tennis competitively in high school?"
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "I used to swim competitively in college, and I'm looking to get back into it as a way to stay active and relieve stress."
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0005",
+      "event_id": "e0026_0004",
+      "quote": "I used to swim competitively in college, and I'm looking for a 25-yard pool that's kept at around 78-80°F."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I've been playing soccer and tennis lately, so I'm trying to build on that."
+    }
+  ],
+  "uncertainty": "Low. Both competitive sports are confirmed by direct user statements in original source conversations (tennis: 'used to play tennis competitively in high school'; swimming: 'used to swim competitively in college', stated twice). Searches for other possible competitive sports (basketball, volleyball, running, etc.) returned no additional competitive sports. The only residual uncertainty is whether soccer, which the user plays 'lately', was also once competitive — no memory or source passage supports that, so it is excluded from the count.",
+  "tool_failure_status": "None. All Titan search, recent, and scene calls completed successfully and returned complete evidence."
+}
+```

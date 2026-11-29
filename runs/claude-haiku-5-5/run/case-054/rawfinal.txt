@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "About 6:30 pm on weekdays. This comes from a single user statement recorded 2023-05-23 (\"I usually get home from work around 6:30 pm on weekdays\"). No later statement contradicting it turned up.",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0009",
+      "event_id": "e0019_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0019",
+      "recorded": "2023-05-23T20:28:00+00:00",
+      "exact_quote": "I usually get home from work around 6:30 pm on weekdays, and then I start making dinner and doing some yoga before dedicating an hour to language learning on Tuesdays and Thursdays."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0019",
+      "recorded": "2023-05-23T20:28:00+00:00",
+      "exact_quote": "I usually have about an hour to spare between getting home from work and starting dinner"
+    }
+  ],
+  "uncertainty": "The answer rests on one conversation (conversation0019, recorded 2023-05-23). It is a self-reported habit with 'usually' and 'around', so the actual arrival time varies. The time is stated for weekdays generally, and I found nothing specific to the Tuesday/Thursday pattern. Searches for contrary evidence (late finishes, schedule changes) returned nothing. The memory-store entries are marked 'unverified', but the scene text confirms the quote. The reference date is 2023-05-30, so this is about 1 week old. Nothing later in the record was found to supersede it, but the record may be incomplete.",
+  "tool_failure_status": "No tool failures. search, recent, and scene calls all returned results."
+}
+```

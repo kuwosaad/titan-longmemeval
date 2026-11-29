@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "Bronchitis. You said you had a bad case of bronchitis that you initially thought was just a cold, but it turned out to be much more serious.",
+  "citations": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0047",
+      "recorded": "2023-05-30T00:08:00+00:00",
+      "exact_quote": "I actually recently had a bad case of bronchitis that I initially thought was just a cold, but it turned out to be a lot more serious."
+    }
+  ],
+  "uncertainty": "The quote is a user statement recorded 2023-05-30. The source says 'recently' but gives no onset date, so when the bronchitis occurred is unknown. The scene confirms the statement directly; no later conversation was checked for a correction.",
+  "tool_failure_status": "No tool failures. Two searches returned the same bronchitis pointer, and the scene read of conversation0047:scene:e0047_0005 confirmed event e0047_0004 with status 'complete'."
+}
+```

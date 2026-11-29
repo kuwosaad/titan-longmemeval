@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "No Airbnb booking in Sacramento is recorded in memory. I searched repeatedly for 'Sacramento' (alone and in combinations such as 'Sacramento trip', 'Sacramento Airbnb booked in advance', 'Sacramento wedding stay overnight drive', 'Airbnb', 'I booked the Airbnb', 'booked my Airbnb reservation date', 'California trip hotel Airbnb booking for June') and got zero hits for Sacramento anywhere in the sessions; the only matching session (conversation0039) returned no evidence for that term. The only Airbnb booking the user ever describes is the San Francisco / Haight-Ashbury stay: the user says they 'stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance' (conversation0039, event e0039_0000, recorded 2023-05-27). Cross-checking the same wedding trip in a later session, the user says 'I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip' (conversation0041, event e0041_0000, recorded 2023-05-27). So the remembered booking date is best expressed only as a relative fact: the Haight-Ashbury Airbnb was booked about three months before the wedding trip. If that trip was 'exactly two months ago' from the 2023-05-27 reference date (i.e., roughly late March 2023), the booking would fall around late December 2022 — but that calendar date is my arithmetic inference, not something the user ever stated, and the user gave no explicit booking date and no Sacramento location. It is possible a Sacramento booking exists in a session the retrieval layer did not surface, but no positive evidence for it appeared in any probe.",
+  "citations": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning a trip to San Francisco and was wondering if you could recommend some good neighborhoods to stay in. By the way, I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I'm planning a trip to San Francisco for next month and I was wondering if you could recommend some good restaurants in the Haight-Ashbury neighborhood. By the way, I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    }
+  ],
+  "uncertainty": "High. The premise of the question is not supported: memory contains no Sacramento Airbnb, no Sacramento mention at all, and no explicit calendar date for any Airbnb booking. The only booking timing ever stated is relative ('three months in advance') and refers to the San Francisco/Haight-Ashbury stay for the best friend's wedding, not Sacramento. Any specific calendar date (e.g., ~late December 2022) is an estimate derived from the user's 'two months ago' wedding reference and the 2023-05-27 reference date, and is not user-stated. A retrieval index gap cannot be fully ruled out, though negative results were consistent across many distinct probes.",
+  "tool_failure_status": "No tool failures; all searches, recent-memory reads, and scene reads completed successfully (searches for 'Sacramento' returned zero results, not an error)."
+}
+```

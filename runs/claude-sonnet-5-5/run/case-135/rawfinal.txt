@@ -1,0 +1,26 @@
+I've found no Miami trip in memory. I did find the user's hotel preferences from a Seattle conversation, so I'm wrapping up with those.
+
+```json
+{
+  "answer": "Titan has no record of a Miami trip, and a search for \"Miami\" returned nothing, so I can't name a hotel that is grounded in your history. What I can say comes from your earlier hotel planning for Seattle. You like hotels with a great view of the city. You like unique features, such as a rooftop pool or a hot tub on a private balcony. You also liked packages with complimentary room-service breakfast and a spa or massage credit. You picked The Edgewater Hotel in Seattle for a romantic getaway, but that hotel is only in Seattle. For Miami, I'd suggest a hotel with a rooftop pool or a private balcony hot tub and a skyline or ocean view, ideally with a breakfast or spa package. If you tell me your dates, budget, neighborhood (for example South Beach or Brickell) and who is travelling, I can narrow it down.",
+  "citations": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0003",
+      "event_id": "e0039_0002",
+      "quote": "Besides great views, I also like hotels with unique features, such as a rooftop pool or a hot tub on the balcony."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning a trip to Seattle and need help finding a hotel with a great view of the city."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0019",
+      "event_id": "e0039_0018",
+      "quote": "the complimentary room service breakfast and $100 credit towards a couples' massage are great perks."
+    }
+  ],
+  "uncertainty": "No Miami-specific memory was found. The preferences come from a single Seattle conversation and may not carry over to Miami. I did not confirm any Miami hotel facts, and the suggestion is a general inference. The Titan search for \"Miami\" returned 0 results, but a miss doesn't prove the trip was never discussed.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

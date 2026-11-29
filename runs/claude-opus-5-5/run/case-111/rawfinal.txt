@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "You raised $3,750 in total across four charity efforts you mentioned: $1,000 at a charity bake sale for a local children's hospital, $2,000 for a local animal shelter on January 20, $500 for the American Cancer Society in a charity fitness challenge in February, and $250 for a local food bank in the 'Run for Hunger' 5K on March 12. Adding them up: 1,000 + 2,000 + 500 + 250 = 3,750.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "I recently volunteered at a charity bake sale and it was amazing to see how much of an impact we can make - we raised $1,000 for the local children's hospital!"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I helped raise $2,000 for a local animal shelter on January 20th, and it was an amazing experience!"
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "I recently completed a charity fitness challenge in February and managed to raise $500 for the American Cancer Society"
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "I just ran 5 kilometers in the \"Run for Hunger\" charity event on March 12th and raised $250 for a local food bank."
+    }
+  ],
+  "uncertainty": "Low to moderate. Several different searches kept turning up the same four events, but a search that finds nothing more doesn't prove there were no other fundraisers. The bake sale and animal shelter amounts were group efforts ('we raised', 'helped raise'), so $3,750 is the total of the amounts you reported, not money you raised alone. Some summaries say 'over $1,000' or 'over $2,000', but your own words gave exact figures, so I used those. In another conversation you said you were planning to set up a Facebook Fundraiser, but no amount from it was ever mentioned, so it isn't included.",
+  "tool_failure_status": "none"
+}
+```

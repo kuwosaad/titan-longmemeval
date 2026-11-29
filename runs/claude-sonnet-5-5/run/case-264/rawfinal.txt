@@ -1,0 +1,16 @@
+I've found five music events in the past two months and am now writing up the order. Queen is the only one I can't place firmly.
+
+```json
+{
+  "answer": "From earliest to latest: (1) Billie Eilish concert at the Wells Fargo Center in Philadelphia, with your sister (about 2023-03-18). (2) Free outdoor park concert series (about 2023-03-25). (3) Indie music festival in Brooklyn with friends, where you saw Glass Animals (between about 03-25 and 04-01). (4) Jazz night at a local bar (about 2023-04-08). (5) Queen with Adam Lambert at the Prudential Center in Newark, with your parents (first reported 2023-04-15). The Queen placement is the least certain. You only said you 'just saw' them in the 04-15 conversation, and no date is given. An assistant reply on 04-08 mentions Queen, which hints the show may have been earlier than the jazz night.",
+  "citations": [
+    {"scene_id": "conversation0002:scene:e0002_0001", "event_id": "e0002_0000", "quote": "I just got back from an amazing Billie Eilish concert at the Wells Fargo Center in Philly with my sister today"},
+    {"scene_id": "conversation0018:scene:e0018_0001", "event_id": "e0018_0000", "quote": "I attended a free outdoor concert series in the park today and discovered some great new talent"},
+    {"scene_id": "conversation0023:scene:e0023_0001", "event_id": "e0023_0000", "quote": "I just got back from a music festival in Brooklyn with a group of friends, featuring a lineup of my favorite indie bands."},
+    {"scene_id": "conversation0026:scene:e0026_0001", "event_id": "e0026_0000", "quote": "I've also really enjoyed some smaller local music nights, like a jazz night at a local bar today"},
+    {"scene_id": "conversation0049:scene:e0049_0001", "event_id": "e0049_0000", "quote": "actually just saw them live with Adam Lambert at the Prudential Center in Newark, NJ with my parents"}
+  ],
+  "uncertainty": "The dates come from the conversation timestamps, and the user's 'today' or 'just got back' statements, not from stated event dates. The festival date is inferred. A 03-25 message says you were only thinking about attending a festival, and the 04-01 message says you had just returned from one. The Queen concert has no stated date. The 04-08 assistant reply mentions Queen's theatricality, so it may have happened before the jazz night, which would make the order Billie Eilish, park concert, festival, Queen, jazz night. I searched for other events such as symphony, opera and theater and found none, but a search miss doesn't prove there were none.",
+  "tool_failure_status": "No tool failures. Two date-filtered searches for earlier Queen mentions returned zero results, which looks like an empty result and not an error."
+}
+```

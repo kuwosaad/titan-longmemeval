@@ -1,0 +1,37 @@
+```json
+{
+  "answer": "Friday. You take your cocktail-making class on Fridays. The most recent statements before the 2023/07/15 reference date (June 30, 2023) say so, and no later mention changes it. One earlier message from June 16, 2023 said Thursday, which is superseded.",
+  "citations": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-30T22:49:00+00:00",
+      "quote": "I have a cocktail-making class on Fridays, so maybe something I can experiment with then."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0009",
+      "event_id": "e0017_0008",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-30T22:49:00+00:00",
+      "quote": "I have a cocktail-making class on Friday, and I'm thinking of experimenting with some new recipes."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0011",
+      "event_id": "e0017_0010",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-30T22:49:00+00:00",
+      "quote": "I think I'll try out the Paloma and the Tequila Sour during my class on Friday."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0005",
+      "event_id": "e0001_0004",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-16T13:26:00+00:00",
+      "quote": "I have a cocktail-making class on Thursday, so I'm excited to try out some new recipes."
+    }
+  ],
+  "uncertainty": "The June 16 message says Thursday and the June 30 messages say Friday. I read the later statements as the current schedule, but the record does not say the class changed days, so the Thursday mention could reflect an earlier schedule or a mistake. Searches bounded to June 17 through July 15, 2023 found no later restatement either way. The scenes do not show the class's time of day.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned results."
+}
+```

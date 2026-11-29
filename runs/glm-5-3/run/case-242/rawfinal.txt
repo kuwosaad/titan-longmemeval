@@ -1,0 +1,21 @@
+All evidence is gathered and consistent. Only one baking class at a local culinary school exists in memory, and the friend's birthday cake is a distinct, later event.
+
+```json
+{
+  "answer": "The baking class at the local culinary school was 26 days ago (attended Sunday 2022-03-20, the day before the 2022-03-21 conversation about strawberry shortcake). Important correction to the question's premise: you did not make your friend's birthday cake at or around the baking class. The friend's birthday cake was a separate event — a chocolate cake baked at home on 2022-04-10 using a new online recipe with espresso powder, which is 5 days before the reference date of 2022-04-15. If the question actually targets the day you made your friend's birthday cake, that was 5 days ago.",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I've been obsessed with strawberries lately, especially after that amazing baking class I took at a local culinary school yesterday."
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0011",
+      "event_id": "e0046_0010",
+      "quote": "By the way, I just baked a chocolate cake for my friend's birthday party today that turned out amazing. It was a new recipe I found online that used espresso powder to intensify the chocolate flavor."
+    }
+  ],
+  "uncertainty": "Moderate. The baking-class date is derived from the user's own statement 'yesterday' relative to the exchange recorded 2022-03-21T15:54:00+00:00, giving 2022-03-20 → 26 days before 2022-04-15. The cake date is derived from the user's own statement 'today' relative to the exchange recorded 2022-04-10T14:14:00+00:00, giving 2022-04-10 → 5 days. Both are user-stated relative dates, not independently verified. The question conflates two distinct events; if the intended target is the cake-baking day rather than the class, the answer would be 5 days instead of 26.",
+  "tool_failure_status": "none"
+}
+```

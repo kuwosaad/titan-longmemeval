@@ -1,0 +1,21 @@
+I've confirmed both facts in the source scenes, and I'm writing up the answer now.
+
+```json
+{
+  "answer": "About 33. You said you're 32 as of 2022-09-01, and Rachel's wedding is \"next year\" (2023). So you'll be 33, or still 32 if your birthday falls after the wedding. Neither your birthday nor the wedding date appears in memory, so 33 is an estimate.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "By the way, my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I'm 32, so I'm in my 30s."
+    }
+  ],
+  "uncertainty": "Both statements were recorded on 2022-09-01, so \"next year\" most likely means 2023. I found no exact wedding date and no birthday for you. That leaves 33 as the most likely age, with 32 possible if your birthday comes after the wedding. Searches for Rachel turned up only that one mention.",
+  "tool_failure_status": "No tool failures. One search for birthday information returned zero results, which is a retrieval miss and not a tool error."
+}
+```

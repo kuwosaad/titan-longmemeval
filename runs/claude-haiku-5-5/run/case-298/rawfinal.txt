@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "A chocolate cake, which you baked for your friend's birthday party. It was a new online recipe that used espresso powder to intensify the chocolate flavor. The source describes it as \"last weekend\" relative to when it was recorded (2022-04-10), so that is roughly April 9–10, 2022. The 2022-04-12 reference date makes this about two days earlier, which fits.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "source_agent": "benchmark",
+      "session_id": "conversation0012",
+      "recorded": "2022-04-10T23:24:00+00:00",
+      "exact_quote": "By the way, I just baked a chocolate cake for my friend's birthday party last weekend that turned out amazing. It was a new recipe I found online that used espresso powder to intensify the chocolate flavor."
+    }
+  ],
+  "uncertainty": "The 'last weekend' date is relative to the recording date, so the exact day is an estimate (about April 9–10, 2022), not a user-stated calendar date. The other cooking mentions are not clearly for a friend: banana bread, lemon bars, and croissants were for an upcoming dinner party, and the chicken soup was for the user's mother (conversation0029). The beef stew and quinoa salad had no recipient named. I opened the source scene and its neighbors (e0012_0007 and e0012_0009) but did not open the other candidate scenes, so I cannot rule out an unretrieved mention of a different dish for a friend.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results with evidence_status 'complete'."
+}
+```

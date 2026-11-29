@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "50 episodes. As of the reference date (2023-06-27), the latest user-stated count is 50 completed episodes of the Crash Course Science series, reported on 2023-05-29. An earlier 2023-05-24 statement said the user was on episode 10, which is superseded by the later report.",
+  "citations": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0009",
+      "event_id": "e0045_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0045",
+      "recorded": "2023-05-29T03:31:00+00:00",
+      "exact_quote": "By the way, I've been watching Crash Course's Science series, and I just completed 50 episodes - it's been really helpful in understanding the basics of science."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0019",
+      "recorded": "2023-05-24T01:00:00+00:00",
+      "exact_quote": "Oh, and by the way, I'm currently on episode 10 of the Science series!"
+    }
+  ],
+  "uncertainty": "The count of 50 comes from a single user statement on 2023-05-29, and the memory entry is marked unverified. Searches restricted to 2023-05-25 through 2023-06-27 and broader Crash Course queries found no later update to the count, but retrieval misses are not proof of absence. The source passage says 'completed 50 episodes' without stating whether the count covers only the Science series or all episodes watched; the user's statement names the Science series. The episode-10 statement is an earlier 'currently on' report and is not treated as the completed count.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; scenes conversation0045:scene:e0045_0009 and conversation0019:scene:e0019_0001 were opened with neighbors."
+}
+```

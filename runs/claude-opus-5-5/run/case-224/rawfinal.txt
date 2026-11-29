@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You'll get $5 off. You said on 2023-05-24 that you had just reached 500 FreshMart points, the minimum for a discount. On 2023-05-27 you said every 100 points is worth $1 off your next purchase, so 500 points comes to $5. You also said it outright: \"500 points gets me a $5 discount on my next purchase.\"",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I just reached 500 points, the minimum points required for a discount at FreshMart. I'm looking forward to saving some money on my next purchase."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "I have some points there and every 100 points translate to a $1 discount on my next purchase."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0005",
+      "event_id": "e0031_0004",
+      "quote": "I've been trying to shop at FreshMart more often since, you know, 500 points gets me a $5 discount on my next purchase."
+    }
+  ],
+  "uncertainty": "Low. I found nothing showing that the 500 points were used or that your balance changed between 2023-05-27 and the reference date of 2023-05-30. Not finding a record doesn't prove the balance stayed the same, though.",
+  "tool_failure_status": "No tool failures. All searches and scene reads worked."
+}
+```

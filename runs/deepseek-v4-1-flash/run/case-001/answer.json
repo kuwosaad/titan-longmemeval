@@ -1,0 +1,17 @@
+{
+  "answer": "Your daily commute takes 45 minutes each way — about 1.5 hours (90 minutes) total per round trip, if you go in and come back each day. This comes from your own statement on 2023-05-22: you said you listen to audiobooks during your daily commute, 'which takes 45 minutes each way.' Caveats: (1) the memory index entry and the assistant's reply in that same scene inflated this to 'an hour each way,' which contradicts your stated 45 minutes — treat your 45-minute figure as the accurate one; (2) a later memory (2023-05-27) shows you describing a 'work-from-home experience' and a home office, so whether the 45-minute commute is still a daily routine as of 2023-05-30 is uncertain — the duration is remembered, but its current daily frequency is not confirmed.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0009",
+      "event_id": "e0007_0008",
+      "exact_quote": "I've been listening to audiobooks during my daily commute, which takes 45 minutes each way."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0007",
+      "event_id": "e0031_0006",
+      "exact_quote": "It only cost $50, and it's made a huge difference in my work-from-home experience."
+    }
+  ],
+  "uncertainty": "Moderate. The 45-minutes-each-way figure is directly scene-grounded to the user's own statement on 2023-05-22, but no independent corroboration exists, and the assistant's same-scene paraphrase ('an hour each way') is inconsistent and was not user-stated. Additionally, evidence dated 2023-05-27 shows the user working from a home office, so present-day (2023-05-30) daily commute frequency is unconfirmed; only the duration is remembered.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls succeeded; all cited scenes reported evidence_status 'complete' with no missing source events."
+}

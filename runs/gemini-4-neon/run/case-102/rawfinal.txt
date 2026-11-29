@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "You use 4 health-related devices in a day:\n1. Fitbit Versa 3 smartwatch (worn non-stop for daily step tracking, sleep tracking, and at least one daily guided breathing session).\n2. Phonak behind-the-ear (BTE) hearing aids (relied on heavily, including during your daily Fitbit-guided breathing sessions and meetings).\n3. Accu-Chek Aviva Nano blood sugar monitoring system (used three times a day to test blood sugar levels).\n4. Nebulizer machine (used twice a day for inhalation treatments for congestion, with plans to increase to three times a day).",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I've been wearing my Fitbit Versa 3 smartwatch non-stop since I got it three weeks ago, and I've noticed my average steps per day have dropped lately."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "exact_quote": "By the way, I've been trying to do at least one guided breathing session per day with my Fitbit, which has really been helping me relax."
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0003",
+      "event_id": "e0014_0002",
+      "exact_quote": "I have behind-the-ear (BTE) hearing aids from Phonak, and I'm currently using size 13 batteries. I'd like to order a multipack of 6, and I don't have a preferred brand. By the way, I've been relying on these hearing aids a lot lately, especially since I've been doing guided breathing sessions with my Fitbit, and I really need them to be functioning properly for my upcoming meetings."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "exact_quote": "I've been testing my blood sugar levels three times a day with my Accu-Chek Aviva Nano system, and I was wondering if you could help me find some healthy breakfast recipes to help lower my morning readings."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "By the way, I've been doing inhalation treatments twice a day with my nebulizer machine, but I'm not sure if that's enough."
+    }
+  ],
+  "uncertainty": "Low. All four devices are grounded in user statements across conversations up to 2023-05-30. Minor caveats: the pair of Phonak BTE hearing aids is counted as 1 health-related device (rather than 2 individual earpieces), and while daily use is strongly implied by heavy reliance during daily Fitbit-guided breathing sessions and meetings, the user did not state the exact phrase 'every day' for the hearing aids.",
+  "tool_failure_status": "none"
+}
+```

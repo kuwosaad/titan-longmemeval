@@ -1,0 +1,31 @@
+{
+  "answer": "3 days in December 2023: Dec 10 (church holiday food drive, borderline), Dec 17 (Bible study at church), and Dec 24 (midnight mass at St. Mary's Church). If the food drive is not counted as faith-related, the answer is 2 (Dec 17 and Dec 24).",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "source_agent": "benchmark",
+      "event_id": "e0005_0000",
+      "quote": "I actually helped out at the church's annual holiday food drive on December 10th, sorting donations and packing boxes for families in need, and it was a really rewarding experience."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "source_agent": "benchmark",
+      "event_id": "e0033_0000",
+      "quote": "I actually just did a Bible study on this same topic at my church a few weeks ago, on December 17th, and it was really thought-provoking."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0005",
+      "source_agent": "benchmark",
+      "event_id": "e0033_0004",
+      "quote": "especially after our Bible study group on December 17th"
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "source_agent": "benchmark",
+      "event_id": "e0022_0000",
+      "quote": "I just got back from a lovely midnight mass on Christmas Eve at St. Mary's Church, which was on December 24th, with my family."
+    }
+  ],
+  "uncertainty": "Dec 10 is a church-organized charity volunteering event, so whether it counts as faith-related is a judgment call; the strictly religious count is 2. Each date is user-stated and supported by source passages, but the single-event evidence is not evidence of recurring weekly attendance. The Bible study on Dec 17 is described as one session, and I found no other December instances. The assistant in conversation0022 noted that Christmas Eve is always December 24, but the user's statement that they attended on December 24 was not contradicted. Excluded: a planned Lessons and Carols service (planned, not attended), next year's holiday outing plans, and Jen Wilkin's Matthew study (a plan for the group, not an attended event). Dates are event dates from user statements; the recorded timestamps are 2024-01-10, the report time.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; some compact-mode searches noted that records may be omitted, so I used full-detail searches and scene reads to verify the citations."
+}

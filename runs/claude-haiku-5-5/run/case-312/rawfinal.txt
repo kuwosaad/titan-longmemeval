@@ -1,0 +1,41 @@
+```json
+{
+  "answer": "14 days. You started working with Rachel on 2/15 (2022), and you first described a house you really loved on 3/1 (2022), so 2/15 to 3/1 is 14 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0009",
+      "event_id": "e0031_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0031",
+      "recorded": "2022-03-02T06:05:00+00:00",
+      "speaker": "user",
+      "exact_quote": "Since I started working with her on 2/15, I'm hoping she can give me a better sense of what's available in my budget."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0041",
+      "recorded": "2022-03-02T04:42:00+00:00",
+      "speaker": "user",
+      "exact_quote": "I recently saw a house that I really love on 3/1, and I'm considering making an offer."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0003",
+      "event_id": "e0041_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0041",
+      "recorded": "2022-03-02T04:42:00+00:00",
+      "speaker": "user",
+      "exact_quote": "I've been working with an agent, Rachel, who's been helping me find homes that fit my criteria. The house I saw on March 1st really checks all the boxes, so I'm hoping to make a strong offer."
+    }
+  ],
+  "uncertainty": [
+    "The start date (2/15) and the loved-house date (3/1) are both user-stated and appear in different sessions (conversation0031 and conversation0041). Neither was confirmed by a second source, and the year 2022 is inferred from the reference date and the recorded timestamps.",
+    "The 14-day count assumes a non-leap year (February 2022 has 28 days) and counts from 2/15 to 3/1 as a simple date difference.",
+    "I searched for a house you loved between 2/15 and 3/1 and found none, so 3/1 is the earliest loved-house date I could find. A house you loved earlier that the search did not surface would change the answer.",
+    "The conversation0019 memory about a 'Rachel' who is a Billie Eilish fan and met at a music festival appears to be a different person or context and was not used."
+  ],
+  "tool_failure_status": "No tool failures. All search and scene calls returned results."
+}
+```

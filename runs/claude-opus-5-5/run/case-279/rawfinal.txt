@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "3 days ago. On 2023-04-15 you said you had harvested your first batch of fresh herbs from the herb garden kit \"today.\" From then to the reference date, 2023-04-18, is 3 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!"
+    }
+  ],
+  "uncertainty": "Low. The harvest date comes from the conversation's recorded time (2023-04-15T18:11 UTC) plus your word \"today.\" Counting by calendar date, that is 3 days before the reference date of 2023-04-18 01:48. By elapsed hours it is about 2.3 days, so the count could shift if a different time zone or counting method is used. I found no other mention that disagrees with this date.",
+  "tool_failure_status": "No tool failures. Both searches and the scene read succeeded."
+}
+```

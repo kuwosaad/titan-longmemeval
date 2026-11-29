@@ -1,0 +1,79 @@
+```json
+{
+  "answer": "4 (as of 2023-05-30). The four instruments are: (1) a black Fender Stratocaster electric guitar, owned about 5 years; (2) a Yamaha FG800 acoustic guitar, owned about 8 years; (3) a Korg B1 digital piano, owned about 3 years; (4) a 5-piece Pearl Export drum set, which the user was preparing to sell as of 2023-05-22 but for which no completed sale appears in memory. Excluding the drum set, the count is 3. The ukulele is not owned (the user was only considering buying one), and the violin belongs to the user's niece.",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0001",
+      "recorded": "2023-05-20T17:20:00+00:00",
+      "exact_quote": "By the way, I've had my black Fender Stratocaster electric guitar for about 5 years now, and it's been my go-to instrument for playing blues and rock music."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0007",
+      "event_id": "e0009_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0009",
+      "recorded": "2023-05-22T21:42:00+00:00",
+      "exact_quote": "By the way, I've had my acoustic guitar, a Yamaha FG800, for about 8 years, and it's been a great companion for songwriting and camping trips."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0009",
+      "event_id": "e0001_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0001",
+      "recorded": "2023-05-20T17:20:00+00:00",
+      "exact_quote": "I've been thinking about getting a new guitar humidifier to help keep my acoustic guitar in good condition."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0006",
+      "recorded": "2023-05-22T04:35:00+00:00",
+      "exact_quote": "I'm also a bit concerned about the maintenance of my instruments, especially my piano, a Korg B1, which I've had for about 3 years."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0035",
+      "recorded": "2023-05-29T09:11:00+00:00",
+      "exact_quote": "I'm looking to find a piano technician to service my Korg B1, which I've had for about 3 years."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0006",
+      "recorded": "2023-05-22T04:35:00+00:00",
+      "exact_quote": "I'm thinking of selling my old drum set, a 5-piece Pearl Export, which I haven't played in years."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0011",
+      "event_id": "e0006_0010",
+      "source_agent": "benchmark",
+      "session_id": "conversation0006",
+      "recorded": "2023-05-22T04:35:00+00:00",
+      "exact_quote": "Now that I have some tips on writing a good description, I think I'll start crafting one for my drum set listing."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0035",
+      "recorded": "2023-05-29T09:11:00+00:00",
+      "exact_quote": "Another thing I've been thinking about is maybe getting a new ukulele."
+    }
+  ],
+  "uncertainty": [
+    "Drum set status: the most recent drum-set evidence (2023-05-22) shows the user preparing a sale listing, and memory has no record of a completed sale. The drum set is counted, but it may no longer be owned. Excluding it gives 3.",
+    "Acoustic guitar: the 2023-05-20 'acoustic guitar' mention (conversation0001) is not named. I assumed it is the same Yamaha FG800 described on 2023-05-22 (conversation0009), since no second acoustic appears in memory. If it is a different guitar, the count would be 5.",
+    "The Korg B1 is a digital piano. I counted it as a musical instrument.",
+    "Ownership is read as of the 2023-05-30 reference date. The search results are unverified memory, and I could not check current state against any other source.",
+    "The user's niece's violin appears in a memory (conversation0008:scene:e0008_0001) and is excluded because it is not owned by the user."
+  ],
+  "tool_failure_status": "No tool failures. One scene lookup (conversation0006:scene:e0006_0013) returned 'scene not found'; it was an exploratory probe for later drum-set events, not a failed retrieval of needed evidence."
+}
+```

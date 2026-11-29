@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "About 5 months ago (roughly mid-December 2022). The San Francisco Airbnb booking is the Haight-Ashbury place where you stayed for your best friend's wedding: you said that trip was 'exactly two months ago' (i.e., ~March 2023) and that you 'had to book three months in advance' for it. 2 months since the stay + 3 months lead time = ~5 months since you booked.",
+  "citations": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "By the way, I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0007",
+      "event_id": "e0025_0006",
+      "quote": "Since I'm staying in Haight-Ashbury, I'll probably take BART and then a short taxi ride to my Airbnb."
+    }
+  ],
+  "uncertainty": "Moderate. (1) Reference-role ambiguity: both source statements are user-stated facts, but the two hops come from different sessions recorded on the same date (2023-05-21, 17:13 and 18:59), so the arithmetic assumes 'two months ago' and 'three months in advance' refer to the same wedding stay/Airbnb; that linkage is stated explicitly by the user in both scenes ('the Airbnb in Haight-Ashbury... for my best friend's wedding'). (2) Precision: both operands are round approximations ('exactly two months ago', 'three months in advance'), so the result is 'about 5 months' (≈ December 2022), not a dated booking event; no scene states an actual booking date or receipt. (3) Entity ambiguity: there is also an upcoming/planned SF trip ('planning a trip to San Francisco for next month' / 'next month', conversation0034 e0034_0000, conversation0025) and another session recorded at 11:46 the same day mentioning 'my flight to San Francisco today' (conversation0037 e0037_0000); no booking date is given for any Airbnb tied to those trips, which are internally inconsistent with the 'two months ago' stay, so I answered for the only Airbnb booking with derivable timing. (4) Sources are benchmark-derived summaries/ passages with source_reliability 0.9, verification_status 'unverified'; no current-system corroboration exists for a booking date.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls succeeded (one compact-mode search omitted record text by design; a follow-up full/detail call retrieved the passages)."
+}
+```

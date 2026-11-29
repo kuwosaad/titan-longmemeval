@@ -1,0 +1,24 @@
+{
+  "answer": "Your most recent recorded volleyball league record is 5-2 (Net Ninjas), as you stated on 2023-06-30. It supersedes your earlier 3-2 record from 2023-06-16. I found no later update through the 2023-07-21 reference date, but the record may be stale if games were played after June 30.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "our volleyball team, the Net Ninjas, is doing well with a 5-2 record.",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-30T14:20:00+00:00",
+      "role": "user"
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "we're 3-2 so far!",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-16T12:33:00+00:00",
+      "role": "user",
+      "note": "Earlier record, superseded by the 5-2 statement."
+    }
+  ],
+  "uncertainty": "The 5-2 figure is a user-stated record from 2023-06-30, about three weeks before the reference date. Any games after that are not captured. The record is assumed to be the team's overall league record, not a count of your individual games. Searches for updates from 2023-06-30 to 2023-07-21 returned nothing volleyball-related. The most recent-memory check returned only unrelated July 2023 content. Because the search was limited to Titan pointers, a missed update is possible.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}

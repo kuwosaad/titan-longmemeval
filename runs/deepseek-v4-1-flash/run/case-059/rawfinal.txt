@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Your sister gave you the new stand mixer as a birthday gift. You stated this yourself in a conversation about caramel-making on 2023-05-30, saying you got it 'as a birthday gift from my sister last month' (i.e., around April 2023). No other giver is mentioned anywhere in the retrieved memory, and no conflicting account was found.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0004",
+      "exact_quote": "I actually got my new stand mixer as a birthday gift from my sister last month, and it's been a game-changer for making caramel."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0005",
+      "exact_quote": "Happy belated birthday! A new stand mixer is an amazing gift, and it's great that you're already putting it to good use."
+    }
+  ],
+  "uncertainty": "Low. The attribution rests on a single first-person user statement (recorded 2023-05-30T17:15Z), which the assistant acknowledged without contradiction. The exact gift date is approximate: the user said 'last month' rather than a specific date, so ~April 2023 is inferred, not stated; the assistant's 'Happy belated birthday' is its own inference and not independent confirmation. Memory records were marked 'unverified' but are internally consistent across multiple searches.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned complete evidence (evidence_status: complete; no missing source event IDs)."
+}
+```

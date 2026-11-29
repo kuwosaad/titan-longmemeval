@@ -1,0 +1,22 @@
+{
+  "answer": "Denver, Colorado. Your sister Emily lives in Denver.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0002",
+      "source_agent": "benchmark",
+      "timestamp": "2023-05-20T21:14:00+00:00",
+      "exact_quote": "I'm thinking of visiting my sister Emily in Denver soon, and I was wondering if you knew any kid-friendly attractions there?"
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "memory_id": "conversation0003:scene:e0003_0003:memory:0",
+      "stream": "learnings",
+      "source_agent": "benchmark",
+      "timestamp": "2023-05-20T21:14:00+00:00",
+      "exact_quote": "User's sister Emily lives in Denver, Colorado."
+    }
+  ],
+  "uncertainty": "The source passage says you were 'visiting my sister Emily in Denver', so Denver is her location. The explicit 'lives in Denver, Colorado' wording comes from a derived memory marked unverified, and I inferred the residence from the visit phrasing. Both date from 2023-05-20, ten days before the 2023-05-30 reference date. A search for a later move or relocation found no contrary evidence, but a retrieval miss is not proof that she has not moved since.",
+  "tool_failure_status": "No tool failures. Searches and the scene read (conversation0003:scene:e0003_0003, raw) all returned normally."
+}

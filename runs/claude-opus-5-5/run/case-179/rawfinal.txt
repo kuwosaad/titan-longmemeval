@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You re-watched 2 Marvel movies: Avengers: Endgame (on 2023-05-21 you said you'd re-watched it \"yesterday\", so about 2023-05-20) and Spider-Man: No Way Home (you mentioned it on 2023-05-27). You also said on 2023-05-21 that you'd watched four Marvel movies recently, including Doctor Strange. You didn't call those re-watches, so they aren't counted.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "Since I just re-watched Avengers: Endgame yesterday, I've been thinking about other movies that might have a similar sense of scale and action."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been into Marvel movies lately, I also re-watched Spider-Man: No Way Home, which is another Marvel movie."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "I've actually watched Doctor Strange already, it was one of the four Marvel movies I watched recently."
+    }
+  ],
+  "uncertainty": "Low to moderate. Two re-watches are stated outright. The 'four Marvel movies watched recently' aren't called re-watches and aren't all named, so they're left out. If some of them were re-watches, the true count could be higher. A search for other Marvel re-watches turned up nothing more, but that doesn't prove there were none.",
+  "tool_failure_status": "No tool failures; all searches and scene reads succeeded."
+}
+```

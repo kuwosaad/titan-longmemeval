@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "Two weeks before the reference date (2023/05/05), i.e. on 2023/04/21, your gardening-related activity was planting 12 new tomato saplings in your garden. In that same conversation you said the saplings had been planted 'today', and you also noted that your cucumber plants had started climbing rapidly and that you planned to build a small trellis for them (a stated plan, not a completed activity). Earlier, on 2023/04/15 (~3 weeks before the reference date), there was a separate gardening session about fertilizer for basil, mint and parsley and a neighborhood gardening workshop — that is not the two-weeks-ago activity.",
+  "citations": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I'm looking for some advice on how to keep my tomato plants healthy and pest-free. By the way, I just planted 12 new tomato saplings today and I'm excited to see them grow."
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0007",
+      "event_id": "e0044_0006",
+      "quote": "I've been noticing that my cucumber plants have started to climb up rapidly, so I plan to build a small trellis for them."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I attended a gardening workshop in my neighborhood recently where I learned about companion planting and crop rotation, and it's been really helpful in planning my garden layout."
+    }
+  ],
+  "uncertainty": "The date anchor is solid: the planting session is timestamped 2023-04-21T00:30:00+00:00, exactly 14 days before the 2023/05/05 reference date, and the user framed the planting as happening 'today'. Minor residual uncertainty: the session timestamp is 00:30 UTC, so the planting could have occurred late on 2023-04-20 local time. Also, a target-date-filtered event search (2023-04-18 to 2023-04-24) returned no results while the same content was retrieved by keyword search, so the date filter appears unreliable and the date conclusion rests on the scene's recorded timestamp rather than filter behavior. The trellis for cucumbers was a plan, not a completed activity, so the only completed gardening action two weeks ago is the planting of the 12 tomato saplings.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully; note only that the event-date-bounded search query returned 0 results (empty result set, treated as a retrieval miss rather than a tool failure)."
+}
+```

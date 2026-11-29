@@ -1,0 +1,27 @@
+{
+  "answer": "Emma graduated first (late May 2022, high school). Rachel graduated second (about June 21, 2022, master's degree). Alex graduated third (about July 1, 2022, college engineering degree).",
+  "citations": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "exact_quote": "My niece Emma just graduated yesterady"
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0003",
+      "event_id": "e0014_0002",
+      "exact_quote": "I attended Emma's graduation ceremony on a sunny Saturday in late May"
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "exact_quote": "I just got back from my friend Rachel's master's degree graduation ceremony yesterday"
+    },
+    {
+      "scene_id": "conversation0052:scene:e0052_0001",
+      "event_id": "e0052_0000",
+      "exact_quote": "my cousin Alex, who graduated with a degree in engineering from college about two weeks ago"
+    }
+  ],
+  "uncertainty": "Low. The order rests on the conversation dates. Emma's was on 2022-05-28, with graduation in late May. Rachel's was on 2022-06-22, and her ceremony was the day before. Alex's was on 2022-07-15, and he graduated about two weeks earlier, so roughly July 1. Emma's and Alex's dates are approximate, because they come from relative phrases like 'yesterday' and 'about two weeks ago'. The gaps between the three dates are large enough that the order is unlikely to change. I did not open the full scenes, only the retrieved source passages.",
+  "tool_failure_status": "No tool failures."
+}

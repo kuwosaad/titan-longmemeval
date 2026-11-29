@@ -1,0 +1,18 @@
+```json
+{
+  "answer": "A lemon blueberry cake.",
+  "citations": [
+    {
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "speaker": "user",
+      "recorded": "2023-05-26T23:59:00+00:00",
+      "exact_quote": "I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit."
+    }
+  ],
+  "uncertainty": "The answer is grounded in one user statement, recorded 2023-05-26, which describes the cake as 'recent' relative to that date. The scene confirms the quote directly. The exact date of the party is not stated. Searches for other niece birthday or cake mentions returned no conflicting record. The recipe and the wording 'baked' versus 'made' are not discussed further in the source; the user says 'made', and the Titan memory summary says 'baked'.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```

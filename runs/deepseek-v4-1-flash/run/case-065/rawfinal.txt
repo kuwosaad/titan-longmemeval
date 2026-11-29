@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "No vintage-film collection is recorded in memory — the question's premise does not match the stored facts, so there is no duration I can give for collecting vintage films. The only collecting-duration statement in memory concerns vintage CAMERAS: the user said, on 2023-05-28, \"I've been collecting vintage cameras for three months now,\" i.e. roughly three months as of that statement (implying a start around late February 2023). If the intended subject is that camera collection, the answer is about three months as of 2023-05-28 (approximately three months before the 2023-05-30 reference date; the start date itself was never stated and is only inferred from the 'three months' figure). If the subject really is films, the duration is unknown: memory only establishes film-related interest/consumption (\"I'm a huge film buff,\" TIFF/Hot Docs/Berlinale screenings, a screenwriting interest in documentaries) and other collections (17 vintage cameras, Funko POP! figures, vinyl records, posters/art prints) — never films. Note the terminology is easy to conflate here (vintage cameras shoot film; the user is a film buff), but no passage states films are being collected.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "quote": "I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection. Do you have any advice on how to keep my cameras organized and easily accessible for maintenance and cleaning?"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0002",
+      "quote": "I'm also curious about the best way to display my cameras. I recently organized my collection and have 17 cameras now, including the new Brownie Hawkeye I got last week. I've got them on a shelf, but I'm not sure if that's the best way to show them off."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0011",
+      "event_id": "e0036_0010",
+      "quote": "I've also been thinking about displaying my posters and art prints. I recently got a new poster from Mondo featuring an illustration of the Hogwarts castle from Harry Potter, and I want to make sure it's displayed nicely."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I'm planning a trip to Toronto and I was wondering if you could recommend some good spots to grab a coffee and work on my script. By the way, I'm a huge film buff and actually stood in line for 6 hours to get into the 'Dune' screening at the Toronto International Film Festival last year."
+    }
+  ],
+  "uncertainty": "High for the question as literally asked: 'collecting vintage films' has no supporting evidence at all, so any duration answer for films would be fabrication. Moderate for the substituted camera reading: the three-month duration is user-stated and scene-grounded (2023-05-28), but the absolute start date is inferred (~late February 2023), not stated, and the figure is a rounded self-report rather than a documented event date. The three collections sessions (conversation0036: cameras, Funko POP!, vinyl, posters) and film-interest session (conversation0022) were read in full and none mentions collecting films or film prints/reels; absence is based on multiple distinct probes (camera/film/reel/projector/VHS/35mm/duration phrasings) over this read-only case memory, so it is a well-supported but not logically exhaustive negative.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls (including neighbor expansion) returned complete evidence_status='complete' results."
+}
+```

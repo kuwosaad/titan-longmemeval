@@ -1,0 +1,16 @@
+I have verified the answer directly from the source scene. The investigation is complete.
+
+```json
+{
+  "answer": "According to the discussion of the 'To Adapt or Not to Adapt? Real-Time Adaptation for Semantic Segmentation' submission, the average improvement in framerate when using the Hardware-Aware Modular Training (HAMT) agent was approximately 20%. (Note: a further improvement of approximately 4x in framerate was attributed to the addition of the Active Training Modulation system on top of the HAMT agent.)",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0000",
+      "event_id": "e0010_0000",
+      "exact_quote": "The experiments showed that the proposed framework was able to significantly improve the trade-off between accuracy and efficiency in online domain adaptation, with an average improvement in framerate of approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent and a further improvement of approximately 4x with the addition of the Active Training Modulation system."
+    }
+  ],
+  "uncertainty": "Low. The source scene (conversation0010, event e0010_0000, recorded 2023-05-22) is complete and untruncated, and directly states the ~20% average framerate improvement for the HAMT agent. The figure is described as 'approximately 20%' in the source passage itself, so the value is approximate rather than exact.",
+  "tool_failure_status": "No tool failures. Both searches and the scene read completed successfully."
+}
+```

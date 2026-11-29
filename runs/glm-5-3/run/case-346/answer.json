@@ -1,0 +1,17 @@
+{
+  "answer": "1 week. The user was accepted into the exchange program on March 20 and started attending pre-departure orientation sessions (every Friday) since 3/27, so they had been accepted for 1 week when orientation sessions began.",
+  "citations": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I submitted my application to the exchange program on February 10th and got accepted on March 20th, so I'm really excited to finally be going!"
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I've been attending pre-departure orientation sessions at my home university every Friday since 3/27, which has been really helpful in preparing me for the journey."
+    }
+  ],
+  "uncertainty": "Neither passage explicitly states the year; both events are inferred to be 2023 based on the reference date (2023/04/19), the memory recording timestamps (2023-04-19), and the linked flight booking on April 1 for an August 15 departure. The one-week interval is unaffected even if both dates shifted by the same year offset, since they are in the same calendar context. 'Started attending' is taken as 3/27, the first Friday session mentioned.",
+  "tool_failure_status": "none"
+}

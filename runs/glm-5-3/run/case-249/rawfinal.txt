@@ -1,0 +1,21 @@
+The investigation is complete. The only smoker purchase evidence is in session conversation0011 (recorded 2023-03-15T06:05 UTC), where the user stated they "just got a smoker today" — meaning the purchase was on 2023-03-15. The reference date is 2023-03-25, so that is 10 days ago.
+
+```json
+{
+  "answer": "10 days ago. You bought the smoker on 2023-03-15 (the day you said 'I just got a smoker today' in a conversation recorded 2023-03-15T06:05 UTC), and the reference date is 2023-03-25, which is 10 days later.",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "I just got a smoker today and I'm excited to experiment with different types of wood and meats."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0003",
+      "quote": "Congratulations on your smoker! Hickory and apple wood is a fantastic combination for pork and beef."
+    }
+  ],
+  "uncertainty": "Low. The purchase date is anchored to the user's own statement 'I just got a smoker today' in a session whose capture timestamp is 2023-03-15T06:05 UTC. Minor uncertainty exists only if the user's local calendar day differed from the UTC capture day (e.g., a timezone offset crossing midnight), which could shift the count by at most 1 day (9–10 days). No other smoker-purchase mentions were found in memory.",
+  "tool_failure_status": "none — all search and scene calls returned successfully."
+}
+```

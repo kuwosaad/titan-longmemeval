@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "26 days ago. The networking event was on 2022-03-09 (the user said they had just returned from it \"today\"), and the reference date is 2022-04-04.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2022-03-09T12:08:00+00:00",
+      "quote": "I just got back from a networking event that ran from 6 PM to 8 PM today, and I'm feeling a bit drained."
+    }
+  ],
+  "uncertainty": "The event date is inferred from the scene's recording timestamp (2022-03-09T12:08 UTC) and the user's word \"today\". The event itself was not separately timestamped, so a timezone difference could shift the date by one day, which would make the answer 25 or 27 days. Two other searches (\"networking event attended\", \"networking event meetup professional mixer\", \"just got back from networking event\") surfaced no other attended networking event. The other hits were a 'Walk for Cancer' charity event, a music meetup group, and a suggestion to gift a networking event, none of which is one. A 'Walk for Cancer' charity event on May 15 is not a networking event. I did not open the other sessions in full, so an unrecorded networking event cannot be fully excluded.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}
+```

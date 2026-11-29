@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You used \"Doc Martin\" as your example. In the earlier Netflix conversation you said that after a while Netflix takes shows down, that you want access to all seasons of old shows, and that Doc Martin is the example — the show went down and now only the last season is available. (Note: your other favorite show mentioned in that same interview, The Blacklist / \"Black List\", was cited as something you watch, not as the season-availability example.)",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0015",
+      "event_id": "e0028_0014",
+      "quote": "[e0028_0014 user] Yes. I have a comment. After a while Netflix takes down shows. I want to be able to have access to all seasons for old shows. I will give you an example, \"doc martin\" show went down after a while, and now we have access only to the last season."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0021",
+      "event_id": "e0028_0021",
+      "quote": "The interviewee suggests that Netflix should keep all seasons of old shows available for viewing."
+    }
+  ],
+  "uncertainty": "Low. The show name is stated verbatim by the user in the source event (\"doc martin\"), and the interview summary corroborates the all-seasons request. Minor notes: the only available evidence is from a single session (conversation0028, recorded 2023-05-26, ~4 days before the reference date), so I cannot rule out that a different Netflix conversation exists outside this memory; within retrieved evidence, Doc Martin is the only show used as the 'only last season available' example.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned complete evidence (evidence_status: complete, no missing source event IDs)."
+}
+```

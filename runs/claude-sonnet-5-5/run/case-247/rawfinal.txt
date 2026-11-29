@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "From earliest to latest: (1) the day hike to Muir Woods National Monument with family, on about 2023-03-10. (2) The road trip with friends to Big Sur and Monterey, on about 2023-04-20. (3) The solo camping trip to Yosemite National Park, on about 2023-05-15.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0009",
+      "event_id": "e0030_0008",
+      "quote": "I just got back from a day hike to Muir Woods National Monument with my family today, and it was amazing!"
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I just got back from a road trip with friends to Big Sur and Monterey today, and it was amazing!"
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I just got back from a solo camping trip to Yosemite National Park today"
+    }
+  ],
+  "uncertainty": "The dates are the times the conversations were recorded (2023-03-10, 2023-04-20, 2023-05-15). In each one the user says they got back \"today\", so the trip dates are inferred from those. There is a conflict on the Yosemite trip. In the 2023-04-20 conversation the user already says they \"recently got back from a solo camping trip to Yosemite\". That would put Yosemite before Big Sur, or possibly before both trips. The 2023-05-15 conversation says they got back \"today\". The user may have taken two Yosemite trips (a February road trip with a Yosemite Valley Lodge stay also appears in the memory). It could also be one trip described inconsistently. I took the 2023-05-15 \"today\" statement as the Yosemite trip. I did not check for other trips in the window, such as the Eastern Sierra trip, which was only planned.",
+  "tool_failure_status": "No tool failures. A search with date_from and date_to filters returned zero results, so I ran unfiltered searches instead."
+}
+```

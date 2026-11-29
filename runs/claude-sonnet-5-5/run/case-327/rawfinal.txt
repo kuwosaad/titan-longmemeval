@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "June 3, 2023. You said you attended a backyard BBQ party at your colleague's house on the 3rd of June.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "I attended a backyard BBQ party at my colleague's house on the 3rd of June, and they had an amazing selection of BBQ sauces."
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "exact_quote": "I recently used up my favorite Sweet Baby Ray's at my friend's place last Saturday, which was on the 17th of June, and I need to restock."
+    }
+  ],
+  "uncertainty": "The June 3 date is the user's own statement. It is the only explicit BBQ attendance I found in June. The June 17 visit to a friend's place is a possible second event, but the text doesn't call it a BBQ. It falls after June 3 either way, so it doesn't change which BBQ came first. I found no earlier June BBQ, but I can't rule out one that the searches missed.",
+  "tool_failure_status": "No tool failures. One search returned no results (query: 'barbecue attended', limited to June 2023), and the other searches and scene reads worked."
+}
+```

@@ -1,0 +1,32 @@
+{
+  "answer": "The most likely event is the user's cousin's wedding, which the user took part in as a bridesmaid: 'I recently walked down the aisle as a bridesmaid at my cousin's wedding.' So: a relative's life event = their cousin's wedding ceremony, and the user's participation = being one of the bridesmaids in the ceremony (they also noted the couple had a special, meaningful song played during the ceremony). Timing caveat: the memory does not give a calendar date for the wedding. It only says 'recently' in the session captured 2023-06-15T10:02Z. That is about a week before the 2023-06-22 reference time, so the 'a week ago' anchor is inferred from the mention/report date, not a stated event date. A competing candidate exists: the user's niece's kindergarten graduation ceremony. The user described it as happening 'last week' and said their sister hosted a small reception afterwards with cupcakes and juice boxes. The user also later stated it was 'on June 10th.' That would place it about 12 days before the reference date. It is weaker as 'a week ago' and its session is tagged 2023-04-15, which is inconsistent (the event is dated after the capture time). Also, 'participated in' fits the bridesmaid role better than mere attendance. Other relative events in memory do not fit: nephew Jack's eighth-grade graduation (the user missed it, 'last month'); cousin Rachel's baby shower (February); and Michael's engagement party (a friend/relative event but described as 'today' on 2023-05-06, roughly seven weeks before the reference date).",
+  "citations": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0007",
+      "event_id": "e0045_0006",
+      "quote": "I'm really enjoying looking at different venues and imagining how I can make the space feel intimate and special. I recently walked down the aisle as a bridesmaid at my cousin's wedding, and it got me thinking about how I want to create a similar atmosphere at my own wedding."
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0009",
+      "event_id": "e0045_0008",
+      "quote": "Yeah, being a bridesmaid at my cousin's wedding really made me think about the little details that can make a big difference. Like, I loved how she had a special song played during the ceremony that was meaningful to her and her partner."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "Speaking of family gatherings, I was just thinking about my niece's kindergarten graduation ceremony last week, and how my sister had a small reception afterwards with cupcakes and juice boxes for the kids."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0009",
+      "event_id": "e0011_0008",
+      "quote": "By the way, I was thinking about my niece's kindergarten graduation ceremony again, and I remembered that it was on June 10th."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0005",
+      "event_id": "e0011_0004",
+      "quote": "Yeah, it was a really sweet celebration. I got to catch up with my niece a bit during the party, and she was so excited to show me her diploma and everything."
+    }
+  ],
+  "uncertainty": "Medium. (1) The wedding's date is never stated; only 'recently' (session captured 2023-06-15T10:02Z). 'A week ago' relative to 2023-06-22 is inferred from the mention date, and the actual wedding could have been earlier. (2) The closest competing candidate is the niece's kindergarten graduation, which the user called 'last week' and separately dated 'June 10th'. That is about 12 days before the reference date, not exactly a week. (3) Capture timestamps look synthetic or inconsistent. The session containing the 'June 10th' claim is tagged 2023-04-15, before the stated event date, and the latest stored memory is 2023-06-15T19:26Z, with no session at or near 2023-06-22. So the reference date appears to be the last session date plus about one week, which favors the cousin's wedding as the target. (4) 'Participated in' was interpreted as being a bridesmaid rather than attending as a guest; the source never uses the word 'participated.'",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls succeeded and returned complete evidence (scenes reported evidence_status 'complete')."
+}

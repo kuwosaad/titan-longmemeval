@@ -1,0 +1,17 @@
+{
+  "answer": "Women hold 20% of the leadership positions at the user's company. This is derived from two verified facts: the user stated women occupy 20 of the company's leadership positions (2023-05-21, learned at a gender equality workshop), and the company has a total of 100 leadership positions (2023-05-30). 20 of 100 = 20%.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "I recently attended a workshop on gender equality and was impressed to learn that women occupy 20 of the leadership positions in our company."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I was thinking about our leadership team and I realized that we have a total of 100 leadership positions across the company."
+    }
+  ],
+  "uncertainty": "Moderate. The 20% figure is a computed inference (20/100) rather than a directly stated percentage. The two facts come from separate sessions nine days apart (2023-05-21 and 2023-05-30); no intervening change to either the number of women leaders or total leadership positions was found in memory, but no explicit confirmation that the numbers were measured at the same point in time exists. Both are user-reported, unverified facts (source_reliability 0.9, verification_status unverified).",
+  "tool_failure_status": "none"
+}

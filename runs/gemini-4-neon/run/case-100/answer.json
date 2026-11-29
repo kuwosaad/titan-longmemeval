@@ -1,0 +1,37 @@
+{
+  "answer": "You went to 2 doctor's appointments in March (as of March 27, 2023):\n1. March 3: Primary care physician, Dr. Smith, where you were diagnosed with bronchitis for your lingering cough (also referenced without a date when noting that the antibiotic did not fully clear it up).\n2. March 20: Orthopedic surgeon, Dr. Thompson, for a follow-up appointment where he confirmed your knee is healing well.\n\nNot counted as completed March doctor's appointments: physical therapy sessions scheduled to start twice a week on March 25 (with a physical therapist rather than a doctor, and only described as scheduled to start rather than confirmed attended), an EMG test scheduled with neurologist Dr. Johnson for April 1 (in April and upcoming), an unscheduled appointment you were considering with gastroenterologist Dr. Patel, and planned follow-up appointments with Dr. Smith and Dr. Johnson for left-hand numbness.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "By the way, I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th, and it was a relief to hear that my knee is healing well."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I had an appointment with my primary care physician, but the antibiotic didn't fully clear it up. I'm also dealing with some weird numbness in my left hand, which is why I have an EMG test scheduled with my neurologist, Dr. Johnson, on April 1st."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "quote": "I'm scheduled to start physical therapy sessions twice a week since March 25th to strengthen my leg muscles after my orthopedic surgeon, Dr. Thompson, cleared me to do so."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0007",
+      "event_id": "e0001_0006",
+      "quote": "I'm considering scheduling an appointment with my gastroenterologist, Dr. Patel, to discuss further treatment options for my heartburn and acid reflux."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "I'll schedule an appointment with Dr. Smith and Dr. Johnson to discuss the numbness in my left hand."
+    }
+  ],
+  "uncertainty": "Low uncertainty. The undated mention of seeing your primary care physician for the lingering cough in conversation0012 (e0012_0000) is treated as referring to the same March 3rd visit with Dr. Smith reported in conversation0040 (e0040_0000), and Dr. Thompson's clearance for physical therapy in conversation0012 (e0012_0010) is not given a separate date and is treated as part of the March 20th follow-up rather than a separate doctor's visit. Additionally, physical therapy sessions scheduled to begin March 25th are excluded both because they are with a physical therapist rather than a doctor and because attendance was not confirmed. Finally, the memory record covers through March 27, 2023, so any unmentioned appointments or appointments between March 28 and March 31 are unknown.",
+  "tool_failure_status": "none"
+}

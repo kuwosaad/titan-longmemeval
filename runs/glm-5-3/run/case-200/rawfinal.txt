@@ -1,0 +1,26 @@
+All operands are verified from original source scenes. The comparison: 30 mpg a few months ago (stated 2023-05-20) vs. 28 mpg currently (stated 2023-05-24, the most recent data before the reference date; no later updates found between 2023-05-25 and 2023-05-30).
+
+```json
+{
+  "answer": "Your car was getting about 2 more miles per gallon a few months ago compared to now: it achieved 30 mpg in city driving a few months ago (stated on 2023-05-20), while it is currently getting 28 mpg in the city (stated on 2023-05-24, the most recent figure before the 2023-05-30 reference date). 30 - 28 = 2 mpg difference, and your stated goal has been to restore the car back to 30 mpg.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "My car was getting 30 miles per gallon in the city a few months ago, so I'm hoping to get back to that."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I've been getting around 28 miles per gallon in the city lately, so I want to make sure the new filter helps with fuel efficiency."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "quote": "it can affect my car's fuel efficiency, which is currently at 28 miles per gallon in the city."
+    }
+  ],
+  "uncertainty": "Low. Both figures are user-stated city MPG values from source conversations. The 'current' 28 mpg is the most recent available (2023-05-24); a date-filtered search for updates between 2023-05-25 and the reference date (2023-05-30) returned no newer MPG data, so 28 mpg is the best available 'now' value. The user described the older 30 mpg only as 'a few months ago' without an exact date; both figures are approximate user-reported values ('around 28', '30'), so the difference is approximately 2 mpg.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded."
+}
+```

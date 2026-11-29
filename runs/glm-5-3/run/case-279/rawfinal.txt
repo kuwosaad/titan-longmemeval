@@ -1,0 +1,16 @@
+The user harvested their first batch of fresh herbs from the herb garden kit on 2023-04-15 (they said "I just harvested my first batch of fresh herbs from the herb garden kit **today**" in a conversation recorded 2023-04-15T18:11:00+00:00). Counting back from the reference date of 2023/04/18 01:48, that was 3 days ago (Apr 15 → Apr 18).
+
+```json
+{
+  "answer": "3 days ago",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!"
+    }
+  ],
+  "uncertainty": "Low. The user stated the harvest happened 'today' in a conversation recorded 2023-04-15T18:11:00+00:00, so the harvest date is 2023-04-15. From the reference date 2023-04-18 01:48, that is 3 days ago. Minor uncertainty exists only if 'today' were meant to refer to a different day than the recorded conversation timestamp, which is unlikely.",
+  "tool_failure_status": "none"
+}
+```

@@ -1,0 +1,22 @@
+{
+  "answer": "For your sister's birthday, you said you got her a yellow dress and a pair of earrings to match. This comes directly from your own statement in a gift-tracking conversation on 2023-05-24, and the assistant's running list carried it forward with no later correction or revision found through the reference date (2023-05-30).",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "exact_quote": "For my sister's birthday, I got her a yellow dress and a pair of earrings to match."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0005",
+      "exact_quote": "**Sister's Birthday**\n\n* Occasion: Sister's birthday\n* Gift(s):\n\t+ Yellow dress\n\t+ Pair of earrings (matching the dress)"
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "exact_quote": "Here's a start - I've bought gifts for my sister's birthday, my mom, my neighbor Mrs. Johnson, coworkers, my best friend's baby shower, and my brother's new apartment."
+    }
+  ],
+  "uncertainty": "Low. The gift is stated directly by the user (user source, high reliability) and reiterated in the assistant's consolidated list in two separate scenes (e0019_0005 and e0019_0007). Not externally verified — it is a self-reported memory rather than a purchase record. No conflicting or updated sister-birthday gift was found in searches up to the reference date. Minor caveats: no date, price, brand, or store is recorded for this gift, and only one sister's birthday appears in memory, so it should be assumed to be this singular event.",
+  "tool_failure_status": "No tool failures. All search and scene reads succeeded; all cited scenes reported evidence_status 'complete' with no missing source event IDs."
+}

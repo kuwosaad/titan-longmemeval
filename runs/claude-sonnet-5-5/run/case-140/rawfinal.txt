@@ -1,0 +1,31 @@
+I've finished checking the memory, so this is the final write-up.
+
+```json
+{
+  "answer": "Your saved conversations don't show you struggling with slow cooker results. On 2023-05-30 you said you had just figured out the slow cooker, made a 'delicious beef stew', and wanted to try more recipes. After that you asked about slow cooker yogurt, vegetarian and vegan recipes, and a cashew-based yogurt. None of those chats mention a failed dish, tough meat, watery sauce, or similar. So the advice below builds on what you've tried and on tips from those conversations. It is not a fix for a specific problem I found.\n\n1. Build on the beef stew you liked. The earlier suggestions were chili con carne, pulled pork, pot roast, chicken and dumplings, Korean BBQ beef, butter chicken, and lentil curry. They use similar cooking methods, so they are a low-risk next step.\n2. For yogurt, use a thermometer. The earlier advice was to heat the milk to about 180–185°F, cool it to about 110–120°F, then add the starter. Without a thermometer the yogurt can come out runny or fail to set. Wrap the cooker in a towel and incubate for 8–12 hours. Chilling, adding gelatin or pectin, or straining it Greek-style makes it thicker.\n3. For plant-based dishes, vary the vegetables and spices. Rinse canned beans. A splash of vinegar or lemon juice at the end brightens the flavor. For cashew yogurt, soak the cashews for 4 or more hours, blend, strain, and use a vegan starter. Keep the heat on low.\n4. Tell me what is going wrong, such as texture, flavor, or timing, and which recipe. I can then give more targeted advice. I couldn't find any record of that in your history.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "quote": "I recently figured out how to use the slow cooker and made a delicious beef stew. I've been wanting to try more recipes with it. Do you have any recommendations?"
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0003",
+      "event_id": "e0050_0003",
+      "quote": "**Use a thermometer:** To ensure the milk reaches the correct temperatures, use a thermometer to monitor the heat."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0007",
+      "event_id": "e0050_0007",
+      "quote": "Consider adding a splash of vinegar or lemon juice to enhance flavors and aid digestion."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0013",
+      "event_id": "e0050_0013",
+      "quote": "**Heat:** Use a low heat setting on your slow cooker to prevent the yogurt from scorching or burning."
+    }
+  ],
+  "uncertainty": "The only slow cooker history is one session (conversation0050, recorded 2023-05-30). It shows enthusiasm and a successful beef stew, not a struggle. I found no mention of a specific slow cooker failure, so I didn't base any advice on one. The tips come from earlier assistant replies, not from verified results on your cooker. General slow cooker advice such as liquid amounts, browning meat, or cook times is not in your memory, so I left it out rather than invent it.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

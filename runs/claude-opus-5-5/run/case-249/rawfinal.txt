@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "You bought the smoker 10 days ago. You said you got it \"today\" in a conversation on 2023-03-15, and the reference date is 2023-03-25, so the gap is 10 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "I just got a smoker today and I'm excited to experiment with different types of wood and meats."
+    }
+  ],
+  "uncertainty": "Low. The purchase date comes from the conversation's own timestamp (2023-03-15T06:05 UTC), since you said you got the smoker \"today\". I found no other mention of buying a smoker. If the timestamp were read in a different time zone, the count would still be 10 calendar days.",
+  "tool_failure_status": "none"
+}
+```

@@ -1,0 +1,18 @@
+```json
+{
+  "answer": "Spotify",
+  "citations": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0003",
+      "event_id": "e0004_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0004",
+      "recorded": "2023-05-20T10:20:00+00:00",
+      "speaker": "user",
+      "exact_quote": "I've been listening to their songs a lot on Spotify lately."
+    }
+  ],
+  "uncertainty": "The only evidence for the service is a single user statement from 2023-05-20, about 10 days before the reference date of 2023-05-30. Searches for Apple Music, YouTube Music, Tidal, Deezer, and Pandora, and for any switch away from Spotify, returned no music-service evidence. A date-bounded search for 'Spotify' from 2023-05-20 to 2023-05-30 returned no later mention. The 'lately' wording and the lack of a later switch are inferences from the absence of retrieved evidence, not a confirmed current state, so a switch after 2023-05-20 cannot be fully ruled out.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}
+```

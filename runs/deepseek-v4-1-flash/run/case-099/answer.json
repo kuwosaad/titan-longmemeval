@@ -1,0 +1,22 @@
+{
+  "answer": "Average age = 59.6 years (about 60). Calculation: (32 + 55 + 58 + 75 + 78) / 5 = 298 / 5 = 59.6.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "exact_quote": "I just turned 32 on February 12th"
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "exact_quote": "my mom is 55 and my dad is 58"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "exact_quote": "My grandma is 75 and my grandpa is 78"
+    }
+  ],
+  "uncertainty": "The ages were stated within 4-8 days of the reference date, so they are treated as current; exact birthdays are unknown. This assumes 'my grandparents' refers to the stated grandmother/grandfather pair and that 'my parents' means the stated mother/father. Memory also records that a grandmother died in March; if that is the same grandmother, 75 may be her age at death, but it does not change the arithmetic. If other grandparents exist and are meant to be included, their ages are not in memory, so the average cannot be computed for them.",
+  "tool_failure_status": "No tool failures."
+}

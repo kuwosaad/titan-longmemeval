@@ -1,0 +1,30 @@
+```json
+{
+  "answer": "Not found. Titan contains no record of your dad giving you a birthday gift. The closest matches are about your sister: she gave you a stand mixer as a birthday gift (conversation0030, recorded 2023-05-26), and you gave your sister a silver necklace (conversation0021, recorded 2023-05-24). The only mention of your father is that he lives out of state for work (conversation0045, recorded 2023-05-30). I can't say what your dad gave you.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0030",
+      "exact_quote": "I actually got my new stand mixer as a birthday gift from my sister last month, and it's been a game-changer for making caramel."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0007",
+      "event_id": "e0021_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0021",
+      "exact_quote": "I've been thinking about my sister's birthday gift from last month, a silver necklace with a small pendant from a local boutique store. It cost around $50 and I paid using my credit card."
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0007",
+      "event_id": "e0045_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0045",
+      "exact_quote": "I'm also trying to help my mom set up video calls with my dad, who's been living out of state for work."
+    }
+  ],
+  "uncertainty": "No retrieved passage mentions a birthday gift from the user's father. About nine distinct searches covered 'dad', 'father', 'present', 'gift', and 'birthday' phrasings, with and without date filters, and none surfaced one. The sister gifts are the nearest matches but are not the answer. The 'birthday' scene in conversation0047 concerns a dress the user plans to buy for themselves, not a gift from their dad. This is an absence in retrieved memory, not proof that no such gift occurred; the dad's gift may have been discussed in a session that was not retrieved or was never recorded.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}
+```

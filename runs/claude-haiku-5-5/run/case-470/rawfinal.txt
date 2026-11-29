@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "Mindful.org. In the earlier conversation, the assistant recommended Mindful.org as a website with free guided imagery exercises, specifically \"The Mountain Meditation\" and \"The Body Scan Meditation.\"",
+  "citations": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0003",
+      "source_agent": "benchmark",
+      "session_id": "conversation0023",
+      "recorded": "2023-05-25T16:50:00+00:00",
+      "quote": "2. Mindful.org: This website includes guided imagery exercises that you can use for free, such as \"The Mountain Meditation\" and \"The Body Scan Meditation.\""
+    }
+  ],
+  "uncertainty": "The answer is scene-grounded: the assistant's own reply in conversation0023 (event e0023_0003) names Mindful.org. I did not check the live website, so whether it still hosts these exercises or still offers them free is unverified. The same reply also listed other resources (Headspace, UCLA Mindful Awareness Research Center, a site called 'Mindfulness Exercises', and YouTube), but none of those was tied to the two exercises you named.",
+  "tool_failure_status": "No tool failures. Two searches returned the relevant source passage, and one scene read (conversation0023:scene:e0023_0003, with one neighbor on each side) confirmed the quote in full."
+}
+```

@@ -1,0 +1,50 @@
+{
+  "caseid": "case-060",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": "Gemini HTTP 429 RESOURCE_EXHAUSTED",
+  "retryable": true,
+  "turns": 2,
+  "tool_calls": 7,
+  "usage": [
+    {
+      "promptTokenCount": 1973,
+      "candidatesTokenCount": 90,
+      "totalTokenCount": 2142,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1973
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "thoughtsTokenCount": 79,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 13752,
+      "candidatesTokenCount": 179,
+      "totalTokenCount": 14207,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 13752
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 179
+        }
+      ],
+      "thoughtsTokenCount": 276,
+      "serviceTier": "standard"
+    }
+  ],
+  "wall_seconds": 83.294
+}

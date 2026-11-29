@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "32 different bird species (the most recent count the user stated, on 2023-05-29, as of the reference date 2023-06-07). This is the user's own cumulative tally, not a verified checklist.",
+  "citations": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0003",
+      "event_id": "e0024_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0024",
+      "recorded": "2023-05-29T17:18:00+00:00",
+      "quote": "I just saw a Northern Flicker in my local park last weekend, which brings my total species count to 32."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0016",
+      "recorded": "2023-05-24T01:31:00+00:00",
+      "quote": "I've been keeping track of the species I've seen in my local park, and I've managed to spot 27 different species so far."
+    }
+  ],
+  "uncertainty": "The 32 figure is the latest explicit count before the reference date, and no later count from 2023-05-25 to 2023-06-07 turned up in searches. The earlier 27 count (2023-05-24) does not reconcile arithmetically with 32 after one Northern Flicker sighting: going from 27 to 32 implies about 4 other new species were added between 05-24 and 05-29 that are not itemized, or the user's counting was inconsistent. The counts are user-reported and cumulative, so the number is only as reliable as the user's tally. No species list was found, so I could not confirm which species make up the 32.",
+  "tool_failure_status": "No tool failures. Searches, recent-memory reads, and scene reads all returned results. Several date-filtered searches for later counts returned zero results, which I treated as no later update found, not as proof that none exists."
+}
+```

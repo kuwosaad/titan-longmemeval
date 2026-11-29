@@ -1,0 +1,31 @@
+Checking is done. The records don't show a completed Master's, so here's what they do support.
+
+```json
+{
+  "answer": "I can't give a full total, because the records don't show a completed Master's degree. They only show high school through the Bachelor's, which comes to about 10 years (2010–2020): 4 years at Arcadia High School (2010–2014) and 4 years for the UCLA Bachelor's (2016–2020). I found no timeline for the Master's. A typical 2-year Master's would make about 12 years, but that is an assumption and not something you told me. The roughly 2-year gap between 2014 and 2016 is probably your Associate's at Pasadena City College (finished May 2016). That would make the full span 2010–2020 as 4 years of high school, about 2 years at PCC and 4 years at UCLA.",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "I actually attended UCLA for undergrad after I attended Arcadia High School from 2010 to 2014"
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I graduated with a Bachelor's in Computer Science from UCLA in 2020, which took me four years to complete."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "having earned an Associate's degree in Computer Science from Pasadena City College (PCC) in May 2016, before joining UCLA"
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I'm considering pursuing a Master's degree in Computer Science"
+    }
+  ],
+  "uncertainty": "High for the Master's part. As of the 2023-08-20 reference date, the only Master's evidence says you are still considering it, with no application or decision made, so I found no completion date or duration. I did not open the complete text of every scene I cited, and a Master's mentioned in a part of the memory I didn't search could change the answer. The 4-year UCLA Bachelor's is your own statement, but PCC (ended May 2016) and UCLA (ended 2020) appear to overlap or sit tightly together, so the PCC duration is inferred and not stated. The 10-year figure (2010–2020) is my calculation.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results."
+}
+```

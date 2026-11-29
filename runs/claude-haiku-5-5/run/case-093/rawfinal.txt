@@ -1,0 +1,37 @@
+```json
+{
+  "answer": "3 distinct food delivery services, based on the named services in your conversations from May 22–30, 2023: Domino's Pizza (May 22), Uber Eats (May 27), and Fresh Fusion (May 30). Whether Domino's counts as a delivery 'type' is a judgment call. It is a pizza chain you ordered from, not a delivery platform, so the count is 2 if you exclude it.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-22T01:26:00+00:00",
+      "quote": "I've been relying on food delivery services a lot lately - I had Domino's Pizza three times last week!"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T21:06:00+00:00",
+      "quote": "my weekends have been all about Uber Eats lately, it's been a lifesaver."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0003",
+      "event_id": "e0027_0002",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T21:06:00+00:00",
+      "quote": "I've been relying on Uber Eats for convenience, but I want to make some healthier choices."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-30T10:38:00+00:00",
+      "quote": "I've been really busy lately and have been relying on food delivery services, like this new one I found called Fresh Fusion - they have some great pre-made meals."
+    }
+  ],
+  "uncertainty": "Domino's Pizza is a restaurant chain, and the source does not say whether you used its own delivery or a third-party app, so counting it as a separate delivery 'type' is an inference. Fresh Fusion is described as a food delivery service offering pre-made meals, so it is a different kind of service from Uber Eats. If 'types' means app-based platforms only, the count would be 1 (Uber Eats). Searches for other services (DoorDash, Grubhub, Deliveroo, Instacart, meal-kit services, and generic takeout) returned no additional named services. Dates are the recording timestamps of the source conversations and may not match the event dates exactly. Memory summaries were treated as leads and checked against the source scenes.",
+  "tool_failure_status": "No tool failures. Searches, recent-memory reads, and scene reads all returned results."
+}
+```

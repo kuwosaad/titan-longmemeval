@@ -1,0 +1,16 @@
+The investigation is complete. The evidence consistently identifies TechCorp, with no later updates before the reference date.
+
+```json
+{
+  "answer": "Rachel, the old colleague from the user's previous company, is currently working at TechCorp. This is directly stated by the user in a conversation recorded 2023-05-26, which is the latest evidence available before the reference date (2023-06-21). No later memory mentions Rachel changing employers.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, speaking of networking, I was just thinking about catching up with Rachel, an old colleague from my previous company, who's currently at TechCorp."
+    }
+  ],
+  "uncertainty": "Low. The claim is scene-grounded in the user's own words (recorded 2023-05-26, source_agent 'benchmark'). A search restricted to 2023-05-27 through 2023-06-21 returned no results mentioning Rachel, indicating no recorded job change before the reference date. Minor caveats: (1) the TechCorp statement reflects the user's knowledge as of late May 2023, and there is no more recent verified information by 2023-06-21; (2) an earlier memory (conversation0007:scene:e0007_0003, 2023-05-23) mentions meeting Rachel at the TechConnect conference on February 10-11 without naming her employer, which does not contradict the TechCorp fact.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully."
+}
+```

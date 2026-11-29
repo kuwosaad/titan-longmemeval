@@ -1,0 +1,49 @@
+```json
+{
+  "answer": "TikTok. Over the month before 2023-05-29, you reported about 200 new TikTok followers over three weeks. That is the largest gain you reported; Twitter was second at 120 (420 to 540), and Facebook stayed flat at about 800. Instagram growth was described only as \"pretty well\" with no follower figure.",
+  "citations": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0039",
+      "recorded": "2023-05-29T23:43:00+00:00",
+      "exact_quote": "I've been seeing some growth on some of my platforms, like TikTok, where I've gained around 200 followers over the past three weeks, which is pretty cool!"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0036",
+      "recorded": "2023-05-29T20:51:00+00:00",
+      "exact_quote": "I just noticed that my Twitter follower count has jumped from 420 to 540 over the past month, which is really encouraging."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-30T03:15:00+00:00",
+      "exact_quote": "my Facebook follower count has remained steady at around 800"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-30T03:15:00+00:00",
+      "exact_quote": "I've been doing pretty well on Instagram"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-30T03:15:00+00:00",
+      "exact_quote": "I've been surprised by how quickly my follower count has grown."
+    }
+  ],
+  "uncertainty": "The TikTok and Twitter figures are user-reported and approximate (\"around 200\"). The windows differ: TikTok covers about three weeks and Twitter covers one month, so the comparison is by absolute gain, not growth rate. Instagram follower growth is not quantified anywhere in the retrieved memory, so it cannot be ranked; the 2023-05-30 conversation says TikTok growth was \"faster than expected\" but gives no number. I did not find any later update that revises these figures. Scene evidence was opened for each cited event.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results. The search results' scene arrays were sometimes empty, so I opened the scenes directly to verify the quotes."
+}
+```

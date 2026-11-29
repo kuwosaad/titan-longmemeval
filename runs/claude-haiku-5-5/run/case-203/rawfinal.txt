@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "You will most likely be 33 when Rachel gets married. You said you were 32 on 2022-09-01, and she is getting married 'next year' (2023). You would stay 32 only if your birthday falls after her wedding date in 2023. No birthday or wedding date is in memory, so this is an estimate.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "source_agent": "benchmark",
+      "recorded": "2022-09-01T03:06:00+00:00",
+      "role": "user",
+      "exact_quote": "my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "source_agent": "benchmark",
+      "recorded": "2022-09-01T16:14:00+00:00",
+      "role": "user",
+      "exact_quote": "I'm 32, so I'm in my 30s."
+    }
+  ],
+  "uncertainty": "The wedding year of 2023 is inferred from 'next year' as stated on 2022-09-01; no exact wedding date was found. Your birthday is not in memory, so the exact age at the wedding is unknown: 33 if your birthday falls between 2022-09-02 and the wedding date, otherwise 32. Memory entries are marked unverified. Searches for 'Rachel' and for birthday or age statements found no later correction.",
+  "tool_failure_status": "No tool failures. Searches and scene reads for conversation0007:scene:e0007_0001 and conversation0028:scene:e0028_0003 returned complete evidence."
+}
+```

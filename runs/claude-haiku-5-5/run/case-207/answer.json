@@ -1,0 +1,22 @@
+{
+  "answer": "Unknown. Titan has no recorded time for when you reached the clinic on Monday. The closest records are that you left home at 7 AM on Monday for a doctor's appointment, and that you got back to the office around 1:00 PM after taking a half-day off. Those records don't give a clinic arrival time.",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0005",
+      "event_id": "e0005_0004",
+      "exact_quote": "I left home at 7 AM on Monday for my doctor's appointment, and I'm still trying to get my rhythm back."
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0003",
+      "event_id": "e0005_0002",
+      "exact_quote": "I had a doctor's appointment last Monday, so I took a half-day off from work and got back to the office around 1:00 PM."
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "exact_quote": "it took me two hours to get to the clinic last time, so I'd like to find something closer."
+    }
+  ],
+  "uncertainty": "1) No source passage states the clinic arrival time. Leaving at 7 AM and a two-hour trip would imply roughly 9 AM, but that is only an inference. The two-hour trip is mentioned for a 'last time' visit in a different session (conversation0044) and is not tied to the Monday visit. 2) The 1:00 PM return is when you got back to the office, not when you reached the clinic. 3) 'Monday' is ambiguous. The conversation0005 Monday was 'last Monday' relative to a 2023-05-20 record, which would be 2023-05-15. The reference date of 2023-05-30 would make Monday 2023-05-29. Titan does not clearly link the clinic visit to either date. 4) Searches covered the conversation0005 session, clinic and arrival phrasings, and a 2023-05-15 to 2023-05-30 date window. No retrieved passage recorded an arrival time.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}

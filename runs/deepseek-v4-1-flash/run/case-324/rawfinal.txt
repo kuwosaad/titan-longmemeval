@@ -1,0 +1,42 @@
+**Investigation summary**
+
+- **Thermostat anchor** — `conversation0036`, event `e0036_0004` (recorded 2023‑05‑25 19:02): "since I set up my smart thermostat a month ago" → sets up ≈ late April 2023 (~2023‑04‑25).
+- **Mesh anchor** — `conversation0019`, event `e0019_0004` (recorded 2023‑05‑25 01:12): "Since I've recently upgraded my home Wi-Fi router 3 weeks ago" → set up ≈ 2023‑05‑04; reinforced by `e0019_0010` ("I just upgraded to a mesh network system") and `e0019_0000` ("I recently upgraded my home Wi-Fi router to a new mesh network system").
+- **Rejected distractor** — `conversation0023` (`e0023_0004`: "I've had the new router since mid‑January") describes a plain dual‑band ISP router, and in `e0023_0007` the assistant still only *recommends* "Upgrade to a mesh network system", i.e. no mesh owned there; it is not the mesh system in question.
+
+Result: the smart thermostat came first, roughly 9–10 days before the mesh upgrade.
+
+```json
+{
+  "answer": "You set up the smart thermostat first. As of 2023-05-25 you said you had set up the smart thermostat 'a month ago' (≈ late April 2023), whereas you described upgrading your home Wi-Fi router to the new mesh network system '3 weeks ago' (≈ early May 2023). So the thermostat preceded the mesh system by roughly 9–10 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "quote": "Also, since I set up my smart thermostat a month ago, I've noticed that it's been learning my schedule and preferences, and automatically adjusts the temperature when I'm not home or when I'm sleeping, which has been really helpful in reducing my energy bills."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "Since I've recently upgraded my home Wi-Fi router 3 weeks ago, which has significantly improved the coverage and speed of my internet connection throughout the house, I'm thinking maybe I should prioritize a desktop computer that can take full advantage of this new connection."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0011",
+      "event_id": "e0019_0010",
+      "quote": "I do know that I want to make sure it can handle my internet connection well, since I just upgraded to a mesh network system."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "Since I recently upgraded my home Wi-Fi router to a new mesh network system, which has significantly improved my internet connection, I'm thinking maybe it's time to upgrade my computer too."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0005",
+      "event_id": "e0023_0004",
+      "quote": "I've had the new router since mid-January, and that's when the issues started. It's a dual-band router, and I'm not sure which frequency band my devices are set to."
+    }
+  ],
+  "uncertainty": "Both dates are approximate, relative, user-stated intervals ('a month ago', '3 weeks ago') expressed in two separate sessions rather than an absolute event log, so the exact setup dates are estimates (≈2023-04-25 vs ≈2023-05-04); the ordering is nonetheless consistent because a one-month interval is strictly longer than a three-week interval measured from nearly the same reference date (2023-05-25, 01:12 and 19:02). No single session mentions both devices, so the comparison is cross-session. A possible-source of confusion was excluded: the 'new router from my ISP' in conversation0023 has been in use 'since mid-January' but is described as a plain dual-band router (with a mesh system only being recommended, not owned), so it is not the mesh network system. If that mid-January router were instead counted as the mesh system, the ordering would reverse, but the evidence in conversation0019 ('upgraded... 3 weeks ago', 'just upgraded to a mesh network system') contradicts equating them.",
+  "tool_failure_status": "No tool failures; all search, scene, and recent calls returned successfully."
+}
+```

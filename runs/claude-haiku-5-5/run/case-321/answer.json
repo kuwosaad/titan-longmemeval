@@ -1,0 +1,45 @@
+{
+  "answer": 4,
+  "answer_detail": "Four charity events took place before the Run for the Cure (Oct 15): Dance for a Cause (May 1, danced), Walk for Wildlife (June, volunteered), charity golf tournament (July 17, played), and Food for Thought charity gala (Sept 25, volunteered). If volunteer-only roles are excluded, the count is 2 (Dance for a Cause and the golf tournament).",
+  "citations": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "quote": "I've actually already participated in a dance marathon, the \"Dance for a Cause\" event on May 1st, where I danced for 6 hours to raise money for a local arts program."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I've been interested in this topic since I volunteered at the Walk for Wildlife event in June, where we raised awareness and funds for conservation efforts."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I attended a charity golf tournament on July 17th, and while I had a blast playing with colleagues, I realized I need to work on my swing."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I volunteered at the \"Food for Thought\" charity gala on September 25th, which was a great experience."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0007",
+      "event_id": "e0012_0006",
+      "quote": "By the way, I just got back from the \"Run for the Cure\" event on October 15th, where I ran 5 kilometers to raise money for breast cancer research."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I recently participated in the \"Bike-a-Thon\" charity event in November, which was a lot of fun and a great way to support a good cause."
+    }
+  ],
+  "uncertainty": [
+    "The reference date and 'before' are interpreted by event date within the same year. The Run for the Cure date is Oct 15, and its year is not stated in the source passage; it is assumed to be 2023 based on the 2023-11-29 record date.",
+    "Dance for a Cause (May 1), Walk for Wildlife (June), the golf tournament (July 17), and Food for Thought (Sept 25) do not state a year. All were recorded in 2023-11-29 conversations, so they are assumed to be 2023.",
+    "Bike-a-Thon is excluded because the user described it as taking place in November, which falls after Oct 15. If it were from an earlier November, the count would change.",
+    "Walk for Wildlife and Food for Thought are volunteer roles. Counting them as 'participation' gives 4; excluding them gives 2.",
+    "The charity swim event is only planned, not completed, so it is excluded.",
+    "Search was not exhaustive; several probes turned up no further pre-October charity events, but no complete enumeration was possible through retrieval alone."
+  ],
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "Your sister gave you the new stand mixer as a birthday gift.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0004",
+      "exact_quote": "I actually got my new stand mixer as a birthday gift from my sister last month, and it's been a game-changer for making caramel."
+    }
+  ],
+  "uncertainty": "The source event is a user statement recorded 2023-05-30 (session conversation0050). It says the gift came 'last month,' so the birthday was roughly April 2023; that date is my inference from the relative phrase, not a stated date. The assistant's reply in e0050_0005 ('Happy belated birthday!') is consistent with this. I found no conflicting mention of a different giver.",
+  "tool_failure_status": "No tool failures. I ran two searches (both returned the same sister-gift passage and a profile memory citing it) and opened scene conversation0050:scene:e0050_0005, which returned evidence_status 'complete' and contained the quoted event."
+}

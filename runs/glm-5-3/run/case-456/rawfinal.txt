@@ -1,0 +1,26 @@
+I have complete evidence from the source conversation. The full conversation (conversation0034, recorded 2023-05-26) covered front-end vs. back-end development, and the specific back-end language recommendation was made in event e0034_0007.
+
+```json
+{
+  "answer": "In our previous conversation about front-end and back-end development (May 26, 2023, session conversation0034), when discussing tips for becoming a full-stack developer, I recommended you learn a back-end programming language such as Ruby, Python, or PHP — after getting a good grasp of front-end development (HTML, CSS, and JavaScript). I noted you would also need to learn how to build server-side applications and work with databases. (Later in the same conversation, I also mentioned related back-end technologies in the context of learning resources — Node.js via NodeSchool, Python/SQL via Udacity, and Java with Spring/Hibernate via Coursera — but the direct language recommendation was Ruby, Python, or PHP.)",
+  "citations": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0007",
+      "event_id": "e0034_0007",
+      "quote": "Learn a back-end programming language: Once you've got a good grasp of front-end development, start learning a back-end programming language, such as Ruby, Python, or PHP. You'll need to learn how to build server-side applications and work with databases."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0005",
+      "quote": "knowledge of programming languages like HTML, CSS, and JavaScript is essential for both front-end and back-end development."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0009",
+      "event_id": "e0034_0009",
+      "quote": "NodeSchool is a community-driven project that offers workshops and interactive courses on Node.js, a popular back-end technology."
+    }
+  ],
+  "uncertainty": "Low. The recommendation (Ruby, Python, or PHP) is directly quoted from the complete source scene, and the entire conversation thread (scenes e0034_0001 through e0034_0009) was inspected, confirming no other back-end language recommendation was made in that conversation. The mention of Python, Java, Node.js, etc. in e0034_0009 was in the context of recommended learning resources/courses rather than the primary language recommendation, and I have noted that distinction in the answer.",
+  "tool_failure_status": "None. All Titan tool calls (search and scene reads) succeeded and returned complete evidence."
+}
+```

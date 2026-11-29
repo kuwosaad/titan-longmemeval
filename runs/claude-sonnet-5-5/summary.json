@@ -1,0 +1,69 @@
+{
+  "cases": 500,
+  "claude_correct": 468,
+  "r5_correct": 477,
+  "rubric_gains": 9,
+  "rubric_losses": 18,
+  "reader_failures": 7,
+  "rubric_judge_failures": 0,
+  "by_category": {
+    "single-session-user": {
+      "n": 70,
+      "claude_correct": 69,
+      "r5_correct": 69,
+      "administrative_zero": 0
+    },
+    "multi-session": {
+      "n": 133,
+      "claude_correct": 118,
+      "r5_correct": 120,
+      "administrative_zero": 2
+    },
+    "single-session-preference": {
+      "n": 30,
+      "claude_correct": 28,
+      "r5_correct": 29,
+      "administrative_zero": 1
+    },
+    "temporal-reasoning": {
+      "n": 133,
+      "claude_correct": 126,
+      "r5_correct": 126,
+      "administrative_zero": 0
+    },
+    "knowledge-update": {
+      "n": 78,
+      "claude_correct": 72,
+      "r5_correct": 77,
+      "administrative_zero": 3
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "claude_correct": 55,
+      "r5_correct": 56,
+      "administrative_zero": 1
+    }
+  },
+  "claude_generation_usage": {
+    "input_tokens": 4344,
+    "cache_creation_input_tokens": 8533477,
+    "cache_read_input_tokens": 21679628,
+    "output_tokens": 569155,
+    "cost_usd": 42.18868649999997
+  },
+  "reader_wall_seconds": {
+    "mean": 13.173378,
+    "median": 11.705,
+    "p95": 24.446199999999997
+  },
+  "mean_titan_tool_calls": 5.87,
+  "reader": {
+    "model": "claude-opus-5-5",
+    "thinking_level": "high"
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "thinking_level": "high"
+  },
+  "baseline_judge": "gpt-6-astra high"
+}

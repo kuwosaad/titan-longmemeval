@@ -1,0 +1,28 @@
+I have confirmed both events with source evidence:
+
+1. **Website launch** — recorded 2023-02-10, user stated "I just launched my website" → launch on/around 2023-02-10 (conversation0000, e0000_0000).
+2. **First client contract** — recorded 2023-03-01, user stated "I just signed a contract with my first client **today**" → signed 2023-03-01 (conversation0027, e0027_0000).
+
+Interval: February 10 → March 1, 2023 (February has 28 days in 2023) = 18 days remaining in February + 1 day into March = **19 days**. So at the moment the user signed the contract with their first client (2023-03-01), they had launched their website 19 days earlier.
+
+```json
+{
+  "answer": "19 days. When you signed the contract with your first client (2023-03-01), your website launch (2023-02-10) was 19 days prior.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "By the way, I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.",
+      "timestamp": "2023-02-10T18:00:00+00:00"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm looking for some advice on creating a solid contract for my freelance clients. I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.",
+      "timestamp": "2023-03-01T03:03:00+00:00"
+    }
+  ],
+  "uncertainty": "The website launch date is inferred from the user's statement 'I just launched my website' recorded on 2023-02-10, meaning the launch is taken to be that same day (or approximately then); if the launch occurred a day or two earlier than the statement, the interval could shift by that amount. The contract signing date is firmly anchored by the user's own word 'today' on 2023-03-01. The reference date 2023-03-25 is not the anchor here since the question's temporal reference is the contract signing; relative to 2023-03-25 itself, the website launch would instead be 43 days ago.",
+  "tool_failure_status": "none"
+}
+```

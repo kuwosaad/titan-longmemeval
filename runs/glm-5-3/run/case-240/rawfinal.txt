@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Michael's engagement party happened first. The user reported attending Michael's engagement party at a trendy rooftop bar \"today\" in a conversation recorded 2023-05-06, and reported walking down the aisle as a bridesmaid at their cousin's wedding \"today\" in a conversation recorded 2023-06-15. Michael's engagement party therefore preceded the cousin's wedding by about 40 days (May 6, 2023 vs. June 15, 2023). Both dates are user-stated events reported on the same day they occurred, giving high confidence.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day."
+    }
+  ],
+  "uncertainty": "Low. Both dates are anchored by the user's own statement that each event happened 'today' in conversations recorded 2023-05-06 and 2023-06-15 respectively. The exact calendar dates are inferred from capture timestamps ('today' at recording time), but the ~40-day gap between the two recordings makes the ordering unambiguous.",
+  "tool_failure_status": "No tool failures. Both search and scene calls returned complete results with full source evidence."
+}
+```

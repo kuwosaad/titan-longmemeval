@@ -1,0 +1,41 @@
+```json
+{
+  "answer": "8 days. Two completed camping trips in the US fall in 2023 before the reference date: a 5-day camping trip to Yellowstone National Park (about March 2023, inferred from \"last month\") and a 3-day solo camping trip to Big Sur in early April 2023. Day counts are the user's stated trip lengths, not confirmed nights.",
+  "citations": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0034",
+      "recorded": "2023-04-29T15:49:00+00:00",
+      "role": "user",
+      "quote": "By the way, I just got back from an amazing 5-day camping trip to Yellowstone National Park last month, and I'm still buzzing from the experience."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0043",
+      "recorded": "2023-04-29T20:02:00+00:00",
+      "role": "user",
+      "quote": "By the way, I just got back from a 3-day solo camping trip to Big Sur in early April and my current boots did okay, but I think I need something better."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0024",
+      "recorded": "2023-04-29T10:31:00+00:00",
+      "role": "user",
+      "quote": "We did a lot of driving and hiking, but not camping for this time.",
+      "note": "Exclusion: the February 7-day Utah road trip had no camping, so 0 days counted."
+    }
+  ],
+  "exclusions": [
+    "Colorado Rocky Mountains hiking and camping trip: a plan with trail and campground recommendations requested, not a completed trip (scene conversation0034:scene:e0034_0001).",
+    "Moab, Utah trip: planned, not completed (scene conversation0024:scene:e0024_0005)."
+  ],
+  "uncertainty": "The Yellowstone trip date is inferred from 'last month' relative to the 2023-04-29 recording date, so it is placed in March 2023; the stated length is 5 days and the exact dates are not given. Trip lengths are user-stated days, not verified nights. Source memories are marked 'unverified' and come from a single benchmark agent. A date-filtered search (2023-01-01 to 2023-04-29, event basis) returned 0 results; this is a retrieval miss, not evidence of absence, because unfiltered searches surfaced the same two trips. No other camping trips were found in the US or abroad.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results. One date-filtered search returned zero results, which I treated as a retrieval miss rather than a failure."
+}
+```

@@ -1,0 +1,16 @@
+```json
+{
+  "answer": "17 days ago. You watched the Super Bowl on 2023-02-12, which is 17 days before the reference date of 2023-03-01.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-02-12T06:29:00+00:00",
+      "quote": "I'm trying to plan a fantasy football draft party and I was thinking of serving some food that's similar to what I had at my friend's house today when we watched the Super Bowl - you know, pizza and wings."
+    }
+  ],
+  "uncertainty": "The only Super Bowl viewing found in Titan is this one. The 'today' in the user's message is anchored to the recorded timestamp of 2023-02-12 06:29 UTC, which is the capture time, not a confirmed event time. If the viewing happened on the evening of Feb 11 in the user's local time zone, the count would be 18 days. The date-difference arithmetic is: Feb 12 to Feb 28 is 16 days, plus 1 to Mar 1, giving 17.",
+  "tool_failure_status": "No tool failures. Three searches (\"Super Bowl watched\", \"Super Bowl game party friends watched halftime\", \"Super Bowl\") and one scene read with one neighbor completed successfully. No other Super Bowl viewing events appeared."
+}
+```

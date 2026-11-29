@@ -1,0 +1,25 @@
+{
+  "answer": "You waited more than a year, roughly 'over a year of uncertainty,' before your asylum application was approved. Titan has no exact filing or decision dates, so the length can't be pinned down more precisely than that.",
+  "citations": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0005",
+      "event_id": "e0042_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0042",
+      "recorded": "2023-05-28T18:12:00+00:00",
+      "role": "user",
+      "exact_quote": "By the way, speaking of waiting, it's crazy how long it took for my asylum application to get approved. Over a year of uncertainty was really tough."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0005",
+      "event_id": "e0042_0005",
+      "source_agent": "benchmark",
+      "session_id": "conversation0042",
+      "recorded": "2023-05-28T18:12:00+00:00",
+      "role": "assistant",
+      "exact_quote": "I'm so glad to hear that your asylum application has been approved!"
+    }
+  ],
+  "uncertainty": "The only duration evidence is the user's own remark, 'Over a year of uncertainty', recorded 2023-05-28. It is a lower bound, not an exact figure. No filing date, decision date, or interview date for the asylum case appeared in any search result. Searches on filing, USCIS, pending-case, and plain 'asylum' terms returned nothing else on the timeline. The assistant's reply in e0042_0005 only acknowledges the approval and gives no duration. The approval memory (conversation0042:scene:e0042_0005:memory:0) is marked 'unverified' and only restates the 'more than a year' wording. The answer is therefore 'more than a year' rather than a specific number of months.",
+  "tool_failure_status": "No tool failures. Eight search calls and one scene read (with two neighboring scenes) returned results normally. Evidence was limited by content, not by tool errors."
+}

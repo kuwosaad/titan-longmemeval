@@ -1,0 +1,50 @@
+{
+  "caseid": "case-247",
+  "requested_model": "claude-haiku-5-5",
+  "effort": "high",
+  "error": "Transport: Claude subscription usage limit (no answer produced)",
+  "retryable": true,
+  "turns": 15,
+  "tool_calls": 14,
+  "models_seen": [
+    "<synthetic>",
+    "claude-haiku-5-5"
+  ],
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 50224,
+    "cache_read_input_tokens": 99732,
+    "output_tokens": 5613,
+    "output_tokens_details": {
+      "thinking_tokens": 3454
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 50224,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1247,
+        "cache_read_input_tokens": 42356,
+        "cache_creation_input_tokens": 8856,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8856
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.01422402,
+  "subtype": "success",
+  "wall_seconds": 30.846
+}

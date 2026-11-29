@@ -1,0 +1,32 @@
+{
+  "answer": "Your past conversations point to deep learning for medical image analysis. In one session you asked for recent advances and told the assistant to \"Skip the basics as I am working in the field.\" You then asked about segmentation datasets, explainable AI (XAI), multi-modal image fusion, transfer learning and domain adaptation. Based on that, and as of late May 2023, here's what I'd suggest. The conference names, dates and papers come from general knowledge, not from your memory records, so check them before you rely on them.\n\nConferences:\n1. MICCAI 2023, Vancouver, 8–12 Oct 2023. This is the main venue for your field and includes segmentation challenges, plus workshops on XAI (iMIMIC), domain adaptation (DART) and fairness.\n2. MIDL 2023, Nashville, July 2023. This is focused specifically on deep learning for medical imaging.\n3. IPMI 2023, June 2023.\n4. CVPR 2023, Vancouver, June 2023. It has medical computer vision workshops such as MCV.\n5. ISBI and SPIE Medical Imaging. The 2024 calls for papers are the ones to watch.\n6. If you want the clinical side, RSNA in late Nov 2023.\n\nJournals to follow: Medical Image Analysis, IEEE Transactions on Medical Imaging, and the Radiology: AI journal.\n\nRecent work that matches what you asked about:\n- Foundation models and segmentation: Segment Anything (SAM, April 2023) and the early adaptations of SAM to medical images, such as MedSAM. Also nnU-Net and its follow-ups, and transformer models like UNETR, Swin UNETR and TransUNet.\n- Self-supervised pretraining and federated learning for medical images.\n- Surveys on domain adaptation and generalization in medical imaging, and on evaluating XAI methods (e.g., Grad-CAM, SHAP).\n- MONAI, an open-source framework that releases models alongside new research.\n\nA second, separate interest also shows up: multi-agent and multimodal reinforcement learning, robotics and computer vision for environmental sustainability, from your statement of purpose for the University of Edinburgh MSc in AI. If that's what you meant, the relevant conferences are NeurIPS, ICML, CoRL, ICRA/IROS and AAMAS. Your records also include a research proposal on nano neural interfaces (brain–computer interfaces), so neural engineering venues may be relevant too.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "Can you give me an overview of the recent advancements in this field of deep learning for medical image analysis? Skip the basics as I am working in the field."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0009",
+      "event_id": "e0007_0008",
+      "quote": "I'd like to explore some more advanced topics in deep learning for medical image analysis. Can you recommend some research papers or articles on topics like multi-modal image fusion, transfer learning, and domain adaptation in medical imaging?"
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "Can you provide some information on the latest trends and advancements in explainable AI for medical image analysis?"
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "Can you recommend some popular datasets for training deep learning models in medical image analysis, specifically for segmentation tasks?"
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "After my masters I would like to pursue a PhD to focus solely in field to be eligible to become the AI researcher in one of the top research ce"
+    }
+  ],
+  "uncertainty": "Your interest in medical image analysis is well supported: you said directly that you work in the field. The specific conferences, dates and papers come from general knowledge as of May 2023, not from your memory records, so they should be checked. A few other interests also appear (reinforcement learning and robotics in the Edinburgh statement of purpose, and a nano-neural-interface proposal), so 'interesting' could mean something else. I listed those venues as a secondary option.",
+  "tool_failure_status": "none"
+}

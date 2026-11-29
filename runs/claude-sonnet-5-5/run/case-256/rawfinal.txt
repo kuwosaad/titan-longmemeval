@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "6 days. The gardening workshop was on 2023-04-15 and the tomato saplings were planted on 2023-04-21.",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "exact_quote": "By the way, I attended a gardening workshop in my neighborhood today where I learned about companion planting and crop rotation"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "By the way, I just planted 12 new tomato saplings today and I'm excited to see them grow."
+    }
+  ],
+  "uncertainty": "Low. Both dates come from the conversation timestamps (2023-04-15 and 2023-04-21), and each message says \"today\". I did not open the full scenes; I relied on the source passages returned by search.",
+  "tool_failure_status": "No tool failures."
+}
+```

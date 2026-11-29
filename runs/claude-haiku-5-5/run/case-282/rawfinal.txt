@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "The vegan chili recipe post came first. The chili post was made 'yesterday' relative to a conversation recorded 2023-03-10, so about 2023-03-09 (inferred). The #PlankChallenge participation was 'today' in a conversation recorded 2023-03-15, so about 2023-03-15.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I shared a recipe for vegan chili using #FoodieAdventures yesterday that got a lot of attention."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "exact_quote": "By the way, I participated in a social media challenge called #PlankChallenge today, and it was a great way to stay motivated!"
+    }
+  ],
+  "uncertainty": "Both dates are relative. They come from the recording timestamps (2023-03-10 for the chili conversation and 2023-03-15 for the plank conversation) plus the words 'yesterday' and 'today', so the chili date (~2023-03-09) is an inference. The ordering holds under any reasonable reading, since the chili post predates the conversation that recorded the plank challenge by several days. Both events are before the 2023/04/12 reference date. Searches for other plank or chili mentions bounded to before 2023-03-20 turned up no earlier instance of either event.",
+  "tool_failure_status": "No tool failures. Searches and scene reads for both events returned complete evidence status."
+}
+```

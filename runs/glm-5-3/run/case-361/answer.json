@@ -1,0 +1,17 @@
+{
+  "answer": "The question's premise is not supported by the memory record: there is no evidence that you currently work at Google. The most recent employment statement in memory (2023-05-30 16:35 UTC, before the 18:54 reference time) is that you are a backend software engineer who has been working at NovaTech for about 4 years and 3 months, and that you have been in the field since graduating with a Computer Science degree from UC Berkeley. An earlier memory the same day (03:53 UTC) describes you tracking freelance projects and income, but no duration for that freelance work is recorded. So, if reinterpreted as 'how long had you worked before your current job at NovaTech,' memory indicates no prior salaried employer and no recorded duration of prior work — only that you have been in the field since graduating from Berkeley and that earlier freelance activity existed for an unrecorded period. The duration of work before a job at Google cannot be answered because no job at Google appears in memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "quote": "I'll start by saying that I'm a software engineer, specifically a backend developer, and I've been in this field since I graduated with a degree in Computer Science from the University of California, Berkeley. I've been working at NovaTech for about 4 years and 3 months now."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0004",
+      "quote": "I'm also thinking of using a digital tool to track my freelance projects and income, as I've been using a spreadsheet to do so."
+    }
+  ],
+  "uncertainty": "Moderate-to-high confidence the premise is false. Multiple targeted searches (Google employment, offer/interview, leaving NovaTech, career transitions, first job, total experience) returned no memory of employment at Google; the only Google-related memories concern Google Photos/Drive/Calendar as consumer tools and a book about software engineering at Google. It is possible a Google job existed but was never discussed in captured conversations. Additionally, the NovaTech statement ('in this field since I graduated') is consistent with NovaTech being the first job, but it does not explicitly state whether any work (e.g., freelance) preceded NovaTech, so prior-work duration for the corrected question is unknown rather than definitively zero.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned results successfully."
+}

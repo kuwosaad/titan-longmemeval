@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "You wake up at about 7:30 am on Saturday mornings — that's the value you state most often and most recently. Two separate sessions support it: on 2023-05-23 you reported \"the previous Saturday, I woke up at 7:30 am, which was a good start to the day,\" and on 2023-05-27 you described your Saturday habit as liking \"to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand.\" However, your Saturday wake time is not fixed: in the same 2023-05-23 conversation you said weekends vary and that \"last Saturday, I woke up at 9:30 am,\" and in a later 2023-05-23 session you said you were then \"waking up around 8:30 am on Saturdays.\" Your stated goal (as of 2023-05-23) was 8:00 am on weekends, with weekdays at 7:15 am. So: typically ~7:30 am Saturday, with variation from ~7:30 to ~9:30 am and one report of 8:30 am.",
+  "citations": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0003",
+      "event_id": "e0047_0002",
+      "exact_quote": "Also, what time do you think I should aim to start my jog, considering I like to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand?"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "exact_quote": "like the previous Saturday, I woke up at 7:30 am, which was a good start to the day"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "exact_quote": "but on weekends, it varies - like I mentioned, on the previous Saturday, I woke up at 7:30 am, and last Saturday, I woke up at 9:30 am"
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "exact_quote": "I've been waking up around 8:30 am on Saturdays, which gives me enough time to fit in a 30-minute jog before showering and getting ready for the day."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "exact_quote": "For weekdays, I'd like to wake up at 7:15 am, and on weekends, I'd like to wake up at 8:00 am."
+    }
+  ],
+  "uncertainty": "Moderate. Saturday wake time is explicitly described by the user as variable, and records conflict: 7:30 am (most recent, 2023-05-27, and the reported prior Saturday) vs. 9:30 am (an earlier Saturday) vs. 8:30 am (stated in the conversation0002 session, recorded 2023-05-23T14:12, which is later than the conversation0006 session by timestamp and turn index). Session ordering used: conversation0006 (2023-05-23T01:43) -> conversation0002 (2023-05-23T14:12) -> conversation0047 (2023-05-27T02:31); turn indices are consistent with this order. No sessions dated after 2023-05-27 were found (a June-2023 filtered search returned nothing), so the value nearest the 2023-06-24 reference date is the 7:30 am statement of 2023-05-27. It cannot be determined whether the 8:30 am report reflects a different period or a distinct persona, and the 8:00 am figure is a stated goal, not a verified actual wake time.",
+  "tool_failure_status": "No tool failures; all search, recent, and scene calls returned successfully."
+}
+```

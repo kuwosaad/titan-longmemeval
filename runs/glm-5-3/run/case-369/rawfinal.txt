@@ -1,0 +1,27 @@
+I have now examined all available evidence. There are two conflicting user statements about the pre-approval amount, and no other mentions of the Wells Fargo mortgage exist in memory. Let me summarize the investigation:
+
+1. **August 11, 2023 (conversation0002)**: While actively finalizing the home purchase, the user stated directly and operationally: "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo." This was the contemporaneous, detailed record — used immediately for closing-cost and payment calculations — at the time the pre-approval was relevant to the purchase.
+
+2. **November 30, 2023 (conversation0036)**: Months later, while moving into the home, the user casually recalled: "remember when I got pre-approved for $400,000 from Wells Fargo?" This is a retrospective recollection with no corroborating detail, and the assistant in that conversation had no memory to confirm it.
+
+Since the question asks about the historical event of getting the mortgage pre-approval, the contemporaneous August statement ($350,000, tied to the $325,000 purchase and Wells Fargo loan calculations) is the strongest scene-grounded evidence. The later $400,000 mention conflicts with it and is uncorroborated — I flag this in the answer's uncertainty.
+
+```json
+{
+  "answer": "You were pre-approved for $350,000 from Wells Fargo. This is the amount you stated directly on 2023-08-11 while buying your $325,000 house, and it was the figure used in your closing-cost and mortgage-payment calculations at the time. Note: on 2023-11-30 you later recalled the pre-approval as $400,000 ('remember when I got pre-approved for $400,000 from Wells Fargo?'), which conflicts with the original contemporaneous record; the $350,000 figure is the more reliable, detailed, purchase-time evidence, but the $400,000 later recollection could not be ruled out.",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "exact_quote": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo. What would be the estimated closing costs for my situation?"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "exact_quote": "By the way, I'm really looking forward to finally owning a home, it's been a long process, but it'll be worth it to have a backyard like the one I'll have - remember when I got pre-approved for $400,000 from Wells Fargo?"
+    }
+  ],
+  "uncertainty": "Moderate-to-high: two conflicting user statements exist. The $350,000 figure (2023-08-11) is contemporaneous with the home purchase, contextually detailed, and operationally used in loan calculations, making it the best-supported answer. The $400,000 figure (2023-11-30) is a later, casual recollection with no corroborating detail and no assistant confirmation. No third source exists in memory to resolve which is correct; both are user-stated with equal source reliability. The answer favors the original purchase-time statement for a historical question about the pre-approval event, but the later statement could represent an updated/corrected fact that memory cannot adjudicate.",
+  "tool_failure_status": "One partial tool issue: a date-filtered search (query 'Wells Fargo mortgage', date_from 2023-08-11, date_to 2023-12-18, date_basis event) returned 0 results despite known memories having timestamps within that range, suggesting the date filter did not behave as expected. All other searches and scene reads (conversation0036:scene:e0036_0001, conversation0002:scene:e0002_0003, with neighbors) succeeded and returned complete evidence."
+}
+```

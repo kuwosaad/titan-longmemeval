@@ -1,0 +1,23 @@
+{
+  "answer": "Your previous occupation was marketing specialist at a small startup. You later moved into a senior marketing analyst role (as of 2023-05-24). The earlier role is user-stated and the memory gives no start or end dates.",
+  "citations": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0005",
+      "event_id": "e0026_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0026",
+      "recorded": "2023-05-24T23:58:00+00:00",
+      "quote": "I've used Trello in my previous role as a marketing specialist at a small startup and I'm familiar with its features."
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0009",
+      "event_id": "e0026_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0026",
+      "recorded": "2023-05-24T23:58:00+00:00",
+      "quote": "I'm actually thinking of automating some of the workflows in my new role as a senior marketing analyst. In my previous role at the startup, I was responsible for managing a team of interns, and I had to manually assign tasks and track their progress."
+    }
+  ],
+  "uncertainty": "The marketing specialist role comes from your own statements in conversation0026 and is not independently verified. No dates are given for when it started or ended. A later memory from conversation0050 (recorded 2023-05-30, scene conversation0050:scene:e0050_0003) describes you as an 'artisan and small business owner' selling Upcycled Home Decor. That is a current occupation, not a previous one, so I did not count it as the answer. If 'previous' means the job before your current one, the answer is the marketing specialist role.",
+  "tool_failure_status": "No tool failures. Searches with several phrasings returned the same conversation0026 evidence. Scenes conversation0026:scene:e0026_0005, conversation0026:scene:e0026_0009, and conversation0050:scene:e0050_0003 were opened and their text confirmed."
+}

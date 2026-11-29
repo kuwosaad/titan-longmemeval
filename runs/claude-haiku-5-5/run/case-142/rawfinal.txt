@@ -1,0 +1,56 @@
+```json
+{
+  "answer": "Memory doesn't record a plan for this weekend's dinner or confirm which homegrown items are ready to eat. The closest support is for a cherry tomato, basil, and mint dish. You told the assistant you had harvested cherry tomatoes from your garden and were using basil and mint in cooking (2023-05-23). A dish from your own notes that fits those is the Middle Eastern-style salad with bulgur, cherry tomatoes, cucumbers, feta, and lemon-tahini dressing, but that was an assistant suggestion you did not confirm. Your pepper plants had an aphid problem and no harvest is recorded, so peppers are a weak choice. If this dinner is your mom's 60th birthday meal, memory shows only the cake decision (Blueberry Lemon Glaze) and no chosen main course.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0016",
+      "recorded": "2023-05-23T00:29:00+00:00",
+      "exact_quote": "I've been using basil and mint in my cooking lately. I've even harvested some cherry tomatoes from my garden."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0016",
+      "recorded": "2023-05-23T00:29:00+00:00",
+      "exact_quote": "Middle Eastern-Style Salad**: Combine chopped basil and mint with bulgur, cherry tomatoes, cucumbers, feta cheese, and a lemon-tahini dressing."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0009",
+      "event_id": "e0016_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0016",
+      "recorded": "2023-05-23T00:29:00+00:00",
+      "exact_quote": "I've tried using neem oil to get rid of aphids on my pepper plants, but it didn't seem to work."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0024",
+      "recorded": "2023-05-24T22:45:00+00:00",
+      "exact_quote": "I'm trying to plan a family dinner for my mom's 60th birthday, which is coming up soon."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0024",
+      "recorded": "2023-05-24T22:45:00+00:00",
+      "exact_quote": "I think the Blueberry Lemon Glaze (Option 2) would be perfect for my mom's birthday cake."
+    }
+  ],
+  "uncertainty": [
+    "No memory names this weekend's dinner, its guests, or a menu. The reference date is 2023-05-30 (Tue), so 'this weekend' is probably 2023-06-03/04, but that is my inference.",
+    "The mom's 60th birthday dinner was described as 'coming up soon' on 2023-05-24 with no date given. I cannot confirm it falls this weekend.",
+    "Memory does not say the basil and mint were homegrown. Only the cherry tomatoes are recorded as harvested from your garden.",
+    "The main-course ideas (salads, bowls, stuffed peppers) came from assistant suggestions. None is recorded as a choice you made.",
+    "No pepper harvest is recorded. The only pepper memory is an aphid infestation with failed neem oil treatment.",
+    "Memory is a remembered, unverified record from earlier conversations, and I did not check current conditions."
+  ],
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; the scene and neighbor reads succeeded."
+}
+```

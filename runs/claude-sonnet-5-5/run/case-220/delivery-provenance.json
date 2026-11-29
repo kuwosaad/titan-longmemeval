@@ -1,0 +1,17 @@
+{
+  "caseid": "case-220",
+  "requested_model": "claude-sonnet-5-5",
+  "effort": "high",
+  "error": "ValueError: Expecting value: line 1 column 1 (char 0)",
+  "retryable": false,
+  "turns": 0,
+  "tool_calls": 9,
+  "models_seen": [
+    "claude-sonnet-5-5"
+  ],
+  "usage": {},
+  "cost_usd": null,
+  "wall_seconds": 19.165,
+  "original_error": "RuntimeError: Unexpected tools used: ['json', 'mcp__titan__scene', 'mcp__titan__search']",
+  "recovered_from_trace": true
+}

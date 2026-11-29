@@ -1,0 +1,31 @@
+{
+  "answer": "About 30 minutes earlier. Your most direct statements are that you wake at 6:00 AM on Fridays and at 6:30 AM on weekdays. However, a later statement (2023-05-27) says you wake at 7:30 AM every day, which does not distinguish Fridays. If that statement is the correct one, the Friday difference would be about 90 minutes (6:00 vs. 7:30), so the answer depends on which statement you consider current.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-29T07:46:00+00:00",
+      "role": "user",
+      "quote": "By the way, on Fridays, I like to get a head start, so I wake up at 6:00 AM."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-24T12:46:00+00:00",
+      "role": "user",
+      "quote": "I usually do them right after waking up at 6:30 AM on weekdays."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T23:10:00+00:00",
+      "role": "user",
+      "quote": "I've been waking up at 7:30 am every day"
+    }
+  ],
+  "uncertainty": "The Friday (6:00 AM) and weekday (6:30 AM) statements are user-stated and come from separate sessions: the Friday statement is from 2023-05-29 and the weekday statement from 2023-05-24. The weekday 6:30 statement was made while planning a morning routine, so it may describe the intended routine rather than actual wake time. The 2023-05-27 statement of 7:30 AM 'every day' is in a travel-alarm context and is not day-specific, and it conflicts with both the 6:30 weekday and 6:00 Friday statements. No later statement resolves this conflict, and no statement dated on or before the 2023-05-30 reference time corrects it. The memory layer marks all of these as unverified. The 30-minute figure is the best-supported reading, but the 7:30 statement could imply a 90-minute difference.",
+  "tool_failure_status": "No tool failures. Searches and scene reads all returned results with evidence_status complete or partial (for source passages); all three cited scenes were opened and their quoted events were confirmed in the scene text."
+}

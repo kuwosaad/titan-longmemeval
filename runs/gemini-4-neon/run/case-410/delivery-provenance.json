@@ -1,0 +1,96 @@
+{
+  "caseid": "case-410",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": null,
+  "retryable": false,
+  "turns": 4,
+  "tool_calls": 8,
+  "usage": [
+    {
+      "promptTokenCount": 1974,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 2181,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1974
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 73
+        }
+      ],
+      "thoughtsTokenCount": 134,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 17470,
+      "candidatesTokenCount": 127,
+      "totalTokenCount": 17948,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 17470
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 127
+        }
+      ],
+      "thoughtsTokenCount": 351,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 30415,
+      "candidatesTokenCount": 113,
+      "totalTokenCount": 30630,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 30415
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 113
+        }
+      ],
+      "thoughtsTokenCount": 102,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 41849,
+      "candidatesTokenCount": 421,
+      "totalTokenCount": 43702,
+      "cachedContentTokenCount": 30416,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 41849
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 30416
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 421
+        }
+      ],
+      "thoughtsTokenCount": 1432,
+      "serviceTier": "standard"
+    }
+  ],
+  "spend_gate_wait_seconds": 6.608300463994965e-05,
+  "wall_seconds": 207.961
+}

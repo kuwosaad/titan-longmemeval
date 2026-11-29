@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "4 days a week: Zumba on Tuesday and Thursday at 6:30 pm, yoga on Wednesday, and weightlifting on Saturday at 10 am.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "exact_quote": "I attend Zumba classes on Tuesdays and Thursdays at 6:30 pm, and a weightlifting class on Saturdays at 10 am."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "exact_quote": "recently started a yoga class on Wednesdays, which has been really helpful in stretching out my muscles after a long day."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0007",
+      "event_id": "e0028_0006",
+      "exact_quote": "since I've started taking yoga on Wednesdays, I've been feeling more flexible overall, which is really helping with my weightlifting class on Saturdays."
+    }
+  ],
+  "uncertainty": "The yoga class (Wednesday) was mentioned on 2023-05-26, a day before the Zumba and weightlifting schedule on 2023-05-27. The later message doesn't mention yoga. I found nothing saying yoga stopped, so I counted it. If the user doesn't count yoga as a fitness class, the answer would be 3 days (Tue, Thu, Sat).",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded."
+}
+```

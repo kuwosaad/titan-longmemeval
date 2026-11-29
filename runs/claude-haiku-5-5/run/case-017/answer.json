@@ -1,0 +1,16 @@
+{
+  "answer": "Your new internet plan is 500 Mbps. You said you upgraded to it about three weeks before May 24, 2023, so roughly early May 2023 (an estimate based on that statement).",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0016",
+      "recorded": "2023-05-24T03:21:00+00:00",
+      "role": "user",
+      "exact_quote": "I upgraded to 500 Mbps about three weeks ago, and it's made a huge difference."
+    }
+  ],
+  "uncertainty": "The only evidence is one user statement from 2023-05-24 in conversation0016. Its exact upgrade date is inferred from 'about three weeks ago,' not stated outright. The assistant reply in e0016_0005 only mentions the 'internet speed upgrade' and gives no number. Two later searches (on 'switched provider,' 'fiber,' 'Gbps,' and 'new plan,' limited to May 2023) found no later change to the plan. Nothing was checked against current state, so the plan may have changed after May 2023.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}

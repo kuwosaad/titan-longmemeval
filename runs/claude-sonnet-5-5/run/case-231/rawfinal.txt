@@ -1,0 +1,21 @@
+I've searched everywhere Rachel appears in memory, and I'm now writing up the result.
+
+```json
+{
+  "answer": "I can't determine this from the memory. It doesn't contain Rachel's age or a date for your own wedding, so the calculation can't be done. The only Rachel fact stored is that on 2023-05-22 you said your friend Rachel is getting married next year, which would be 2024. You also said you are 32, and the memory has no age for Rachel and no plan or date for your marriage.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0009",
+      "event_id": "e0009_0008",
+      "quote": "As someone who's 32, I want to make sure I'm taking the right steps to achieve my career goals before I turn 35."
+    }
+  ],
+  "uncertainty": "Both inputs are missing: Rachel's age (or birth year) and the date or age at which you will marry. Searches for Rachel's age, your wedding date, an engagement or fiancé, and getting married by an age found nothing. They returned only the Rachel wedding remark, your age of 32, and unrelated sister and quilt items. The 'before I turn 35' remark is about career goals, not marriage. Rachel's wedding is Rachel's, not yours. Any number would be a guess.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded. The missing information appears to be absent from the memory, not caused by a retrieval error."
+}
+```

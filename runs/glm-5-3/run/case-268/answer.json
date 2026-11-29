@@ -1,0 +1,12 @@
+{
+  "answer": "26 days ago. You attended a networking event (6 PM–8 PM) on 2022-03-09, the day you said you had 'just got back' from it. From the reference date of 2022-04-04, that is 26 days in the past.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I'm looking to plan out my schedule for the upcoming week. I have a few commitments already, but I want to make sure I don't overbook myself. By the way, I just got back from a networking event that ran from 6 PM to 8 PM today, and I'm feeling a bit drained."
+    }
+  ],
+  "uncertainty": "Low-moderate. The event date rests on the user saying the event was 'today' combined with the recorded conversation timestamp of 2022-03-09T12:08:00+00:00; the user did not state an explicit calendar date. The recorded UTC timestamp (12:08) sits oddly before the stated 6–8 PM event window, suggesting a timezone offset, but the calendar day 2022-03-09 is the best-supported anchor. If the event actually occurred on the prior local calendar day due to timezone, the answer could be 27 days. A search for other networking events found none besides this one.",
+  "tool_failure_status": "none"
+}

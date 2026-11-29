@@ -1,0 +1,16 @@
+The scene confirms the source: the user said they "just got back" from the trip "today," in a conversation recorded 2023-06-17T17:34 UTC. That establishes the trip day as Saturday, 2023-06-17. From the reference date of Tuesday, 2023-06-20, that is 3 days ago. The search also surfaced a later plan for a future full-day rafting/camping trip (e0013_0007), but that is a plan, not a completed trip, and no other completed Oregon rafting trip appeared in memory.
+
+```json
+{
+  "answer": "You went on the whitewater rafting trip in the Oregon mountains 3 days ago. The trip took place on Saturday, 2023-06-17 (you said you 'just got back' from it 'today' in a conversation recorded that day), and the reference date is Tuesday, 2023-06-20 — a difference of 3 days.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I just got back from an amazing whitewater rafting trip in the Oregon mountains with a group of coworkers today"
+    }
+  ],
+  "uncertainty": "Low. The trip date is anchored to the user's own statement ('today') in a source event recorded 2023-06-17T17:34 UTC, so the trip day is 2023-06-17. Minor caveat: 'today' reflects the user's local-day statement at the recorded UTC timestamp; if the user's local timezone was far from UTC on June 17 near midnight, the count could conceivably be 4, but the most direct reading gives 3 days ago.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned successfully."
+}
+```

@@ -1,0 +1,17 @@
+{
+  "answer": "You spent $65 in total: $15 on a car wash on February 3 and $50 on a parking ticket you got near work on January 5.",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "a car wash on February 3rd that cost $15"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "I also got a parking ticket on January 5th near my work for $50"
+    }
+  ],
+  "uncertainty": "Low. You stated both amounts yourself in separate conversations (May 21 and May 29, 2023), and I opened both source passages. I searched for other car washes, parking tickets or parking fees and found none. That doesn't prove there were no others, but nothing else turned up.",
+  "tool_failure_status": "none"
+}

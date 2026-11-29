@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You have made approximately $120 from selling eggs this month (May 2023). This is calculated from your statement on 2023-05-22 that you had sold 40 dozen eggs so far this month, multiplied by the $3-per-dozen price you sell them for to your neighbor (stated 2023-05-26): 40 dozen × $3 = $120. Note that 40 dozen was the count 'so far' as of May 22; no record of any additional egg sales between May 22 and the reference date (May 30) was found in memory, so the figure could be higher if you made further sales that were never mentioned.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "By the way, I've had a great month for egg production - I've sold a total of 40 dozen eggs so far."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been getting a pretty good return on my current flock - I've been selling the eggs to my neighbor for $3 a dozen."
+    }
+  ],
+  "uncertainty": "Moderate-to-low. Both operands (40 dozen sold; $3 per dozen) are user-stated in source scenes, so the arithmetic ($120) is scene-grounded. However, the 40-dozen count was described as 'so far' in the month as of 2023-05-22; no later conversation through 2023-05-30 records additional egg sales, but absence of a mention is not proof that no further sales occurred. The dollar figure should be treated as the minimum/known amount earned this month as of the reference date.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully. One search ('sold eggs dozen this month' with date range 2023-05-27 to 2023-05-30) returned zero results, which was treated as a retrieval miss (lead absence), not a tool failure."
+}
+```

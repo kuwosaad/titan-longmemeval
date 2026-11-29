@@ -1,0 +1,21 @@
+I'm wrapping up. The newest egg count I found is 20 dozen, from March 15, and I found nothing later that changes it.
+
+```json
+{
+  "answer": "20 dozen eggs. The user said this on 2023-03-15, the most recent mention before the reference date. It replaces the 30 dozen they reported on 2023-01-11.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "we've got 20 dozen stocked up in the fridge right now."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "we have a lot stocked up in the fridge - 30 dozen at the moment!"
+    }
+  ],
+  "uncertainty": "The 20 dozen figure is the user's own statement from 2023-03-15, about one day before the reference time. The only earlier figure I found is 30 dozen on 2023-01-11. Searches limited to 2023-03-16 returned nothing, so no later change is recorded. Nothing verifies the number against the actual refrigerator.",
+  "tool_failure_status": "No tool failures. Two date-restricted searches for 2023-03-16 returned zero results, which means no matching memories rather than an error."
+}
+```

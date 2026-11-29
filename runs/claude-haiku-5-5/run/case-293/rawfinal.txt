@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "The closest match in Titan is the \"Impressionist Masterpieces\" exhibition at the City Art Museum. The records name only that museum, with no city, street address, or other location detail. The visit date is also not recorded (only \"on a Saturday\"), so Titan does not confirm it was two weeks before 2023-02-01. I found no record of a different art event from about 2023-01-18.",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0007",
+      "event_id": "e0022_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0022",
+      "recorded": "2023-01-14T19:01:00+00:00",
+      "exact_quote": "I remember attending the \"Impressionist Masterpieces\" exhibition at the City Art Museum on a Saturday, which was a week before I participated in the guided tour of the Natural History Museum's newest exhibit, \"Dinosaurs of the Ancient World\"."
+    }
+  ],
+  "uncertainty": "The venue is only 'City Art Museum' with no city or address. The date is unknown, so the 'two weeks ago' timing is unverified. The user's own phrase 'two weeks ago' was not found in Titan. The event-date-filtered search for 2023-01-14 to 2023-01-25 returned no results. Other retrieved mentions (e.g., the Modern Art Museum in conversation0022:scene:e0022_0011 and the Natural History Museum dinosaur tour) are either future plans or not art events, so they were not counted as the answer.",
+  "tool_failure_status": "No tool failures. Searches, recent, and scene reads all returned results."
+}
+```

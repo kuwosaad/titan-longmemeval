@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "Johnson. You changed your last name from Johnson to Winters, as of a conversation recorded on 2023-05-28.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0036",
+      "recorded": "2023-05-28T20:27:00+00:00",
+      "role": "user",
+      "exact_quote": "By the way, I just recently changed my last name, and I'm still getting used to it - it's funny, my old name was Johnson, but now it's Winters."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0036",
+      "recorded": "2023-05-28T20:27:00+00:00",
+      "role": "assistant",
+      "exact_quote": "Let them know you need to update your address and name (from Johnson to Winters)."
+    }
+  ],
+  "uncertainty": "The change is only dated by the conversation's recording time (2023-05-28); the actual date of the legal change is not stated. Several searches, including one limited to 2023-05-28 to 2023-05-30, found no later name change that would supersede Johnson to Winters. The scene text is the source of the answer; I did not verify the change against any current system.",
+  "tool_failure_status": "No tool failures. Four searches and one scene read (with one neighbor) completed successfully."
+}
+```

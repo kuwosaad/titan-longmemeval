@@ -1,0 +1,27 @@
+{
+  "answer": "Two free nights — based on your most recent statement about your accumulated points — you can redeem approximately 2 free-night stays at any Hilton property (the exact number is not fixed, because it depends on the points total, which you never specified, and on each hotel's category/dynamic award pricing: roughly 5,000–10,000 points at a Category 1 up to 90,000–120,000 at a Category 10). Note a conflict in the record: on 2023-05-29 you said you had enough points for 'a single free night's stay at any Hilton property,' but on 2023-05-30 (the latest such statement before the reference date) you said you had accumulated enough points for 'two free night's stays at any Hilton property.' The earlier booking context was the Hilton Lake Las Vegas Resort (Category 5, ~40,000 points/night); no points redemption booking has been confirmed, so the points remain available as of the reference date.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "quote": "I've accumulated enough points for a single free night's stay at any Hilton property. Since Hilton Lake Las Vegas Resort is a Category 5 hotel, I'm good to redeem my points for a weekend getaway."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0005",
+      "event_id": "e0028_0005",
+      "quote": "As you have enough points for two free nights, you can redeem them for a stay at this hotel, subject to availability"
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0003",
+      "event_id": "e0010_0003",
+      "quote": "The number of free nights you can redeem at any Hilton property depends on the number of points you've accumulated and the category of the hotel. Hilton has a dynamic pricing system, which means the number of points required for a free night varies depending on the hotel, room type, and dates of stay."
+    }
+  ],
+  "uncertainty": "Main uncertainty is the internal inconsistency of the user's own statements: 1 free night reported 2023-05-29 (conversation0010) vs 2 free nights reported 2023-05-30 (conversation0028), which is the latest mention found; no statement after 2023-05-30 and before the 2023-06-16 reference date revises the count. No actual Hilton Honors point balance was ever disclosed (the assistant asked for it on 2023-05-29 and the user only characterized it as 'enough for one/two nights'), and the figures are self-reported and unverified. Because Hilton award pricing is dynamic/category-based, 'any Hilton property' makes the count approximate: 2 nights is what the accumulated points cover per the user's latest claim, but the true redeemable number could be higher at low-category hotels and lower at Category 9–10 properties.",
+  "tool_failure_status": "No tool failures; all searches and scene reads succeeded (some search results returned no pointers for the query, which is not a failure)."
+}

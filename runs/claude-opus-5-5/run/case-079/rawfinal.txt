@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You went to bed at 2 AM. In one conversation you said your doctor's appointment was at 10 AM \"last Thursday\". In a separate conversation you said you didn't get to bed until 2 AM \"last Wednesday\", and that this made Thursday morning hard. The Wednesday night before that Thursday is the day before the appointment, so the answer is 2 AM. One caveat: the two statements were made on different days, so the dates don't line up perfectly (see uncertainty).",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "By the way, I had a doctor's appointment at 10 AM last Thursday, and that's when I got the results."
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I didn't get to bed until 2 AM last Wednesday, which made Thursday morning a struggle."
+    }
+  ],
+  "uncertainty": "Low to moderate. You said both things yourself, and the Wednesday-then-Thursday order matches the question. But the appointment was mentioned in a session recorded on 2023-05-24, where \"last Thursday\" probably means about 2023-05-18. The bedtime was mentioned in a session recorded on 2023-05-29, where \"last Wednesday\" could mean 2023-05-24, not 2023-05-17. So I'm assuming the two mentions refer to the same Wednesday and Thursday; neither conversation actually links the 2 AM bedtime to the appointment. I found no other bedtime mentioned for the night before the appointment.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded."
+}
+```

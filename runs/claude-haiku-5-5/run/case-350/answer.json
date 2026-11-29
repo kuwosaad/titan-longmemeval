@@ -1,0 +1,21 @@
+{
+  "answer": "2 months. Rachel got engaged on May 15 and your wedding anniversary is July 22, so the engagement came about 2 months (plus 1 week) before your anniversary.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-07-07T04:44:00+00:00",
+      "quote": "my close friend Rachel got engaged last month on May 15th, and we're already planning her bachelorette party!"
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "source_agent": "benchmark",
+      "recorded": "2023-07-07T04:44:00+00:00",
+      "quote": "I've been thinking about my own wedding anniversary which is coming up on July 22nd."
+    }
+  ],
+  "uncertainty": "The engagement date (May 15) and anniversary date (July 22) are user-stated and consistent across retrieved memories. The engagement year is not stated explicitly; 2023 is inferred from the July 7, 2023 recording date. The user said 'last month' for a May 15 engagement, which conflicts with a July 7 recording date (that would be June), so the engagement month is slightly uncertain. If it were June, the gap would be about 1 month. The anniversary year is unspecified in the memories. The 2-month figure assumes the May 15 date is correct.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}

@@ -1,0 +1,21 @@
+Status: I've searched for Hawaii and Seattle and found nothing on Seattle. I'm now writing up what the memory does support.
+
+```json
+{
+  "answer": "I can't give a verified total. The memory has a 10-day Hawaii family trip, but it has no record of a Seattle trip. Counting only the Hawaii trip, the total is 10 days. If you did take a Seattle trip, its length would have to be added to that.",
+  "citations": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I just got back from an amazing island-hopping trip to Hawaii with my family"
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "With my family, we had to plan everything out for the 10-day so far in advance"
+    }
+  ],
+  "uncertainty": "The Hawaii length of 10 days rests on one phrase, 'the 10-day', which I read as referring to the Hawaii trip. The user never states the number of days in a standalone sentence. Searches for 'Seattle' returned nothing, in both the rough and learnings streams and with a date filter. Related searches (Space Needle, Pike Place, Puget Sound, Mount Rainier, Washington state, trip-history queries) also found no Seattle trip. The only other trips I found were New York City for 5 days, a business trip to Los Angeles, and planned trips to Japan, Paris and Rome. None of those is Seattle. The Seattle trip may be missing from this memory, or it may never have been discussed. I didn't estimate a number for Seattle.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded. The Seattle searches simply returned no results."
+}
+```

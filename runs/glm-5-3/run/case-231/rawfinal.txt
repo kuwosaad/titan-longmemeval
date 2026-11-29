@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "This cannot be determined from the available memories. The question assumes you are getting married, but no memory or source scene records any engagement, wedding date, or marriage plans of your own — the only marriage on record is your friend Rachel's, who is getting married next year (2024). Additionally, Rachel's age (or birth date) is nowhere recorded, so even with a wedding date there is no basis to compute her age. What is known: Rachel is your friend and is getting married next year (stated 2023-05-22), and you are 32 years old. There is no recorded relationship between your age and Rachel's, and no recorded timeline for your own marriage. Therefore, Rachel's age at your (hypothetical) wedding is unknown.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0001",
+      "quote": "Congratulations to Rachel on her upcoming wedding! ... Now, about those life goals... What are some things you've been thinking about accomplishing in the next year or five?"
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0009",
+      "event_id": "e0009_0009",
+      "quote": "User is 32 years old and wants to achieve their career goals before turning 35."
+    }
+  ],
+  "uncertainty": "High — the answer is unknown rather than uncertain-with-estimate. Two required operands are missing: (1) Rachel's current age/birth date was never stated in any recorded conversation (searches for 'Rachel age', 'Rachel years old', and variants returned only the wedding-timing mention), and (2) no conversation records the user being engaged, planning, or scheduling their own marriage (searches for wedding/engagement/partner/spouse topics and a review of the most recent memories through 2023-05-30 found none). The only marriage referenced in memory is Rachel's own, expected next year (2024) relative to the 2023-05-22 statement. If the user provides Rachel's age/birth date and their own wedding date, the answer would become computable.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully; the gap is due to absence of evidence in memory, not retrieval errors."
+}
+```

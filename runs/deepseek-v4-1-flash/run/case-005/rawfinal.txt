@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "Your last name before you changed it was Johnson. You mentioned this yourself on 2023-05-28 in a conversation about updating your address with your health insurance provider: \"my old name was Johnson, but now it's Winters.\"",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "exact_quote": "By the way, I just recently changed my last name, and I'm still getting used to it - it's funny, my old name was Johnson, but now it's Winters."
+    }
+  ],
+  "uncertainty": "Low. The user stated the previous name directly and unambiguously; it is corroborated by the assistant's reply in the same scene (\"Let them know you need to update your address and name (from Johnson to Winters)\") and by derived memory records (conversation0036:scene:e0036_0001:memory:0, 'User's last name changed from Johnson to Winters'). A search for 'Johnson' across memory surfaced no conflicting earlier or later name claim (the only other hit was the musician Jack Johnson in an unrelated playlist conversation, conversation0008:scene:e0008_0001). Note that the scenes only establish the fact as reported by the user on 2023-05-28; there is no independent document evidence, and this memory is read-only historical recall rather than verified current state. No conflicting information appears before the reference date of 2023-05-30.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully with complete evidence status (evidence_status: complete, no missing source event IDs)."
+}
+```

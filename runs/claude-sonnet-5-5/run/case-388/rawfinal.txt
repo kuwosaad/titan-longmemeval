@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "TechCorp. The user said Rachel, an old colleague from their previous company, is \"currently at TechCorp.\"",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "I was just thinking about catching up with Rachel, an old colleague from my previous company, who's currently at TechCorp."
+    }
+  ],
+  "uncertainty": "Low. This is the user's own statement, recorded on 2023-05-26. The searches turned up no later update, such as a job change. A separate scene (conversation0007, e0007_0003) says the user met Rachel at the TechConnect conference. It doesn't name her employer, so it doesn't conflict with this answer.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded. One date-filtered search for later updates returned no results."
+}
+```

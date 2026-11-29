@@ -1,0 +1,16 @@
+The source scene fully answers the question. In the prior conversation about the classic French omelette (session `conversation0007`, recorded 2023-05-21), the recipe specified **2–3 eggs**. (A separate later conversation, `conversation0013`, mentioned a "3 egg omelette," but that was a different, non-"classic French" recipe exchange; the classic French omelette conversation is the one referenced.)
+
+```json
+{
+  "answer": "For the classic French omelette recipe from our previous conversation (session conversation0007, recorded 2023-05-21), you need 2-3 eggs, plus a pinch of salt, 1 tablespoon of unsalted butter, and optionally 1 tablespoon of finely chopped herbs.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0001",
+      "exact_quote": "Ingredients:\n-2-3 eggs\n-A pinch of salt\n-1 tablespoon of unsalted butter\n-1 tablespoon of finely chopped herbs (optional)"
+    }
+  ],
+  "uncertainty": "Low. The cited scene is marked 'complete' evidence and directly contains the original recipe from the classic French omelette conversation. Minor note: a different, later conversation (conversation0013) gave a separate '3 egg omelette' recipe, but that was not the classic French omelette discussion the user referenced.",
+  "tool_failure_status": "none"
+}
+```

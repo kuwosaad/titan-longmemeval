@@ -1,0 +1,22 @@
+{
+  "answer": "10%. The planned home renovations (~$20,000) are approximately 10% of the $200,000 list price of the 5-acre countryside property the user was considering. ($20,000 ÷ $200,000 = 0.10.)",
+  "citations": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "My renovations, which I estimate will cost around $20,000, include adding a deck and a patio."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0011",
+      "event_id": "e0031_0010",
+      "quote": "I'm planning to start the renovation project in the spring, and I'm estimating the cost of the renovations to be around $20,000."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I'm looking at a 5-acre property. It's listed at $200,000, which seems like a good deal."
+    }
+  ],
+  "uncertainty": "Both figures are user-stated estimates/asking prices, not confirmed actuals: the renovation cost is an estimate ('around $20,000'), and $200,000 is the property's list price in a browsing conversation where no offer or purchase was made (renovation plan dated 2023-05-26; property discussion dated 2023-05-23). If either figure changes (e.g., negotiated price or revised renovation budget), the percentage changes proportionally; the calculation assumes the same 5-acre rural property and the same ~$20,000 renovation budget.",
+  "tool_failure_status": "No tool failures; all searches and scene reads returned complete evidence."
+}

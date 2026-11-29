@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You've completed 5 online courses: 3 on Coursera (you said this on 2023-05-23) and 2 on edX (you said this on 2023-05-30). The total assumes the edX courses are separate from the Coursera ones, which seems right because they're on different platforms. I didn't find any other completed online courses in your history.",
+  "citations": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0011",
+      "event_id": "e0015_0010",
+      "quote": "I've completed three courses on Coursera, and I'm excited to dive deeper into CNNs for text classification."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "By the way, I've completed two courses on edX so far, which has been really helpful in my current role as a software engineer."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0007",
+      "event_id": "e0051_0006",
+      "quote": "Since I've completed two courses on edX, I'm familiar with the online learning format"
+    }
+  ],
+  "uncertainty": "Low. The total of 5 assumes the 2 edX courses and 3 Coursera courses don't overlap. Different platforms make that very likely. A cooking class (making pasta) came up in the search but wasn't online, so I left it out. Your weekly English classes at a refugee center were in person and still going, so they don't count either. Searches turned up no other completed online courses, though a search miss doesn't prove there are none.",
+  "tool_failure_status": "No tool failures"
+}
+```

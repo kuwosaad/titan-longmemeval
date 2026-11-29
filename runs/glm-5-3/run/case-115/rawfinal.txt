@@ -1,0 +1,44 @@
+My investigation is complete. I've gathered scene-grounded evidence for all workshops mentioned in memory, with their dates and costs:
+
+**In-window workshops (Nov 2022 – Feb 26, 2023):**
+1. Writing workshop (Nov, literary festival): **$200**
+2. Mindfulness workshop (Dec 12, yoga studio): **$20**
+3. Entrepreneurship workshop (Jan, coworking space): no fee ever stated
+4. Photography workshop (Feb 22, local studio): **free**
+
+**Excluded/out-of-window:** Digital marketing workshop with $500 fee is user-dated "March 15–16" (year unspecified) — outside the last four months whether interpreted as March 2022 (~11 months before the reference date) or March 2023 (in the future as of Feb 26, 2023). A "March 22" photography workshop in conversation0042 has the same date problem and no stated cost.
+
+```json
+{
+  "answer": "Based on scene evidence, you spent a verified total of $220 on workshops in the last four months (as of 2023-02-26): $200 for the two-day writing workshop at a literary festival in November, plus $20 for the half-day mindfulness workshop at a yoga studio on December 12. The one-day photography workshop on February 22 was free. The three-day entrepreneurship workshop in January (startup accelerator, one of 20 selected participants) had no fee mentioned anywhere in memory — I could not find any cost statement for it; as an invited/selected participant it was plausibly free, but this is inference. Note on exclusion: the $500 two-day digital marketing workshop at the city convention center is excluded because its only stated date is March 15–16 (year unspecified), which falls outside the Nov 2022–Feb 2023 window either way (March 2022 would be ~11 months before the reference date; March 2023 would be in the future). However, other memories describe this workshop as 'recently attended' and as one of five workshops 'in the last three months,' which conflicts with its stated March date — if that recency framing is trusted over the stated date, the total would instead be $720. The $220 figure rests on the user-stated March 15–16 date and carries moderate uncertainty.",
+  "citations": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0005",
+      "event_id": "e0021_0004",
+      "quote": "I'm interested in finding more writing workshops and events like the one I attended in November, which was a two-day writing workshop at a literary festival. I paid $200 to attend, and it was really worth it."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0011",
+      "event_id": "e0017_0010",
+      "quote": "I attended a half-day mindfulness workshop at a yoga studio near my home on December 12, and it was really helpful. I paid $20 to attend, and I got to take home a workbook with exercises and tips."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "I recently attended a one-day photography workshop on February 22 at a local studio, and it was really helpful - it was a free event, but I had to register online in advance."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0009",
+      "event_id": "e0017_0008",
+      "quote": "I attended a three-day entrepreneurship workshop at a coworking space downtown in January. It was organized by a startup accelerator program, and I was one of the 20 selected participants."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I just attended a digital marketing workshop at the city convention center on March 15-16, and it was really helpful in understanding the importance of tracking my online engagement. I paid $500 to attend, and it was worth it!"
+    }
+  ],
+  "uncertainty": "Moderate. Two unresolved issues: (1) The cost of the January entrepreneurship workshop is unknown — no fee is stated in any memory (plausibly free as one of 20 selected participants, but this is inference, not scene-grounded). If it had a fee, the total would be higher. (2) The $500 digital marketing workshop is excluded based on its user-stated date of March 15–16 (year unspecified), which cannot fall within the last four months ending 2023-02-26; yet multiple other memories (conversation0021, conversation0026) describe it as 'recently attended' and among five workshops in the last three months, directly contradicting the March date. If the recency framing is correct instead, the total would be $720. The primary $220 answer follows the explicit date evidence.",
+  "tool_failure_status": "none"
+}
+```

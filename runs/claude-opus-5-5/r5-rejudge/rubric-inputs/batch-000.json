@@ -1,0 +1,42 @@
+[
+  {
+    "caseid": "case-000",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What degree did I graduate with?\n\nCorrect Answer: Business Administration\n\nModel Response: You graduated with a degree in Business Administration.\n\nUncertainty: The degree level was not specified.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-001",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: How long is my daily commute to work?\n\nCorrect Answer: 45 minutes each way\n\nModel Response: Your commute takes 45 minutes each way—90 minutes round trip.\n\nUncertainty: The duration is directly stated on May 22. A later work-from-home mention does not explicitly change that duration or establish how often you commute.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-002",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: Where did I redeem a $5 coupon on coffee creamer?\n\nCorrect Answer: Target\n\nModel Response: At Target.\n\nUncertainty: Target is inferred from the surrounding conversation; the redemption statement itself does not explicitly name the store.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-003",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What play did I attend at the local community theater?\n\nCorrect Answer: The Glass Menagerie\n\nModel Response: The Glass Menagerie.\n\nUncertainty: None; the user explicitly identified the play.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-004",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What is the name of the playlist I created on Spotify?\n\nCorrect Answer: Summer Vibes\n\nModel Response: Summer Vibes\n\nUncertainty: None; the user explicitly named the playlist.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-005",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What was my last name before I changed it?\n\nCorrect Answer: Johnson\n\nModel Response: Your last name was Johnson before you changed it to Winters.\n\nUncertainty: None; explicitly stated by the user.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-006",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: Where do I take yoga classes?\n\nCorrect Answer: Serenity Yoga\n\nModel Response: You take yoga classes at Serenity Yoga.\n\nUncertainty: Low; your statement identifies Serenity Yoga as the studio you attend, but provides no address.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-007",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What color did I repaint my bedroom walls?\n\nCorrect Answer: a lighter shade of gray\n\nModel Response: A lighter shade of gray.\n\nUncertainty: None; directly stated by the user.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-008",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: When did I volunteer at the local animal shelter's fundraising dinner?\n\nCorrect Answer: February 14th\n\nModel Response: You volunteered at the “Love is in the Air” fundraising dinner on Valentine’s Day, February 14, 2023.\n\nUncertainty: Valentine’s Day and February are explicit user statements. The year 2023 is inferred from the April 2, 2023 reference date; the opened passages do not explicitly identify the local animal shelter.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-009",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: Where did I buy my new tennis racket from?\n\nCorrect Answer: the sports store downtown\n\nModel Response: You bought your new tennis racket from a sports store downtown.\n\nUncertainty: The store's name was not specified.\n\nIs the model response correct? Answer yes or no only."
+  }
+]

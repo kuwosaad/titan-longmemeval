@@ -1,0 +1,49 @@
+{
+  "caseid": "case-289",
+  "requested_model": "claude-opus-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 4,
+  "tool_calls": 3,
+  "models_seen": [
+    "claude-opus-5-5"
+  ],
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 11863,
+    "cache_read_input_tokens": 13056,
+    "output_tokens": 787,
+    "output_tokens_details": {
+      "thinking_tokens": 66
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11863,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 437,
+        "cache_read_input_tokens": 7966,
+        "cache_creation_input_tokens": 4885,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4885
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.113652,
+  "subtype": "success",
+  "wall_seconds": 11.6
+}

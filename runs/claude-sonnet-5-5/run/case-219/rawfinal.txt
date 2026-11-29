@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "The average GPA is about 3.83 out of 4.0. That is (3.86 undergraduate + 3.8 graduate) / 2. The undergraduate GPA of 3.86 comes from an 83% overall percentage at the University of Mumbai, which you said is equivalent to 3.86. The graduate GPA of 3.8 is from your Data Science Master's at the University of Illinois at Urbana-Champaign.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "I graduated with a First-Class distinction in Computer Science from the University of Mumbai, with an overall percentage of 83%, equivalent to a GPA of 3.86 out of 4.0."
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign, where I maintained a GPA of 3.8 out of 4.0."
+    }
+  ],
+  "uncertainty": "Both GPAs are self-reported by you in conversation, and I found no other source for them. The 3.86 undergraduate figure is your own conversion from a percentage. Averaging the two GPAs without weighting by credit hours gives 3.83, so the exact figure is 3.83 only if the two are weighted equally. I searched for other GPA figures and found none.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

@@ -1,0 +1,17 @@
+{
+  "answer": "Unknown — the memory store does not record what time you went to bed on the day before your doctor's appointment. The only doctor's appointment on record was at 10 AM on 'last Thursday' (2023-05-18), as mentioned in a conversation recorded Wednesday 2023-05-24, so the day before the appointment was Wednesday 2023-05-17. Despite exhaustive searches for bedtime, sleep, evening-routine, and night-of evidence (including date-bounded searches around 2023-05-15 to 2023-05-22 and inspection of the relevant source conversations), no memory or source scene states when you went to bed on 2023-05-17 (or at any other specific time). The closest related fact is your habitual weekday wake time of 6:30 am (stated on 2023-05-22), which does not establish a bedtime and postdates the target night by five days.",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "exact_quote": "By the way, I had a doctor's appointment at 10 AM last Thursday, and that's when I got the results."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "exact_quote": "I wake up at 6:30 am on weekdays, so I usually have some time to myself before taking care of my daily responsibilities."
+    }
+  ],
+  "uncertainty": "High. The appointment date itself is well-grounded ('last Thursday' said on 2023-05-24, a Wednesday → 2023-05-18, day before = 2023-05-17), though a small ambiguity remains if 'last Thursday' was meant loosely. The bedtime on 2023-05-17 could not be found anywhere in the memory store after many searches; a retrieval miss is not proof of absence, but no positive bedtime evidence (specific or habitual) exists in any retrieved memory or opened source scene. Any bedtime value would be pure unsupported inference (e.g., back-calculating from the 6:30 am wake time), so the answer is reported as unknown rather than guessed.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully (several searches legitimately returned zero results, which were treated as retrieval misses, not failures)."
+}

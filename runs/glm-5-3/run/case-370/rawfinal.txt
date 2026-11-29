@@ -1,0 +1,31 @@
+I have sufficient scene-grounded evidence. Two frequency statements exist at different times, and the most recent one (2023-11-30, two weeks before the reference date) is the operative answer. No later conversation updates or contradicts it (the Dec 7 yoga-project session is about a survey, not the user's own attendance).
+
+```json
+{
+  "answer": "As of the reference date (2023-12-14), you attend yoga classes three times a week. This is your most recent stated frequency, from your conversation on 2023-11-30, where you said you attend yoga classes 'three times a week' (noting you're more focused on those days, and the assistant's schedule placed yoga on Tuesday, Thursday, and Friday). The connection to anxiety was stated earlier, on 2023-08-11, when you said your yoga practice helps you feel 'more grounded and centered, especially on days when I'm feeling anxious.' At that earlier time you reported doing yoga twice a week, so your frequency appears to have increased from twice a week (August) to three times a week (November); no conversation after 2023-11-30 revises the three-times-a-week figure.",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "quote": "Oh, and I've noticed that I'm more focused on days when I attend yoga classes, which is three times a week - it really helps me clear my head."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0003",
+      "quote": "Take advantage of your focused days (Tuesday, Thursday, and Friday) to tackle the most important tasks\n\n* Attend your yoga classes and take breaks to recharge"
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0011",
+      "event_id": "e0003_0010",
+      "quote": "By the way, I've been noticing that my yoga practice has been helping me feel more grounded and centered, especially on days when I'm feeling anxious."
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0005",
+      "event_id": "e0003_0004",
+      "quote": "I've been doing yoga twice a week, which has really been helping me relax and focus."
+    }
+  ],
+  "uncertainty": "Two different frequencies exist in memory: twice a week (stated 2023-08-11) and three times a week (stated 2023-11-30). I report three times a week as the operative answer because it is the most recent user statement relative to the 2023-12-14 reference date and is internally consistent with the assistant's Tuesday/Thursday/Friday yoga schedule in the same session. No later conversation updates this figure, but there is also no explicit confirmation of the increase from twice to three times, so the August 'twice a week' figure may describe an earlier habit rather than a superseded one. Additionally, the anxiety link was only articulated in the August conversation; the November statement tied yoga to focus rather than anxiety specifically.",
+  "tool_failure_status": "No tool failures. All searches, scene reads, and neighbor reads returned complete evidence."
+}
+```

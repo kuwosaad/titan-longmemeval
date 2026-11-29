@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You had been accepted into the exchange program for 1 week (7 days) when you started attending the pre-departure orientation sessions. You were accepted into the UC Berkeley exchange program on March 20 and started attending pre-departure orientation sessions at your home university on March 27 (3/27).",
+  "citations": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "By the way, I submitted my application to the exchange program on February 10th and got accepted on March 20th, so I'm really excited to finally be going!"
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "By the way, I've been attending pre-departure orientation sessions at my home university every Friday since 3/27, which has been really helpful in preparing me for the journey."
+    }
+  ],
+  "uncertainty": "Neither conversation specifies the year for March 20 or 3/27; this calculation assumes both dates are in the same year and that March 27 was the date of the first attended session (note that in 2023, March 27 fell on a Monday rather than a Friday, so if the first Friday session in 2023 were instead March 31, the interval would be 11 days, or about 1.57 weeks).",
+  "tool_failure_status": "none"
+}
+```

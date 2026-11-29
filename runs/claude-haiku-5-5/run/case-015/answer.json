@@ -1,0 +1,15 @@
+{
+  "answer": "About 4 hours. You said the assembly took 4 hours, which you felt wasn't too bad. This was recorded on 2023-05-30, before the reference time, and I found no later correction.",
+  "citations": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0046",
+      "recorded": "2023-05-30T09:54:00+00:00",
+      "exact_quote": "I just assembled an IKEA bookshelf recently and it took me 4 hours, which wasn't too bad."
+    }
+  ],
+  "uncertainty": "The 4 hours is the user's own approximate duration. The record does not state when the assembly started or ended, or whether it was a single session. The assistant's reply in the same scene repeats the 4-hour figure, but that is an echo of the user's statement, not independent evidence.",
+  "tool_failure_status": "No tool failures. Searches and the scene read for conversation0046:scene:e0046_0003 (with one neighbor on each side) returned complete evidence, and a session-scoped correction search found no later revision."
+}

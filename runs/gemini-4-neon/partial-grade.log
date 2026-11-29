@@ -1,0 +1,75 @@
+rubric batch-002: complete
+rubric batch-001: complete
+rubric batch-000: complete
+rubric batch-004: complete
+rubric batch-005: complete
+rubric batch-003: complete
+rubric batch-006: complete
+rubric batch-008: complete
+rubric batch-009: complete
+rubric batch-010: complete
+rubric batch-007: complete
+rubric batch-011: complete
+rubric batch-012: complete
+rubric batch-014: complete
+rubric batch-016: complete
+rubric batch-013: complete
+rubric batch-017: complete
+rubric batch-015: complete
+rubric batch-018: complete
+rubric batch-020: complete
+rubric batch-019: complete
+rubric batch-021: complete
+rubric batch-023: complete
+rubric batch-024: complete
+rubric batch-025: complete
+rubric batch-026: complete
+rubric batch-022: complete
+{
+  "status": "partial_billing_cap",
+  "target_cases": 500,
+  "graded_cases": 255,
+  "missing_cases": 245,
+  "neon_correct": 240,
+  "r5_same_cases_correct": 240,
+  "neon_accuracy": 0.9411764705882353,
+  "r5_same_cases_accuracy": 0.9411764705882353,
+  "neon_gains": 8,
+  "neon_losses": 8,
+  "reader": {
+    "model": "gemini-4-neon",
+    "thinking": "HIGH"
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "historical_judge": {
+    "model": "gpt-6-astra",
+    "reasoning": "high"
+  },
+  "rubric_batches": 27,
+  "full_rubric_batches": 22,
+  "by_category": {
+    "single-session-user": {
+      "n": 70,
+      "neon_correct": 66,
+      "r5_correct": 69
+    },
+    "multi-session": {
+      "n": 129,
+      "neon_correct": 119,
+      "r5_correct": 117
+    },
+    "single-session-preference": {
+      "n": 30,
+      "neon_correct": 29,
+      "r5_correct": 29
+    },
+    "temporal-reasoning": {
+      "n": 26,
+      "neon_correct": 26,
+      "r5_correct": 25
+    }
+  }
+}

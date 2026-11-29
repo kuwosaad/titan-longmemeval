@@ -1,0 +1,51 @@
+{
+  "caseid": "case-130",
+  "requested_model": "claude-sonnet-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 17,
+  "tool_calls": 16,
+  "models_seen": [
+    "claude-sonnet-5-5"
+  ],
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 39109,
+    "cache_read_input_tokens": 196254,
+    "output_tokens": 2393,
+    "output_tokens_details": {
+      "thinking_tokens": 301
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 39109,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 711,
+        "cache_read_input_tokens": 38335,
+        "cache_creation_input_tokens": 1762,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1762
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.2004033,
+  "subtype": "success",
+  "wall_seconds": 27.024,
+  "original_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "format_recovered": true
+}

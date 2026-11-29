@@ -1,0 +1,22 @@
+{
+  "answer": "There is no evidence in memory that you see anyone named Dr. Johnson. The only doctor/therapist mentioned anywhere in memory is Dr. Smith, and you stated you see her every two weeks (\"it's every two weeks\"). No Dr. Johnson — physician or otherwise — appears in any retrieved scene; the only 'Johnson' in memory is Randy Johnson in a Seattle Mariners jersey-number list, which is unrelated. So either the name in the question is mistaken (likely Dr. Smith) or the premise is false. On the correct name: frequency is once every two weeks.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "exact_quote": "And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "exact_quote": "By the way, I had a session with Dr. Smith this week and we discussed how I need to set healthy boundaries."
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0002",
+      "event_id": "e0025_0002",
+      "exact_quote": "| 51 | Randy Johnson | 1989-1998 | Seattle Mariners (MLB) |"
+    }
+  ],
+  "uncertainty": "High confidence that no Dr. Johnson exists in the memory store (searches for 'Johnson' returned only Randy Johnson in an unrelated baseball/Seattle athletes list). Moderate-to-high confidence that the intended referent is Dr. Smith, whose cadence the user explicitly stated as every two weeks (reported 2023-05-21). The 2023-05-24 remark about 'a session... this week' is consistent with a biweekly cadence but does not by itself confirm the interval. If the question literally means a person named Dr. Johnson (e.g., a new provider not mentioned in this memory), that frequency is unknown rather than absent. Frequency is user-stated, not independently verified.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent-capable calls executed successfully; no errors, timeouts, or partial-result warnings were returned."
+}

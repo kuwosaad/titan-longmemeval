@@ -1,0 +1,17 @@
+{
+  "answer": "20%. The user reported that women occupy 20 of the company's leadership positions, and the user later stated the company has 100 leadership positions in total, so 20 / 100 = 20%. The 20 figure was stated without a percent sign.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "I recently attended a workshop on gender equality and was impressed to learn that women occupy 20 of the leadership positions in our company."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "we have a total of 100 leadership positions across the company."
+    }
+  ],
+  "uncertainty": "Both operands are user-stated and unverified. The 20 figure was learned secondhand at a workshop (recorded 2023-05-21), and the total of 100 was recorded 2023-05-30, which is before the 2023-05-30 22:26 reference time. The inference that 20 means 20 of 100 relies on combining the two statements from different dates. No later correction or conflicting figure was found. Current company data was not available to verify either number.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned complete evidence for all cited scenes."
+}

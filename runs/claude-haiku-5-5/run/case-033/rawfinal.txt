@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "About 5 hours. The user said it took them and their friends around 5 hours to move everything into the new apartment. The paperwork and key pickup happened a week before the move, so that week is not part of the move duration.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2023-05-21T18:33:00+00:00",
+      "speaker": "user",
+      "quote": "it took me and my friends around 5 hours to move everything into the new apartment"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2023-05-21T18:33:00+00:00",
+      "speaker": "user",
+      "quote": "went to finalize the paperwork and pick up the keys a week before the move"
+    }
+  ],
+  "uncertainty": "The 5-hour figure is the user's own approximate statement ('around 5 hours'), recorded 2023-05-21 in conversation0013. The question could also be read as the time from getting keys to moving day, which the source gives as one week; I have read it as the duration of the move itself. The scenes show no other move-duration mentions, and I did not confirm the exact move date.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned complete evidence."
+}
+```

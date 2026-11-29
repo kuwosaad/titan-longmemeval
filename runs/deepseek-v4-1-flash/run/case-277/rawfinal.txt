@@ -1,0 +1,21 @@
+```json
+{
+  "answer": "About 19 days. The user's first website-launch statement was captured on 2023-02-10 (conversation0000), and the session where they say they signed their first client contract \"today\" was captured on 2023-03-01 (conversation0027). Feb 10, 2023 → Mar 1, 2023 is 19 days, so at the moment of signing the contract the website had been live for roughly 19 days (and 24 days before the 2023-03-25 reference date, when the contract session was already 24 days old). Caveat: the launch was described only as \"just launched\" on the 2023-02-10 session date, so the true launch day could be a few days earlier than that transcript date, making the interval approximately 19 days rather than exactly 19.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "exact_quote": "[e0000_0000 user] I need help with creating a content calendar for my social media channels. I want to make sure I'm consistently posting engaging content that will attract potential clients. By the way, I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.",
+      "note": "Source scene recorded 2023-02-10T18:00:00+00:00 (session conversation0000); this is the only statement of the website launch found in memory."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "exact_quote": "[e0027_0000 user] I'm looking for some advice on creating a solid contract for my freelance clients. I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.",
+      "note": "Source scene recorded 2023-03-01T03:03:00+00:00 (session conversation0027); user states the contract was signed that same day."
+    }
+  ],
+  "uncertainty": "Moderate. Neither statement gives an explicit calendar date; the interval is computed from the sessions' recorded timestamps (2023-02-10 and 2023-03-01). Recorded timestamps in this memory store are not fully reliable as event dates — e.g., conversation0016 is recorded 2023-02-21 yet its transcript contains messages dated 'FEB 27' — so the two session dates may carry offsets, although the relative ordering and ~19-day gap is consistent. Additionally, \"just launched\" and \"today\" are relative expressions: the launch could precede 2023-02-10 by a few days, so 19 days is an estimate (roughly 2.5–3 weeks) rather than an exactly pinned count. No other memory mentions a website launch or a first client contract, so no alternative date pair was found.",
+  "tool_failure_status": "No tool failures; all search, recent, and scene calls returned successfully (no missing source events reported: evidence_status 'complete' for both cited scenes)."
+}
+```

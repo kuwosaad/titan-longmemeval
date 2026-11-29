@@ -1,0 +1,58 @@
+```json
+{
+  "answer": 4,
+  "answer_detail": "Four distinct film festivals: Seattle International Film Festival (attended a post-screening Q&A), Austin Film Festival (took part in its 48-hour film challenge), Portland Film Festival (volunteered), and AFI Fest in Los Angeles (attended a screening and Q&A).",
+  "citations": [
+    {
+      "festival": "Seattle International Film Festival",
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-21T17:55:00+00:00",
+      "exact_quote": "By the way, I got to discuss the unique narrative structure of \"The Weight of Water\" with the director himself at a Q&A session after the screening at the Seattle International Film Festival, which was really enlightening."
+    },
+    {
+      "festival": "Austin Film Festival",
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-21T17:55:00+00:00",
+      "exact_quote": "By the way, I recently participated in the 48-hour film challenge at the Austin Film Festival, where my team and I had to write, shoot, and edit a short film within 48 hours - it was a wild ride!"
+    },
+    {
+      "festival": "Portland Film Festival",
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-25T23:02:00+00:00",
+      "exact_quote": "By the way, I've been pretty active in the film festival scene lately - I even volunteered at the Portland Film Festival, where I helped with event coordination and got to meet some industry professionals."
+    },
+    {
+      "festival": "Portland Film Festival (masterclass detail)",
+      "scene_id": "conversation0029:scene:e0029_0007",
+      "event_id": "e0029_0006",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-25T23:02:00+00:00",
+      "exact_quote": "I had the opportunity to assist with a masterclass workshop led by Rachel Morrison at the Portland Film Festival, where I volunteered."
+    },
+    {
+      "festival": "AFI Fest",
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-26T09:43:00+00:00",
+      "exact_quote": "By the way, I just got back from AFI Fest in LA, where I attended a screening of \"Joker\" and got to see Todd Phillips and Joaquin Phoenix during the Q&A session - it was really thought-provoking."
+    }
+  ],
+  "uncertainty": [
+    "All festival mentions are benchmark-sourced, user-stated, and marked unverified. Recording dates (2023-05-21 to 2023-05-26) are not confirmed as event dates, though all appear before the 2023-05-30 reference date.",
+    "Austin Film Festival is a 48-hour film challenge the user participated in, not a screening attendance. I counted it as attending.",
+    "The Weight of Water Q&A in conversation0029 (scene e0029_0009, event e0029_0008) does not name a festival. It follows the Portland Film Festival discussion, so I attributed it to Portland and did not count it separately. It is a different session from the named SIFF Q&A in conversation0006, and I counted SIFF once.",
+    "Searches for Sundance, Cannes, TIFF, Tribeca and similar festivals, plus generic festival queries, returned no further attended festivals. Those are retrieval misses, not proof of absence."
+  ],
+  "tool_failure_status": {
+    "failed": false,
+    "details": "No tool failures. All search and scene calls returned results."
+  }
+}
+```

@@ -1,0 +1,50 @@
+{
+  "caseid": "case-356",
+  "requested_model": "claude-sonnet-5-5",
+  "effort": "high",
+  "error": "Transport: Claude subscription usage limit (no answer produced)",
+  "retryable": true,
+  "turns": 3,
+  "tool_calls": 2,
+  "models_seen": [
+    "<synthetic>",
+    "claude-sonnet-5-5"
+  ],
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3136,
+    "cache_read_input_tokens": 988,
+    "output_tokens": 113,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 3136,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 113,
+        "cache_read_input_tokens": 988,
+        "cache_creation_input_tokens": 3136,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3136
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.013776799999999999,
+  "subtype": "success",
+  "wall_seconds": 6.012
+}

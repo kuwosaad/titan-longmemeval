@@ -1,0 +1,15 @@
+{
+  "answer": "24 hours. Alex marinated the BBQ ribs in a special sauce for 24 hours before grilling them, as relayed by the user.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0028",
+      "recorded": "2023-05-26T10:26:00+00:00",
+      "exact_quote": "I remember Alex telling me he marinated them in a special sauce for 24 hours before grilling them to perfection."
+    }
+  ],
+  "uncertainty": "The 24-hour figure comes from the user's secondhand account of what Alex said, not from Alex directly. The assistant in scene e0028_0003 repeated the 24-hour figure, but that is an echo of the user's statement, not independent confirmation. Searches of conversation0028 and the wider memory found no later correction or contradicting duration. The statement was recorded 2023-05-26, before the 2023-05-30 reference date.",
+  "tool_failure_status": "No tool failures. Searches and scene reads (e0028_0003 with one neighbor on each side) returned complete evidence."
+}

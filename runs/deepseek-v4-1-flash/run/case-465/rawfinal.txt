@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "In our earlier conversation (recorded 2023-05-29, the day before your reference date), I gave you these Speyer tourism board contact details: Speyer Tourismus Marketing GmbH, Maximilianstraße 13, 67346 Speyer — Phone: +49 (0) 62 32 / 14 23 - 0 (i.e., +49 6232 1423-0), Email: info@speyer.de, Website: https://www.speyer.de/. So the phone number you're asking for is +49 (0) 62 32 / 14 23 - 0. Note this is remembered from that conversation, not independently verified against the tourism board's current listing, so it's worth a quick check before relying on it.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0003",
+      "exact_quote": "Certainly! You can contact the tourism board of Speyer using the following details:\n\nSpeyer Tourismus Marketing GmbH\nMaximilianstraße 13\n67346 Speyer\nPhone: +49 (0) 62 32 / 14 23 - 0\nEmail: info@speyer.de\nWebsite: https://www.speyer.de/"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0002",
+      "exact_quote": "Can you provide me with the contact details of the local tourism board of Speyer?"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "exact_quote": "Thanks for providing me with the contact details of the tourism board of Speyer. Can you tell me how I can get to Speyer from Frankfurt?"
+    }
+  ],
+  "uncertainty": "The phone number is grounded in one assistant message from session conversation0036 on 2023-05-29 and was acknowledged by you in the next turn, so it is the exact figure that was previously provided. It is not independently verified against an authoritative current source (the memory item is tagged unverified, source_reliability 0.3, and was assistant-generated). No later memory before the 2023-05-30 reference time revises or contradicts these details; searches for '62 32' and for Speyer contact details returned only this single version. Treat the number as remembered rather than confirmed-current.",
+  "tool_failure_status": "No tool failures encountered; all search, scene, and recent calls returned successfully."
+}
+```

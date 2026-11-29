@@ -1,0 +1,33 @@
+{
+  "answer": 2,
+  "answer_detail": "Based on the memories, you went to 2 doctor's appointments in March: (1) On March 3, you saw your primary care physician, Dr. Smith, who diagnosed you with bronchitis; (2) On March 20, you had a follow-up appointment with your orthopedic surgeon, Dr. Thompson, who confirmed your knee is healing well. Other medical items do not count as attended March appointments: an EMG test with neurologist Dr. Johnson is scheduled for April 1; appointments with Dr. Smith and Dr. Johnson about your left-hand numbness were only plans to schedule ('I'll schedule an appointment...'); a gastroenterology appointment with Dr. Patel was only under consideration and not scheduled; and physical therapy (twice a week starting March 25) is with physical therapists, not doctors, and is a scheduled plan rather than a confirmed attended doctor's visit.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th, and it was a relief to hear that my knee is healing well."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "I'll schedule an appointment with Dr. Smith and Dr. Johnson to discuss the numbness in my left hand."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I have an EMG test scheduled with my neurologist, Dr. Johnson, on April 1st."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0007",
+      "event_id": "e0001_0006",
+      "quote": "User is considering, but has not scheduled, an appointment with gastroenterologist Dr. Patel to discuss further treatment options for heartburn and acid reflux."
+    }
+  ],
+  "uncertainty": "Moderate. Both counted appointments are confirmed by direct user statements with specific March dates. However, memory retrieval may not be exhaustive for every medical visit (e.g., a dental or other specialist visit appearing in an unrecalled conversation would change the count). Physical therapy sessions beginning March 25 were excluded because they are with physical therapists, not doctors, and are described only as scheduled, not attended. If PT sessions were counted as 'doctor's appointments,' the number would be higher, but no confirmed attendance evidence exists for them.",
+  "tool_failure_status": "No tool failures encountered. All search, recent, and scene calls returned successfully (one search for 'dentist dental appointment' legitimately returned 0 results, indicating no dental appointment memories exist)."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": "In a typical week you attend 5 fitness classes: BodyPump on Mondays at 6:30 PM, Zumba on Tuesdays at 7:00 PM, Zumba on Thursdays at 7:00 PM, Hip Hop Abs on Saturdays at 10:00 AM (with Mike), and yoga on Sundays at 6:00 PM.",
+  "citations": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I need something to motivate me during my weightlifting classes, like BodyPump on Mondays at 6:30 PM."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I usually take Zumba classes on Tuesdays and Thursdays at 7:00 PM, so something upbeat would be great."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0005",
+      "event_id": "e0001_0004",
+      "quote": "For my Zumba classes on Tuesdays and Thursdays, I like to get there about 15 minutes early to warm up."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "Do you have any hip hop playlists that could get me pumped up for my Saturday morning Hip Hop Abs class with Mike at 10:00 AM?"
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm not free on Sundays since I have my yoga class at 6:00 PM, so anything that can be done on other days would be great."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "I was thinking of also making a playlist for my yoga classes on Sundays."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0011",
+      "event_id": "e0001_0010",
+      "quote": "I try to mix up my workout routine by attending different classes like Zumba, Hip Hop Abs, yoga, and BodyPump."
+    }
+  ],
+  "uncertainty": "Low. The weekly schedule is corroborated across multiple sessions (2023-05-20 to 2023-05-30) directly in the user's own words, and the user's own enumeration of class types (Zumba, Hip Hop Abs, yoga, BodyPump) matches the day-by-day evidence exactly. The count assumes 'typical week' means one session per scheduled class (Zumba counted twice since it occurs on two days). No evidence of additional classes on Wednesdays/Fridays or of any class being discontinued was found; absence of further classes is based on targeted searches returning no other class types.",
+  "tool_failure_status": "All Titan tool calls (search, scene, recent) completed successfully with no failures."
+}

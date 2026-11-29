@@ -1,0 +1,21 @@
+{
+  "answer": "Michael's engagement party happened first. The user reported attending Michael's engagement party at a trendy rooftop bar \"today\" in a session recorded 2023-05-06, whereas the user reported walking down the aisle as a bridesmaid at their cousin's wedding \"today\" in a session recorded 2023-06-15 — roughly five to six weeks later. So the engagement party preceded the cousin's wedding.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "exact_quote": "By the way, I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans.",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-06T03:02:00+00:00"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "exact_quote": "By the way, I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day.",
+      "source_agent": "benchmark",
+      "recorded": "2023-06-15T03:20:00+00:00"
+    }
+  ],
+  "uncertainty": "Low. Both events are anchored by the user's own words (\"today\") in sessions whose recorded timestamps are 2023-05-06 and 2023-06-15 respectively, so ordering is robust even though the exact calendar date of each event is inferred from the recording date rather than stated outright. Only one mention of each event was found; no conflicting dates appeared in other sessions.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded; both cited scenes were complete (evidence_status \"complete\", no missing source event IDs)."
+}

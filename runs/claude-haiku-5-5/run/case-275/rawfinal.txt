@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "The charity bake sale came first. It was recorded on 2023-03-15, about two weeks before the charity gala, which was recorded on 2023-03-28.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "exact_quote": "I help organize a charity bake sale at my office today, so I want to make sure I'm not bringing too many sweet treats."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "exact_quote": "I was thinking of mentioning my charity gala attendance tonight in my fundraising page, since it's relevant to the cause and might help inspire others to donate."
+    }
+  ],
+  "uncertainty": "Dates are capture timestamps (bake sale 2023-03-15T00:21, gala 2023-03-28T16:44). I inferred the event dates from the words 'today' and 'tonight' in those messages. The gala is supported only by a user statement about attending that evening. The bake sale is supported by the user saying they help organize it that day, and a scene memory labels it 'User is participating in a charity bake sale.' Searches for 'gala' and 'bake sale' with a date ceiling of 2023-05-01 found no other gala mentions and no other bake sale mentions. Nothing earlier than 2023-03-15 was found for either event.",
+  "tool_failure_status": "No tool failures. Searches, recent, and scene reads all returned results."
+}
+```

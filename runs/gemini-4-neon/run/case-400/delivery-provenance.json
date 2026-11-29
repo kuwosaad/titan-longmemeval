@@ -1,0 +1,122 @@
+{
+  "caseid": "case-400",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": null,
+  "retryable": false,
+  "turns": 5,
+  "tool_calls": 13,
+  "usage": [
+    {
+      "promptTokenCount": 1974,
+      "candidatesTokenCount": 58,
+      "totalTokenCount": 2117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1974
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 58
+        }
+      ],
+      "thoughtsTokenCount": 85,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 7503,
+      "candidatesTokenCount": 143,
+      "totalTokenCount": 7930,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7503
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 143
+        }
+      ],
+      "thoughtsTokenCount": 284,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 23419,
+      "candidatesTokenCount": 142,
+      "totalTokenCount": 24151,
+      "cachedContentTokenCount": 7504,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 23419
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7504
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 142
+        }
+      ],
+      "thoughtsTokenCount": 590,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 33270,
+      "candidatesTokenCount": 91,
+      "totalTokenCount": 33549,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 33270
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "thoughtsTokenCount": 188,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 41942,
+      "candidatesTokenCount": 418,
+      "totalTokenCount": 43307,
+      "cachedContentTokenCount": 33271,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 41942
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 33271
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 418
+        }
+      ],
+      "thoughtsTokenCount": 947,
+      "serviceTier": "standard"
+    }
+  ],
+  "spend_gate_wait_seconds": 6.941700121387839e-05,
+  "wall_seconds": 124.315
+}

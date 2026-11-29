@@ -1,0 +1,32 @@
+All searches consistently surface the same trip history. My investigation is complete: two completed US camping trips this year — Big Sur (3 days, early April 2023) and Yellowstone (5 days, "last month" ≈ March 2023) — totaling 8 days. The February Utah road trip explicitly involved no camping, and the Colorado camping trip and November New Zealand trek are plans, not completed trips.
+
+```json
+{
+  "answer": 8,
+  "answer_detail": "As of 2023-04-29, you spent 8 days on camping trips in the United States this year: a 3-day solo camping trip to Big Sur in early April plus a 5-day camping trip to Yellowstone National Park last month (approximately March 2023). The 7-day February Utah road trip is excluded because you stated it involved driving and hiking but no camping; the Colorado camping trip and the 10-day November trek in New Zealand are future plans, not completed trips.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I just got back from a 3-day solo camping trip to Big Sur in early April and my current boots did okay, but I think I need something better."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I just got back from an amazing 5-day camping trip to Yellowstone National Park last month, and I'm still buzzing from the experience."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "we had a 7-day family road trip there in February. We did a lot of driving and hiking, but not camping for this time."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm planning a trip to the Rocky Mountains in Colorado and I was wondering if you could recommend some good hiking trails and camping spots in the area."
+    }
+  ],
+  "uncertainty": "Moderate-low. The two completed US camping trips (3-day Big Sur, 5-day Yellowstone) are directly stated by the user in source scenes and verified via scene reads. The exact calendar dates are approximate ('early April', 'last month'), but the day counts are explicit. Both locations are within the United States (California; Yellowstone, Wyoming/Montana/Idaho). The Utah February road trip is confirmed non-camping by the user. Risk of omission: retrieval may not have captured a camping trip never discussed with the assistant; multiple probes (camping, dates, January, overnight, international, recent chronology) surfaced no other completed camping trips in 2023. The Colorado camping trip remains a plan, and a November New Zealand trek is future and outside the US.",
+  "tool_failure_status": "none"
+}
+```

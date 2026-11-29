@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You attended the bird-watching workshop about 4 weeks ago. In the source conversation (conversation0020, recorded 2023-04-01), you stated you had 'just got back from a bird watching workshop at the local Audubon society today', so the workshop took place on 2023-04-01 (a Saturday). From 2023-04-01 to the reference date of 2023-05-01 (Mon) is 30 days, i.e., 4 weeks and 2 days — so approximately 4 weeks ago.",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "By the way, I just got back from a bird watching workshop at the local Audubon society today, which was really informative."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0001",
+      "quote": "Congratulations on taking the bird watching workshop at the Audubon society."
+    }
+  ],
+  "uncertainty": "The workshop date is inferred from the user's word 'today' in a conversation recorded 2023-04-01 (scene 'recorded' timestamp 2023-04-01T19:22:00+00:00); the exact conversation event date is not separately stated in the scene text. 'About 4 weeks' reflects 30 days elapsed (4 weeks and 2 days); if counting whole completed weeks it is 4, though colloquially it falls 'over four weeks ago' by two days. No other Audubon bird-watching workshop event appears in memory.",
+  "tool_failure_status": "none — all search and scene calls returned successfully"
+}
+```

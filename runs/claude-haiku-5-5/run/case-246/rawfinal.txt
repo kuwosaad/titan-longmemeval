@@ -1,0 +1,30 @@
+```json
+{
+  "answer": "Unknown. No source passage states how many days the Yosemite solo trip lasted. The best estimate is about 3 calendar days (May 15–17, 2023), inferred from two separate sessions: the trip was said to start on May 15 and the user said they had returned on May 17. This is an inference, not a recorded count, and the session timestamps may be batch-recorded rather than the actual dates.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-15T04:28:00+00:00",
+      "quote": "By the way, I just started my solo camping trip to Yosemite National Park today and I'm really excited to explore the park."
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-17T19:56:00+00:00",
+      "quote": "By the way, I just got back from an amazing solo camping trip to Yosemite National Park today, and I'm already itching to get back out into the mountains."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-15T04:28:00+00:00",
+      "quote": "Since I will be camping at Yosemite National Park for a few days, do you think I'll be somewhat acclimated to the high elevation?"
+    }
+  ],
+  "uncertainty": "No event states an explicit day or night count. The 'few days' wording is vague. The 3-day figure depends on the May 15 start and May 17 return being accurate calendar dates; the timestamps come from two different sessions and could be off. Other scenes checked (conversation0013 e0013_0005, e0013_0007, e0013_0011; conversation0032 e0032_0003, e0032_0005) contain no trip-length information. The reference date is 2023-06-01, so the trip is well in the past.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; several retrieval queries surfaced the same two sessions without any explicit duration."
+}
+```

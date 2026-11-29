@@ -1,0 +1,18 @@
+Investigation complete. The source scene directly confirms the answer.
+
+**Evidence found:** In conversation0004 (recorded 2023-05-20, 10 days before the reference date), the user explicitly stated: "I've been listening to their songs a lot on Spotify lately." A cross-probe for other streaming services (Apple Music, subscriptions, playlists) surfaced no alternative music streaming service used by the user — only unrelated assistant content (Delta in-flight streaming, Netflix, vinyl appraisal services, gaming subscriptions).
+
+```json
+{
+  "answer": "Spotify. The user has been listening to music on Spotify lately, particularly indie and alternative rock (Arctic Monkeys, The Neighbourhood).",
+  "citations": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0003",
+      "event_id": "e0004_0002",
+      "quote": "I'm really into indie and alternative rock right now, so Arctic Monkeys and The Neighbourhood sound great. I've been listening to their songs a lot on Spotify lately."
+    }
+  ],
+  "uncertainty": "Low. The statement is a direct user utterance captured 2023-05-20, using the exact phrase 'lately', and no other music streaming service usage by the user was found in memory. Minor residual uncertainty only in that the statement is ~10 days before the reference date (2023-05-30) and no later conversation was found confirming or changing the service.",
+  "tool_failure_status": "none"
+}
+```

@@ -1,0 +1,45 @@
+```json
+{
+  "answer": "The last exact follower count you reported was 1,250 on Instagram (recorded 2023-05-25). Later that same day you estimated you were \"close to 1300\" but said you hadn't checked. I found no later exact count through the 2023-06-15 reference date, so your current count is unknown from memory. The best-supported figure is 1,250, with about 1,300 as a possibly higher, unverified estimate.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0012",
+      "recorded": "2023-05-25T05:26:00+00:00",
+      "role": "user",
+      "exact_quote": "And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0003",
+      "source_agent": "benchmark",
+      "session_id": "conversation0012",
+      "recorded": "2023-05-25T05:26:00+00:00",
+      "role": "assistant",
+      "exact_quote": "Congratulations on reaching 1250 followers! That's a great milestone."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0039",
+      "recorded": "2023-05-25T09:28:00+00:00",
+      "role": "user",
+      "exact_quote": "By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0039",
+      "recorded": "2023-05-25T09:28:00+00:00",
+      "role": "assistant",
+      "exact_quote": "First, congratulations on nearing 1300 followers! That's a great milestone."
+    }
+  ],
+  "uncertainty": "1,250 is the only exact count the user stated. The ~1,300 figure is the user's own unverified estimate, recorded later the same day (2023-05-25 09:28 vs 05:26); the assistant's \"nearing 1300\" is not a count. Both are about three weeks before the 2023-06-15 reference date, and no later follower update appeared in searches of both sessions. The current count cannot be verified from memory, and the live Instagram account is the only authoritative source.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; the scene reads for conversation0012:scene:e0012_0003 and conversation0039:scene:e0039_0001 completed with evidence_status complete."
+}
+```

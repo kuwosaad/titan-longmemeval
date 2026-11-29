@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "There is no evidence in memory that you play table tennis with friends at the local park — the sport referenced in the records is tennis (outdoor, at a local park), so the question rests on a mis-stated premise. On frequency for that park tennis routine: the most recent and most specific self-report, given on 2023-05-23, is 'every other week' (i.e., roughly twice a month, on Sundays, at the local park). An earlier statement the day before (2023-05-22) said 'my own weekly tennis sessions with friends', so the two user statements conflict; treating the later 2023-05-23 statement as the operative one yields every other week, but the discrepancy is unresolved in memory and the underlying routine may be weekly in some form. No tennis/park updates were found after 2023-05-23, so as of the 2023-06-19 reference date the ongoing frequency is not independently confirmed beyond those two self-reports; 'every other week' is the best-grounded answer and 'weekly' a stale or looser earlier description.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "Oh, and by the way, I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "By the way, I was just at the local park last Sunday, and I saw some people playing tennis - reminds me of my own weekly tennis sessions with friends."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0007",
+      "event_id": "e0000_0006",
+      "quote": "Yeah, I'm planning to play tennis with my friends this Sunday at the local park."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0009",
+      "event_id": "e0000_0008",
+      "quote": "But I'm not really inspired by the pros, I just play for fun with my friends."
+    }
+  ],
+  "uncertainty": "High on the literal question: 'table tennis' (ping-pong) appears nowhere in memory — searches for 'table tennis', 'ping pong', and 'paddle' returned only tennis, lamp, cooking, and swim-lesson records. The park activity is tennis. Frequency is also internally inconsistent: 'weekly tennis sessions' (user, 2023-05-22) vs 'every other week' (user, 2023-05-23); the later statement is treated as authoritative here but both are user-stated rather than verified, and no records after 2023-05-23 confirm the routine at the 2023-06-19 reference date. Day-of-week (Sunday) is grounded for both statements.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully; no truncation or missing-source-event warnings were reported."
+}
+```

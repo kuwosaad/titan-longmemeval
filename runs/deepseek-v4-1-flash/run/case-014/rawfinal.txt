@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "A 10% discount. The user mentioned it themselves on 2023-05-23, recalling that they had received a 10% discount on their first purchase from a new clothing brand 'last month' (i.e., roughly April 2023). This is the only stated value for that purchase — the brand/model name, the order total, and the dollar value of the discount were never given. Note this is a distinct event from the unrelated 10%-off Target grocery coupon worth ~$8 (order $80 → $72) discussed in a later session on 2023-05-29, which was not a clothing purchase and should not be conflated with it. The 10% figure is user-reported and never independently confirmed (verification_status: unverified), and no later memory revised it.",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "I'm also thinking of exploring other platforms like Instagram and Twitter to promote my writing services. Do you have any tips on how to get started with those platforms, especially since I don't have much experience with them? By the way, speaking of first purchases, I remember getting a 10% discount on my first purchase from that new clothing brand last month, which was nice."
+    }
+  ],
+  "uncertainty": "Low for the discount rate (10%), which is stated verbatim in the source event. Moderate for timing: 'last month' is a user-relative reference anchored to the report date 2023-05-23, not a stated calendar date, so the purchase date is an estimate (~April 2023). The claim is user-asserted only and unverified; the assistant's reply acknowledged the discount but added no details. The clothing brand is unnamed, no order total or dollar savings is recorded, and therefore no absolute discount amount can be derived (unlike the separate Target grocery order where 10% = ~$8). Distractor risk: a separate 10%-off Target grocery coupon exists in conversation0041; it is a different purchase and was excluded.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls succeeded; scene evidence_status for conversation0011:scene:e0011_0003 was 'complete' with no missing source events."
+}
+```

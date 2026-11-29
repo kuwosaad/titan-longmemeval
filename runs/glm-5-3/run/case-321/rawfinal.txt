@@ -1,0 +1,48 @@
+All evidence is gathered. The complete charity event timeline, verified from original scenes:
+
+- **Dance for a Cause** — May 1 (participated, dance marathon)
+- **Walk for Wildlife** — June (volunteered)
+- **Food for Thought charity gala** — September 25 (volunteered)
+- **Run for the Cure** — October 15 (the anchor event)
+- Bike-a-Thon — November (after the anchor, excluded)
+- Charity swim — only planned, never completed, excluded
+
+```json
+{
+  "answer": "You participated in 3 charity events before the 'Run for the Cure' event on October 15: (1) the 'Dance for a Cause' dance marathon on May 1, where you danced 6 hours to raise money for a local arts program; (2) the 'Walk for Wildlife' event in June, where you volunteered to raise awareness and funds for conservation efforts; and (3) the 'Food for Thought' charity gala on September 25, where you volunteered. The 'Bike-a-Thon' (November) happened after Run for the Cure, and the charity swim event was only planned, never completed, so neither counts.",
+  "citations": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I've been really active in the charity scene lately, actually - I just participated in the \"Dance for a Cause\" event on May 1st, which was a blast."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "quote": "I've actually already participated in a dance marathon, the \"Dance for a Cause\" event on May 1st, where I danced for 6 hours to raise money for a local arts program."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I've been interested in this topic since I volunteered at the Walk for Wildlife event in June, where we raised awareness and funds for conservation efforts."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I've been involved in a few events recently, actually - I volunteered at the \"Food for Thought\" charity gala on September 25th, which was a great experience."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I just ran 5 kilometers in the \"Run for the Cure\" event on October 15th and raised $250 for breast cancer research, which was an amazing experience."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I recently participated in the \"Bike-a-Thon\" charity event in November, which was a lot of fun and a great way to support a good cause."
+    }
+  ],
+  "uncertainty": "Moderate-low. All three prior events are scene-grounded with explicit user statements, and the anchor date (October 15) plus the later Bike-a-Thon (November) are confirmed. Two caveats: (1) two of the three prior events (Walk for Wildlife, Food for Thought) were volunteer roles rather than athletic participation — if 'participated in' is interpreted narrowly as competing/performing, the count would be 1 (Dance for a Cause only); the user described volunteering in both, and their own framing ('I've been involved in a few events recently') supports counting them, so 3 is the best-supported answer. (2) Years were not explicitly stated for the event dates, but all are consistent with the same calendar year preceding the reference date of 2023/11/29.",
+  "tool_failure_status": "none — all search and scene calls returned successfully"
+}
+```

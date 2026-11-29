@@ -1,0 +1,27 @@
+The investigation is complete. All probes for gym/workout statements between August 15 and September 1 returned nothing additional; the conversation0037 "2-3 times per week" text was assistant advice about a bodyweight routine, not the user's own gym frequency, so it doesn't bear on the answer.
+
+Evidence summary:
+- **June 1, 2023** (conversation0007, scene e0007_0005): user stated they go to the gym on Tuesdays, Thursdays, and Saturdays — 3 days per week.
+- **August 15, 2023** (conversation0029, scene e0029_0001): user stated they have "been consistent with my gym routine - four times a week, actually" — 4 days per week.
+
+Both data points are direct, user-stated facts in source scenes. As of the reference date (2023/09/01), the user goes to the gym more frequently than previously (4x/week vs. 3x/week).
+
+```json
+{
+  "answer": "Yes. As of the reference date (2023/09/01), you go to the gym more frequently than you did previously. In a conversation on 2023-06-01 you stated you went to the gym three days a week — Tuesdays, Thursdays, and Saturdays. In a conversation on 2023-08-15 you stated you have been consistent with your gym routine 'four times a week'. Your current routine (4x/week) is one day per week more frequent than your earlier routine (3x/week).",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "I think that's a good start. But I don't actually work out on Mondays, Wednesdays, and Fridays. I go to the gym on Tuesdays, Thursdays, and Saturdays."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I'm thinking of rewarding myself with a post-workout smoothie on Saturday, since I've been consistent with my gym routine - four times a week, actually."
+    }
+  ],
+  "uncertainty": "Both frequency figures are the user's own self-reports captured in conversation records, not independently verified attendance logs. The 4x/week statement (2023-08-15) is the most recent and 'currently' reflects the state at the reference date; no later or contradicting statement was found between 2023-08-15 and 2023-09-01. The specific fourth gym day is not identified in any record. The comparison rests on only two time points (2023-06-01 and 2023-08-15); no intermediate frequency data exists.",
+  "tool_failure_status": "No tool failures. All searches and scene reads completed successfully; empty results for the 2023-08-15 to 2023-09-01 date-filtered search were legitimate retrieval misses, not errors."
+}
+```

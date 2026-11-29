@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "Your preferred gin-to-vermouth ratio for a classic gin martini is 3:1, with a dash of citrus bitters. You said you had settled on this in May 2023.",
+  "citations": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0009",
+      "recorded": "2023-05-22T03:39:00+00:00",
+      "role": "user",
+      "exact_quote": "I've actually been experimenting with different gin-to-vermouth ratios in my classic martini recipe, and I've settled on a 3:1 ratio with a dash of citrus bitters."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0005",
+      "source_agent": "benchmark",
+      "session_id": "conversation0009",
+      "recorded": "2023-05-22T03:39:00+00:00",
+      "role": "assistant",
+      "exact_quote": "A 3:1 ratio with a dash of citrus bitters is a great way to showcase the gin!"
+    }
+  ],
+  "uncertainty": "The 3:1 figure comes from a single user statement in one session (conversation0009, recorded 2023-05-22). The assistant's reply only repeats it back and adds no independent evidence. Searches for martini ratio updates between 2023-05-22 and the 2023-05-30 reference date, and for other ratios, returned no conflicting or later statement, so 3:1 is the latest recorded preference I found. The memory is marked unverified, and the user's preference could have changed without being recorded. The scene and its neighbors were read in full, and no tool errors occurred.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```

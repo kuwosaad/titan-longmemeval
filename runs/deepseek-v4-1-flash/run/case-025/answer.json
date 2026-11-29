@@ -1,0 +1,17 @@
+{
+  "answer": "10 — you said you saw 10 amateur comedians perform at the open mic night, and that it was 'really inspiring.' The single source is your own statement (user, event e0008_0000) on 2023-05-22, where you called it 'recently'; you referenced the same event a few turns later (e0008_0010) as 'that open mic night a few weeks ago,' without restating a count. No other open mic night appears in memory, so the count is 10.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "Oh, and by the way, I recently went to an open mic night and saw 10 amateur comedians perform - it was really inspiring to see people trying out new stuff!"
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0011",
+      "event_id": "e0008_0010",
+      "quote": "Oh, and I almost forgot to mention - I had a great time at that open mic night a few weeks ago."
+    }
+  ],
+  "uncertainty": "Low for the number: the count of 10 comes from your own direct, single-sentence statement and is repeated identically in the derived memory. Minor tension on timing only — you described it as 'recently' at the 2023-05-22 session and later as 'a few weeks ago,' so the exact date of the open mic night is unspecified; the count itself is unaffected. No conflicting or updated figure was found anywhere in memory.",
+  "tool_failure_status": "No tool failures. search and scene calls all returned normally."
+}

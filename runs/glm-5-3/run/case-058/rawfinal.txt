@@ -1,0 +1,21 @@
+The investigation is complete. The source scene confirms the answer directly.
+
+```json
+{
+  "answer": "Alex marinated the BBQ ribs in his special sauce for 24 hours before grilling them. This was recounted by the user, who recalled Alex telling him about the 24-hour marinade, and the assistant confirmed it in the same exchange.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I remember Alex telling me he marinated them in a special sauce for 24 hours before grilling them to perfection."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0003",
+      "quote": "BBQ ribs are a crowd-pleaser, and marinating them in a special sauce for 24 hours will definitely make them tender and flavorful."
+    }
+  ],
+  "uncertainty": "Low. The 24-hour duration is stated by the user in the original conversation (recorded 2023-05-26) and echoed by the assistant; no later scenes contradict it. Note this is the user's recollection of what Alex told him, rather than a first-hand record of Alex's own statement.",
+  "tool_failure_status": "None. All tool calls (search, recent, scene) succeeded and returned complete evidence."
+}
+```

@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "Your car was getting 2 more miles per gallon a few months ago. On May 20, 2023 you said it had been getting 30 mpg in the city a few months earlier. On May 24, 2023 you said it was getting about 28 mpg in the city. 30 − 28 = 2 mpg in city driving.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "My car was getting 30 miles per gallon in the city a few months ago, so I'm hoping to get back to that."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I've been getting around 28 miles per gallon in the city lately"
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "quote": "it can affect my car's fuel efficiency, which is currently at 28 miles per gallon in the city."
+    }
+  ],
+  "uncertainty": "Low. Both numbers come from your own messages and both are city mileage. You described the current figure as \"around 28,\" so it's approximate. I found no update after May 24, 2023 and before the May 30, 2023 reference date, for example after a tune-up or a new air filter.",
+  "tool_failure_status": "none"
+}
+```

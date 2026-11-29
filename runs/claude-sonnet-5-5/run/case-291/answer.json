@@ -1,0 +1,17 @@
+{
+  "answer": "Two weeks before 2023-05-05 is about 2023-04-21. On that day you planted 12 new tomato saplings. In the same conversation you said your cucumber plants were climbing quickly and that you planned to build a small trellis for them. The conversation is dated 2023-04-21 (capture time 00:30 UTC), and you said you planted the saplings \"today\".",
+  "citations": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I just planted 12 new tomato saplings today and I'm excited to see them grow."
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0007",
+      "event_id": "e0044_0006",
+      "quote": "I've been noticing that my cucumber plants have started to climb up rapidly, so I plan to build a small trellis for them."
+    }
+  ],
+  "uncertainty": "The date comes from the conversation's recorded timestamp (2023-04-21). That is about 14 days before the reference date, so it fits the question. The trellis was only planned, not confirmed as built. I did not search for other gardening activity on nearby dates beyond this one session and one earlier session from 2023-04-15. The 04-15 session, about the herb garden and a gardening workshop, falls outside the two-week mark.",
+  "tool_failure_status": "One search failed at first because the date format 'YYYY/MM/DD' was rejected (Invalid isoformat string). I retried with ISO dates and it worked. No other failures."
+}

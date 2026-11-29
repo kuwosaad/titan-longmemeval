@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Michael's engagement party came first. You mentioned it in a conversation recorded on 2023-05-06, saying you had \"just came back from Michael's engagement party at a trendy rooftop bar today\". You were a bridesmaid at your cousin's wedding later, in a conversation recorded on 2023-06-15, where you said you \"just walked down the aisle as a bridesmaid at my cousin's wedding today\". That puts the engagement party about 5–6 weeks before the wedding.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "By the way, I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "By the way, I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day."
+    }
+  ],
+  "uncertainty": "Low. Both events are dated by when you mentioned them, and in both cases you said the event happened that same day (\"today\"). So the recorded dates should be the event dates, give or take a timezone shift near midnight UTC. My searches found only one cousin's wedding and one engagement party for Michael.",
+  "tool_failure_status": "No tool failures; all search and scene calls succeeded."
+}
+```

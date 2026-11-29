@@ -1,0 +1,96 @@
+{
+  "caseid": "case-476",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": null,
+  "retryable": false,
+  "turns": 4,
+  "tool_calls": 6,
+  "usage": [
+    {
+      "promptTokenCount": 1997,
+      "candidatesTokenCount": 55,
+      "totalTokenCount": 2154,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1997
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 55
+        }
+      ],
+      "thoughtsTokenCount": 102,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 5114,
+      "candidatesTokenCount": 67,
+      "totalTokenCount": 5329,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5114
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 67
+        }
+      ],
+      "thoughtsTokenCount": 148,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 8076,
+      "candidatesTokenCount": 64,
+      "totalTokenCount": 8202,
+      "cachedContentTokenCount": 5115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8076
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5115
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 64
+        }
+      ],
+      "thoughtsTokenCount": 62,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 9672,
+      "candidatesTokenCount": 219,
+      "totalTokenCount": 10196,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 9672
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 219
+        }
+      ],
+      "thoughtsTokenCount": 305,
+      "serviceTier": "standard"
+    }
+  ],
+  "spend_gate_wait_seconds": 8.679100210429169e-05,
+  "wall_seconds": 109.104
+}

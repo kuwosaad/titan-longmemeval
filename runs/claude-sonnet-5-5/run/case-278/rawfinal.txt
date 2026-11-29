@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "3 days ago. The user said they got back from the rafting trip \"today\" in a conversation recorded on 2023-06-17. The reference date is 2023-06-20, so the trip was 3 days earlier, on 2023-06-17.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I just got back from an amazing whitewater rafting trip in the Oregon mountains with a group of coworkers today"
+    }
+  ],
+  "uncertainty": "Low. The date comes from the message timestamp (2023-06-17T17:34 UTC), and the user said \"today\". If the trip ran over several days, I couldn't confirm that. The user did say they \"just got back\" that day. A later scene in the same session mentions a full day of rafting and camping, but that was a plan for future use of a camera, not a second trip date.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

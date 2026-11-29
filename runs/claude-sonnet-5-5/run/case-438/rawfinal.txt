@@ -1,0 +1,21 @@
+I've searched for "Dr. Johnson" and found nothing. The only matching doctor is a "Dr. Smith", so I'm writing that up now.
+
+```json
+{
+  "answer": "I found no record of a \"Dr. Johnson\" in memory. Searches for that name, and for doctor, physician and appointment terms, returned nothing relevant. The only Johnson hit was Randy Johnson, a baseball player, in an unrelated sports table. The closest match is a therapist named Dr. Smith, and your statements about her conflict. On 2023-05-21 you said your therapy sessions with her are every two weeks. On 2023-05-24 you said you see her every week. If you meant this provider, the later statement (weekly) is the more recent one, but the two are inconsistent. I can't confirm that Dr. Johnson and Dr. Smith are the same person, or that Dr. Johnson exists in your records.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "quote": "I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+    }
+  ],
+  "uncertainty": "High. No source mentions Dr. Johnson as a doctor, so the question's premise may be wrong, perhaps a name mix-up with Dr. Smith. The Dr. Smith frequency is inconsistent: every two weeks on 2023-05-21 and every week on 2023-05-24. I don't know which is current, or whether the schedule changed between the two dates.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded. Searches for \"Dr. Johnson\" returned no matches."
+}
+```

@@ -1,0 +1,33 @@
+```json
+{
+  "answer": "2. Tennis (competitive play in high school) and swimming (competitive swimming in college). Soccer is mentioned only as something the user has been playing recently, with no competitive context, so I did not count it.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0028",
+      "recorded": "2023-05-26T16:17:00+00:00",
+      "quote": "considering I used to play tennis competitively in high school?"
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0026",
+      "recorded": "2023-05-26T00:45:00+00:00",
+      "quote": "I used to swim competitively in college"
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0028",
+      "recorded": "2023-05-26T16:17:00+00:00",
+      "quote": "I've been playing soccer and tennis lately, so I'm trying to build on that."
+    }
+  ],
+  "uncertainty": "Tennis and swimming are each supported by a user statement in the original conversation text, and both are in the past. Soccer is the main ambiguity: the user says they have been 'playing soccer' recently, but nothing in the retrieved text describes it as competitive, so it is excluded. If the user counts casual or recreational play as 'competitive,' the count would be 3. The learnings-stream profile entries are unverified derived summaries; I relied on the source passages for the claims. Searches were limited to the Titan index with a 2023-05-30 upper date bound, and several sport-specific probes (basketball, volleyball, track, martial arts, cycling, marathon, wrestling) returned no additional competitive sports.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results."
+}
+```

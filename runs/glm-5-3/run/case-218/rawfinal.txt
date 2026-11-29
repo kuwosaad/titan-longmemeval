@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You raised $50 more than your initial goal. Your initial goal for the charity cycling event (benefiting the local children's hospital) was $200, and you ultimately raised $250 in donations, so you exceeded the goal by $50 ($250 − $200 = $50).",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0009",
+      "event_id": "e0000_0008",
+      "quote": "I recently participated in a charity cycling event where I initially aimed to raise $200 in donations for the local children's hospital."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm looking to get some bike maintenance tips. I recently participated in a charity cycling event and raised $250 in donations, which was a great experience."
+    }
+  ],
+  "uncertainty": "Low. Both operands ($200 goal, $250 raised) are stated directly by the user in source scenes, and both conversations show the same user context (cycling endurance, spin classes, June triathlon), supporting that they refer to the same charity cycling event. No later conversations (2023-05-29 to 2023-05-30) mention any updated donation total, so $250 stands as the final amount as of the reference date.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls completed successfully."
+}
+```

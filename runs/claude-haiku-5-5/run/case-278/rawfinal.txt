@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "3 days ago. The whitewater rafting trip in the Oregon mountains was on 2023-06-17, which is 3 days before the reference date of 2023-06-20.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2023-06-17T17:34:00+00:00",
+      "exact_quote": "I just got back from an amazing whitewater rafting trip in the Oregon mountains with a group of coworkers today"
+    }
+  ],
+  "uncertainty": "The trip date is inferred, not stated outright. The user said 'today' in a message recorded 2023-06-17T17:34:00+00:00, so I treated the recording date as the trip date. If the recording timestamp's timezone or the actual trip day differs from the recording day, the count could be 2 or 4 days. Searches with a 2023 date filter found no other Oregon rafting trip, so I am treating this as the only one.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; the scene was read with one neighbor on each side."
+}
+```

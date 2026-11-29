@@ -1,0 +1,25 @@
+{
+  "answer": "17 days in total: two social media breaks, a week-long break (7 days) in mid-January and a 10-day break in mid-February.",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0022",
+      "recorded": "2023-03-14T15:01:00+00:00",
+      "role": "user",
+      "exact_quote": "I even took a week-long break from it in mid-January, and it was really refreshing."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0021",
+      "recorded": "2023-03-14T14:59:00+00:00",
+      "role": "user",
+      "exact_quote": "I actually just got back from a 10-day break in mid-February."
+    }
+  ],
+  "uncertainty": "Both break lengths are user-stated: 'week-long' is treated as 7 days and '10-day' as 10 days. The start dates are only approximate ('mid-January' and 'mid-February'), and the exact days of the breaks are not known, so the total assumes no overlap and no other breaks. Repeated searches with different wording (digital detox, quitting apps, weekend-off phrasing, date-filtered event searches) surfaced no third break. The conversation0022 and conversation0021 scenes were read directly; the other social media mentions (Moment goals, Instagram scrolling, reduction efforts) describe intentions or ongoing efforts, not completed breaks, and were not counted.",
+  "tool_failure_status": "No tool failures. The search and scene tools returned results normally. Some later searches returned the same memories and source passages, and one date-filtered event search returned zero results."
+}

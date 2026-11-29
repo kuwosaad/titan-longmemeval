@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "The Ferrari model is the only car model project in memory, and it was the one started first among documented builds — but the comparison as posed rests on a false premise: there is no record of a Porsche 991 Turbo S model anywhere in Titan memory. The user's documented car-model project is a 1980s-era Ferrari 288 GTO, described as started 'about three weeks' before the 2023-05-23 exchanges (i.e., roughly a Sunday afternoon around 2023-05-02), with ~5 hours spent assembling the basic chassis and engine block and decals applied about a week before the 20:21 exchange. The only other model project stated alongside the Ferrari is a 1/48-scale Japanese Zero fighter plane, started 'about a month ago' (roughly 2023-04-23) — that plane, not a Porsche, is the second build on record. So: (a) if the intended comparison is Ferrari vs. Porsche, memory cannot support any ordering because the Porsche 991 Turbo S project is unattested; (b) if the intended second build is the Zero fighter, the Ferrari (≈3 weeks ago) was started AFTER the Zero (≈a month ago). No memory, search result, or source scene opened in this case mentions 'Porsche', '991', or 'Turbo S' at all.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I'm working on a model of a 1980s-era Ferrari 288 GTO, started it about three weeks ago on a Sunday afternoon, and I'm looking for some tips on how to achieve a more realistic paint finish."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0011",
+      "event_id": "e0000_0010",
+      "quote": "I should mention that I started building this model about three weeks ago, on a Sunday afternoon. It was a rainy day, and I spent around 5 hours working on it, getting the basic chassis and engine block assembled."
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "By the way, I'm currently working on a Ferrari 288 GTO model, and in my spare time, I'm also building a 1/48 scale Japanese Zero fighter plane, which I started about a month ago."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0007",
+      "event_id": "e0000_0006",
+      "quote": "I used pre-made decals specifically designed for the Ferrari 288 GTO. ... I applied them to the engine compartment and body about a week ago, and I'm really happy with how they turned out."
+    }
+  ],
+  "uncertainty": "High for the Porsche half of the question and moderate for the exact Ferrari start date. (1) The Porsche 991 Turbo S model is unverified/nonexistent in this memory set: repeated probes ('Porsche 991 Turbo S', 'Porsche', 'Turbo 911 Carrera 959', '991', 'Turbo S', 'Tamiya Revell 1/24', German marques, etc.) returned only Ferrari/Zero content, and every model-building scene opened (conversation0000 e0000_0000–e0000_0011; conversation0038 e0038_0000–e0038_0009) contains no Porsche reference. A retrieval miss is not absolute proof of absence, but the underlying sessions were read exhaustively and both end without any Porsche mention. (2) The Ferrari start date is user-stated and approximate ('about three weeks ago, on a Sunday afternoon'), so it is an estimate, roughly 2023-05-02, not a confirmed calendar date; the source session for the explicit 'three weeks' statement is recorded 2023-05-23T20:21, i.e., later the same day as the 11:26 reference time, though the earlier 01:15 session (conversation0038) independently confirms the Ferrari was already in progress before the reference time. (3) If the question's second project was meant to be the Japanese Zero fighter plane rather than a Porsche, the ordering inverts: the Zero (~1 month, ≈2023-04-23) predates the Ferrari (~3 weeks, ≈2023-05-02). Which of these two readings applies cannot be resolved from memory.",
+  "tool_failure_status": "none — all search, scene, and recent calls succeeded; no tool errors or timeouts. Note that searches for 'Porsche'/'991'/'Turbo S' returned topically unrelated fallback results with no matching source text, which indicates zero hits rather than a tool failure."
+}
+```

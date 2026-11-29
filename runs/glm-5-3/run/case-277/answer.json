@@ -1,0 +1,19 @@
+{
+  "answer": "19 days. When you signed the contract with your first client (2023-03-01), your website launch (2023-02-10) was 19 days prior.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "By the way, I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.",
+      "timestamp": "2023-02-10T18:00:00+00:00"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm looking for some advice on creating a solid contract for my freelance clients. I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.",
+      "timestamp": "2023-03-01T03:03:00+00:00"
+    }
+  ],
+  "uncertainty": "The website launch date is inferred from the user's statement 'I just launched my website' recorded on 2023-02-10, meaning the launch is taken to be that same day (or approximately then); if the launch occurred a day or two earlier than the statement, the interval could shift by that amount. The contract signing date is firmly anchored by the user's own word 'today' on 2023-03-01. The reference date 2023-03-25 is not the anchor here since the question's temporal reference is the contract signing; relative to 2023-03-25 itself, the website launch would instead be 43 days ago.",
+  "tool_failure_status": "none"
+}

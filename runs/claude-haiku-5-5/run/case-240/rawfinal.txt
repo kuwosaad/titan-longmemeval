@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Michael's engagement party happened first. It is recorded on 2023-05-06, about six weeks before the cousin's wedding, which is recorded on 2023-06-15.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "exact_quote": "By the way, I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "exact_quote": "By the way, I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day."
+    }
+  ],
+  "uncertainty": "Both dates come from the scene recording timestamps (2023-05-06T03:02 UTC for conversation0016 and 2023-06-15T03:20 UTC for conversation0027). The user's words 'today' place each event on its recording day, but that is an inference from the timestamps, not a stated event date. The gap is about six weeks, so the ordering holds unless the recording timestamps are wrong. The sessions are from different conversations, and I found no other mentions of either event that would change the dates.",
+  "tool_failure_status": "No tool failures. I ran four searches and opened two scenes (conversation0016:scene:e0016_0001 and conversation0027:scene:e0027_0001). Both scenes returned evidence_status 'complete'."
+}
+```

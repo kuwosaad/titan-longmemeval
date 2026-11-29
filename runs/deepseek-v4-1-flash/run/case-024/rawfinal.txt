@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "12 largemouth bass. The only count in memory is the user's own statement: 'I caught 12 largemouth bass on my last trip there' (Lake Michigan), recorded 2023-05-21 in session conversation0006. Important caveat: this refers to the user's *previous* ("last") Lake Michigan trip as described on 2023-05-21. The Lake Michigan trip discussed in that session was still only being planned ('I'm planning a fishing trip to Lake Michigan with my friends'), and no post-trip catch report for that planned trip exists in accessible memory up to the reference date (2023-05-30). So the figure 12 is a self-reported, unverified historical count (source reliability 0.9, verification_status 'unverified'), not an independently confirmed tally of the planned trip.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "By the way, I've had some experience with fishing in Lake Michigan, and I've found that spinner lures worked better for trout than live bait. Also, I caught 12 largemouth bass on my last trip there, so you might want to consider targeting those as well."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0003",
+      "quote": "It's great to hear that you caught 12 largemouth bass on your last trip!"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "I'm planning a fishing trip to Lake Michigan with my friends and I was wondering if you can give me some tips on the best spots to catch trout?"
+    }
+  ],
+  "uncertainty": "Low-to-moderate. The number itself (12) is stated twice (user message and assistant echo) and is unambiguous, but it is a single self-reported user claim with no corroborating trip record, no date for that earlier trip, and no explicit species breakdown beyond 'largemouth bass'. Also, the trip referenced is the user's prior Lake Michigan trip, not the trip being planned on 2023-05-21; no outcome was ever reported for the planned trip, so if the question is read as asking about that later trip, the count is unknown. Note also that largemouth bass are unusual in open Lake Michigan waters (the assistant did not question the claim), which is a mild plausibility flag but does not conflict with any evidence.",
+  "tool_failure_status": "No tool failures; all search/scene/recent calls returned results. Recent-memories listing was ordered by recency only and returned no additional fishing content."
+}
+```

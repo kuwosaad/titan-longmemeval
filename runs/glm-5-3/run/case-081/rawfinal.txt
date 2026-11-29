@@ -1,0 +1,31 @@
+Investigation complete. Multiple independent searches converged on the same set of festivals, and I opened the source scenes to verify each one. The "The Weight of Water" Q&A anecdote appears twice (attributed to the Seattle International Film Festival in conversation0006, and to "the festival" contextually at the Portland Film Festival in conversation0029), but either way it does not add a distinct festival beyond the four named ones.
+
+```json
+{
+  "answer": "You have attended (been physically present at) 4 distinct movie/film festivals, based on your own statements in past conversations: (1) the Austin Film Festival — you participated in a 48-hour film challenge there; (2) the Seattle International Film Festival — you attended a screening and post-screening Q&A; (3) the Portland Film Festival — you volunteered there, helping with event coordination and assisting a cinematography masterclass; and (4) AFI Fest in Los Angeles — you attended a 'Joker' screening and Q&A with Todd Phillips and Joaquin Phoenix. Note: volunteering and competing count as attendance here since you were present on-site; if only spectator visits counted, the number would be lower (AFI Fest and the Seattle International Film Festival screening are clearly spectator visits).",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0011",
+      "event_id": "e0006_0010",
+      "quote": "By the way, I recently participated in a 48-hour film challenge at the Austin Film Festival, where my team and I had to write, shoot, and edit a short film within an incredibly tight deadline - it was a wild ride!"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "I got to discuss the unique narrative structure of \"The Weight of Water\" with the director himself at a Q&A session after the screening at the Seattle International Film Festival, which was really enlightening."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I've been pretty active in the film festival scene lately - I even volunteered at the Portland Film Festival, where I helped with event coordination and got to meet some industry professionals."
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I just got back from AFI Fest in LA, where I attended a screening of \"Joker\" and got to see Todd Phillips and Joaquin Phoenix during the Q&A session - it was really thought-provoking."
+    }
+  ],
+  "uncertainty": "Moderate-to-low. The four festivals are each grounded in direct user statements in source scenes. Two caveats: (1) The same 'The Weight of Water' Q&A anecdote is attributed to the Seattle International Film Festival in conversation0006 (2023-05-21) and described as occurring 'at the festival' (contextually the Portland Film Festival) in conversation0029 (2023-05-25); regardless of which attribution is correct, this retold anecdote does not introduce a fifth distinct festival, so the count of 4 is unaffected. (2) The count treats volunteering (Portland) and competing (Austin) as 'attendance' since the user was physically present; a stricter definition counting only spectator visits would yield 2 (AFI Fest and the Seattle International Film Festival screening). All mentions predate the reference date of 2023-05-30; no later festival attendance was found before that date.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned complete results with no missing source events."
+}
+```

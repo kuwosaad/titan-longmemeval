@@ -1,0 +1,17 @@
+{
+  "answer": "You joined 'Page Turners' first. In the May 25, 2023 conversation0003 session (01:50) you said you had \"just joined\" the 'Page Turners' book club \"last week\" — placing that join roughly a week before May 25 (around May 18). Later the same day, in conversation0036 (05:43), you said you had been engaging with the LinkedIn group 'Marketing Professionals' \"since I joined it yesterday\" — placing that join around May 24. Page Turners therefore precedes Marketing Professionals by about six days.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "exact_quote": "I just joined a new book club group called \"Page Turners\" last week, where we discuss our favorite novels and share recommendations."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "exact_quote": "I've been engaging with a group called \"Marketing Professionals\" on LinkedIn since I joined it yesterday, where we discuss industry trends and share resources."
+    }
+  ],
+  "uncertainty": "Both join dates are inferred only from your own relative phrasing (\"last week\" and \"yesterday\") in messages timestamped 2023-05-25T01:50Z and 2023-05-25T05:43Z; no explicit calendar dates for either join were stated, so the exact dates (approximately May 18 vs May 24) are estimates. Because the margin is ~6 days, the ordering is robust unless \"last week\" was used loosely (e.g., meaning a few days). Titan memory summaries label these joins as unverified user-stated facts, and no corroborating independent record of either join date was found in memory.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded; both cited events were opened as raw source events with complete evidence status."
+}

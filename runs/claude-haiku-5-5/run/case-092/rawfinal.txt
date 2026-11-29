@@ -1,0 +1,41 @@
+```json
+{
+  "answer": "3",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "recorded": "2023-03-08T13:14:00+00:00",
+      "exact_quote": "I've been searching for a home for a while now, and I've seen some properties that just didn't fit my budget, like that one in Cedar Creek on February 1st - it was way out of my league."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0007",
+      "event_id": "e0035_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0035",
+      "recorded": "2023-03-08T16:03:00+00:00",
+      "exact_quote": "I viewed a 1-bedroom condo on February 10th, but the noise from the highway was a deal-breaker."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0028",
+      "recorded": "2023-03-08T12:09:00+00:00",
+      "exact_quote": "I actually fell in love with a 2-bedroom condo on February 15th, it had amazing modern appliances and a community pool, but unfortunately, my offer got rejected on the 17th due to a higher bid."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0011",
+      "event_id": "e0022_0010",
+      "source_agent": "benchmark",
+      "session_id": "conversation0022",
+      "recorded": "2023-03-08T09:32:00+00:00",
+      "exact_quote": "I forgot to mention that I saw the 3-bedroom townhouse in the Brookside neighborhood on February 22nd. I put in an offer on February 25th, and after some negotiations, we agreed on a price of $340,000."
+    }
+  ],
+  "uncertainty": "Counts three other properties viewed before the Feb 25 Brookside offer: a Cedar Creek property (Feb 1, judged out of budget), a 1-bedroom condo (Feb 10), and a 2-bedroom condo (Feb 15, offer rejected Feb 17). The Brookside townhouse itself (viewed Feb 22) is excluded as the property offered on; including it would give 4. Source statements give month and day but no year; I assumed all dates refer to the same February. The Cedar Creek entry is described as 'seen' rather than explicitly 'viewed', though it was a showing the user evaluated. Several searches surfaced no other viewings, but retrieval misses cannot rule out additional properties. No current-state verification was available.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results."
+}
+```

@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "Approximately 50 hours per week. This is derived by arithmetic from two separate user statements, not a number the user stated directly about peak season: the user's normal baseline is 40 hours per week (with busier weeks reaching about 45), and she says that during peak campaign seasons she increases her work hours by 10 hours weekly to handle the extra workload. 40 + 10 = 50 hours/week, which matches the assistant's later characterization of her peak-season phrasing as 'up to 50 hours per week.' If the peak-season baseline is instead taken as one of her heavier 45-hour weeks, the figure could run closer to 55 hours; the 50-hour figure therefore represents the typical/highest quoted end of her extended-hours range rather than a precisely measured average.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "During peak campaign seasons, I increase my work hours by 10 hours weekly to accommodate the additional workload."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "By the way, I usually work 40 hours a week, with some weeks being busier than others."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0007",
+      "event_id": "e0019_0006",
+      "quote": "I usually work 40 hours a week, but some weeks can go up to 45 hours or so."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0003",
+      "quote": "Successfully managed workload during peak campaign seasons, working up to 50 hours per week to ensure campaign success, while maintaining high-quality content and meeting tight deadlines."
+    }
+  ],
+  "uncertainty": "The 50-hour figure is an inference (40-hour baseline stated 2023-05-24 in conversation0019 plus a +10 weekly increase stated 2023-05-29 in conversation0043); the user never said '50 hours' herself. The 'up to 50 hours/week' framing originates from the assistant's resume-suggestion wording, so it is that agent's interpretation, not a direct user quote. Additionally, since the user reports busier weeks reaching ~45 hours even at baseline, peak-season weeks could plausibly be 50-55 hours. Both statements are self-reported and unverified (verification_status: unverified, source_reliability 0.9), and the two facts come from different sessions about a resume/job-search context rather than a direct answer to this question.",
+  "tool_failure_status": "No tool failures; all searches and scene reads (including neighbor scenes for conversation0043 and conversation0019) completed successfully with evidence_status 'complete'."
+}
+```

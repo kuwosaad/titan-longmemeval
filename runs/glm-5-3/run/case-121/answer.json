@@ -1,0 +1,22 @@
+{
+  "answer": "You have completed a total of 5 online courses: 3 courses on Coursera (stated 2023-05-23) plus 2 courses on edX (stated 2023-05-30, before the reference time of 2023-05-30 16:30). These counts come from different platforms, so they are additive; no later statement revises either count, and no additional completed online courses were found.",
+  "citations": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0011",
+      "event_id": "e0015_0010",
+      "quote": "I've completed three courses on Coursera, and I'm excited to dive deeper into CNNs for text classification."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0007",
+      "event_id": "e0051_0006",
+      "quote": "Since I've completed two courses on edX, I'm familiar with the online learning format and I'm confident that I can adapt to the course structure and assignments."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "By the way, I've completed two courses on edX so far, which has been really helpful in my current role as a software engineer."
+    }
+  ],
+  "uncertainty": "Moderate-low. Both counts are user-stated (not independently verified) and were additive across two different platforms (Coursera vs edX), so overlap is unlikely but cannot be fully ruled out — no conversation explicitly reconciles the two statements. The later Coursera work (CNN course, Stanford NLP specialization) was still in progress/planning as of the reference date, so it does not add to the completed count. No evidence of any other completed online courses was found, but absence of retrieval is not strict proof of absence.",
+  "tool_failure_status": "none"
+}

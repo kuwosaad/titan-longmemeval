@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "About 50 hours a week. You usually work 40 hours a week, and during peak campaign seasons you add about 10 hours weekly. The 50 figure is my sum of those two statements. You never said \"50\" yourself. The assistant's resume-wording suggestions used \"up to 50 hours per week\".",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "During peak campaign seasons, I increase my work hours by 10 hours weekly to accommodate the additional workload."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I usually work 40 hours a week, with some weeks being busier than others."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0003",
+      "quote": "working up to 50 hours per week to ensure campaign success"
+    }
+  ],
+  "uncertainty": "The 50 comes from adding 40 and 10 across two separate conversations. In a third conversation you said some busy weeks go up to about 45 hours (conversation0019, e0019_0006), but that was not tied to peak campaign seasons. Your own statement is the +10 hours. The assistant is the only source of the \"up to 50\" wording.",
+  "tool_failure_status": "No tool failures."
+}
+```

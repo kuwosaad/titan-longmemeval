@@ -1,0 +1,30 @@
+```json
+{
+  "answer": "You take yoga classes at Serenity Yoga, which you referred to as your studio. The records give only the name, not an address or location. You also practice at home with the Down Dog app, mainly on days you can't get to Serenity Yoga. This is from conversation0050, recorded 2023-05-30.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0050",
+      "exact_quote": "I've actually been using Down Dog for my home practice and I really like it. It's been super helpful for me, especially on days when I can't make it to Serenity Yoga."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0050",
+      "exact_quote": "Do you have any recommendations for healthy brunch spots near Serenity Yoga?"
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0005",
+      "source_agent": "benchmark",
+      "session_id": "conversation0050",
+      "exact_quote": "It's also fantastic that you have a connection to Serenity Yoga, and that you're able to supplement your studio practice with home practice using Down Dog."
+    }
+  ],
+  "uncertainty": "The studio's name is grounded in the user's own words, but no address or city is given, so the 'where' is only the name. The word 'studio' comes from the assistant's phrasing in e0050_0005, not from the user. The records do not say how often you attend Serenity Yoga or whether that has changed since 2023-05-30. Current status was not checked because Titan holds no current-state evidence.",
+  "tool_failure_status": "No tool failures. Searches ran for 'yoga classes', 'where do I take yoga class studio', 'Serenity Yoga studio', and 'yoga studio class attend in person instructor' (date-filtered to May 2023). Scenes e0050_0001, e0050_0007 (with neighbors) were opened."
+}
+```

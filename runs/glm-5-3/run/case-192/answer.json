@@ -1,0 +1,22 @@
+{
+  "answer": "The chicken fajitas yielded 3 lunch meals and the lentil soup yielded 5 lunch meals, for a total of 8 lunch meals.",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "By the way, I just had the best lunch today - I finished off the last of my chicken fajitas with sautéed onions and bell peppers that I made last week. This is the third meal I got from my chicken fajitas."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "quote": "I recently made a big batch of lentil soup that lasted me for 5 lunches"
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "quote": "I just made a big batch of lentil soup that lasted me for 5 lunches, so I'm looking for something similar."
+    }
+  ],
+  "uncertainty": "Low. Both counts come directly from the user's own statements in source scenes (3 fajita meals on 2023-05-24; 5 lentil-soup lunches on 2023-05-26, stated twice consistently). No later or conflicting updates were found between those dates and the 2023-05-30 reference date. A small residual caveat: these were the only batches discussed; if an unmentioned earlier or later fajita/soup batch existed, it would not be reflected.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned successfully."
+}

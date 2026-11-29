@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Michael's engagement party happened first. The user said they came back from it on 2023-05-06. They said they walked down the aisle at their cousin's wedding on 2023-06-15, about 40 days later.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "exact_quote": "By the way, I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "exact_quote": "By the way, I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day."
+    }
+  ],
+  "uncertainty": "Low. Each event is dated by the conversation's recorded timestamp (2023-05-06 and 2023-06-15), and the user said 'today' in both. The dates are therefore inferred from capture time, not stated explicitly. I read both quotes from search source passages and did not open the full scenes.",
+  "tool_failure_status": "No tool failures."
+}
+```

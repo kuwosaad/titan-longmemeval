@@ -1,0 +1,25 @@
+{
+  "answer": "3 days ago. You harvested your first batch of fresh herbs from the herb garden kit on 2023-04-15, which is 3 days before the 2023-04-18 reference date.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2023-04-15T18:11:00+00:00",
+      "role": "user",
+      "exact_quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0013",
+      "recorded": "2023-04-15T18:11:00+00:00",
+      "role": "assistant",
+      "exact_quote": "Congratulations on your first harvest!"
+    }
+  ],
+  "uncertainty": "The date comes from the recording timestamp of the user's message (2023-04-15T18:11 UTC) and assumes the user's 'today' matches that calendar date. A different local timezone could shift it by one day, which would make the answer 2 or 4 days. The exact harvest time within that day is not stated. Two further probes found no other first-harvest mention with a different date.",
+  "tool_failure_status": "No tool failures. Three searches, one recent-memory read, and two scene reads completed successfully."
+}

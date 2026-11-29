@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "About 3 weeks. The user last sold homemade baked goods at the Farmers' Market on about 2023-02-26, and the Spring Fling Market was about 2023-03-20. That is 22 days, or roughly 3.1 weeks.",
+  "citations": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "today I sold homemade baked goods like muffins, scones, and cookies at the Farmers' Market"
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I had a great conversation with a local boutique owner at the Spring Fling Market at the downtown park yesterday, where I was selling my handmade jewelry and candles."
+    }
+  ],
+  "uncertainty": "Both dates are inferred from when the conversations were recorded. The Farmers' Market conversation was recorded 2023-02-26 and says \"today\". The Spring Fling conversation was recorded 2023-03-21 and says \"yesterday\", which gives March 20. No later Farmers' Market baked-goods sale turned up in my searches, but a retrieval miss doesn't prove there wasn't one. If the Farmers' Market sale was actually on Feb 25 or the Spring Fling on Mar 21, the gap would still round to about 3 weeks.",
+  "tool_failure_status": "No tool failures."
+}
+```

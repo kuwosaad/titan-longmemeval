@@ -1,0 +1,21 @@
+Both hikes are scene-grounded and the weekend math checks out. Both conversations occurred on the reference day (2022-09-24, before the 23:49 question time): the Valley of Fire hike was "last weekend" (Sept 17–18, 2022) and the Red Rock Canyon hike was "two weekends ago" (Sept 10–11, 2022) — consecutive weekends. Total: 5 + 3 = 8 miles.
+
+```json
+{
+  "answer": "8 miles total. On two consecutive weekends the user did a 5-mile hike at Red Rock Canyon (stated as 'two weekends ago' from 2022-09-24, i.e., the weekend of Sept 10-11) and a 3-mile loop trail at Valley of Fire State Park (stated as 'last weekend' from 2022-09-24, i.e., the weekend of Sept 17-18): 5 + 3 = 8 miles.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I just got back from an amazing 5-mile hike at Red Rock Canyon two weekends ago - the views from the top of the ridge were incredible!"
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "just did a 3-mile loop trail at Valley of Fire State Park last weekend."
+    }
+  ],
+  "uncertainty": "Low. Both distances are user-stated in the original conversation text. The 'consecutive weekends' interpretation rests on both statements being made on the same day (2022-09-24): 'last weekend' (Valley of Fire, Sept 17-18) immediately follows 'two weekends ago' (Red Rock Canyon, Sept 10-11). These are user-stated relative dates rather than exact dates, so the specific weekend dates (Sept 10-11 and 17-18, 2022) are inferred from the same-day references, but the total of 8 miles does not depend on the exact dates.",
+  "tool_failure_status": "No tool failures encountered."
+}
+```

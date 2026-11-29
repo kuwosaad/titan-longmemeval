@@ -1,0 +1,13 @@
+```json
+{
+  "answer": "4. The festivals are the Seattle International Film Festival, the Austin Film Festival, the Portland Film Festival and AFI Fest.",
+  "citations": [
+    {"scene_id": "conversation0006:scene:e0006_0005", "event_id": "e0006_0004", "quote": "I got to discuss the unique narrative structure of \"The Weight of Water\" with the director himself at a Q&A session after the screening at the Seattle International Film Festival"},
+    {"scene_id": "conversation0006:scene:e0006_0001", "event_id": "e0006_0000", "quote": "I recently participated in the 48-hour film challenge at the Austin Film Festival, where my team and I had to write, shoot, and edit a short film within 48 hours"},
+    {"scene_id": "conversation0029:scene:e0029_0001", "event_id": "e0029_0000", "quote": "I even volunteered at the Portland Film Festival, where I helped with event coordination and got to meet some industry professionals."},
+    {"scene_id": "conversation0032:scene:e0032_0001", "event_id": "e0032_0000", "quote": "I just got back from AFI Fest in LA, where I attended a screening of \"Joker\" and got to see Todd Phillips and Joaquin Phoenix during the Q&A session"}
+  ],
+  "uncertainty": "The answer counts the Austin and Portland festivals as attended even though the user took part in them as a competitor and as a volunteer. If only festivals attended as a viewer count, the answer would be 2 (Seattle and AFI Fest). In conversation0029 the user mentions a Q&A about \"The Weight of Water\" at \"the festival\" without naming it. I treated that as the Portland festival, not a fifth one, and I did not open the Portland and Austin scenes myself. I only read the Seattle and conversation0029 Q&A scenes in full. The Austin, Portland and AFI Fest quotes come from search source passages. Searches for other festivals (Sundance, Tribeca, Cannes, Toronto) found nothing else, but the list could still be incomplete.",
+  "tool_failure_status": "No tool failures."
+}
+```

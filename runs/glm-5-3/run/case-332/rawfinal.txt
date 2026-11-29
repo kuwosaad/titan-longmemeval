@@ -1,0 +1,21 @@
+Investigation complete. The evidence base is well covered: the only absolute wake times in memory are from conversation0009 (7:00 AM current, 8:30 AM former usual), and the Tuesday/Thursday fact is a relative 15-minutes-earlier offset from conversation0040. No memory states an explicit absolute time for Tue/Thu, and no later updates revise these facts before the reference time.
+
+```json
+{
+  "answer": "On Tuesdays and Thursdays you wake up 15 minutes earlier than your regular wake time to meditate and do yoga. As of the reference date (2023-05-27), your stated wake-up time is 7:00 AM (recently shifted from your usual 8:30 AM), which puts your Tuesday/Thursday wake-up at approximately 6:45 AM. Note: this is an inference — no memory states an absolute clock time for Tue/Thu; only the 15-minute-earlier offset is recorded. If the offset were instead applied to the old 8:30 AM usual time, it would be 8:15 AM.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "On Tuesdays and Thursdays, I've also started waking up 15 minutes earlier to meditate and practice some yoga poses, which has helped me feel more centered and calm."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I've recently started waking up at 7:00 AM, which is a big improvement from my usual 8:30 AM wake-up call, and I want to make sure I'm fueling up with a nutritious meal to start my day."
+    }
+  ],
+  "uncertainty": "Medium-high. The 15-minutes-earlier Tue/Thu fact and the 7:00 AM wake time come from two different sessions (conversation0040 recorded 2023-05-27 07:56 UTC; conversation0009 recorded 2023-05-27 18:20 UTC), and neither explicitly links the offset to a clock time. 6:45 AM assumes the offset applies to the user's current 7:00 AM wake time; the alternative baseline (former usual 8:30 AM) would yield 8:15 AM. No scene states the absolute Tue/Thu wake time directly.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully."
+}
+```

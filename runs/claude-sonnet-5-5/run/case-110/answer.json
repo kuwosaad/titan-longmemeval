@@ -1,0 +1,22 @@
+{
+  "answer": "2 bikes: your road bike and your commuter bike. The road bike was serviced at Pedal Power on March 10, and you also cleaned and lubricated its chain in March. The commuter bike has a planned front tire replacement this month. Your mountain bike is mentioned as owned, but I found no March service or plan for it.",
+  "citations": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I'm really looking forward to the ride after getting my road bike serviced at Pedal Power on March 10th - it's been running so smoothly since then!"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I'm looking into getting a new tire for my commuter bike. I've been having some issues with the front tire, and I think it is time to replace it this month, before April comes."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0007",
+      "event_id": "e0017_0006",
+      "quote": "I remember cleaning and lubricating my bike chain on March 22nd, which has made a big difference in its performance."
+    }
+  ],
+  "uncertainty": "Moderate. The count rests on search results, and I opened only two of the scenes in full: the commuter tire plan and the road bike chain scene. The Pedal Power quote comes from a search source passage. I did not open the scene itself. The commuter bike entry is only a plan, and I found no evidence that the tire was replaced. Replacing a tire may count as servicing only loosely. The road bike's chain care is dated March 2 in one memory and March 22 in the scene text. March 22 is after the reference date of March 20, so that date may be a user error. Either way it is the same road bike, so the count stays at 2. A search for the mountain bike found no service or plan. I did not search every possible phrasing for other bikes.",
+  "tool_failure_status": "No tool failures."
+}

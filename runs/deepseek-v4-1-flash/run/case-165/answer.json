@@ -1,0 +1,17 @@
+{
+  "answer": "Approximately 100 followers. You said you started the year with 250 Instagram followers, and that after two weeks of posting regularly you were at around 350 — so the two-week increase was roughly 100 followers (≈250 → ≈350). Caveats: the 350 figure was described as 'around 350' on 2023-05-23, and the 250 baseline was reported later (2023-05-28) as your count 'at the start of the year', so the ~100 gain is a computed inference that assumes the 250 was the count just before that two-week posting push. The assistant in the 05-23 session loosely framed it as 'reaching 350 followers in just two weeks', which on its own could be misread as 350 gained from zero; the user-stated 250 baseline makes ~100 the defensible increase.",
+  "citations": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I've been trying to analyze my social media performance and I was wondering if you could help me understand what kind of content tends to perform well on Instagram. By the way, I've noticed that after two weeks of posting regularly, I had around 350 followers on Instagram."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0007",
+      "event_id": "e0037_0006",
+      "quote": "I've been thinking about running a contest or giveaway to increase engagement. Do you think it's a good idea to require followers to tag a friend or share a post to enter the contest, or would that be too spammy? I started the year with 250 followers on Instagram, by the way."
+    }
+  ],
+  "uncertainty": "Moderate. Both operands are user-stated and approximate (250 at 'start of the year'; 'around 350' after two weeks of regular posting), and they come from two different sessions (conversation0023, 2023-05-23; conversation0037, 2023-05-28) assumed to belong to the same person/account. No session states the follower count immediately before the two-week period, so ~100 (350 − 250) is an inference; the recorded assistant phrasing '350 followers in just two weeks' is not evidence of 350 newly gained followers.",
+  "tool_failure_status": "No tool failures; all search/scene calls returned complete evidence (evidence_status: complete)."
+}

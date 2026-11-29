@@ -1,0 +1,12 @@
+{
+  "answer": "2 weeks ago. The user attended the Nordstrom friends and family sale on 2022-11-17 (the user stated 'Yesterday, I attended a friends and family sale at Nordstrom' in a conversation recorded 2022-11-18T17:03:00Z, so the sale was the prior day, Nov 17). The reference date 2022-12-01 is exactly 14 days (2 weeks) after 2022-11-17.",
+  "citations": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "Yesterday, I attended a friends and family sale at Nordstrom and picked up a few dresses and tops for 20% off. I also got a $20 gift card for making a purchase over $100, which was a nice bonus."
+    }
+  ],
+  "uncertainty": "Low. The sale date is derived from the user's own 'Yesterday' statement tied to the scene's recorded timestamp of 2022-11-18T17:03:00Z, placing attendance on 2022-11-17, exactly 2 weeks before the 2022-12-01 reference date. If the conversation timestamp were off by a day, the count could shift between 1 and 3 weeks, but the recorded timestamp is explicit and reliable.",
+  "tool_failure_status": "none"
+}

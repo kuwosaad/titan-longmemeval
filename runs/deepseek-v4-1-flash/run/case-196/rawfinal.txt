@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "$25,000 more. The lender-stated pre-approval maximum borrowing amount was $350,000, and the final sale price of the house was $325,000; $350,000 − $325,000 = $25,000.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I recently got pre-approved for a mortgage and the lender said I can borrow up to $350,000."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "I just bought a house and I want to budget for any potential repairs. By the way, the final sale price was $325,000, which I think is a great deal considering the community pool and playground in the subdivision."
+    }
+  ],
+  "uncertainty": "Moderate, on provenance rather than arithmetic. Both figures are single, unrepeated user statements, each grounded in one scene: pre-approval $350,000 (session conversation0040, recorded 2023-05-29, event e0040_0000; also referenced by assistant as 'the amount you borrow, which in your case is up to $350,000' in e0040_0001 and repeated as a $350,000 loan in e0040_0003/e0040_0005) and final sale price $325,000 (session conversation0016, recorded 2023-05-23, event e0016_0000). Caveats: (1) The two facts come from separate sessions, and the pre-approval session is recorded six days AFTER the purchase session and frames the user as still 'looking to buy a house' — so it is not explicitly established that the $350,000 pre-approval and the $325,000 purchase concern the same house or the same point in time; the $25,000 gap assumes the question's framing that they are the same transaction. (2) $350,000 was a maximum borrowing limit, not a stated purchase price or offer amount. (3) No other pre-approval amount or alternative sale price appears in memory, so there is no conflicting figure, but absence of a conflicting figure is not proof that $325,000 was the price paid after the pre-approval.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully; both cited scenes reported evidence_status 'complete' with no missing source event IDs."
+}
+```

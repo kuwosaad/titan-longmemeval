@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "Your new Samsung TV is 55 inches (a 55-inch 4K smart TV).",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0005",
+      "event_id": "e0008_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0008",
+      "recorded": "2023-05-21T22:25:00+00:00",
+      "exact_quote": "I actually just set up my new Samsung 55-inch 4K smart TV on Saturday, and I spent a lot of time hiding the cables behind the TV."
+    }
+  ],
+  "uncertainty": "The 55-inch size comes from a single user statement recorded 2023-05-21, about nine days before the reference date of 2023-05-30. The 'on Saturday' date is relative and was not resolved to a calendar date. A second session (conversation0043, scene conversation0043:scene:e0043_0001, recorded 2023-05-29) also mentions a 'new smart TV' set up 'on Saturday, March 12th', but it gives no size, and the March 12 date does not fit the May timeline, so I could not confirm it is the same TV. I found no source that gives a different size.",
+  "tool_failure_status": "No tool failures. Searches and scene reads (conversation0008:scene:e0008_0005 with neighbors, conversation0043:scene:e0043_0001 with neighbors) returned complete evidence."
+}
+```

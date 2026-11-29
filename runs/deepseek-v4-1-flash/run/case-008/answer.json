@@ -1,0 +1,22 @@
+{
+  "answer": "You volunteered at the \"Love is in the Air\" fundraising dinner in February 2023 — specifically on Valentine's Day (February 14, 2023), per your own recollection. Both details come from your single session on 2023-04-02 (conversation0049): you first described it as the fundraising dinner \"I volunteered at back in February,\" then later the same session clarified it was \"back on Valentine's Day.\" The date is a user-stated date, so it rests on your memory rather than a logged calendar entry. Two caveats: (1) the records name the event only as \"Love is in the Air\" — no organization or animal shelter is named anywhere in the retrieved evidence, so calling it \"the local animal shelter's\" dinner is your framing, not something the memory confirms (the assistant grouped it with a mix of animal-welfare and children's-charity galas); (2) no month was repeated beyond February, so if \"Valentine's Day\" were meant loosely, the fallback anchor is simply some point in February 2023.",
+  "citations": [
+    {
+      "scene_id": "conversation0049:scene:e0049_0003",
+      "event_id": "e0049_0002",
+      "exact_quote": "I'm open to attending different types of events, but I did really enjoy the \"Love is in the Air\" fundraising dinner I volunteered at back in February - it was a great way to meet new people."
+    },
+    {
+      "scene_id": "conversation0049:scene:e0049_0009",
+      "event_id": "e0049_0008",
+      "exact_quote": "I've had a great experience with similar events in the past, like the \"Love is in the Air\" fundraising dinner I volunteered at back on Valentine's Day."
+    },
+    {
+      "scene_id": "conversation0049:scene:e0049_0001",
+      "event_id": "e0049_0000",
+      "exact_quote": "I'm trying to organize my calendar for the rest of the year. Can you help me find some upcoming charity events in LA that I might be interested in?"
+    }
+  ],
+  "uncertainty": "Moderate. The month (February 2023) is consistent across two user statements in the same session, and the second statement adds the specific day (Valentine's Day, i.e., 2023-02-14). However, both are retrospective user statements with no independent verification, and no memory entry names an animal shelter or specific host organization for the \"Love is in the Air\" dinner — the animal-shelter framing in the question is not scene-grounded. Year 2023 is inferred from the reference date (2023-04-02) and \"back in February\" phrasing.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned complete results (evidence_status: complete for all opened scenes)."
+}

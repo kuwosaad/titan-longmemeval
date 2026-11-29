@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "From earliest to latest, the three sports events you participated in during the past month were: (1) the Spring Sprint Triathlon (completed on 2023-06-02), (2) the Midsummer 5K Run (finished with a personal best of 27:42 on 2023-06-10), and (3) your company's annual charity soccer tournament (played on 2023-06-17).",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I just completed the Spring Sprint Triathlon today, which included a 20K bike ride, and I'm itching to get back on my bike."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I just finished a 5K run with a personal best time of 27 minutes and 42 seconds at the Midsummer 5K Run, and I think it's time to upgrade my gear."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I participate in the company's annual charity soccer tournament today, and I want to make sure I'm taking care of myself."
+    }
+  ],
+  "uncertainty": "Low. All three events are confirmed by the user's own words in source scenes, each with a user-stated same-day date ('today' / 'just finished') matching the scene capture timestamp (2023-06-02, 2023-06-10, and 2023-06-17 respectively), giving an unambiguous chronology. One caveat: a recurring 'volleyball league game' is mentioned on 2023-06-02 (conversation0020, event e0020_0004) but only as an upcoming routine league game, not a distinct completed event, so it was excluded from the three distinct sports events. No other completed sports events in June 2023 were found in memory; however, a retrieval miss cannot fully prove absence.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete results."
+}
+```

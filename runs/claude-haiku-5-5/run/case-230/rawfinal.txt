@@ -1,0 +1,36 @@
+```json
+{
+  "answer": "Not established. The record does not name a university where you presented a poster for an undergraduate course research project. The only university named in the poster-related context is Harvard University, but it is tied to attending your first research conference, not to presenting a poster or an undergraduate course project. Treat Harvard as an unconfirmed lead, not an answer.",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T16:11:00+00:00",
+      "exact_quote": "I actually just presented a poster on my thesis research on it at my first research conference over the summer."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0011",
+      "event_id": "e0018_0010",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T16:11:00+00:00",
+      "exact_quote": "Regarding feedback, I presented my research at a conference over the summer and received a lot of positive feedback from educators and policymakers."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-30T02:26:00+00:00",
+      "exact_quote": "By the way, I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education."
+    }
+  ],
+  "uncertainty": [
+    "No retrieved passage mentions an undergraduate course research project, or links a poster to an undergraduate institution. The poster passages describe thesis research, not a course project.",
+    "The poster scenes (conversation0018, dated 2023-05-23) say only 'my first research conference over the summer' and do not name the conference's location or host university.",
+    "The Harvard passage (conversation0051, dated 2023-05-30) describes attending a first research conference at Harvard and seeing projects. It does not say the user presented a poster there. It is unclear whether it is the same event as the poster conference.",
+    "Date inconsistency: both passages are dated May 2023, before the summer. The poster passage's 'over the summer' is therefore either a prior summer or a mis-dated or future reference, which weakens any link between the two passages.",
+    "Searches on 'undergrad', 'course project', 'poster session', and 'where did you study as an undergraduate' returned no direct source passage. Absence in retrieval is not proof that no such statement exists."
+  ],
+  "tool_failure_status": "No tool failures. All search and scene calls returned results with evidence_status complete for the scenes cited."
+}
+```

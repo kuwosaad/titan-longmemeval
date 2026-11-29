@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "About 20%. The Experimental Results summary says HAMT gave an average framerate improvement of approximately 20%. A further improvement of approximately 4x came from adding the Active Training Modulation system, which is a separate component and not part of the HAMT figure.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0000",
+      "event_id": "e0010_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0010",
+      "recorded": "2023-05-22T11:51:00+00:00",
+      "exact_quote": "with an average improvement in framerate of approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent and a further improvement of approximately 4x with the addition of the Active Training Modulation system"
+    }
+  ],
+  "uncertainty": "The source is an assistant-authored summary of the paper's Experimental Results section, recorded in session conversation0010 on 2023-05-22. I did not check it against the original paper text, so the figure is as stated in that summary. The 20% is the HAMT-only figure; the 4x is attributed to Active Training Modulation. A repeat search in the same session returned no conflicting framerate figure. No later correction was found before the 2023-05-30 reference time.",
+  "tool_failure_status": "No tool failures. Two broad searches, one scene read with one neighbor, and one session-scoped confirmation search all completed and returned results."
+}
+```

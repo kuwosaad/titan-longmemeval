@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "The order, from first to last: (1) You used a Buy One Get One Free coupon on Luvs diapers at Walmart, in a chat recorded 2023-04-01. (2) You redeemed $12 cashback for a $10 Amazon gift card from Ibotta, in a chat recorded 2023-04-10. (3) You signed up for the ShopRite rewards program, in a chat recorded 2023-04-15. In each chat you said the event happened 'today', so each event date is the date that chat was recorded.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "By the way, I used a Buy One Get One Free coupon on Luvs diapers at Walmart today, which was a great deal!"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "By the way, I just redeemed $12 cashback for a $10 Amazon gift card from Ibotta today, so I'm feeling pretty good about my savings so far!"
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "By the way, I signed up for their rewards program today, so I'm hoping to maximize my points and savings."
+    }
+  ],
+  "uncertainty": "Low. Each event appears in its own chat, and you said each one happened 'today'. The event dates come from the chats' recorded timestamps, which are in UTC. That means a local date could be a day off; for example, the Ibotta chat was recorded at 2023-04-10T00:46Z. The order is the same either way.",
+  "tool_failure_status": "No tool failures. All three searches and all three scene reads worked."
+}
+```

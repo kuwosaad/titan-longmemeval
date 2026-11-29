@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "You took part in the \"Walk for Hunger\" charity event. You walked 5 kilometers with colleagues from work to raise money for the local food bank. You mentioned it on 2023-03-19, which is about a month before 2023-04-18.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "exact_quote": "I just did the \"Walk for Hunger\" charity event today with my colleagues from work, walking 5 kilometers to raise money for the local food bank"
+    }
+  ],
+  "uncertainty": "Low. The conversation was recorded 2023-03-19, and the user said they did the walk \"today\". That puts it about 30 days before the reference date. Other charity events appear in memory, but they fall on different dates: a cancer research gala on 2023-01-30, a bike ride around 2023-02-14, and a book drive around 2023-02-15. Those are too early to match \"a month ago\".",
+  "tool_failure_status": "No tool failures. The first search, with a date filter, returned no results. The second search succeeded, and the scene read succeeded."
+}
+```

@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "7 days ago. You completed a 5K charity run on 2023-03-19 (finishing in 27:12), and the reference date is 2023-03-26.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0037",
+      "recorded": "2023-03-19T12:13:00+00:00",
+      "exact_quote": "I just got back into running and did a 5K charity run today, finishing in 27 minutes and 12 seconds, which was a great motivator."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0037",
+      "recorded": "2023-03-19T12:13:00+00:00",
+      "exact_quote": "Congratulations on your 5K finish and getting back into running!"
+    }
+  ],
+  "uncertainty": "The date is inferred from the scene's recorded timestamp (2023-03-19). The user said 'today' in that message, so I treated the recording date as the event date; the scene itself does not state a calendar date. A second, weaker lead exists: on 2023-03-14 (conversation0027, scene conversation0027:scene:e0027_0003, event e0027_0002) the user said they 'helped with registration and handed out water' at a charity 5K run/walk. That describes volunteering rather than participating, so I did not count it. If it were counted, the answer would be 12 days ago (2023-03-14). Two other hits were plans, not completed events: a 5K at a theme park (conversation0038, recorded 2023-03-19) and a charity bike ride planned for the following month.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned complete evidence for the cited scenes."
+}
+```

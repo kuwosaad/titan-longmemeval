@@ -1,0 +1,27 @@
+{
+  "answer": "You attend yoga classes three times a week as of the most recent statement before the reference date (2023-11-30); earlier you described it as twice a week (2023-08-11). No single statement explicitly ties the class frequency to anxiety — the anxiety link is stated separately: you said yoga helps you feel 'more grounded and centered, especially on days when I'm feeling anxious' (2023-08-11), and that the practice 'helps me relax and focus' / 'clear my head'. So: current/latest reported frequency = 3x per week (with the assistant's schedule reflecting yoga days on Tuesday, Thursday, and Friday); historical = 2x per week about 3.5 months earlier. It is unclear whether the change reflects an actual increase in attendance or loose reporting, and the 3x/week figure is described in the context of focus/mental clarity rather than anxiety specifically.",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "quote": "Oh, and I've noticed that I'm more focused on days when I attend yoga classes, which is three times a week - it really helps me clear my head."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0003",
+      "quote": "* Take advantage of your focused days (Tuesday, Thursday, and Friday) to tackle the most important tasks"
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0005",
+      "event_id": "e0003_0004",
+      "quote": "I've been doing yoga twice a week, which has really been helping me relax and focus."
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0011",
+      "event_id": "e0003_0010",
+      "quote": "By the way, I've been noticing that my yoga practice has been helping me feel more grounded and centered, especially on days when I'm feeling anxious."
+    }
+  ],
+  "uncertainty": "Moderate. Two conflicting user-stated frequencies exist (twice a week on 2023-08-11 vs. three times a week on 2023-11-30); the latest statement was given ~2 weeks before the reference date and is the best current figure, but no statement explains the change. The anxiety-benefit statement (conversation0003, 2023-08-11) carries no frequency of its own, so 'to help with my anxiety' is an inferred framing rather than a direct quote; the 3x/week statement frames the benefit as focus/mental clarity. A 2023-12-07 session about a yoga-effects survey (conversation0036) and the 2023-08-25 Hawaii session (conversation0006) contain no frequency information, and no later session updates the figure.",
+  "tool_failure_status": "No tool failures; all searches and scene reads succeeded."
+}

@@ -1,0 +1,98 @@
+rubric batch-025: complete
+rubric batch-009: complete
+rubric batch-008: complete
+rubric batch-010: complete
+rubric batch-026: complete
+rubric batch-027: complete
+rubric batch-028: complete
+rubric batch-029: complete
+rubric batch-030: complete
+rubric batch-031: complete
+rubric batch-032: complete
+rubric batch-033: complete
+rubric batch-034: complete
+rubric batch-036: complete
+rubric batch-035: complete
+rubric batch-037: complete
+rubric batch-038: complete
+rubric batch-039: complete
+rubric batch-040: complete
+rubric batch-041: complete
+rubric batch-042: complete
+rubric batch-044: complete
+rubric batch-043: complete
+rubric batch-045: complete
+rubric batch-047: complete
+rubric batch-046: complete
+rubric batch-048: complete
+rubric batch-049: complete
+rubric: 50/50 valid batches
+{
+  "cases": 500,
+  "neon_correct": 480,
+  "r5_correct": 477,
+  "rubric_gains": 12,
+  "rubric_losses": 9,
+  "reader_failures": 0,
+  "rubric_judge_failures": 0,
+  "by_category": {
+    "single-session-user": {
+      "n": 70,
+      "neon_correct": 66,
+      "r5_correct": 69,
+      "administrative_zero": 0
+    },
+    "multi-session": {
+      "n": 133,
+      "neon_correct": 123,
+      "r5_correct": 120,
+      "administrative_zero": 0
+    },
+    "single-session-preference": {
+      "n": 30,
+      "neon_correct": 29,
+      "r5_correct": 29,
+      "administrative_zero": 0
+    },
+    "temporal-reasoning": {
+      "n": 133,
+      "neon_correct": 128,
+      "r5_correct": 126,
+      "administrative_zero": 0
+    },
+    "knowledge-update": {
+      "n": 78,
+      "neon_correct": 78,
+      "r5_correct": 77,
+      "administrative_zero": 0
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "neon_correct": 56,
+      "r5_correct": 56,
+      "administrative_zero": 0
+    }
+  },
+  "neon_generation_usage": {
+    "promptTokenCount": 168919436,
+    "cachedContentTokenCount": 124490473,
+    "candidatesTokenCount": 646447,
+    "thoughtsTokenCount": 1681033,
+    "totalTokenCount": 171246916
+  },
+  "reader_wall_seconds": {
+    "mean": 144.550312,
+    "median": 103.347,
+    "p95": 398.07545
+  },
+  "mean_titan_tool_calls": 20.21,
+  "reader": {
+    "model": "gemini-4-neon",
+    "thinking_level": "HIGH"
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "thinking_level": "high"
+  },
+  "baseline_judge": "gpt-6-astra high"
+}

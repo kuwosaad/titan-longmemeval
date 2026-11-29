@@ -1,0 +1,26 @@
+I now have complete evidence. The user made two statements about the tidying routine:
+
+1. **2023-06-11** (conversation0000): "sticking to my daily tidying routine - it's already been 3 weeks!"
+2. **2023-09-30 at 17:52** (conversation0036, same day as the reference date): "I've been sticking to my daily tidying routine for 4 weeks now"
+
+No intermediate statements exist. The most recent statement, made earlier on the reference date itself, is authoritative for the current duration: **4 weeks**. Note the discrepancy: if the routine had run continuously since June, it would be ~19 weeks by Sept 30, so the "4 weeks" claim implies the current streak restarted (or was re-started) around early September 2023.
+
+```json
+{
+  "answer": "As of the reference date (2023-09-30), you have been sticking to your daily tidying routine for about 4 weeks. You stated earlier that same day (2023-09-30, ~17:52 UTC) that you had been following the routine 'for 4 weeks now' and that it had made a noticeable difference in your apartment. Note: there is an earlier record from 2023-06-11 in which you said you had been sticking to the routine for 3 weeks; since a continuous streak from June would be roughly 19 weeks by late September, the latest '4 weeks' statement suggests the current streak was restarted or is being counted anew from around early September 2023. The 4-week figure is your own most recent, same-day statement and is the best current answer.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I've been sticking to my daily tidying routine for 4 weeks now, and it's amazing how much of a difference it's made in my apartment."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I've been feeling really proud of myself for sticking to my daily tidying routine - it's already been 3 weeks!"
+    }
+  ],
+  "uncertainty": "The 4-week figure comes from the user's own statement made the same day as the reference date (about 5 hours earlier), so it is reliable for the current streak length. However, the duration is user-reported and not independently verified. The inconsistency with the June statement (3 weeks as of 2023-06-11) means either the routine was restarted between June and September, or one of the two user reports is imprecise; there is no record explaining this gap. Both statements are user-stated durations, not assistant-estimated dates.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete results."
+}
+```

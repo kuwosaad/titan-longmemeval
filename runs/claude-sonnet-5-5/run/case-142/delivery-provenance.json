@@ -1,0 +1,51 @@
+{
+  "caseid": "case-142",
+  "requested_model": "claude-sonnet-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 14,
+  "tool_calls": 13,
+  "models_seen": [
+    "claude-sonnet-5-5"
+  ],
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 26948,
+    "cache_read_input_tokens": 179141,
+    "output_tokens": 2207,
+    "output_tokens_details": {
+      "thinking_tokens": 99
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 26948,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1088,
+        "cache_read_input_tokens": 26639,
+        "cache_creation_input_tokens": 1297,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1297
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.14819339999999998,
+  "wall_seconds": 25.45,
+  "original_error": "RuntimeError: Unexpected tools used: ['json', 'mcp__titan__recent', 'mcp__titan__scene', 'mcp__titan__search']",
+  "recovered_from_trace": true,
+  "subtype": "success"
+}

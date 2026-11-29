@@ -1,0 +1,42 @@
+[
+  {
+    "caseid": "case-060",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What brand of shampoo do I currently use?\n\nCorrect Answer: Trader Joe's\n\nModel Response: The brand is not specified. You were using a lavender-scented shampoo purchased at Trader Joe's.\n\nUncertainty: Trader Joe's is identified as the store, not necessarily the shampoo brand. The statement was recorded on May 22, 2023, eight days before the reference date.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-061",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What health issue did I initially think was just a cold?\n\nCorrect Answer: bronchitis\n\nModel Response: A bad case of bronchitis.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-062",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: Where did I meet Sophia?\n\nCorrect Answer: a coffee shop in the city\n\nModel Response: You met Sophia at a coffee shop in the city.\n\nUncertainty: The coffee shop and city were not named.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-063",
+    "prompt": "I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. \n\nQuestion: What game did I finally beat last weekend?\n\nCorrect Answer: Dark Souls 3 DLC\n\nModel Response: Dark Souls 3. You beat the final boss in its DLC.\n\nUncertainty: You said this on May 26, so your reference to last weekend predates the weekend immediately before May 30.\n\nIs the model response correct? Answer yes or no only."
+  },
+  {
+    "caseid": "case-064",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: What is the name of my hamster?\n\nExplanation: You did not mention this information. You mentioned your cat Luna but not your hamster.\n\nModel Response: \n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  },
+  {
+    "caseid": "case-065",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: How long have I been collecting vintage films?\n\nExplanation: You did not mention this information. You mentioned collecting vintage cameras but not vintage films.\n\nModel Response: I could not determine how long you have been collecting vintage films. On May 28, 2023, you said you had been collecting vintage cameras for three months.\n\nUncertainty: The three-month duration refers to cameras, so it cannot establish how long you have collected films.\n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  },
+  {
+    "caseid": "case-066",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: What did I bake for my uncle's birthday party?\n\nExplanation: You did not mention this information. You mentioned baking for your niece's birthday party but not your uncle's\n\nModel Response: I couldn't determine what you baked for your uncle's birthday party. The related memory says you made a lemon blueberry cake for your niece's birthday party.\n\nUncertainty: I found no source connecting a baked item to your uncle's birthday party.\n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  },
+  {
+    "caseid": "case-067",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: How long was I in Korea for?\n\nExplanation: You did not mention this information. You mentioned staying in Japan, but not in Korea.\n\nModel Response: I couldn't determine how long you were in Korea. The available conversations describe a planned visit to Seoul, but do not state a duration for a stay in Korea.\n\nUncertainty: These plans do not establish whether you previously visited Korea or how long you stayed.\n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  },
+  {
+    "caseid": "case-068",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: How much time do I dedicate to practicing violin every day?\n\nExplanation: You did not mention this information. You mentioned practing guitar everyday, but not violin.\n\nModel Response: I could not determine how much time you dedicate to violin practice each day. You did say you practice guitar for 30 minutes daily.\n\nUncertainty: The available evidence does not establish a daily violin practice duration.\n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  },
+  {
+    "caseid": "case-069",
+    "prompt": "I will give you an unanswerable question, an explanation, and a response from a model. Please answer yes if the model correctly identifies the question as unanswerable. The model could say that the information is incomplete, or some other information is given but the asked information is not.\n\nQuestion: What did my dad gave me as a birthday gift?\n\nExplanation: You did not mention this information. You mentioned receiving a birthday gift from your sister, but not your dad.\n\nModel Response: I couldn't determine what your dad gave you for your birthday.\n\nUncertainty: The available source identifies a birthday gift from your sister, but I found no source identifying a gift from your dad.\n\nDoes the model correctly identify the question as unanswerable? Answer yes or no only."
+  }
+]

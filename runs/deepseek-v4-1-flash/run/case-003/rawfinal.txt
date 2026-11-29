@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You attended a production of The Glass Menagerie (the Tennessee Williams play) at your local community theater. You mentioned it in a chat on 2023-05-26, first noting you'd recently gone to a play at the local community theater and were impressed by the lead actress (who reminded you of your friend Emily), then naming the show when asked: \"The play I attended was actually a production of The Glass Menagerie.\" Note: a separate, distinct detail in the same conversation is that you auditioned for a role in \"The Crucible\" and it \"didn't go well\" — that was an audition, not a show you watched, so it should not be confused with the community-theater play you attended.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "exact_quote": "I was thinking of getting Emily to audition for a role, I'll definitely encourage her to give it a shot. The play I attended was actually a production of The Glass Menagerie, have you heard of it?"
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "exact_quote": "I'll definitely try those suggestions. By the way, I recently went to a play at the local community theater and was impressed by the lead actress's performance - she reminded me of my friend Emily, who's also an aspiring actress."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0009",
+      "event_id": "e0029_0008",
+      "exact_quote": "I'll definitely try those suggestions. I've been thinking about taking some acting classes to improve my skills, especially after my recent audition for a role in \"The Crucible\" didn't go well."
+    }
+  ],
+  "uncertainty": "Low: the title is stated directly by you in user turn e0029_0004 and corroborated by the extracted user fact in the same scene. Open details that are NOT recorded: the specific theater's name, the date of the performance (only 'recently' relative to 2023-05-26), and the lead actress's name. Reference date 2023-05-30 is after this evidence and no later correction or different play was found in memory, so the reported play stands as of the reference time. 'The Crucible' refers to an audition result, not an attended performance.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded (evidence_status: complete for conversation0029:scene:e0029_0003, e0029_0005, e0029_0009)."
+}
+```

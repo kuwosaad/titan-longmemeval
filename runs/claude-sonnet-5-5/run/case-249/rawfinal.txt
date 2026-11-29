@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "10 days ago. The user said they got the smoker \"today\" in a conversation dated 2023-03-15, and the reference date is 2023-03-25.",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "exact_quote": "I just got a smoker today and I'm excited to experiment with different types of wood and meats."
+    }
+  ],
+  "uncertainty": "The 2023-03-15 date is the conversation timestamp (06:05 UTC), not a purchase date the user stated. The date therefore holds only if the user spoke on the day they got the smoker, which \"today\" implies. I found no other smoker purchase mention and did not search for one beyond two queries.",
+  "tool_failure_status": "No tool failures."
+}
+```

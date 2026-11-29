@@ -1,0 +1,21 @@
+```json
+{
+  "answer": "The post about the vegan chili recipe happened first. The user shared the vegan chili recipe on Instagram (#FoodieAdventures) on approximately 2023-03-09, described as 'yesterday' in a conversation recorded 2023-03-10. The user participated in the #PlankChallenge on 2023-03-15, described as 'today' in a conversation recorded 2023-03-15T14:28. Both events precede the reference date of 2023-04-12, and the roughly six-day gap makes the ordering unambiguous.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I've been posting about my progress on Instagram using #MyFitnessJourney, and I shared a recipe for vegan chili using #FoodieAdventures yesterday that got a lot of attention.",
+      "recorded": "2023-03-10T11:15:00+00:00"
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "exact_quote": "By the way, I participated in a social media challenge called #PlankChallenge today, and it was a great way to stay motivated!",
+      "recorded": "2023-03-15T14:28:00+00:00"
+    }
+  ],
+  "uncertainty": "Neither event carries an explicit user-stated calendar date; both dates are derived from relative markers ('yesterday', 'today') anchored to the scenes' recorded timestamps (2023-03-10T11:15Z and 2023-03-15T14:28Z), assuming capture time is close to event time. The derivation is well-supported by the ~6-day separation, so ordering is robust even if capture lag shifted either date by a day. Exact hour-level timing of the chili post is unknown. Only one #PlankChallenge participation record exists in memory (searched 'PlankChallenge' plus paraphrase probes), so the 2023-03-15 date is the sole grounded instance.",
+  "tool_failure_status": "No tool failures. All search, scene, and neighbor reads returned successfully; one paraphrase probe ('participated in challenge today plank core exercise') returned zero results, which is a retrieval miss rather than a tool error."
+}
+```

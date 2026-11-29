@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "Two weeks ago (on 2023/04/21), your gardening activity was planting 12 new tomato saplings. In a conversation recorded 2023-04-21T00:30:00Z, you stated: 'I just planted 12 new tomato saplings today and I'm excited to see them grow.' You also mentioned plans to build a small trellis for your rapidly climbing cucumber plants in that same session, but the tomato sapling planting is the confirmed gardening activity performed that day.",
+  "citations": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I just planted 12 new tomato saplings today and I'm excited to see them grow."
+    }
+  ],
+  "uncertainty": "Low. The event date 2023-04-21 (recorded timestamp) is exactly two weeks before the 2023-05-05 reference date, and the user's own statement ('just planted... today') matches that timestamp, so this is user-stated rather than an assistant-inferred date. A secondary plan to build a cucumber trellis was made the same day but was a plan, not a completed activity.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls succeeded."
+}
+```

@@ -1,0 +1,26 @@
+Investigation complete. Across all retrievable memories and source scenes, the user's reading of "Sapiens" is documented only as: (1) currently reading it and finding it slow going (May 22), and (2) reading it at a pace of 10–20 pages per week (May 30). Neither the user's current page in "Sapiens" nor the total page count of their copy was ever stated in any conversation. The only specific page figures in memory apply to a different book ("The Nightingale": page 250 of 440). Without both a current page and a total length for "Sapiens", the pages-remaining figure cannot be computed from the case data.
+
+```json
+{
+  "answer": "Unknown — the data needed to answer is not recorded in memory. The user is confirmed to be reading 'Sapiens' (finding it slow going as of 2023-05-22) at a pace of about 10-20 pages per week (as of 2023-05-30), but no conversation ever states the user's current page in 'Sapiens' or the total page count of their copy. The only page-level figures in memory are for 'The Nightingale' (page 250 of a 440-page book), which does not bear on 'Sapiens'. Therefore the number of pages left to read in 'Sapiens' cannot be determined from the available evidence.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "quote": "I've already read 12 books so far this year, so I'll adjust the calculation accordingly. Also, can you recommend me some non-fiction books that are not too dense and easy to read? I've been enjoying \"Sapiens\" but it's really slow going."
+    },
+    {
+      "scene_id": "conversation0048:scene:e0048_0003",
+      "event_id": "e0048_0002",
+      "quote": "For example, I've been reading \"Sapiens\" at a pace of 10-20 pages a week."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "quote": "I'm currently on page 250 of 'The Nightingale' by Kristin Hannah, and I'm really getting into it."
+    }
+  ],
+  "uncertainty": "High confidence that the answer is not recorded: multiple searches across sessions (Sapiens, page progress, pages left, Harari, date-restricted windows 2023-05-23..05-30, session-scoped queries on conversation0013, conversation0029, conversation0048) surfaced every Sapiens-related scene in the case, and none contains a current page or total length for Sapiens. A retrieval miss is not absolute proof of absence, so a small residual possibility remains that an unindexed exchange mentioned it, but no useful unexplored direction remains. Note the '10-20 pages per week' pace is about reading speed, not remaining pages, and cannot substitute for a pages-left figure.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully. One query ('Harari') returned zero results, which is a legitimate retrieval miss rather than a failure."
+}
+```

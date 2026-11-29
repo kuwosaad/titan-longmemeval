@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "You got a 10% discount on your first purchase from the new clothing brand.",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0011",
+      "recorded": "2023-05-23T05:40:00+00:00",
+      "exact_quote": "By the way, speaking of first purchases, I remember getting a 10% discount on my first purchase from that new clothing brand last month, which was nice."
+    }
+  ],
+  "uncertainty": "The 10% figure comes from a single user statement recorded 2023-05-23, which says the purchase happened 'last month' (roughly April 2023). The exact purchase date is not given. The brand name is not given in the retrieved evidence. No conflicting discount figure appeared in the two follow-up searches.",
+  "tool_failure_status": "No tool failures. Searches and the scene read returned results normally."
+}
+```

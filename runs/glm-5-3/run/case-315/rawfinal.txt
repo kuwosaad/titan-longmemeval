@@ -1,0 +1,21 @@
+Both events are now scene-grounded with exact user-stated dates in the same June. Turbocharged Tuesdays: June 14th; Rack Fest: June 18th. Difference: 18 − 14 = 4 days.
+
+```json
+{
+  "answer": "4 days",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I just participated in the \"Turbocharged Tuesdays\" auto racking event at the local racing track on June 14th, where I managed to achieve a personal best time of 12.8 seconds in the quarter-mile drag race."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "By the way, just got back from the \"Rack Fest\" in nearby city on June 18th, and it was an amazing event!"
+    }
+  ],
+  "uncertainty": "Low. Both dates are user-stated in original conversation passages recorded on 2023-06-28, and both events fall in the same June (reference date 2023/06/28), so June 14 → June 18 yields a 4-day gap. Minor caveat: the year of the June 14th Turbocharged Tuesdays event was not explicitly stated, but the same-month context (all conversations recorded 2023-06-28) makes a 2023 June interpretation highly likely.",
+  "tool_failure_status": "none"
+}
+```

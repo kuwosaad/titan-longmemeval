@@ -1,0 +1,16 @@
+The source scene directly confirms the answer via the user's own statement.
+
+```json
+{
+  "answer": "Your new internet plan is 500 Mbps. You upgraded to it about three weeks prior to a conversation on 2023-05-24, and you reported that it made a huge difference, especially for Netflix streaming.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "exact_quote": "I upgraded to 500 Mbps about three weeks ago, and it's made a huge difference."
+    }
+  ],
+  "uncertainty": "Low. The speed figure (500 Mbps) comes directly from the user's own statement in the original conversation, not from an assistant summary or inference. The only minor uncertainty is the exact upgrade date (approx. three weeks before 2023-05-24, i.e., around early May 2023), since only the user's relative timeframe was recorded.",
+  "tool_failure_status": "none"
+}
+```

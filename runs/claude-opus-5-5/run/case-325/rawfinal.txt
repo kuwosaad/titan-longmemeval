@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "About five months ago, so around December 2022. This comes from adding two of your own statements. First, you said your San Francisco trip for your best friend's wedding was \"exactly two months ago,\" which is about March 2023. Second, you said you had to book the Haight-Ashbury Airbnb for that stay \"three months in advance.\" Two months plus three months puts the booking about five months before 2023-05-21. No message gives the actual booking date, so this is an estimate worked out from those two statements.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    }
+  ],
+  "uncertainty": "Low to moderate. Both statements come from you and were recorded on 2023-05-21, the same day as the reference date, so the \"two months ago\" is counted from that day. I'm assuming that \"three months in advance\" means three months before the wedding trip, and that the Airbnb in the first message is the one for that same wedding stay. Both messages name Haight-Ashbury and the best friend's wedding. The result is a rough count of whole months, not an exact date.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

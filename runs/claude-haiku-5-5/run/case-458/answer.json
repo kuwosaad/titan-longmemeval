@@ -1,0 +1,15 @@
+{
+  "answer": "4 mummies. The one-shot's stat block list gives \"Mummies (4)\" with AC 11 and 45 HP each, in the Lost Temple of the Djinn one-shot from session conversation0042.",
+  "citations": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0042",
+      "recorded": "2023-05-29T22:33:00+00:00",
+      "exact_quote": "* Mummies (4):"
+    }
+  ],
+  "uncertainty": "The count comes from an assistant-generated one-shot, not a user-stated fact. Searches of session conversation0042 for a later revision to the mummy count found none, and the scene is the only source I read. The scene text is cut off mid-way through the trap section, so I could not check the remainder of the reply, though the mummy count appears before that cutoff. The earlier user request (e0042_0000) asks for stat blocks but does not specify a mummy count.",
+  "tool_failure_status": "No tool failures. Searches and scene reads all returned results."
+}

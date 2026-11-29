@@ -1,0 +1,17 @@
+{
+  "answer": "33 years old",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "By the way, my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I'm 32, so I'm in my 30s."
+    }
+  ],
+  "uncertainty": "Moderate-low. Both operands are scene-grounded user statements on the reference date (2022-09-01): user is 32 now; Rachel marries 'next year' (2023), so the inferred age at the wedding is 33. However, neither the exact wedding date nor the user's birthday is recorded, so if the wedding were to occur very early in 2023 before the user's birthday, they could still be 32. No more specific date information exists in memory despite targeted searches.",
+  "tool_failure_status": "none"
+}

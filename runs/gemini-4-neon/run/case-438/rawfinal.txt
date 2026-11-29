@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "I don't have any record of you seeing Dr. Johnson, so I cannot say how often you see them. The only doctor mentioned in your conversation history is your therapist, Dr. Smith: on 2023-05-21 you said you had therapy sessions with Dr. Smith every two weeks, and on 2023-05-24 you said you see Dr. Smith every week.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "exact_quote": "And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "exact_quote": "And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    }
+  ],
+  "uncertainty": "Dr. Johnson does not appear anywhere in the available memories or source passages (the only 'Johnson' mention is MLB player Randy Johnson), so it is unknown whether you see Dr. Johnson or how often. If you meant Dr. Smith, your most recent statement (2023-05-24) was weekly, whereas three days earlier (2023-05-21) you stated every two weeks, and no further updates appear between 2023-05-24 and 2023-06-16.",
+  "tool_failure_status": "none"
+}
+```

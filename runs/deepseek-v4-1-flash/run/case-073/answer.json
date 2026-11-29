@@ -1,0 +1,22 @@
+{
+  "answer": "8 days — two completed U.S. camping trips in 2023: a 5-day camping trip to Yellowstone National Park ('last month', i.e., March 2023) and a 3-day solo camping trip to Big Sur, California ('early April' 2023). The 7-day family road trip in Utah (February 2023) is excluded because you explicitly said it involved 'not camping.'",
+  "citations": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I just got back from an amazing 5-day camping trip to Yellowstone National Park last month, and I'm still buzzing from the experience."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I just got back from a 3-day solo camping trip to Big Sur in early April and my current boots did okay, but I think I need something better."
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "we had a 7-day family road trip there in February. We did a lot of driving and hiking, but not camping for this time."
+    }
+  ],
+  "uncertainty": "All dates are user-stated relative to the 2023-04-29 reference: 'last month' → ~March 2023 and 'early April' → April 2023, both inside 'this year,' but exact trip dates are not given, so a trip straddling a month/year boundary cannot be fully excluded. '5-day' and '3-day' are the user's own day counts (nights not specified). The Big Sur trip is U.S. (California); Yellowstone is U.S. (Wyoming/Montana/Idaho). No other completed U.S. camping trips in 2023 were found, but a retrieval miss cannot prove absence; the Colorado Rockies camping trip and the New Zealand 10-day trek are plans, not completed trips. The February Utah trip and the August 15 beach trip are not camping.",
+  "tool_failure_status": "none"
+}

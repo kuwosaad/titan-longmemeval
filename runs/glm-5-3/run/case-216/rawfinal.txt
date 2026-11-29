@@ -1,0 +1,26 @@
+All probes are exhausted; no later schedule changes found through the reference date. Investigation complete.
+
+```json
+{
+  "answer": "4 days a week. As of the reference date (2023-05-30), you attend fitness classes on four distinct days: Tuesday (Zumba, 6:30 pm), Wednesday (yoga), Thursday (Zumba, 6:30 pm), and Saturday (weightlifting, 10:00 am).",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I'm trying to plan out my week and was wondering if you could help me set reminders for my upcoming fitness classes. I attend Zumba classes on Tuesdays and Thursdays at 6:30 pm, and a weightlifting class on Saturdays at 10 am."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I've been trying to mix up my routine and recently started a yoga class on Wednesdays, which has been really helpful in stretching out my muscles after a long day."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0007",
+      "event_id": "e0028_0006",
+      "quote": "Also, since I've started taking yoga on Wednesdays, I've been feeling more flexible overall, which is really helping with my weightlifting class on Saturdays."
+    }
+  ],
+  "uncertainty": "Moderate. The strongest competing reading is 3 days: on 2023-05-27 (conversation0036), you enumerated your 'upcoming fitness classes' as only Zumba (Tue/Thu) and weightlifting (Sat), omitting the Wednesday yoga. However, the Wednesday yoga was only recently started (2023-05-26) with no evidence of stopping, and a partial reminder list does not establish that an ongoing class ended, so 4 days (Tue/Wed/Thu/Sat) is the best-supported answer. Two residual unknowns: (1) YMCA swimming lessons, reported in progress as of 2023-05-28, have no recorded day-of-week, so they cannot be added to (or excluded from) the weekly count with certainty; (2) no memory evidence exists between 2023-05-28 and the reference date confirming or changing the class schedule.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned results successfully (one search on 2023-05-29 to 2023-05-31 legitimately returned zero results, indicating no schedule-change memories in that window)."
+}
+```

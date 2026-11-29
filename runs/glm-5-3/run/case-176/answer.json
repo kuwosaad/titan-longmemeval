@@ -1,0 +1,22 @@
+{
+  "answer": "You work about 50 hours per week during peak campaign seasons — your usual 40-hour week plus an additional 10 hours to accommodate the heavier campaign workload. This is scene-grounded: you stated your baseline of '40 hours a week' (conversation0019, e0019_0006) and later stated 'During peak campaign seasons, I increase my work hours by 10 hours weekly' (conversation0043, e0043_0002). The 50-hour figure was also echoed in resume phrasing you accepted ('working up to 50 hours per week' during peak campaign seasons, conversation0043).",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "During peak campaign seasons, I increase my work hours by 10 hours weekly to accommodate the additional workload."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0007",
+      "event_id": "e0019_0006",
+      "quote": "I usually work 40 hours a week, but some weeks can go up to 45 hours or so."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0003",
+      "quote": "Successfully managed workload during peak campaign seasons, working up to 50 hours per week to ensure campaign success, while maintaining high-quality content and meeting tight deadlines."
+    }
+  ],
+  "uncertainty": "Low. The 50-hour figure is derived arithmetic (40-hour baseline + 10-hour increase), but the user reviewed and accepted the assistant's resume phrasing of 'up to 50 hours per week,' corroborating the total. Minor ambiguity: baseline busy (non-peak) weeks reach ~45 hours; the user never stated the peak-season total verbatim themselves, but all evidence converges on 50 hours.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded and returned complete evidence."
+}

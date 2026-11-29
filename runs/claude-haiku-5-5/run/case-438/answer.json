@@ -1,0 +1,21 @@
+{
+  "answer": "I could not find any record of \"Dr. Johnson\" in Titan memory, so I cannot say how often you see Dr. Johnson. Every query for Dr. Johnson, Johnson with doctor or clinic terms, and general doctor or appointment terms returned no relevant hits. The only \"Johnson\" matches were sports rosters. The closest record is a therapist, Dr. Smith. The sources disagree on how often you see Dr. Smith: every two weeks in one session (2023-05-21) and every week in another (2023-05-24). If you meant Dr. Smith, the cadence is most likely every two weeks, but the later session says weekly.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-21T08:12:00+00:00",
+      "quote": "I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-24T11:14:00+00:00",
+      "quote": "I see Dr. Smith every week, and she's been helping me work on this stuff."
+    }
+  ],
+  "uncertainty": "No memory mentions Dr. Johnson, so the answer for Dr. Johnson is unknown. It is possible Dr. Johnson was never discussed in the indexed sessions, or the name was mis-remembered as Dr. Smith. The two Dr. Smith sources conflict on frequency (every two weeks vs. every week), and I did not find a later statement that resolves it. The reference date is 2023-06-16, and I did not find any session from that date about Dr. Smith or Dr. Johnson. Both Dr. Smith quotes are user statements recorded in May 2023, not current verified facts.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results without errors. The searches returned no Dr. Johnson records, and the scene reads were complete (evidence_status: complete)."
+}

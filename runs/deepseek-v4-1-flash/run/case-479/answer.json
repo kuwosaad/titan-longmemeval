@@ -1,0 +1,12 @@
+{
+  "answer": "Per a summary of the submission's Experimental Results section (conversation0010, recorded 2023-05-22), the average improvement in framerate when using the Hardware-Aware Modular Training (HAMT) agent was approximately 20%. That same statement adds that adding the Active Training Modulation system gave a further improvement of approximately 4x. Note the number is stated only as an approximation ('approximately 20%') and comes from an assistant-authored summary of the paper's experimental results in that review session, not from a verbatim table in the record.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0000",
+      "event_id": "e0010_0000",
+      "exact_quote": "The experiments showed that the proposed framework was able to significantly improve the trade-off between accuracy and efficiency in online domain adaptation, with an average improvement in framerate of approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent and a further improvement of approximately 4x with the addition of the Active Training Modulation system."
+    }
+  ],
+  "uncertainty": "Low-moderate. The figure is unambiguous in the retrieved scene, but it is an assistant's approximate paraphrase ('approximately 20%') of the submission's Experimental Results section rather than a direct quotation of the paper's tables; no other scene in conversation0010 (events e0010_0000-e0010_0014, all inspected) restates, revises, or contradicts it. Exact dataset-by-dataset framerate values were not present in the record.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned normally."
+}

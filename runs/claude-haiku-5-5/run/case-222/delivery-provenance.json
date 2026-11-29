@@ -1,0 +1,49 @@
+{
+  "caseid": "case-222",
+  "requested_model": "claude-haiku-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 11,
+  "tool_calls": 10,
+  "models_seen": [
+    "claude-haiku-5-5"
+  ],
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 38754,
+    "cache_read_input_tokens": 76429,
+    "output_tokens": 3554,
+    "output_tokens_details": {
+      "thinking_tokens": 1437
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 38754,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1345,
+        "cache_read_input_tokens": 35483,
+        "cache_creation_input_tokens": 4259,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4259
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.01066619,
+  "subtype": "success",
+  "wall_seconds": 20.233
+}

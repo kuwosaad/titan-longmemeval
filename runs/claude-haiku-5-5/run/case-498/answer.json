@@ -1,0 +1,21 @@
+{
+  "answer": "The ratio Titan recorded is 1:10, meaning a few drops of tea tree oil mixed with a carrier oil such as coconut, jojoba, or almond oil at 1 part tea tree oil to 10 parts carrier. The recorded advice is from an assistant response dated 2023-05-23, not from the 2023-05-30 reference date. The memory does not say whether 1:10 is by volume or by drops, so that detail is unknown.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0001",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T02:14:00+00:00",
+      "exact_quote": "Dilute the tea tree oil: Tea tree oil should never be applied directly to the skin since it's too strong and may cause irritation or redness. Mix a few drops of tea tree oil with a carrier oil such as coconut oil, jojoba oil or almond oil in a 1:10 ratio."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0003",
+      "event_id": "e0010_0003",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T02:14:00+00:00",
+      "exact_quote": "It should be diluted with a carrier oil such as coconut oil, jojoba oil or almond oil in a 1:10 ratio before application."
+    }
+  ],
+  "uncertainty": "Every retrieved reference to dilution gives 1:10, and I opened the source scenes for e0010_0001 and its neighbor e0010_0003 to confirm the wording. I did not open the scenes for e0010_0005, e0010_0007, e0010_0009, e0010_0011, or e0010_0013 in full. Their search snippets also state 1:10, so they are consistent but were not verified in full. The recorded advice is an assistant statement, not a verified medical recommendation. The source does not specify a volume or drop basis for the ratio. The user's recollection that the assistant told them to dilute is supported. The exact ratio the user remembers is not contradicted by any retrieved memory.",
+  "tool_failure_status": "No tool failures. The search, recent, and scene calls all returned results."
+}

@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "Three (3) distinct food delivery services/types are attested in memory as used recently: (1) Domino's Pizza — eaten three times in the week before 2023-05-22; (2) Uber Eats — 'a lifesaver' for weekends as of 2023-05-27, and relied on 'for convenience'; (3) Fresh Fusion — a newly found delivery service of pre-made meals, mentioned 2023-05-30. Counting distinct named services, the answer is 3. Caveat: the user repeatedly referenced 'food delivery services' generically, so an unnamed additional service cannot be excluded, and Fresh Fusion is described as newly found/used in the same breath ('this new one I found'), so its usage is stated as current reliance rather than a documented order. All three mentions fall within the 10 days preceding the 2023-05-30 23:30 reference time.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, I've been relying on food delivery services a lot lately - I had Domino's Pizza three times last week!"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "By the way, my weekends have been all about Uber Eats lately, it's been a lifesaver."
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0003",
+      "event_id": "e0027_0002",
+      "quote": "I've been relying on Uber Eats for convenience, but I want to make some healthier choices."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "By the way, I've been really busy lately and have been relying on food delivery services, like this new one I found called Fresh Fusion - they have some great pre-made meals."
+    }
+  ],
+  "uncertainty": "Moderate. The count of 3 covers every delivery service explicitly named in memory (Domino's Pizza, Uber Eats, Fresh Fusion), but the user also refers to delivery services only generically in several sessions (e.g., 2023-05-30 'relying on food delivery services' with only Fresh Fusion named), so an unnamed/never-mentioned fourth service is possible. Fresh Fusion is framed as newly found ('this new one I found') rather than as a documented order, so its inclusion rests on the user's statement of current reliance. Time anchors differ per report: Domino's 'last week' is relative to 2023-05-22 (event in the preceding week), Uber Eats 'lately' relative to 2023-05-27, Fresh Fusion relative to 2023-05-30; no absolute order dates were given. Sessions searched (0008, 0027, 0041) plus broad probes for DoorDash/Grubhub/Postmates/meal kits returned no other named service.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successful results (no errors, no missing source events for cited scenes; evidence_status 'complete')."
+}
+```

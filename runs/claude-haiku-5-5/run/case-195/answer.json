@@ -1,0 +1,28 @@
+{
+  "answer": "Titan does not directly record how long you have been in your current role (Senior Marketing Specialist). The two duration figures in memory measure different things: 2 years 4 months is how long it took you to go from Marketing Coordinator to Senior Marketing Specialist, and 3 years 9 months is your total experience at the company. If both start from the same point, the time in your current role would be about 1 year 5 months as of 2023-05-29 (3y9m minus 2y4m). That figure is my inference, not something you stated, so treat it as low confidence.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T19:34:00+00:00",
+      "exact_quote": "I've been in marketing for a while now, started as a Marketing Coordinator and worked my way up to Senior Marketing Specialist after 2 years and 4 months."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0003",
+      "event_id": "e0033_0002",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-29T18:32:00+00:00",
+      "exact_quote": "I've been thinking about my 3 years and 9 months experience in the company"
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-29T18:32:00+00:00",
+      "exact_quote": "As a Senior Marketing Specialist in the company, I've been feeling a bit stuck."
+    }
+  ],
+  "uncertainty": "No source states the length of time in the current role directly. The 2y4m figure may measure time from the start of the Marketing Coordinator role or from some other starting point, and it is not stated whether it counts from the company start date. The 3y9m figure is company tenure, not role tenure. The 1y5m result assumes the coordinator start and the company start are the same date, which is not confirmed. The reference date is 2023-05-30, and the statements were made on 2023-05-27 and 2023-05-29, so the figures may have shifted by a few days. All memories are marked unverified.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}

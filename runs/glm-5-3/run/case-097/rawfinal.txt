@@ -1,0 +1,26 @@
+Investigation complete. All searches and scene reads succeeded; the two operands are scene-grounded with no later contradicting updates found before the reference date.
+
+```json
+{
+  "answer": "Based on your memories, you spent roughly $270 more per night on accommodations in Hawaii than in Tokyo. Your Maui (Hawaii) resort costs over $300 per night (booked, per the May 24 conversation), while your Tokyo hostel cost around $30 per night (actual stay from your solo trip last January, per the May 26 conversation). $300 minus $30 yields a difference of about $270 per night — and since the resort is stated as 'over $300,' the true difference is more than ~$270 per night.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "By the way, I've already booked a luxurious resort in Maui that costs over $300 per night, so I'm looking for some free or affordable activities to balance out the cost."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0009",
+      "event_id": "e0016_0008",
+      "quote": "I'm staying at a luxurious resort in Maui that costs over $300 per night, so I'm trying to balance out the cost by looking for free or affordable activities and dining options."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0003",
+      "event_id": "e0020_0002",
+      "quote": "I stayed in a hostel in Tokyo that cost around $30 per night when I went solo last January, so it's possible for me to find good deals."
+    }
+  ],
+  "uncertainty": "Moderate. The Maui resort price is only given as 'over $300 per night' with no exact figure, so the Hawaii cost is a lower bound, not a precise value; the Tokyo hostel cost is approximate ('around $30'). If the resort is, e.g., $350/night, the difference would be closer to $320. Additionally, the Tokyo figure is an actual past expenditure (January solo trip) while the Maui figure is a booked-but-future stay as of the memories' capture dates; no later memory updates either price before the 2023-05-30 reference date. No other Hawaii or Tokyo accommodation prices were found in memory.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully."
+}
+```

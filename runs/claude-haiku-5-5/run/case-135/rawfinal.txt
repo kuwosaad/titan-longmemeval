@@ -1,0 +1,23 @@
+```json
+{
+  "answer": "I can't suggest a Miami hotel from your memory because I found no record of a Miami trip. Searches for \"Miami,\" \"Miami vacation,\" \"Miami hotel,\" \"Florida vacation trip,\" and \"flight to Miami trip planning\" returned no Miami-related memories or source passages. The trip plans that do appear are for Seattle (2023-05-29 and 2023-05-26) and Las Vegas (2023-05-30). If you tell me your Miami dates, budget, and neighborhood, I can work from those. Your recorded hotel preferences from the Seattle conversation may also help as criteria. You wanted a hotel with a great view, a rooftop pool or a balcony hot tub, and complimentary room-service breakfast. Those came from a Seattle conversation, so I can't confirm they apply to Miami.",
+  "citations": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning a trip to Seattle and need help finding a hotel with a great view of the city. Do you have any recommendations?"
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0003",
+      "event_id": "e0039_0002",
+      "quote": "Besides great views, I also like hotels with unique features, such as a rooftop pool or a hot tub on the balcony. Do you know if any of these hotels have those features?"
+    }
+  ],
+  "uncertainty": [
+    "No Miami trip, dates, or hotel preference was found. Retrieval returned zero hits for every Miami-related query I ran, so this is not proof that no such conversation exists. It may be in an unindexed session or phrased differently.",
+    "The Seattle hotel preferences (rooftop pool or balcony hot tub, complimentary room-service breakfast, a fireplace room at The Edgewater) come from the 2023-05-29 conversation. I did not open the scenes for the fireplace and breakfast items, so I have not verified them against source events. They are leads only, and I have not confirmed they apply to Miami.",
+    "I did not use outside knowledge to name a specific Miami hotel, because the memory tools do not cover Miami and any name would be unverified."
+  ],
+  "tool_failure_status": "No tool failures. All search and scene calls returned well-formed results. Zero-result searches were returned normally and were not errors."
+}
+```

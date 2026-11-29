@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "You rode rollercoasters 10 times across four events from July to October. Mako, Kraken and Manta at SeaWorld San Diego in July: 3 rides. Space Mountain: Ghost Galaxy at Disneyland's Mickey's Halloween Party on September 24: 3 rides. Xcelerator at Knott's Berry Farm on October 8: 1 ride. Revenge of the Mummy at Universal Studios Hollywood on October 15: 3 rides. 3 + 3 + 1 + 3 = 10.",
+  "citations": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I rode the Mako, Kraken, and Manta rollercoasters all in one night at SeaWorld San Diego in July."
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I rode Space Mountain: Ghost Galaxy three times at Disneyland on September 24th during Mickey's Halloween Party, and it was a blast!"
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I rode the Xcelerator rollercoaster at Knott's Berry Farm on October 8th and it's still one of my favorite thrill rides."
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0011",
+      "event_id": "e0004_0010",
+      "quote": "I rode the Revenge of the Mummy rollercoaster three times in a row at Universal Studios Hollywood on October 15th, and it was such a thrill!"
+    }
+  ],
+  "uncertainty": "Low to moderate. The SeaWorld count assumes you rode each of the three coasters once, since you only said you rode all three in one night. The Xcelerator count assumes a single ride. Several differently worded searches turned up no other rollercoaster rides in this period, but a missed search result doesn't prove there were none. Of the four source scenes, I opened only the Disneyland one in full. The other three quotes come from original user messages that the search returned verbatim.",
+  "tool_failure_status": "No tool failures. One search with an event-date filter returned no results. That looks like a filter or indexing limit, not a tool error, and the same kind of search without the filter returned results."
+}
+```

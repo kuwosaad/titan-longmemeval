@@ -1,0 +1,26 @@
+I have verified both operands in their original source scenes:
+
+- **Facebook ad campaign:** The user stated in conversation0038 that the previous campaign "reached around 2,000 people" — corroborated independently in conversation0039 ("reached approximately 2,000 people and produced 50 clicks").
+- **Instagram influencer collaboration:** The user stated in conversation0039 that the influencer "promoted my product to her 10,000 followers."
+
+No later statements contradict or update these figures before the reference date of 2023/05/30. The two numbers are from distinct campaigns (a Facebook ad and an Instagram influencer post), so the combined reach is ~2,000 + 10,000 = ~12,000 people. Note the 10,000 figure is the influencer's follower count (i.e., audience size promoted to) rather than a reported measured reach, and both figures are user-approximations ("around," "approximately").
+
+```json
+{
+  "answer": "Approximately 12,000 people in total. The Facebook ad campaign reached around 2,000 people, and the Instagram influencer collaboration promoted the product to the influencer's 10,000 followers, giving a combined total of about 12,000. Caveat: the influencer figure is the size of her follower audience promoted to (as stated by the user) rather than a measured ad-style reach count, and both figures are user-stated approximations.",
+  "citations": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "By the way, my previous ad campaign, which ran for five days, reached around 2,000 people."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I recently collaborated with an influencer who promoted my product to her 10,000 followers, and it was a great success."
+    }
+  ],
+  "uncertainty": "Moderate-low. Both operands are directly scene-grounded in the user's own statements, and the 2,000-person ad reach is independently corroborated in conversation0039. However, the 10,000 figure represents the influencer's follower count (audience promoted to) rather than a verified number of people who actually saw the promotion, and both figures are approximations. If 'reached' is interpreted strictly as measured reach, the influencer component is unknown and only the ~2,000 ad reach is firmly established.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned complete evidence (evidence_status: complete on all opened scenes)."
+}
+```

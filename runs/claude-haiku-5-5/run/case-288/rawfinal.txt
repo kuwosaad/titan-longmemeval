@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "Not established. I found no record of jewelry received last Saturday (2023-03-04). The only item received that day was a crystal chandelier from the user's aunt, which is not jewelry. If the question is loosely pointing at that gift, the source is the user's aunt.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0036",
+      "recorded": "2023-03-04T16:45:00+00:00",
+      "exact_quote": "I also got a stunning crystal chandelier from my aunt today, which used to belong to my great-grandmother - it's got intricate etchings and sparkling droplets that catch the light."
+    }
+  ],
+  "uncertainty": "'Last Saturday' is interpreted as 2023-03-04, the most recent Saturday before the reference date Thu 2023-03-09. The only Titan record of receiving something from a person in that window is a chandelier, not jewelry, so the jewelry premise is unsupported. Searches for necklace, ring, bracelet, earrings, pendant, brooch, and general gift terms over 2023-02-25 to 2023-03-09 and across all dates returned no jewelry receipt. The recorded timestamp is a UTC ingestion-style time, and the source says only 'today', so the exact day is inferred from that timestamp. Retrieval misses are not proof of absence.",
+  "tool_failure_status": "No tool failures. Ran 9 searches (queries and date windows as above), 2 recent calls, and 1 scene read with 1 neighbor. All returned data."
+}
+```

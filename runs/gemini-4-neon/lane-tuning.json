@@ -1,0 +1,105 @@
+{
+  "phase": "selected",
+  "lanes": 4,
+  "history": [
+    {
+      "lanes": 8,
+      "elapsed_seconds": 345,
+      "accepted_requests": 46,
+      "provider_error_count": 7,
+      "provider_errors": [
+        {
+          "caseid": "case-080",
+          "at": 1795377240.5659032,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-087",
+          "at": 1795377238.922198,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-087",
+          "at": 1795377241.928015,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-086",
+          "at": 1795377239.704764,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-086",
+          "at": 1795377242.800148,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-082",
+          "at": 1795377243.8197591,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-085",
+          "at": 1795377245.908216,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        }
+      ]
+    },
+    {
+      "lanes": 6,
+      "elapsed_seconds": 601,
+      "accepted_requests": 78,
+      "provider_error_count": 3,
+      "provider_errors": [
+        {
+          "caseid": "case-095",
+          "at": 1795377850.375715,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-094",
+          "at": 1795377840.588429,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        },
+        {
+          "caseid": "case-096",
+          "at": 1795377849.9948318,
+          "http_status": 429,
+          "spend_limit": false,
+          "status": "RESOURCE_EXHAUSTED"
+        }
+      ]
+    },
+    {
+      "lanes": 5,
+      "elapsed_seconds": 315,
+      "accepted_requests": 52,
+      "provider_error_count": 1,
+      "provider_errors": [
+        {
+          "caseid": "case-098",
+          "at": 1795378155.852941,
+          "network_error": "TimeoutError"
+        }
+      ]
+    }
+  ]
+}

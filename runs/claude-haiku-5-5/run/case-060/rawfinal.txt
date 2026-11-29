@@ -1,0 +1,17 @@
+```json
+{
+  "answer": "The memory does not name a shampoo brand. The only shampoo you mention is a lavender-scented shampoo you picked up on a whim at Trader Joe's, which you said has done wonders for your hair (recorded 2023-05-22). Trader Joe's is the store, not a brand name. Treat this as your current shampoo only as of that date, since I found no later mention of switching.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0010",
+      "recorded": "2023-05-22T08:57:00+00:00",
+      "quote": "I've been using a lavender scented shampoo that I picked up on a whim at Trader Joe's, and it's been doing wonders for my hair."
+    }
+  ],
+  "uncertainty": "The specific brand name is not recorded anywhere I could find. The latest shampoo mention is from 2023-05-22, about eight days before the 2023-05-30 reference date. Searches for later switches or changes in the 2023-05-22 to 2023-05-30 window returned nothing about shampoo. Whether this is still your current shampoo as of 2023-05-30 is inferred, not confirmed. The memory brief's wording about improved hair is a memory-layer summary; the scene text is the source.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results."
+}
+```

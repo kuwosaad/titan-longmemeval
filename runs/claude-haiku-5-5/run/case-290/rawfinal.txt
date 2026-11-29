@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Your parents. The best match is the Queen with Adam Lambert concert at the Prudential Center in Newark, NJ, which you attended with your parents. The conversation that mentions it was recorded 2023-04-15, the Saturday before the 2023-04-22 reference date. The concert's exact date is not stated, so this is a likely match rather than a confirmed one.",
+  "citations": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "actually just saw them live with Adam Lambert at the Prudential Center in Newark, NJ with my parents"
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I just got back from a music festival in Brooklyn with a group of friends, featuring a lineup of my favorite indie bands"
+    }
+  ],
+  "uncertainty": "(1) The Queen concert's date is not stated. Its only anchor is the 2023-04-15T03:11 UTC recording time, which is about 23:11 on 2023-04-14 in US Eastern time, and the user only says 'just saw them.' I inferred it was the event in question, but the event date itself is unverified. (2) The alternative is the Brooklyn music festival with a group of friends, but it was reported on 2023-04-01 ('just got back'), so it most likely falls outside 'last Saturday' (2023-04-15). A separate 2023-04-15 mention of the Brooklyn festival in conversation0016 gives no companions. (3) 'Last Saturday' is interpreted as 2023-04-15. No search turned up a Saturday-dated event with companions in the 2023-04-08 to 2023-04-22 window besides the Queen concert.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results. One search with date_basis=event returned zero results, which is a retrieval miss rather than a failure."
+}
+```

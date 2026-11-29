@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You've used three different food delivery services recently: (1) Domino's Pizza, which you said you had three times the week before the May 22, 2023 conversation; (2) Uber Eats, which you said took over your weekends (May 27, 2023); and (3) Fresh Fusion, a new service with pre-made meals that you mentioned finding (May 30, 2023).",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I've been relying on food delivery services a lot lately - I had Domino's Pizza three times last week!"
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "By the way, my weekends have been all about Uber Eats lately, it's been a lifesaver."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I've been really busy lately and have been relying on food delivery services, like this new one I found called Fresh Fusion - they have some great pre-made meals."
+    }
+  ],
+  "uncertainty": "Low to moderate. All three services come from your own words in the source scenes. I searched for other services (DoorDash, Grubhub, Postmates, Instacart, HelloFresh, takeout) and found nothing. That doesn't prove you never mentioned another one. Domino's is a pizza chain rather than a delivery app, but you described it as one of the food delivery services you used, so I counted it.",
+  "tool_failure_status": "none"
+}
+```

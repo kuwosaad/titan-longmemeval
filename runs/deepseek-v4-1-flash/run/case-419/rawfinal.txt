@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "Wednesday. You met your language exchange tutor Juan on Wednesday evenings — he was your Colombian conversation partner at a local language school, where he helped with your Spanish pronunciation and grammar while you helped him with English vocabulary. In the same session you first wavered (you were 'pretty sure it's not Thursday' and wondered 'Tuesday or Thursday?'), but you then recalled and confirmed: 'Now I remember! My language exchange class with Juan is on Wednesday evening.' No later memory revises that day before the 2023/06/20 reference date.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "exact_quote": "I had a language exchange class at a local language school, where I'm paired with a Colombian tutor named Juan. We meet every Wednesday evening, and he helps me with my Spanish pronunciation and grammar while I assist him with his English vocabulary. Now I remember! My language exchange class with Juan is on Wednesday evening."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "exact_quote": "I remember that Juan and I always meet in the evening, and I usually have dinner plans with friends on Thursdays. I'm pretty sure it's not Thursday."
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0005",
+      "event_id": "e0013_0004",
+      "exact_quote": "I'm trying to remember when I meet with Juan. I know it's a weekday, but I'm not sure which one. Is it Tuesday or Thursday?"
+    }
+  ],
+  "uncertainty": "Low for the weekday itself: it comes from the user's own explicit, self-corrected recollection ('Now I remember!') in a single session (conversation0013, recorded 2023-05-20), and searches filtered to dates after 2023-05-20 returned no further mention of Juan or any rescheduling, so nothing contradicts Wednesday. Residual caveats: (1) the statement is unverified user recollection rather than an external calendar record — the assistant in that session explicitly had no schedule access; (2) the question's wording 'previous' tutor is not supported by any memory of a different or replacement tutor — Juan is the only language exchange tutor on record, so 'previous' is treated as loose phrasing relative to the 2023/06/20 reference date; (3) a later memory (conversation0022, 2023-05-28) mentions trouble sleeping 'on Tuesdays and Thursdays after evening classes,' but that is a separate, unnamed evening-class context and not evidence about Juan's class day; (4) the exact time-of-day qualifier is 'evening,' which is consistent across this session.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls (search x4, scene x3) returned successfully; one date-filtered search for 'Juan' after 2023-05-21 returned zero results, which is an empty result rather than a failure."
+}
+```

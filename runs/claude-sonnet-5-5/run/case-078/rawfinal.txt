@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "3 different doctors: Dr. Smith (primary care physician), Dr. Patel (ENT specialist) and Dr. Lee (dermatologist).",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I recently had a UTI and was prescribed antibiotics by my primary care physician, Dr. Smith"
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0007",
+      "event_id": "e0012_0006",
+      "quote": "I've also been dealing with some nagging sinus issues, which is why I saw Dr. Patel, the ENT specialist, who diagnosed me with chronic sinusitis."
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "I just got back from a follow-up appointment with my dermatologist, Dr. Lee, to get a biopsy on a suspicious mole on my back"
+    }
+  ],
+  "uncertainty": "The count covers only doctors the user named and said they saw: Dr. Smith, Dr. Patel and Dr. Lee. The user also mentions an upcoming colonoscopy consultation, but no doctor is named and no visit is described as having happened, so I did not count it. Searches for other doctor types (dentist, cardiologist, eye doctor and similar) found no further doctors, though a search miss is not proof that none exist. The user plans follow-ups with Dr. Patel and with their primary care physician, but those are not new doctors.",
+  "tool_failure_status": "No tool failures."
+}
+```

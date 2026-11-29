@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "Per Titan memory, you attended the Imagine Dragons concert at the Xfinity Center. You stated it yourself: \"I just remembered I went to an amazing Imagine Dragons concert recently, it was at the Xfinity Center on June 15th - what a show!\" (recorded 2023-05-24, conversation0023). The assistant echoed it back as \"June 15th: Imagine Dragons at Xfinity Center (you've already attended this one!)\", and in the very next exchange you described the show (\"They played all their hits, including Radioactive and Demons\"), confirming attendance. Memory does not state the city/state of the venue; Xfinity Center (Mansfield, MA) is the well-known Boston-area amphitheater, consistent with your statement that you are open to traveling \"within a few hours of Boston,\" but that city detail is inference, not a remembered fact. One date caveat: the show was described as a recent past event, yet the stated date of June 15 falls after the 2023-05-24 conversation date (and after the 2023-05-30 reference date), so the year of that June 15 is uncertain — the venue itself is unaffected.",
+  "citations": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0002",
+      "quote": "Oh, and I just remembered I went to an amazing Imagine Dragons concert recently, it was at the Xfinity Center on June 15th - what a show!"
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0003",
+      "quote": "* June 15th: Imagine Dragons at Xfinity Center (you've already attended this one!)"
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0005",
+      "event_id": "e0023_0004",
+      "quote": "They played all their hits, including Radioactive and Demons. The lead singer's energy was infectious!"
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0007",
+      "event_id": "e0023_0006",
+      "quote": "I'm open to traveling within a few hours of Boston, and I'm not picky about the festival type."
+    }
+  ],
+  "uncertainty": "High confidence on the venue (Xfinity Center), which is directly stated by the user and restated by the assistant, and corroborated by the user's follow-up account of the show. Lower confidence on two details: (1) the city — memory only says \"Xfinity Center\"; the Mansfield, MA identification is an inference from the Boston-area context, not stated evidence; (2) the date — \"June 15th\" was given as a recent past show but postdates the 2023-05-24 capture date, so the year is unresolved (possibly a misremembered date or a prior year's June 15). No conflicting venue appears anywhere in retrieved memory.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent-style retrieval calls succeeded; scene evidence_status was 'complete' with no missing source events."
+}
+```

@@ -1,0 +1,28 @@
+{
+  "answer": "$5 off your next FreshMart purchase. That is based on a 500-point balance at a rate of 100 points per $1 discount. This is a user-stated figure, not a verified balance.",
+  "citations": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0005",
+      "event_id": "e0031_0004",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T06:17:00+00:00",
+      "quote": "I've been trying to shop at FreshMart more often since, you know, 500 points gets me a $5 discount on my next purchase."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-27T06:17:00+00:00",
+      "quote": "I meant FreshMart, it's my local grocery store. I have some points there and every 100 points translate to a $1 discount on my next purchase."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-24T00:15:00+00:00",
+      "quote": "I just reached 500 points, the minimum points required for a discount at FreshMart. I'm looking forward to saving some money on my next purchase."
+    }
+  ],
+  "uncertainty": "The 500-point balance and the 100-points-per-$1 rate are both user-stated and unverified. The balance was first reported on 2023-05-24 and restated on 2023-05-27; I found no later message about spending or redeeming points, but that does not prove none happened. The reference date is 2023-05-30, so the balance could have changed since 2023-05-27. The assistant in these sessions said FreshMart is not a real chain, but that does not affect the stated discount terms. I found no stated cap, expiry, or minimum-spend rules for the discount. I could not check the live loyalty program, so the figure reflects what the user reported.",
+  "tool_failure_status": "No tool failures. Searches and scene reads completed normally."
+}

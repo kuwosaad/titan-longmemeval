@@ -1,0 +1,22 @@
+{
+  "answer": "Across the charity events recorded in memory, the total is $5,850, combining three distinct events: (1) a charity walk — you raised $250 through sponsors; (2) a charity yoga event you helped organize — it raised $600 for a local animal shelter; (3) a Bike-a-Thon for Cancer Research you participated in — your team raised $5,000. Important caveats: only the $250 is explicitly described as money *you* personally raised; the $5,000 is framed as what your *team* raised, and the $600 is the event's total proceeds for the shelter (you helped organize it rather than being credited with raising it alone). So $5,850 is the total funds raised across those events as you described them, while the amount you personally solicited is only clearly documented as $250 (plus an organizing role in the $600 event). All three amounts come from user statements made on 2023-05-01 (event dates are only loosely given as 'recently'/'just'), and I found no other charity fundraising events in memory; a retrieval miss cannot fully rule out additional unmentioned events.",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "By the way, I recently participated in a charity walk and managed to raise $250 through sponsors, which got me thinking about the impact of my daily habits on the community and environment."
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "By the way, I just helped organize a charity yoga event that raised $600 for a local animal shelter."
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "quote": "By the way, speaking of charity events, I recently participated in a Bike-a-Thon for Cancer Research and my team managed to raise $5,000!"
+    }
+  ],
+  "uncertainty": "Attribution is the main ambiguity: $5,000 was the team total (not stated as the user's personal amount) and $600 was the event's total proceeds that the user helped organize, so a strict 'money I personally raised' reading could yield $250 (or $850 counting the sponsored walk plus the yoga event's proceeds) instead of $5,850. Event dates are only described as 'recently'/'just' relative to the 2023-05-01 conversations, so timing is approximate. Completeness is based on searches of Titan memory (charity/fundraising/sponsor/donation probes across all sessions 0001–0047); no other charity fundraising event with an amount was found, but absence cannot be proven exhaustively.",
+  "tool_failure_status": "none — all search, recent, and scene calls succeeded and returned complete scene evidence"
+}

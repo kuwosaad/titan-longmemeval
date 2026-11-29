@@ -1,0 +1,37 @@
+{
+  "answer": "4 different cuisines. (1) Indian: you learned to make chicken tikka masala in a class on Indian cuisine. (2) Vegan: you took a vegan cuisine class and learned to make vegan lasagna with a cashew-based ricotta. (3) Korean: you tried a bibimbap recipe from your cooking class's online recipe library, and you also learned to make kimchi at a fermentation workshop. (4) Ethiopian: you tried a new Ethiopian restaurant 'last week' (said on 2023-05-24) and loved it. After that you planned to cook misir wot and injera, but I found no record that you actually made them. The fermentation workshop (sauerkraut and kimchi) is a technique, not a separate cuisine. Thai food at Pok Pok only came up as restaurant suggestions, with no sign you went, so I didn't count it.",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I learned how to make a perfect chicken tikka masala in a class on Indian cuisine, so that's definitely on the menu."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "quote": "I recently attended a class on vegan cuisine, where I learned how to make a delicious vegan lasagna with a cashew-based ricotta cheese substitute."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I just tried out a recipe for Korean bibimbap from the cooking class's online recipe library, and it was amazing."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0007",
+      "event_id": "e0047_0006",
+      "quote": "I recently attended a workshop on fermentation at a local food co-op, where I learned how to make my own sauerkraut and kimchi."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I tried out a new Ethiopian restaurant in town last week and loved it!"
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0003",
+      "event_id": "e0020_0002",
+      "quote": "I think I'll try out the Ethiopian-inspired dishes, especially the misir wot."
+    }
+  ],
+  "uncertainty": "Medium-low. The count depends on how cuisines are grouped. Ethiopian counts because you 'tried it out' at a restaurant, but cooking it was only planned. If only cooking counts, the answer is 3 (Indian, vegan, Korean). The exact class dates aren't stated; the mentions fall between 2023-05-24 and 2023-05-30. My searches for Thai, Japanese, Mexican, Italian and French cooking found nothing you made or learned.",
+  "tool_failure_status": "none"
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "A month ago (on 2023-03-19), you participated in the \"Walk for Hunger\" charity event. You walked 5 kilometers together with colleagues from work to raise money for the local food bank. The conversation recorded that day indicates you had done it 'today' (2023-03-19) and that you had been doing a lot of charity events lately.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just did the \"Walk for Hunger\" charity event today with my colleagues from work, walking 5 kilometers to raise money for the local food bank, and I want to refuel with something nutritious."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0007",
+      "event_id": "e0028_0006",
+      "quote": "I've been doing a lot of charity events lately, and it's always great to have a healthy breakfast to start the day. Speaking of which, do you have any tips on how to stay hydrated during long walks like the \"Walk for Hunger\" event I did today?"
+    }
+  ],
+  "uncertainty": "The event date is anchored to the user's statement 'today' in a conversation recorded 2023-03-19T15:44:00+00:00, which is exactly 30 days before the 2023-04-18 reference date, so the 'a month ago' match is strong. Minor caveat: the date derives from the conversation record timestamp rather than an explicit user-stated calendar date for the walk itself.",
+  "tool_failure_status": "none"
+}

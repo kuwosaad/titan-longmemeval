@@ -1,0 +1,27 @@
+{
+  "answer": "You currently own four bikes: a road bike, a mountain bike, a commuter bike, and a new hybrid bike you purchased recently. Earlier (February 2023) you had three bikes; you added the hybrid bike before your Oct 2023 road trip, bringing the total to four.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "exact_quote": "Since I'll have four bikes with me, I'll make sure to book the accommodations with bike storage in advance to ensure they can accommodate all my bikes. By the way, speaking of bikes, I just got a new one recently, so I'll actually have four bikes with me on this trip - my road bike, mountain bike, commuter bike, and a new hybrid bike I just purchased."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "exact_quote": "By the way, I'll have my road bike, and I'm planning to bring all my bikes,l, so I'll need to find accommodations with bike storage."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "exact_quote": "I'm thinking of bringing them along on the trip, but I'm not sure if I should bring my clipless pedals as well or just stick with the platform pedals on my hybrid bike."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0007",
+      "event_id": "e0006_0006",
+      "exact_quote": "I've also been using my mountain bike for trail rides and my commuter bike for daily commutes. By the way, I currently have three bikes, and I'm wondering if that's too many."
+    }
+  ],
+  "uncertainty": "Low-moderate. The count of four comes from the most recent bike-related statements in memory (recorded 2023-10-10), 17 days before the reference date; the three-bike baseline is from 2023-02-22. No evidence was found of any bike being sold, given away, or added between 2023-10-10 and 2023-10-27, but memory contains no bike conversation in that window, so a silent change cannot be fully excluded. Observed Titan limitation: date-bounded searches (both --date_basis event and capture) did not reliably restrict results to the requested window (out-of-range records were returned; one date-bounded query returned zero hits), so the chronology above was reconstructed from returned timestamps rather than from working date filters.",
+  "tool_failure_status": "No tool errors; searches/scene reads all returned successfully. Minor behavioral issue: search date_from/date_to filtering appeared ineffective/inconsistent (0 results for an in-range query, out-of-range results for another)."
+}

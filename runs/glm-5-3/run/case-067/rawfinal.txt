@@ -1,0 +1,41 @@
+Investigation complete. All Korea-related evidence in the memory corpus has been covered: two conversations about a *planned* Korea trip (no duration ever stated, no bookings made) and no record of any completed Korea visit. The only past-trip durations recorded are for Japan, which may be the source of confusion in the question.
+
+```json
+{
+  "answer": "There is no record of you having been in Korea for any length of time as of 2023/05/30. The only Korea-related memories are a still-pending plan: on 2023-05-24 you said you were planning to travel solo from Tokyo to Seoul in July 2023 with flexible travel dates (no dates, duration, or bookings ever stated), and on 2023-05-25 you said you were 'actually thinking of visiting South Korea' as a possible destination after Japan. No duration for that trip was ever specified in any scene. It is possible you are thinking of your Japan trips, for which durations do exist: you spent two weeks traveling solo around Japan (a few months before 2023-05-25), took a three-day trip to a Japanese city with language-school friends last month, and have lived in Tokyo for nine months (as of 2023-05-21).",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "exact_quote": "I'm planning to travel to Seoul in July, and I'm flexible with my travel dates. I'll be flying from Tokyo, and it's just me traveling."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0009",
+      "event_id": "e0019_0008",
+      "exact_quote": "I'm thinking of staying in the Myeong-dong area. I've heard it's very convenient for tourists and has a lot of shopping and dining options."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0009",
+      "event_id": "e0023_0008",
+      "exact_quote": "I'm actually thinking of visiting South Korea. I've heard great things about Seoul and the food there. Do you have any recommendations for must-try dishes or restaurants in Seoul?"
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0002",
+      "exact_quote": "I actually visited Fushimi Inari Shrine when I was in Japan a few months ago. I spent two weeks traveling solo around the country and it was an incredible experience."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0011",
+      "event_id": "e0019_0010",
+      "exact_quote": "I took a trip with friends from my language school to a city in Japan last month, and it was an amazing experience. We spent three days exploring the city, trying all sorts of delicious food, and attending a traditional tea ceremony."
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "exact_quote": "it's been 9 months since I moved here and I'm still discovering new things about the city."
+    }
+  ],
+  "uncertainty": "Moderate. Within the recorded memory window (2023-05-20 to 2023-05-30), no completed Korea trip and no stated Korea-trip duration exist; extensive probes across both memory streams (Korea, Seoul, Busan, Korean food/culture, past-trip phrasings, and full date-range sweeps) returned no such evidence. It remains possible that a past Korea visit predates the memory window or was never discussed, so the duration cannot be confirmed as 'never happened' — only 'not recorded'. If the question refers to the upcoming July Seoul trip, its length is undetermined: travel dates were explicitly described as flexible and no booking decision had been made. The 'two weeks' and 'three days' durations on record apply to Japan, not Korea, and should not be attributed to a Korea stay.",
+  "tool_failure_status": "Two scene reads returned 'scene not found' errors for non-existent scene IDs (conversation0019:scene:e0019_0013, conversation0023:scene:e0023_0013, conversation0023:scene:e0023_0012); these were probes for scenes beyond the end of those sessions and did not impede the investigation. All search and successful scene calls functioned normally; no other tool failures occurred."
+}
+```

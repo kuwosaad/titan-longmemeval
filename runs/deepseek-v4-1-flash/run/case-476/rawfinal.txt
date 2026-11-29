@@ -1,0 +1,16 @@
+Investigation complete. The evidence is unambiguous and confined to a single scene.
+
+```json
+{
+  "answer": "The Soviet cartoon was \"Nu, pogodi!\" (Ну, погоди! — roughly \"Well, just you wait!\"). In the prior conversation about political propaganda and humor, it was listed as item 4 under \"Soviet propaganda\" as an example of a \"popular Soviet cartoon\" that \"mocked Western culture and portrayed the Soviet Union as superior.\" Note: this is a recollection of what the assistant stated in that 2023-05-29 conversation (source_agent: benchmark), not an independently verified fact about the cartoon — the user's framing (\"mocked Western culture\") matches the assistant's original characterization, which should be treated as an unverified historical claim rather than an established one.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0001",
+      "exact_quote": "4. Soviet propaganda: Soviet propaganda also used humor and satire to criticize Western powers and promote Communist ideology. One example is the popular Soviet cartoon, \"Nu, pogodi!\" which mocked Western culture and portrayed the Soviet Union as superior."
+    }
+  ],
+  "uncertainty": "Low for the identification of the cartoon name as it appeared in memory (single, complete, unambiguous scene). Higher for the substantive claim itself: the description \"mocked Western culture and portrayed the Soviet Union as superior\" is an assistant-generated assertion from a 2023-05-29 chat (recorded 2023-05-29T06:16:00Z, session conversation0040, source_agent benchmark, verification_status unverified), not independently verified, and \"Nu, pogodi!\" is more generally known as a Soviet/Russian animated children's series whose actual political content is debatable. The user's paraphrase \"mocked Western culture\" mirrors this unverified assistant framing rather than confirming it. No other session in memory mentions a Soviet cartoon, so there is no competing or conflicting candidate to reconcile.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent-adjacent calls succeeded; the cited scene reported evidence_status \"complete\" with no missing source event IDs."
+}
+```

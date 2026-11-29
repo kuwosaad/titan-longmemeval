@@ -1,0 +1,64 @@
+```json
+{
+  "answer": "I don't have a record of your bedroom's actual layout (dimensions, window/door/outlet positions, or which pieces you own), so treat this as tips tuned to what your history does say about that room. Four grounded considerations:\n\n1) Protect the Wi-Fi path — this is the biggest one. Your bedroom sits ~20 ft from the Asus RT-AC68U in the living room with 'a couple of walls in between,' and the room already has weak coverage: your laptop and a smart speaker in the bedroom 'both experience slow speeds and occasional disconnections.' Advice you were given on 2023-05-21 and seemed to accept was explicitly layout-dependent: don't put the router/gear 'on the floor or behind furniture, as this can weaken the signal,' and 'Move any large furniture or appliances away from the path between the router and bedroom.' So when you rearrange, avoid stacking the tall/heavy pieces (dresser, shelving, bookcase) against the wall or in the line between the living room and the bedroom, keep the router high and unobstructed, and consider shifting the range extender to a more central point between router and bedroom. You said you'd try raising the router — I see the intent, not confirmation it was done, so check that before you move things around it.\n\n2) Plan the new dresser's footprint first. You're working on a mid-century modern walnut dresser (satin finish, brass accents, simple knobs) intended to replace your current bedroom dresser. Since it's a new/being-built piece with an unknown final size, measure the wall run plus drawer-swing/clearance before you commit to a bed position — otherwise you'll rearrange twice.\n\n3) Make the layout serve your sleep goal. You're trying to get back on track with sleep and cut pre-bed screen time, and the main obstacle is 'stopping mid-show' (one night you went to bed at 12:45 AM after a Netflix show). Two concrete layout moves: keep the TV/screen out of direct line of sight from the pillow if it lives in the bedroom, and put a nightstand plus warm, dimmable light within arm's reach of the bed — you read a self-help book 20-30 min before sleep, and you have smart bulbs + an Echo Show, so a voice-triggered 'dim for bedtime' scene is easy to wire to that spot. Standard sleep-environment advice you were given is a dark, quiet room at roughly 60-67°F, which also argues for keeping the bed off heating vents/radiators and away from a bright window.\n\n4) Reuse the zoning approach you already liked. You responded well to 'assigning zones' when organizing the bathroom cabinets — apply the same logic: sleep zone (bed/nightstand/lamp), dressing zone (dresser + mirror + laundry), and keep the tech cluster (Echo Show/smart speaker/laptop, i.e. the Wi-Fi-hungry devices) together where signal is strongest rather than scattered to the far corner.\n\nOrder of operations I'd suggest: (a) test Wi-Fi on your phone at a few candidate spots in the room first, (b) mark the router→bedroom sightline as a no-tall-furniture corridor, (c) place the bed, (d) place the new dresser against the least obstructive wall, (e) add lamp/nightstand for the reading habit.\n\nUnknowns I could not resolve from memory: bedroom size/shape, existing furniture inventory, whether there's a TV in the bedroom (the show could be watched elsewhere), and whether the router was ever actually moved higher.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "The bedroom is about 20 feet away, with a couple of walls in between. I've got a range extender in the living room, which helps with coverage, but the signal is still a bit weak in the bedroom. I've got a laptop and a smart speaker connected to the Wi-Fi in the bedroom, and they both experience slow speeds and occasional disconnections."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0003",
+      "quote": "Avoid placing it on the floor or behind furniture, as this can weaken the signal."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0003",
+      "quote": "Move any large furniture or appliances away from the path between the router and bedroom."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "I'll try moving the router to a higher location and see if that helps. I've also been meaning to update the firmware, so I'll do that too."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm looking for some mid-century modern design inspiration for a new bedroom dresser to replace my new one"
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0011",
+      "event_id": "e0034_0010",
+      "quote": "I think I'll go with brass accents and simple knobs."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "quote": "I've been trying to cut down on screen time before bed, but it's hard when I'm in the middle of a good show."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0002",
+      "quote": "I was thinking about how late I stayed up last night watching that new TV show on Netflix, and I realized I went to bed at 12:45 AM, which is way later than my usual bedtime."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0007",
+      "event_id": "e0036_0006",
+      "quote": "I've actually been reading a self-help book already, the one I got last month. It's been really helping me unwind before bed, and I've been reading it for 20-30 minutes before sleep."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0001",
+      "quote": "Keep your bedroom at a cool temperature, as a cooler body temperature can promote better sleep. Aim for a temperature between 60-67°F (15-19°C)."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "I like those tips, especially the one about assigning zones."
+    }
+  ],
+  "uncertainty": "Moderate. The Wi-Fi/dresser/sleep facts are directly scene-grounded (2023-05-21 through 2023-05-27). However: (1) nothing in memory describes the bedroom's size, shape, wall/outlet layout, or current furniture set, so all placement advice is conditional; (2) the router relocation ('I'll try moving the router to a higher location') is a stated intent as of 2023-05-21 with no confirmation of execution — do not assume it's done; (3) whether the TV/streaming happens in the bedroom is inferred from 'in the middle of a good show' + a 12:45 AM bedtime, not stated; (4) the sleep-environment temperature/light guidance is assistant advice from 2023-05-27, not a user preference, so it's presented as general guidance rather than a remembered personal rule; (5) the walnut dresser is a design/build project with no recorded dimensions or delivery date, so its footprint is unknown; (6) the Star Wars action figures / 1893 Morgan dollar collection (2023-05-22) was about display in general — I found no evidence it's in the bedroom, so I did not factor it into the layout. Memory coverage runs 2023-05-20 to 2023-05-29; no retrieval gap or tool error affected these conclusions.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete evidence (evidence_status: complete for every cited scene; no missing_source_event_ids)."
+}
+```

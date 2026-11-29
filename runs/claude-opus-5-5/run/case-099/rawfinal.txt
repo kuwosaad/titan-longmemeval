@@ -1,0 +1,13 @@
+```json
+{
+  "answer": "The average age is 59.6. The five ages you've mentioned are you at 32, your mom at 55, your dad at 58, your grandma at 75 and your grandpa at 78. They add up to 298, and 298 divided by 5 is 59.6. One thing to check: on 2023-05-20 you said a grandmother passed away in March. Two days later, on 2023-05-22, you said 'my grandma is 75' in the present tense, so the 75-year-old may be a different grandmother. I counted her because you used the present tense. If you only count the four people with a confirmed current age (you, your parents and your grandpa), the average is 55.75.",
+  "citations": [
+    {"scene_id": "conversation0025:scene:e0025_0001", "event_id": "e0025_0000", "quote": "I just turned 32 on February 12th"},
+    {"scene_id": "conversation0016:scene:e0016_0001", "event_id": "e0016_0000", "quote": "my mom is 55 and my dad is 58"},
+    {"scene_id": "conversation0006:scene:e0006_0001", "event_id": "e0006_0000", "quote": "My grandma is 75 and my grandpa is 78"},
+    {"scene_id": "conversation0000:scene:e0000_0007", "event_id": "e0000_0006", "quote": "I'm so glad I got to spend some quality time with her watching that show before she passed away in March."}
+  ],
+  "uncertainty": "Low for the math, moderate for who's included. All five ages are your own words, given between 2023-05-22 and 2023-05-26, and no later updates turned up. A grandmother who died in March was mentioned before the 'grandma is 75' statement, so it's possible the 75-year-old grandma has also passed or is a different person. Only one grandma and one grandpa have stated ages, so other grandparents may exist without ages on record.",
+  "tool_failure_status": "No tool failures; all searches and scene reads succeeded."
+}
+```

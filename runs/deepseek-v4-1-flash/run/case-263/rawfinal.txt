@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "About 11.5 weeks — 81 days, or 11 weeks and 4 days (roughly 12 weeks if counting calendar weeks). You said you had 'finally recovered from the flu today' on 2023-01-19, and you reported going on your '10th jog outdoors today' on 2023-04-10. January 19 + 81 days = April 10, i.e. 81 ÷ 7 ≈ 11.6 weeks.",
+  "reasoning": "Two anchors, each stated by the user with 'today' on the recording day of that session: (1) flu recovery on 2023-01-19 (Thursday), repeated later in the same session as 'Since I just recovered from the flu'; (2) 10th outdoor jog on 2023-04-10 (Monday). No other illness/recovery episode and no other jog-count statement exists in memory (later sessions through 2023-04-10 contain no jog-number update), so these are the only viable operands. Arithmetic: 12 days remaining in January + 28 (Feb) + 31 (Mar) + 10 (Apr) = 81 days = 11 weeks 4 days ≈ 11.6 weeks.",
+  "citations": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I'm feeling much better now that I finally recovered from the flu today, and I was thinking about getting back into my exercise routine. Do you have any tips on how to ease into jogging again after a two-week break?",
+      "source_agent": "benchmark",
+      "session_id": "conversation0018",
+      "recorded": "2023-01-19T10:47:00+00:00"
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0011",
+      "event_id": "e0018_0010",
+      "quote": "Since I just recovered from the flu, I'll make sure to take it easy and not overexert myself, especially in the sun.",
+      "source_agent": "benchmark",
+      "session_id": "conversation0018",
+      "recorded": "2023-01-19T10:47:00+00:00"
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning my summer vacation and I was wondering if you could suggest some fun outdoor activities I can do at the beach besides swimming and beach volleyball? Oh, and by the way, I went on my 10th jog outdoors today, and it feels great to be back in shape after a harsh winter.",
+      "source_agent": "benchmark",
+      "session_id": "conversation0039",
+      "recorded": "2023-04-10T20:58:00+00:00"
+    }
+  ],
+  "uncertainty": "Low-moderate. Both dates come from the user's own 'today' statements on the day each session was recorded (2023-01-19 and 2023-04-10), so the interval is bounded to those recording dates rather than to a documented illness-end or run-day timestamp. The '10th jog outdoors' count is anchored by a single statement (no separate run log or earlier numbered jogs exist in memory), so if the user's own count was off, the interval would shift. The day count (81 days) is exact; only the week-unit rounding is a choice (11.6 weeks, or ~11.5 weeks, or ~12 calendar weeks). No competing flu-recovery episode or later jog-count update was found in memory.",
+  "tool_failure_status": "No tool failures. All searches, scene reads (including neighbor expansion), and recent-memory reads returned successfully; one date-bounded search (2023-04-01 onward, event basis) returned zero results but did not error."
+}
+```

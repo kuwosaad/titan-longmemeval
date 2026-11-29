@@ -1,0 +1,33 @@
+```json
+{
+  "answer": "$350,000. You said you got pre-approved for $350,000 from Wells Fargo when you were buying a $325,000 house (conversation0002, recorded 2023-08-11).",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0002",
+      "recorded": "2023-08-11T00:01:00+00:00",
+      "quote": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo. What would be the estimated closing costs for my situation?"
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0003",
+      "source_agent": "benchmark",
+      "session_id": "conversation0002",
+      "recorded": "2023-08-11T00:01:00+00:00",
+      "quote": "Based on your pre-approval amount of $350,000 and the purchase price of $325,000, I'll provide you with a more detailed estimate of your closing costs."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0036",
+      "recorded": "2023-11-30T00:36:00+00:00",
+      "quote": "...it'll be worth it to have a backyard like the one I'll have - remember when I got pre-approved for $400,000 from Wells Fargo?"
+    }
+  ],
+  "uncertainty": "Two different amounts appear. The $350,000 figure is stated by you in the August 2023 conversation, and the assistant repeats it back as your pre-approval amount. The $400,000 figure appears only in a November 2023 message, phrased as a question ('remember when...?'). In that same scene the assistant says it has no memory of a prior mortgage pre-approval, so that scene does not confirm $400,000. A learnings-stream memory ('User said Wells Fargo pre-approved them for a $400,000 mortgage', ts 2023-11-30) does exist, but its underlying source event is empty, so I cannot verify it. Both dates precede the 2023-12-18 reference date. I did not find a correction to $350,000. The memory store cannot confirm whether the $350,000 pre-approval was later revised, and I could not check the actual Wells Fargo documents.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```

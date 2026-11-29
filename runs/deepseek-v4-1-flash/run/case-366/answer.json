@@ -1,0 +1,22 @@
+{
+  "answer": "Your most recent stated personal best in the charity 5K was 25:50. On 2023-05-30 you said you were training for another charity 5K and hoping to beat 'my personal best time of 25:50.' This supersedes the earlier figure of 27:12 that you reported on 2023-05-23 ('I recently set a personal best time in a charity 5K run with a time of 27:12'). Both values come from your own statements; the 25:50 is the later one (7 days after 27:12) and is the latest personal-best figure on record as of the reference date. No race-result report after 2023-05-30 (e.g., an actual finish time for the upcoming charity 5K, or a June 2023 entry) exists in the retrieved memory, so I cannot confirm whether the 25:50 mark still stands as of 2023-06-25; the last user-recorded value is 25:50.",
+  "citations": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm training for another charity 5K run coming up and I was wondering if you could give me some tips on how to improve my endurance. By the way, I'm hoping to beat my personal best time of 25:50 this time around."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "I've been doing some running lately, and I'm happy to say that I recently set a personal best time in a charity 5K run with a time of 27:12."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0011",
+      "event_id": "e0039_0010",
+      "quote": "I'm getting ready for a charity 5K run and I was wondering if you could give me some tips on how to improve my endurance. By the way, I'm hoping to beat my personal best time this time around."
+    }
+  ],
+  "uncertainty": "Moderate. Two distinct user-stated personal-best times exist for the charity 5K: 27:12 (recorded 2023-05-23) and 25:50 (recorded 2023-05-30). I answer 25:50 because it is the later statement and the user framed it as their current personal best while preparing for 'another charity 5K'; 27:12 is reported as belonging to an already-completed charity 5K. Caveats: (a) if the question targets the specific completed charity 5K reported on 2023-05-23, the answer is 27:12; (b) the user never said which race produced the 25:50 mark, so it may or may not have been a charity event; (c) no post-2023-05-30 result or confirmation exists in memory (memory stream appears to end 2023-05-30, so absence of a June entry is a retrieval limit, not proof), and the reference date 2023-06-25 is ~4 weeks after the last recorded data.",
+  "tool_failure_status": "No tool failures. All Titan search, recent, and scene calls returned successfully; no errors, truncations, or missing source events were reported (all cited scenes had evidence_status 'complete')."
+}

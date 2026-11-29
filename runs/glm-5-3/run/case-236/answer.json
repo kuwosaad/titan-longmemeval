@@ -1,0 +1,31 @@
+{
+  "answer": "2 months. The two back-to-back charity events were the '24-Hour Bike Ride' on 2023-02-14 (cycling 4 hours non-stop to raise money for a local children's hospital) followed the very next day by volunteering at the 'Books for Kids' charity book drive on 2023-02-15. From mid-February 2023 to the reference date of 2023-04-18 is 2 months (approximately 2 months and 3 days). No other pair of charity events in memory occurred on consecutive days (other events were the Cancer Research Foundation gala on 2023-01-30 and the Walk for Hunger on 2023-03-19).",
+  "citations": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm feeling a bit tired today, just got back from the \"24-Hour Bike Ride\" charity event, where I cycled for 4 hours non-stop to raise money for a local children's hospital.",
+      "timestamp": "2023-02-14T09:06:00+00:00"
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "Hi! I'm looking for some book recommendations for kids. I volunteered at the \"Books for Kids\" charity book drive event at my local library today, helping to sort and pack over 500 books for underprivileged kids in the neighborhood.",
+      "timestamp": "2023-02-15T19:39:00+00:00"
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "By the way, I attended a charity gala organized by the Cancer Research Foundation at a fancy hotel in downtown today, where the event raises over $100,000 for cancer research.",
+      "timestamp": "2023-01-30T13:00:00+00:00"
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "quote": "I just did the \"Walk for Hunger\" charity event today with my colleagues from work, walking 5 kilometers to raise money for the local food bank, and I want to refuel with something nutritious.",
+      "timestamp": "2023-03-19T15:02:00+00:00"
+    }
+  ],
+  "uncertainty": "Low. Event dates derive from user-stated 'today' statements with session capture timestamps on 2023-02-14 and 2023-02-15, confirming the consecutive-day pair. The count of months (2) involves minor rounding: from Feb 14-15 to Apr 18, 2023 is exactly 2 months and ~3 days, so the answer is 2 whole months. If the question intends calendar-month boundaries (Feb to Apr inclusive) the count could be read as 2, which is the same result. It is assumed no unrecorded charity events exist outside the four found in memory; a retrieval miss cannot fully prove absence, but multiple distinct searches surfaced no additional charity events.",
+  "tool_failure_status": "No tool failures. All search, scene, and neighbor reads completed successfully with complete evidence_status."
+}

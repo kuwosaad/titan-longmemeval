@@ -1,0 +1,21 @@
+Both operands are verified directly in the source scenes. The renovation cost is approximately $20,000 and the countryside property is listed at $200,000, so the renovations equal 10% of the property's price.
+
+```json
+{
+  "answer": "The renovations you plan on your current house (estimated at around $20,000) are 10% of the countryside property's price ($200,000 listing for the 5-acre rural plot): $20,000 / $200,000 = 10%.",
+  "citations": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0011",
+      "event_id": "e0031_0010",
+      "quote": "I'm planning to start the renovation project in the spring, and I'm estimating the cost of the renovations to be around $20,000."
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I'm looking at a 5-acre property. It's listed at $200,000, which seems like a good deal."
+    }
+  ],
+  "uncertainty": "Low. Both figures were stated directly by the user in the source conversations. The renovation cost is a user estimate ('around $20,000') and the property price is a listing price ($200,000), so the exact percentage may shift with actual renovation costs or a final negotiated purchase price, but based on the stated figures the answer is 10%.",
+  "tool_failure_status": "No tool failures occurred; all search and scene calls returned successfully."
+}
+```

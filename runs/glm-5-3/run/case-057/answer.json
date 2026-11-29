@@ -1,0 +1,17 @@
+{
+  "answer": "Your sister Emily lives in Denver, Colorado.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0002",
+      "quote": "I'm thinking of visiting my sister Emily in Denver soon, and I was wondering if you knew any kid-friendly attractions there?"
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0003",
+      "quote": "Have a great time visiting your sister and exploring Denver with the kids!"
+    }
+  ],
+  "uncertainty": "Low. The residence is directly scene-grounded from the user's own statement on 2023-05-20 (Denver, Colorado), and a follow-up search of all later 'Emily' mentions through the reference date (2023-05-30) found no updates about the sister's residence (only a separate 'friend Emily' in a fitness conversation and an unrelated author mention). No street address or more specific location within Denver was recorded, so the answer is at the city level.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully."
+}

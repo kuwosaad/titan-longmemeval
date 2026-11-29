@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "You wake up 30 minutes earlier on Fridays. On Fridays you get up at 6:00 AM, and on other weekdays you get up at 6:30 AM. Both times are things you said yourself. One thing to know: in a travel conversation on 2023-05-27, you also said you were waking up at 7:30 AM every day. Measured against that, Friday would be 90 minutes earlier. I went with 30 minutes because 6:30 AM is the time you gave specifically for weekdays, and the Friday comment came later, on 2023-05-29.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, on Fridays, I like to get a head start, so I wake up at 6:00 AM."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I usually do them right after waking up at 6:30 AM on weekdays."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "quote": "I've been waking up at 7:30 am every day, and I want to make sure I can wake up on time even when I'm traveling."
+    }
+  ],
+  "uncertainty": "Medium-low. Both the Friday time (6:00 AM) and the weekday time (6:30 AM) come straight from your own messages, so the 30-minute gap is well supported. The doubt comes from the 2023-05-27 message where you said you wake at 7:30 AM every day. That message was about traveling and isn't tied to weekdays, so I treated it as weaker evidence. If you meant 7:30 AM as your usual weekday time, the gap would be 90 minutes.",
+  "tool_failure_status": "No tool failures. All searches and scene reads worked."
+}
+```

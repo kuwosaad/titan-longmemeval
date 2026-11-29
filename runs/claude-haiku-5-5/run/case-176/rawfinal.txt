@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "About 50 hours per week during peak campaign seasons. This is the user's stated 40-hour baseline plus a 10-hour weekly increase during peak campaign seasons. This is an inference from two user statements, not a single stated total.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "During peak campaign seasons, I increase my work hours by 10 hours weekly to accommodate the additional workload."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I usually work 40 hours a week, with some weeks being busier than others."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0007",
+      "event_id": "e0019_0006",
+      "quote": "I usually work 40 hours a week, but some weeks can go up to 45 hours or so."
+    }
+  ],
+  "uncertainty": "The 40-hour baseline and the 10-hour peak increase come from user statements dated 2023-05-24 (conversation0019) and 2023-05-29 (conversation0043), both before the 2023-05-30 reference date. No later correction or conflicting figure was found. The '50 hours/week' figure appears in the assistant's resume-phrasing suggestions (scene e0043_0005, 'up to 50 hours/week'), which are assistant-generated wording, not a user-stated total. The '45 hours' figure refers to busier weeks generally, not specifically campaign seasons. Titan memory entries are marked 'unverified', so these answers rest on the source passages rather than independent verification.",
+  "tool_failure_status": "No tool failures. Searches, recent, and scene reads all returned results."
+}
+```

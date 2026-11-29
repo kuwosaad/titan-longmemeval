@@ -1,0 +1,120 @@
+rubric batch-001: complete
+rubric batch-000: complete
+rubric batch-002: complete
+rubric batch-003: complete
+rubric batch-004: complete
+rubric batch-005: complete
+rubric batch-006: complete
+rubric batch-007: complete
+rubric batch-008: complete
+rubric batch-009: complete
+rubric batch-011: complete
+rubric batch-010: complete
+rubric batch-013: complete
+rubric batch-015: complete
+rubric batch-012: complete
+rubric batch-014: complete
+rubric batch-016: complete
+rubric batch-018: complete
+rubric batch-017: complete
+rubric batch-019: complete
+rubric batch-020: complete
+rubric batch-021: complete
+rubric batch-023: complete
+rubric batch-022: complete
+rubric batch-024: complete
+rubric batch-025: complete
+rubric batch-026: complete
+rubric batch-027: complete
+rubric batch-029: complete
+rubric batch-030: complete
+rubric batch-028: complete
+rubric batch-031: complete
+rubric batch-032: complete
+rubric batch-033: complete
+rubric batch-034: complete
+rubric batch-036: complete
+rubric batch-035: complete
+rubric batch-037: complete
+rubric batch-038: complete
+rubric batch-040: complete
+rubric batch-039: complete
+rubric batch-041: complete
+rubric batch-042: complete
+rubric batch-045: complete
+rubric batch-044: complete
+rubric batch-043: complete
+rubric batch-046: complete
+rubric batch-048: complete
+rubric batch-049: complete
+rubric batch-047: complete
+rubric: 50/50 valid batches
+{
+  "cases": 500,
+  "claude_correct": 486,
+  "r5_correct": 477,
+  "rubric_gains": 15,
+  "rubric_losses": 6,
+  "reader_failures": 0,
+  "rubric_judge_failures": 0,
+  "by_category": {
+    "single-session-user": {
+      "n": 70,
+      "claude_correct": 70,
+      "r5_correct": 69,
+      "administrative_zero": 0
+    },
+    "multi-session": {
+      "n": 133,
+      "claude_correct": 125,
+      "r5_correct": 120,
+      "administrative_zero": 0
+    },
+    "single-session-preference": {
+      "n": 30,
+      "claude_correct": 30,
+      "r5_correct": 29,
+      "administrative_zero": 0
+    },
+    "temporal-reasoning": {
+      "n": 133,
+      "claude_correct": 129,
+      "r5_correct": 126,
+      "administrative_zero": 0
+    },
+    "knowledge-update": {
+      "n": 78,
+      "claude_correct": 76,
+      "r5_correct": 77,
+      "administrative_zero": 0
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "claude_correct": 56,
+      "r5_correct": 56,
+      "administrative_zero": 0
+    }
+  },
+  "claude_generation_usage": {
+    "input_tokens": 4110,
+    "cache_creation_input_tokens": 7842934,
+    "cache_read_input_tokens": 16950694,
+    "output_tokens": 583274,
+    "cost_usd": 78.00367469999999
+  },
+  "reader_wall_seconds": {
+    "mean": 18.120706,
+    "median": 16.342,
+    "p95": 31.33975
+  },
+  "mean_titan_tool_calls": 5.034,
+  "reader": {
+    "model": "claude-opus-5-5",
+    "thinking_level": "high"
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "thinking_level": "high"
+  },
+  "baseline_judge": "gpt-6-astra high"
+}

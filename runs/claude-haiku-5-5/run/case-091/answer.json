@@ -1,0 +1,42 @@
+{
+  "answer": "4. Indian, Korean, Ethiopian, and vegan (the vegan-cuisine class). Indian and Korean are cooked dishes; Ethiopian is a restaurant visit, since the cooking was only planned; vegan is a dietary style that the user calls a cuisine. If only national cuisines count, the answer is 3 (Indian, Korean, Ethiopian).",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-26T14:14:00+00:00",
+      "quote": "By the way, I learned how to make a perfect chicken tikka masala in a class on Indian cuisine, so that's definitely on the menu."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-29T15:26:00+00:00",
+      "quote": "By the way, I just tried out a recipe for Korean bibimbap from the cooking class's online recipe library, and it was amazing."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-29T15:26:00+00:00",
+      "quote": "I've actually made kimchi before from a workshop I attended on fermentation."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-24T14:34:00+00:00",
+      "quote": "Oh, and by the way, I tried out a new Ethiopian restaurant in town last week and loved it!"
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-30T02:40:00+00:00",
+      "quote": "Speaking of trying new foods, I recently attended a class on vegan cuisine, where I learned how to make a delicious vegan lasagna with a cashew-based ricotta cheese substitute."
+    }
+  ],
+  "uncertainty": "(1) Vegan is a dietary style rather than a national cuisine, so counting it is a judgment call (3 vs 4). (2) Ethiopian: the user tried a restaurant (scene-grounded). Cooking misir wot or injera is only a plan (conversation0020, e0020_0011 and e0020_0003), not confirmed as done. (3) Excluded: Thai (conversation0002, e0002_0004 'I can't wait to try Pok Pok's Fish Sauce Wings' is a future intention, and the Thai dish list is assistant-provided). Japanese (conversation0016: Tokyo restaurant recommendations and 'plans to add Narisawa' are plans, not completed visits). Sauerkraut (conversation0047, e0047_0006) is not tied to a named cuisine beyond kimchi, which is already counted as Korean. (4) Indian dinner-party naan and saag paneer are plans; the Indian count rests on the completed chicken tikka masala class. (5) Only sessions surfaced by search were reviewed; the date-bounded search for Feb–May 2023 returned mostly the same items, so a missed cuisine is possible but no later evidence contradicted this set. All cited events are dated 2023-05-21 to 2023-05-30, within the 'past few months' window of the 2023-05-30 reference date.",
+  "tool_failure_status": "No tool failures. Several early date-bounded searches returned zero results; these were treated as empty retrieval, not failures. All scene reads returned complete evidence_status."
+}

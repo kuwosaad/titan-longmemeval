@@ -1,0 +1,22 @@
+{
+  "answer": "$5,850 in total: $600 (charity yoga event) + $250 (charity walk) + $5,000 (Bike-a-Thon, team total) = $5,850. The $5,000 is what your team raised, not necessarily your personal share.",
+  "citations": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "exact_quote": "By the way, I just helped organize a charity yoga event that raised $600 for a local animal shelter."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "exact_quote": "By the way, I recently participated in a charity walk and managed to raise $250 through sponsors"
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "exact_quote": "By the way, speaking of charity events, I recently participated in a Bike-a-Thon for Cancer Research and my team managed to raise $5,000!"
+    }
+  ],
+  "uncertainty": "The three amounts were each confirmed in their source scenes, all dated 2023-05-01 and before the 23:45 reference time. Six searches with different wording (fundraisers, sponsored runs, bake sales/auctions, donation drives, volunteer goals) returned no other charity events, but retrieval is not proof of absence. The yoga event was one the user 'helped organize' rather than simply attended; I counted it as participation. The Bike-a-Thon figure is a team total, so if the question means the user's personal contribution, the total would be lower and cannot be determined from these records. The walk's $250 is described as sponsor-raised for the user personally. The memory records are marked unverified, though the scene text supports them.",
+  "tool_failure_status": "No tool failures. All searches, scene reads, and the recent-memories call returned results."
+}

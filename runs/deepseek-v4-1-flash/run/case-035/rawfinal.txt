@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "Your favorite rice is Japanese short-grain rice. You stated this directly in a May 27, 2023 conversation about Japanese-style cooking, referring to \"my favorite Japanese short-grain rice\" while asking for simple recipes pairing with grilled chicken or vegetables. The same session continues with short-grain rice themes (onigiri shaping and storage), consistent with that preference. No later or earlier statement in memory indicates a different favorite rice (searches for jasmine/basmati, brown/white rice returned no competing preference), so this appears to be your stable, unchanged preference as of the reference date.",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0005",
+      "event_id": "e0032_0004",
+      "exact_quote": "I was thinking of making some Japanese-style dishes with my favorite Japanese short-grain rice. Do you have any simple recipes that pair well with it? Maybe something with grilled chicken or vegetables?"
+    }
+  ],
+  "uncertainty": "Very low. The answer comes from your own direct self-description (not an assistant inference), recorded 2023-05-27, three days before the reference date, with no contradictory statements found. Minor caveat: the supporting mention is a single session; the derived memory record is marked 'unverified' and confidence rests on that one user turn plus thematically consistent later turns in the same session. No evidence of a change in preference after that date.",
+  "tool_failure_status": "No tool failures. All search, scene, and neighbor reads completed successfully (no missing source events; all referenced scenes reported evidence_status 'complete')."
+}
+```

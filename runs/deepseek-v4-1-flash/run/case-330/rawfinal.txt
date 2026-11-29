@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "Approximately two weeks. On 2023-05-28 the user said they had joined the Facebook group 'Book Lovers Unite' 'three weeks ago' (≈ 2023-05-07), and that they had attended a meetup organized by Book Lovers Unite 'last week' (≈ 2023-05-21, i.e. the week of May 21–27). Subtracting the meetup date from the join date gives roughly 14 days — about two weeks of membership at the time of the meetup (plausible range ~1–2 weeks, since both anchors are relative and fuzzy: 'three weeks ago' could mean 18–25 days, 'last week' 4–10 days, yielding anywhere from ~1 to ~3 weeks).",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "exact_quote": "I recently joined a Facebook group called \"Book Lovers Unite\" three weeks ago and I've been loving the discussions and recommendations from the members."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "I attended a meetup organized by Book Lovers Unite last week where we discussed the book, and it was so much fun debating the plot twists and characters with fellow book lovers."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "exact_quote": "I just attended a meetup organized by a group last week where we discussed the latest bestseller by John Grisham, and it was so much fun debating the plot twists and characters with fellow book lovers."
+    }
+  ],
+  "uncertainty": "Both operands are user-stated relative durations, not fixed dates: 'three weeks ago' (membership start ≈ 2023-05-07) and 'last week' (meetup ≈ 2023-05-21 to 2023-05-27). The derived membership duration at the meetup is therefore an estimate of about two weeks, plausibly anywhere from ~1 to ~3 weeks. Additional caveats: (1) the 'three weeks ago' statement was recorded in session conversation0011 at 2023-05-28T21:28Z, i.e. later on the same day as the 15:46 reference time, but it describes the same standing membership fact; (2) the meetup statement in conversation0040 never names a calendar date, only 'last week'; (3) no scene establishes an exact join date or exact meetup date, and no evidence conflicts with the estimate.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results successfully; no missing source events were reported (evidence_status: complete for all cited scenes)."
+}
+```

@@ -1,0 +1,32 @@
+{
+  "answer": "5 fitness classes in a typical week. They are BodyPump on Monday, Zumba on Tuesday, Zumba on Thursday, Hip Hop Abs on Saturday, and yoga on Sunday.",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I usually take Zumba classes on Tuesdays and Thursdays at 7:00 PM"
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "I've recently started taking a BodyPump class on Mondays"
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0001",
+      "quote": "User attends BodyPump weightlifting classes on Mondays at 6:30 PM."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "I was thinking of also making a playlist for my yoga classes on Sundays."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "I attend Hip Hop Abs on Saturdays at 10:00 AM"
+    }
+  ],
+  "uncertainty": "I opened scenes e0001_0001 and e0043_0003 directly. I took the BodyPump (e0001_0002, e0041_0001) and Hip Hop Abs (e0043_0006) quotes from search source passages and memory summaries, not from opened scenes. Yoga is described as 'classes on Sundays', and I counted that as one class a week. A search for other weekday classes (Wednesday, Friday, pilates, spin) found nothing, but a miss in search doesn't prove no other classes exist.",
+  "tool_failure_status": "No tool failures."
+}

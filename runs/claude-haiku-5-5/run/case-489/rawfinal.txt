@@ -1,0 +1,27 @@
+```json
+{
+  "answer": "@jessica_poole_jewellery (Jessica Poole, described as a UK-based jewelry designer who works with unusual gemstones). The source text shows the underscores escaped as \"@jessica\\_poole\\_jewellery\", which is a markdown artifact.",
+  "citations": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0035",
+      "timestamp": "2023-05-27T19:26:00+00:00",
+      "role": "assistant",
+      "exact_quote": "1. Jessica Poole (@jessica\\_poole\\_jewellery): Jessica is a UK-based jewelry designer who creates stunning, unique engagement rings using a combination of traditional and contemporary techniques. She has a passion for working with unusual gemstones and creates rings that are both modern and timeless."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0035",
+      "timestamp": "2023-05-27T19:26:00+00:00",
+      "role": "user",
+      "exact_quote": "Write a blog post about guidance on how to buy a unique engagement rings direct from the designer, include examples of relevant designers and their instagram account"
+    }
+  ],
+  "uncertainty": "The handle was written by the assistant in a blog post draft that the user requested, not taken from a user-supplied source, so it is an assistant-generated example and not verified. I did not check the live Instagram account or designer, because I had no web access. Two other designers with handles (Rachel Boston, Lauren Hunt) appear in the same passage, but the question asks about the UK-based gemstone designer, so they do not apply. A compact search for alternative UK gemstone designers or handle corrections found none. The scene's neighbors were not needed: the scene is a single user-assistant exchange.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```

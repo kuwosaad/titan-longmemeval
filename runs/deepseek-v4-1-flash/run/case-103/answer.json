@@ -1,0 +1,37 @@
+{
+  "answer": "17 fish in total. My count is: 20-gallon community aquarium = 10 neon tetras + 5 golden honey gouramis + 1 small pleco catfish = 16 fish (stated 2023-05-22), plus the upgraded (formerly 10-gallon) tank with 1 betta fish, Bubbles = 1 fish (stated 2023-05-27); 16 + 1 = 17. No additions are counted: in both sessions the schooling fish (lemon tetras / zebra danios) were only under consideration, never added, so they contribute 0. Uncertainty: (a) the second tank's stocking is only established as 'my betta fish, Bubbles' — no other inhabitants are mentioned, so 17 reflects named fish and could be a floor if that tank held unmentioned fish; (b) the user never states the upgraded tank's size (the '20-gallon' wording for it came from the assistant, an inference, not a user statement); (c) I assume the 20-gallon tank with the gouramis mentioned on 05-27 is the same 20-gallon community tank described on 05-22 (consistent, but inferred). The pleco catfish is counted as a fish.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I'm thinking of adding some live plants to my new 20-gallon tank, which currently has 10 neon tetras, 5 golden honey gouramis, and a small pleco catfish."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "By the way, I also upgraded my old 10-gallon tank, which has my betta fish, Bubbles."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0007",
+      "event_id": "e0035_0006",
+      "quote": "I also have some gouramis in my 20-gallon tank, and I've been noticing some aggression towards each other during feeding times."
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "quote": "I'm planning to add some schooling fish to my 20-gallon tank, like lemon tetras or zebra danios."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "quote": "I'm thinking of getting some schooling fish to add to the 20-gallon tank, like lemon tetras or zebra danios. Do you think they would get along with the neon tetras and the other fish I already have?"
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "quote": "I'll consider adding some schooling fish, but I'll make sure to introduce them in a group and provide plenty of hiding places."
+    }
+  ],
+  "uncertainty": "Moderate-low. The 20-gallon count (10+5+1=16) is directly user-stated and unambiguous. The second aquarium's count (1 betta, Bubbles) rests on the absence of any mention of other fish in that tank, so 17 is the total of explicitly named fish rather than a verified inventory. The upgraded tank's volume is unknown from the user (only the assistant called it 20-gallon), and the identity of the 05-27 '20-gallon tank' with the 05-22 '20-gallon community tank' is inferred from consistency (same species, same size, same user). No later statement (through the 2023-05-30 reference date) changes any count, and no fish were added between the two sessions — lemon tetras/zebra danios remained only under consideration.",
+  "tool_failure_status": "No tool failures; all search, scene, and recent calls returned successfully."
+}

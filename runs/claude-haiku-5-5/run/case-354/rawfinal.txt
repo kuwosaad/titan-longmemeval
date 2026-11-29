@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "The photo album for your mom came first. You ordered the Shutterfly album about two weeks before 2023-05-30, roughly mid-May 2023 (estimate). You bought the Tiffany's necklace for your sister last weekend, roughly May 27-28, 2023 (estimate), so the album came about 11-12 days earlier.",
+  "citations": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "I ordered a customized photo album from Shutterfly two weeks ago for my mom's anniversary, which turned out really well. It cost around $50 and arrived on Wednesday."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I already got her a beautiful necklace from Tiffany's last weekend, which cost around $200, and I'm planning to give her a gift card to her favorite restaurant too."
+    }
+  ],
+  "uncertainty": "Both dates are relative to when the conversations were recorded, and both recordings are stamped 2023-05-30 (album scene 03:18 UTC, necklace scene 09:00 UTC). I treated 2023-05-30 as the anchor for 'two weeks ago' and 'last weekend'; the calendar dates are my estimates, not stated in the sources. The album mention is in conversation0009 and the necklace mention in conversation0018, and neither gives an absolute date. A conversation0009 passage also mentions the necklace ('I got her a beautiful necklace from Tiffany's') with no timing, which does not change the order. The ordering holds under any reasonable reading of 'two weeks ago' versus 'last weekend', since the album was ordered before the necklace purchase weekend. The album's purchase date is the order date; the arrival date ('arrived on Wednesday') is not used.",
+  "tool_failure_status": "No tool failures. Searches, scene reads with neighbors, and recent-memory reads all returned results."
+}
+```

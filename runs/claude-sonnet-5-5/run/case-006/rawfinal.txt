@@ -1,0 +1,21 @@
+I've found the answer and I'm writing it up now.
+
+```json
+{
+  "answer": "You take yoga classes at Serenity Yoga, a yoga studio. You also do a home practice with the Down Dog app on days you can't get to Serenity Yoga.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0004",
+      "quote": "I've actually been using Down Dog for my home practice and I really like it. It's been super helpful for me, especially on days when I can't make it to Serenity Yoga."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "quote": "Do you have any recommendations for healthy brunch spots near Serenity Yoga?"
+    }
+  ],
+  "uncertainty": "Low to moderate. Serenity Yoga is named only in passing, in one conversation dated 2023-05-30. The user never says outright that they take classes there. The inference rests on their saying they sometimes can't make it to Serenity Yoga and on the assistant's reference to their 'studio practice'. They also say they usually stick to vinyasa flow classes, but they don't say where. The full street address of the studio isn't given. Searches found no other studio and no change of studio.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

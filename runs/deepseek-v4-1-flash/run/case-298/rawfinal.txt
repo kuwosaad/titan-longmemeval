@@ -1,0 +1,17 @@
+{
+  "answer": "The item you mentioned making for your friend was a chocolate cake — you baked it for your friend's birthday party (the weekend before you mentioned it), using a new recipe you found online that called for espresso powder to intensify the chocolate flavor. That mention came in your baking/dinner-party conversation recorded 2022-04-10 (about two days before the reference date). Note: only the mention of the friend's cake is scene-grounded; the other food items in that window were for yourself (beef stew, pasta sauce, quinoa salad) or for your mother (chicken soup), and the banana bread / croissants / lemon bars were plans for your own dinner party, not for the friend.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "exact_quote": "By the way, I just baked a chocolate cake for my friend's birthday party last weekend that turned out amazing. It was a new recipe I found online that used espresso powder to intensify the chocolate flavor."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0011",
+      "exact_quote": "Congratulations on the success of your chocolate cake! Using espresso powder is a great way to enhance the flavor of chocolate."
+    }
+  ],
+  "uncertainty": "Moderate-low. The only friend-directed cooking/baking item found in memory is the chocolate cake; the phrase 'a couple of days ago' is matched to the scene capture time 2022-04-10T23:24 (about 2 days before 2022-04-12), while the baking itself was reported as happening 'last weekend' (an earlier, user-stated date). 'Cooking' was interpreted to include baking; if a non-dessert dish is intended, no such friend-directed dish was found (nearest alternatives: chicken soup for the user's mother in conversation0029:scene:e0029_0011 and planned banana bread/croissants/lemon bars for the user's own dinner party in conversation0012). Exact event-time timestamps are capture times in this store, so the two-day offset rests on the record timestamp rather than an explicit user date.",
+  "tool_failure_status": "No tool failures; all search, recent, and scene calls succeeded. One search with date_from 2022-04-11 returned zero results, indicating no records dated after 2022-04-10 in this case."
+}

@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "$25,000. The pre-approval amount was $350,000 and the final sale price was $325,000, so the pre-approval was $25,000 higher.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "I recently got pre-approved for a mortgage and the lender said I can borrow up to $350,000."
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "exact_quote": "the final sale price was $325,000, which I think is a great deal considering the community pool and playground in the subdivision."
+    }
+  ],
+  "uncertainty": "Low. I took both figures from search-returned source passages and did not open the full scenes. The pre-approval ($350,000) is the lender's stated maximum borrowing amount. The two statements are in different sessions (the sale price on 2023-05-23, the pre-approval on 2023-05-29). The pre-approval was mentioned after the purchase, but both appear to refer to the same house purchase. I found no other pre-approval or sale-price figures.",
+  "tool_failure_status": "No tool failures."
+}
+```

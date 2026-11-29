@@ -1,0 +1,21 @@
+Based on my investigation, the last user-confirmed Instagram follower count is 1,250, stated on 2023-05-25. Later the same day, the user estimated being "close to 1300" but had not verified it. No Instagram follower data exists after 2023-05-25, so there is no verified count as of the 2023-06-15 reference date.
+
+```json
+{
+  "answer": "The most recent confirmed figure is 1,250 Instagram followers, which you stated on 2023-05-25 ('I've got 1250 followers on Instagram now'). Later that same day you estimated being 'close to 1300' but noted you'd been meaning to check and hadn't verified it. There is no recorded follower count between 2023-05-26 and the reference date of 2023-06-15, so as of now the best scene-grounded answer is approximately 1,250 (last confirmed), possibly approaching 1,300 per your own unverified estimate.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them."
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now."
+    }
+  ],
+  "uncertainty": "The 1,250 figure is roughly three weeks old (2023-05-25) relative to the 2023-06-15 reference date, so the actual current count may differ due to growth. The user's 'close to 1300' statement was an unverified estimate rather than a confirmed count, and the assistant's 'nearing 1300' remark merely echoed that estimate. No later conversation records a follower count, so the present-day value cannot be verified from memory alone.",
+  "tool_failure_status": "No tool failures. All searches and scene reads completed successfully; searches for Instagram-related memories dated 2023-05-26 through 2023-06-15 returned zero results, which is a retrieval miss consistent with absence of recorded follower updates in that window rather than a tool error."
+}
+```

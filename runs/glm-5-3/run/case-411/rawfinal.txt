@@ -1,0 +1,26 @@
+Investigation complete. Three user-stated Crash Course counts exist in memory: 10 (2023-08-11), 12 (2023-08-11, later in the same session), and 15 (2023-09-30). The reference date is 2023-10-05, so the most recent statement — "15 Crash Course videos in the past few weeks" from Sep 30, just five days before the reference date — is the operative one; the August statements fall outside the "past few weeks" window and were themselves superseded. A date-filtered search covering Sep 30–Oct 5 found no later or conflicting count.
+
+```json
+{
+  "answer": "You have watched 15 Crash Course videos in the past few weeks, according to your most recent statement (2023-09-30). Earlier, smaller self-reported counts exist (10, then your 12th video, both from 2023-08-11), but the Sep 30 statement of 15 is the latest and closest to the 2023-10-05 reference date, and no later update contradicts it.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I've been on a learning streak lately, having watched 15 Crash Course videos in the past few weeks."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0009",
+      "event_id": "e0010_0008",
+      "quote": "I've also been continuing to watch Crash Course videos - I just finished my 12th video on computer science!"
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I've already finished 10 videos in the past few weeks!"
+    }
+  ],
+  "uncertainty": "Moderate-low. The count of 15 is user self-reported (reliability 0.9) on 2023-09-30 and is the latest statement before the 2023-10-05 reference date; however, 'past few weeks' is the user's own framing, no statement between Sep 30 and Oct 5 updates the count, and it is possible additional videos were watched after Sep 30 but never reported. The August counts (10, then the 12th video) predate the 'past few weeks' window and should not be added to the 15.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete results."
+}
+```

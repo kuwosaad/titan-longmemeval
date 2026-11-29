@@ -1,0 +1,39 @@
+```json
+{
+  "answer": "2. You went to two doctor's appointments in March 2023, as of March 27. (1) On March 3 you saw your primary care physician, Dr. Smith, who diagnosed bronchitis. (2) On March 20 you had a follow-up with your orthopedic surgeon, Dr. Thompson, who said your knee was healing well. Some related items don't count toward this. Your EMG test with neurologist Dr. Johnson is set for April 1. You were only thinking about booking a visit with gastroenterologist Dr. Patel. You said you would book visits with Dr. Smith and Dr. Johnson about the numbness in your left hand, but there's no record that those happened. Physical therapy twice a week from March 25 is not a doctor's appointment. You also mentioned a primary care visit where you got antibiotics. It has no date, and it is most likely the same March 3 visit.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th, and it was a relief to hear that my knee is healing well."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I had an appointment with my primary care physician, but the antibiotic didn't fully clear it up. I'm also dealing with some weird numbness in my left hand, which is why I have an EMG test scheduled with my neurologist, Dr. Johnson, on April 1st."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0007",
+      "event_id": "e0001_0006",
+      "quote": "I'm considering scheduling an appointment with my gastroenterologist, Dr. Patel, to discuss further treatment options for my heartburn and acid reflux."
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "I'll schedule an appointment with Dr. Smith and Dr. Johnson to discuss the numbness in my left hand."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "quote": "I'm scheduled to start physical therapy sessions twice a week since March 25th to strengthen my leg muscles after my orthopedic surgeon, Dr. Thompson, cleared me to do so."
+    }
+  ],
+  "uncertainty": "Low to moderate. You gave both dated visits (March 3 and March 20) yourself. Two things could change the count. First, the undated primary care visit where you got antibiotics is probably the March 3 visit, but the records don't confirm that. Second, Dr. Thompson's clearance for physical therapy probably came at the March 20 follow-up, but it could have been a separate visit. Searches for other kinds of visits (ENT, allergist, dentist, eye doctor, general checkups) found no other March appointments. Not finding something in search doesn't prove it didn't happen.",
+  "tool_failure_status": "No tool failures. All searches and scene reads worked. One search (ENT/sinus) found nothing."
+}
+```

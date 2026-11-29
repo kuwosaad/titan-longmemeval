@@ -1,0 +1,42 @@
+{
+  "answer": "You raised at least $8,750 for charity in total, as of 2023/03/20. This is the sum of five completed fundraising efforts: $1,000 for a local children's hospital (charity bake sale), $2,000 for a local animal shelter (charity event on January 20), $500 for the American Cancer Society (charity fitness challenge in February), $250 for a local food bank (5K 'Run for Hunger' charity run on March 12), and over $5,000 for a local music education program (benefit concert you helped organize at the Independent 'back in April', i.e., a prior year). Note: in later conversations you restated the bake sale and animal shelter amounts as 'over $1,000' and 'over $2,000' respectively, and the concert amount was given as 'over $5,000', so the true total is likely somewhat above $8,750. Upcoming events (a charity cycling event and another charity run/food-bank fundraiser) were only planned, not completed, and are excluded.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "I recently volunteered at a charity bake sale and it was amazing to see how much of an impact we can make - we raised $1,000 for the local children's hospital!"
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I helped raise $2,000 for a local animal shelter on January 20th, and it was an amazing experience!"
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "I recently completed a charity fitness challenge in February and managed to raise $500 for the American Cancer Society, which was a great feeling!"
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "I just ran 5 kilometers in the \"Run for Hunger\" charity event on March 12th and raised $250 for a local food bank."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "I actually helped organize a music benefit concert at the Independent back in April, which was a huge success and raised over $5,000 for the local music education program."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0007",
+      "event_id": "e0007_0006",
+      "quote": "I've had some experience with fundraising in the past, like when I helped raise over $1,000 for the local children's hospital at a charity bake sale."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0007",
+      "event_id": "e0036_0006",
+      "quote": "I helped raise over $2,000 for a local animal shelter on January 20th."
+    }
+  ],
+  "uncertainty": "Moderate. The $8,750 figure is a lower bound: three of the five amounts (bake sale, animal shelter, concert) were described as 'over' their stated values in the source text or later restatements, so the actual total likely exceeds $8,750. The benefit concert was said to be 'back in April' without a year; since the reference date is 2023/03/20, it is inferred to have occurred in April 2022 or earlier (past tense was used, confirming completion). The animal shelter event's year was also not explicitly specified (assumed the most recent January 20). Searches across multiple varied probes (charity types, months, event types) consistently surfaced only these five completed events, but Titan retrieval may not be exhaustive, so an unrecorded fundraising event cannot be fully ruled out.",
+  "tool_failure_status": "none"
+}

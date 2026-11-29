@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "2 Marvel movies were re-watched: Avengers: Endgame and Spider-Man: No Way Home. (Note: Avengers: Endgame's re-watch was mentioned twice in the same conversation0006 session — events e0006_0004 and e0006_0010 — but these refer to one single re-watch event, not two. The 'four Marvel movies watched recently, including Doctor Strange' were described as watched, not re-watched.)",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "Since I just re-watched Avengers: Endgame yesterday, I've been thinking about other movies that might have a similar sense of scale and action."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0011",
+      "event_id": "e0006_0010",
+      "quote": "Since I re-watched Avengers: Endgame, which is a Marvel movie, I've been exploring more sci-fi and action movies with a similar sense of grandeur and epic battles."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been into Marvel movies lately, I also re-watched Spider-Man: No Way Home, which is another Marvel movie."
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "I've actually watched Doctor Strange already, it was one of the four Marvel movies I watched recently."
+    }
+  ],
+  "uncertainty": "Low. The only explicitly re-watched Marvel movies in memory are Avengers: Endgame (2023-05-21, conversation0006) and Spider-Man: No Way Home (2023-05-27, conversation0034). The two mentions of re-watching Avengers: Endgame occur in the same session and describe the same single viewing event ('yesterday'), so they are counted once. The four recently watched Marvel movies (including Doctor Strange) were described as 'watched,' not 're-watched,' and are therefore not counted. A retrieval miss cannot fully rule out an unmentioned re-watch, but multiple independent probes surfaced no other re-watched Marvel titles.",
+  "tool_failure_status": "none"
+}
+```

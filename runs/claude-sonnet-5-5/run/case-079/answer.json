@@ -1,0 +1,17 @@
+{
+  "answer": "2 AM. You went to bed at about 2 AM on the Wednesday night before your Thursday doctor's appointment.",
+  "citations": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "exact_quote": "I think it's because I didn't get to bed until 2 AM last Wednesday, which made Thursday morning a struggle."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "exact_quote": "I had a doctor's appointment at 10 AM last Thursday, and that's when I got the results."
+    }
+  ],
+  "uncertainty": "The two facts come from different conversations. One says the doctor's appointment was on a Thursday, at 10 AM. The other says you got to bed at 2 AM on a Wednesday, and that made Thursday morning a struggle. The Wednesday-to-Thursday link is an inference. Neither conversation says outright that the late night was the night before the appointment. Their relative dates (\"last Thursday\", \"last Wednesday\") were recorded on different days, May 24 and May 29, 2023. They may not point to the same calendar week. No other bedtime was found for the night before the appointment.",
+  "tool_failure_status": "No tool failures."
+}

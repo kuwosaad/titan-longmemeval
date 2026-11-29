@@ -1,0 +1,22 @@
+{
+  "answer": "You visited 3 different doctors: (1) Dr. Smith, your primary care physician, who diagnosed a UTI and prescribed antibiotics; (2) Dr. Patel, an ENT specialist, who diagnosed chronic sinusitis and prescribed a nasal spray; (3) Dr. Lee, your dermatologist, who saw you for a follow-up and a biopsy of a suspicious mole on your back, which came back benign. I left out two visits that hadn't happened yet: a colonoscopy consultation you were preparing for, and a follow-up with your primary care physician that you planned to book.",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0005",
+      "event_id": "e0005_0004",
+      "quote": "my primary care physician, Dr. Smith, had diagnosed me with a UTI and prescribed antibiotics a few weeks ago, and I'm still recovering from that."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "I just got diagnosed with chronic sinusitis by an ENT specialist, Dr. Patel, and she prescribed a nasal spray."
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "I just got back from a follow-up appointment with my dermatologist, Dr. Lee, to get a biopsy on a suspicious mole on my back, and thankfully it was benign."
+    }
+  ],
+  "uncertainty": "Low. Several searches turned up the same three named doctors and no others. The colonoscopy consultation was a plan when you mentioned it, and no doctor was named, so I didn't count it. The follow-up with your primary care physician (and the one with Dr. Patel) were also only plans. Some unnamed visit might not have been picked up by search.",
+  "tool_failure_status": "No tool failures; every search and scene read worked."
+}

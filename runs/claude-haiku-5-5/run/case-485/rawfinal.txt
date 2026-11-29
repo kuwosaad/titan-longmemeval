@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "The Mayo Clinic video I recommended was \"How to Sit Properly at a Desk to Avoid Back Pain\" (https://www.youtube.com/watch?v=UfOvNlX9Hh0). It was in a conversation dated 2023-05-23 (session conversation0025), where you asked for a YouTube video you could share with your staff. It was one of four posture videos listed in that reply.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0001",
+      "exact_quote": "\"How to Sit Properly at a Desk to Avoid Back Pain\" by the Mayo Clinic: <https://www.youtube.com/watch?v=UfOvNlX9Hh0>"
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "exact_quote": "any youtube video i can share with them?"
+    }
+  ],
+  "uncertainty": "The recommendation is confirmed from the original assistant message in the source scene (opened with raw events, no missing events). The scene is dated 2023-05-23, which is before the 2023-05-30 reference date. Two other searches returned no different Mayo Clinic video and no correction. I could not check whether the video is still available on YouTube, because I have no web access and this check was limited to Titan memory.",
+  "tool_failure_status": "No tool failures. Three searches and one scene read completed successfully."
+}
+```

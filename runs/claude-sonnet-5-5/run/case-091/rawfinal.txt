@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "4 cuisines: Indian, Korean, Ethiopian and vegan. Indian and vegan were learned in classes. Korean was a bibimbap recipe the user cooked. Ethiopian was tried at a restaurant. The count is 4 if vegan counts as a cuisine and if \"tried out\" includes eating at a restaurant. If the user means only cuisines they cooked or learned to cook, it is 3: Indian, Korean and vegan.",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I learned how to make a perfect chicken tikka masala in a class on Indian cuisine, so that's definitely on the menu."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I just tried out a recipe for Korean bibimbap from the cooking class's online recipe library, and it was amazing."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0001",
+      "event_id": "e0047_0000",
+      "quote": "I recently attended a class on vegan cuisine that got me really inspired."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "quote": "I recently attended a class on vegan cuisine, where I learned how to make a delicious vegan lasagna with a cashew-based ricotta cheese substitute."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I tried out a new Ethiopian restaurant in town last week and loved it!"
+    }
+  ],
+  "uncertainty": "The count depends on how the question is read. Vegan is a dietary style, not a regional cuisine, and Ethiopian was only eaten at a restaurant. The user also said they plan to try making injera and misir wot, but I found no evidence they did. Kimchi and sauerkraut from a fermentation workshop would add Korean and German dishes. Kimchi falls under Korean, which is already counted, and I did not count sauerkraut as its own cuisine. Naan and saag paneer were only planned, and they fall under Indian anyway. All the sessions are dated 2023-05-21 to 2023-05-30, which fits \"the past few months\". The searches were not exhaustive, so other cuisines may exist that I did not find.",
+  "tool_failure_status": "No tool failures. All search and scene calls succeeded."
+}
+```

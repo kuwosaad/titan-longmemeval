@@ -1,0 +1,24 @@
+Investigation complete. I have scene-grounded evidence for both operands:
+
+- **HelloFresh first order**: 40% discount, explicitly stated by the user as their first order (conversation0010, 2023-05-23).
+- **UberEats**: 20% off an order "last week" (conversation0030, 2023-05-28) — the only percentage discount on an actual user UberEats order in memory. Note it is not explicitly labeled the "first" UberEats order; no other UberEats order discount appears anywhere in memory despite multiple targeted searches (first-order, signup/new-user, promo/percentage angles, plus the recent stream and neighboring scenes in the UberEats session). The assistant's "$5 off first order" UberEats promo in conversation0010 is generic public promo info, not the user's actual order.
+
+```json
+{
+  "answer": "Yes. Based on available memory, your HelloFresh first order came with a 40% discount, while the only percentage discount recorded on an UberEats order of yours was 20% off (obtained the week before your 2023-05-28 exchange). So the HelloFresh first-order discount (40%) was higher than the UberEats one (20%) — a 20 percentage-point difference. Caveat: the 20% UberEats discount is not explicitly stated in memory as having been applied to your first-ever UberEats order, though no other UberEats order discount is recorded anywhere in memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!"
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, last week I got 20% off my UberEats order, which was awesome!"
+    }
+  ],
+  "uncertainty": "Medium-low. The HelloFresh 40% first-order discount is directly scene-grounded as a first order. The UberEats 20% discount is scene-grounded as a real user order, but memory does not explicitly identify it as the user's FIRST UberEats order (the user says they plan to order 'again', implying prior orders exist). Extensive searches found no other UberEats order discount percentage, so the 20% figure is the best available operand. If a different, unrecorded first UberEats order discount existed, the comparison could differ.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete evidence (all scene_refs reported evidence_status 'complete')."
+}
+```

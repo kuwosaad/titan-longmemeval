@@ -1,0 +1,33 @@
+All three events are confirmed from source scenes with user-stated same-day ("I just ... today") claims matching the scene record timestamps. The order from first to last:
+
+1. **Helped friend prepare the nursery** — Feb 5, 2023 (conversation0019)
+2. **Helped cousin pick out stuff for her baby shower** — Feb 10, 2023 (conversation0040)
+3. **Ordered customized phone case for friend's birthday** — Feb 20, 2023 (conversation0043)
+
+```json
+{
+  "answer": "From first to last: (1) the day the user helped their friend prepare the nursery (Sunday, Feb 5, 2023), (2) the day the user helped their cousin pick out stuff for her baby shower (Feb 10, 2023), (3) the day the user ordered a customized phone case for their friend's birthday (Feb 20, 2023).",
+  "citations": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I just helped my friend prepare a nursery today, and we spent an entire Sunday afternoon shopping for baby supplies and decorations at Buy Buy Baby.",
+      "recorded": "2023-02-05T18:29:00+00:00"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I just helped my cousin pick out some stuff for her baby shower, and we ended up getting diapers, wipes, and a baby monitor at Target.",
+      "recorded": "2023-02-10T21:05:00+00:00"
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I just ordered a customized phone case for my friend's birthday today, which she really loves.",
+      "recorded": "2023-02-20T13:12:00+00:00"
+    }
+  ],
+  "uncertainty": "Low. Each event was stated by the user as happening the same day as the recorded conversation timestamp ('today'/'I just'), so event time equals capture time. The three dates (2023-02-05, 2023-02-10, 2023-02-20) are well-separated and unambiguous. All events are before the 2023-03-22 reference date.",
+  "tool_failure_status": "none"
+}
+```

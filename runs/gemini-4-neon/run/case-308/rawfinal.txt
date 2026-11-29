@@ -1,0 +1,34 @@
+```json
+{
+  "answer": "You took care of the bike first in February. You took your bike to the bike shop and got its gears repaired in mid-February, whereas you washed and detailed your car (Toyota Corolla) later in the month on Monday, February 27 (after not having washed it for over a month). Your dealership checkup for the car's check-engine light was for \"this Friday\" in the conversation after the February 27 wash, placing it in March rather than February.",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "By the way, I've been having some issues with my bike lately - in mid-February, I had to take it in for repairs because the gears were acting up and I couldn't shift properly."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0011",
+      "event_id": "e0020_0010",
+      "quote": "By the way, speaking of bikes, I'm glad I got my bike repaired back in mid-February. The gears were acting up, and I couldn't shift properly, but the bike shop fixed it for me. It's been running smoothly ever since."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "By the way, I just washed my current Corolla on Monday, February 27th, after not doing so for over a month - it was getting pretty dirty after that snowstorm we had a few weeks prior!"
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0005",
+      "event_id": "e0018_0004",
+      "quote": "I spent about $20 on detailing my Corolla when I washed it, which included vacuuming the interior and cleaning the wheels and tires."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I've been doing some maintenance on my current car myself, like washing and vacuuming, but I had to take it to the dealership for a routine checkup this Friday because my friend said the \"check engine\" light came on when she borrowed it."
+    }
+  ],
+  "uncertainty": "Low. The exact calendar date of the bike repair is not stated beyond \"mid-February,\" but mid-February clearly precedes the Monday, February 27 car wash and detailing. No earlier February car maintenance is recorded in memory.",
+  "tool_failure_status": "none"
+}
+```

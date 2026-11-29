@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "Your aunt. The closest match I found is a crystal chandelier, not jewelry. On Saturday 2023-03-04 you said you got it \"from my aunt today.\" It used to belong to your great-grandmother. I found no record of any jewelry received that day or that week.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I also got a stunning crystal chandelier from my aunt today, which used to belong to my great-grandmother - it's got intricate etchings and sparkling droplets that catch the light."
+    }
+  ],
+  "uncertainty": "The question says \"jewelry,\" but the only item received on 2023-03-04 (last Saturday before 2023-03-09) is a crystal chandelier. It has sparkling crystal droplets, so the question may be loosely describing it. I searched for necklace, bracelet, ring, earrings, pendant and similar terms in the date range and found no actual jewelry gift. If you meant a different item, I couldn't find it. The aunt attribution comes from your own statement in that conversation.",
+  "tool_failure_status": "No tool failures. Two searches with date filters returned zero results, but the other searches and scene reads worked normally."
+}
+```

@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "$350,000. The user said they were pre-approved for $350,000 by Wells Fargo when they described buying a $325,000 house (conversation dated 2023-08-11). One later message (2023-11-30) says $400,000, which conflicts with this.",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "quote": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "remember when I got pre-approved for $400,000 from Wells Fargo?"
+    }
+  ],
+  "uncertainty": "The two sources conflict. The August 2023 statement ($350,000) is the first and more detailed. The assistant's closing-cost estimate in that scene also uses $350,000. The November 2023 statement ($400,000) is a passing 'remember when' remark. In that scene the assistant said it didn't recall any pre-approval. I treated $350,000 as the original, grounded figure. The user may have misremembered, or the amount may have changed, but I found nothing saying the pre-approval was raised to $400,000. If the question means the most recently stated figure, the answer would be $400,000.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded."
+}
+```

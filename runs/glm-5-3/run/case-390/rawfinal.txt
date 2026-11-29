@@ -1,0 +1,26 @@
+Investigation complete. The chronology is clear: the painting hung above the living room sofa as of July 11, 2023 (conversation0008), and was moved to the bedroom — specifically above the bed — as reported on October 30, 2023 (conversation0030). No conversation between October 30 and the reference date (November 18, 2023) mentions any further relocation, including the November 18 home-staging conversation, which does not mention the painting at all. The last known location is therefore above the bed in the user's bedroom.
+
+```json
+{
+  "answer": "As of the reference date (2023-11-18), the painting 'Ethereal Dreams' by Emma Taylor is hanging above the bed in the user's bedroom. The user reported on 2023-10-30 that they had recently moved it there, and no conversation between 2023-10-30 and 2023-11-18 mentions any further relocation. (Earlier, as of 2023-07-11, it had been above the living room sofa, but that location was superseded by the October move.)",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0007",
+      "event_id": "e0030_0006",
+      "quote": "By the way, speaking of my bedroom, I recently moved the \"Ethereal Dreams\" painting by Emma Taylor above my bed, and it adds a nice touch to the space."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I just moved the \"Ethereal Dreams\" painting to my bedroom, it adds a nice touch to the space."
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0005",
+      "event_id": "e0008_0004",
+      "quote": "And of course, I'll make sure to leave the \"Ethereal Dreams\" painting above my living room sofa as is, since it's already a great conversation starter."
+    }
+  ],
+  "uncertainty": "Moderate-low. The bedroom/above-the-bed location is directly attested by the user on 2023-10-30, the latest painting mention in memory. No subsequent conversation (through 2023-11-18, including the same-day home-renovation/staging session conversation0050) indicates a move, so this is the last-known location rather than a verified current-state observation; a relocation in the unrecorded interval cannot be ruled out.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned successfully. Note: scene read of conversation0050:scene:e0050_0001 with contains filter 'Ethereal Dreams' returned empty text, confirming the painting is not mentioned in the latest session."
+}
+```

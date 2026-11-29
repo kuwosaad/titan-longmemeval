@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "The total cost of Lola's vet visit and flea medication is $75 ($50 for the discounted vet consultation fee plus $25 for a 3-month supply of flea and tick prevention medication).",
+  "citations": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "exact quote": "By the way, I just took Lola to the vet last week and got a discounted consultation fee of $50 as a regular customer, which was nice."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0011",
+      "event_id": "e0022_0010",
+      "exact quote": "By the way, I remember when I took Lola to the vet last week, the consultation fee was $50, which was a discounted price for regular customers."
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "exact quote": "By the way, I also got her flea and tick prevention medication, it was $25 for a 3-month supply."
+    }
+  ],
+  "uncertainty": "The user specifically reported the $50 vet charge as a discounted consultation fee and did not mention any additional charges from that visit; the total assumes no unmentioned extra vet charges or taxes.",
+  "tool_failure_status": "none"
+}
+```

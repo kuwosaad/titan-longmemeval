@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "4 days. You took part in \"Turbocharged Tuesdays\" on June 14th, and \"Rack Fest\" was on June 18th, so Turbocharged Tuesdays came 4 days before Rack Fest.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just participated in the \"Turbocharged Tuesdays\" auto racking event at the local racing track on June 14th, where I managed to achieve a personal best time of 12.8 seconds in the quarter-mile drag race."
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "just got back from the \"Rack Fest\" in nearby city on June 18th, and it was an amazing event!"
+    }
+  ],
+  "uncertainty": "Both dates are user-stated, and neither statement gives a year; I assumed both fall in 2023, the year of the 2023-06-28 record date. June 14, 2023 was a Wednesday, not a Tuesday, so the 'June 14th' date for the 'Turbocharged Tuesdays' event may be slightly off, but I used the user's stated date. Other Titan memories (e.g., conversation0028:scene:e0028_0009:memory:0) also reference the event without a separate date. The Rack Fest date is also supported by a second source passage in conversation0033:scene:e0033_0009 (event e0033_0008), which I did not open. The count of 4 days assumes the dates are as stated.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results."
+}
+```

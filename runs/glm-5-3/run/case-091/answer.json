@@ -1,0 +1,42 @@
+{
+  "answer": "Based on the memories, you have learned to cook or tried out 3 different cuisines in the past few months: (1) Indian cuisine - you learned to make chicken tikka masala in a class on Indian cuisine; (2) Korean cuisine - you tried a Korean bibimbap recipe from your cooking class's online recipe library, and you also learned to make kimchi at a fermentation workshop; and (3) vegan cuisine - you attended a class on vegan cuisine where you learned to make a vegan lasagna with cashew-based ricotta. Note: you also attended a fermentation workshop where you learned to make sauerkraut and kimchi, but fermentation is a technique rather than a distinct cuisine (kimchi is Korean, already counted). Separately, you tried an Ethiopian restaurant and expressed interest in cooking Ethiopian dishes (misir wot, injera), but there is no evidence you actually cooked them - only restaurant dining and stated intent - so Ethiopian is not counted.",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I learned how to make a perfect chicken tikka masala in a class on Indian cuisine, so that's definitely on the menu."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, I just tried out a recipe for Korean bibimbap from the cooking class's online recipe library, and it was amazing."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "quote": "Speaking of trying new foods, I recently attended a class on vegan cuisine, where I learned how to make a delicious vegan lasagna with a cashew-based ricotta cheese substitute."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0007",
+      "event_id": "e0047_0006",
+      "quote": "I recently attended a workshop on fermentation at a local food co-op, where I learned how to make my own sauerkraut and kimchi."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "I've actually made kimchi before from a workshop I attended on fermentation."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "Oh, and by the way, I tried out a new Ethiopian restaurant in town last week and loved it!"
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0003",
+      "event_id": "e0020_0002",
+      "quote": "I think I'll try out the Ethiopian-inspired dishes, especially the misir wot. Do you have a simple recipe for that?"
+    }
+  ],
+  "uncertainty": "The core count of 3 (Indian, Korean, vegan) is scene-grounded from the user's own statements. Boundary cases could shift the number: (a) 'vegan cuisine' is a dietary style the user themselves called a cuisine class, so it is counted; (b) the fermentation workshop taught sauerkraut (German-style) and kimchi (Korean) - if the user considers fermentation/fermented foods a distinct 'cuisine,' the count could be 4; (c) Ethiopian remains only an executed restaurant visit plus unexecuted cooking intent, so it is excluded, though the user may have cooked it later without recording it. The window 'past few months' is bounded by available memory (earliest cooking-relevant capture ~2023-05-21; the classes/workshops were described as recent as of 2023-05-24 to 2023-05-30).",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned complete results with full evidence status."
+}

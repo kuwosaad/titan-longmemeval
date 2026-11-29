@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "Andy wore an untidy, stained white shirt. The script's opening scene (INT. RURAL HIGH SCHOOL - COMPUTING DEPARTMENT - DAY) describes him as \"a man in his 40s with a loud, deep voice and poor personal hygiene,\" and says \"He wears an untidy, stained white shirt.\" That shirt detail came from the user's own request, which said \"Andy wears an untidy, stained white shirt.\" The script's only clothing detail for Andy is that shirt.",
+  "citations": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0002",
+      "timestamp": "2023-05-20T10:04:00+00:00",
+      "exact_quote": "Andy, a man in his 40s with a loud, deep voice and poor personal hygiene, is standing in front of the department's whiteboard. He wears an untidy, stained white shirt."
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0002",
+      "timestamp": "2023-05-20T10:04:00+00:00",
+      "exact_quote": "Andy wears an untidy, stained white shirt. When addressing a group he starts with the words \"Right guys, settle down\"."
+    }
+  ],
+  "uncertainty": "The script's opening scene is the only part of the conversation I found that describes Andy's clothing. The neighboring scenes (conversation0002:scene:e0002_0003 and conversation0002:scene:e0002_0005) do not mention his clothes. The shirt detail was supplied in the user's request, so the script reflects it rather than inventing it. I did not check whether the user later asked for revisions that changed his outfit, though the surrounding scenes in that session did not show any.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results; the scene read for conversation0002:scene:e0002_0001 returned complete evidence with no missing source events."
+}
+```

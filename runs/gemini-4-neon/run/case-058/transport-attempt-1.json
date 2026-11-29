@@ -1,0 +1,76 @@
+{
+  "caseid": "case-058",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": "Gemini HTTP 429 RESOURCE_EXHAUSTED",
+  "retryable": true,
+  "turns": 3,
+  "tool_calls": 11,
+  "usage": [
+    {
+      "promptTokenCount": 1977,
+      "candidatesTokenCount": 75,
+      "totalTokenCount": 2187,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1977
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 75
+        }
+      ],
+      "thoughtsTokenCount": 135,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 7435,
+      "candidatesTokenCount": 142,
+      "totalTokenCount": 7671,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7435
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 142
+        }
+      ],
+      "thoughtsTokenCount": 94,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 20789,
+      "candidatesTokenCount": 101,
+      "totalTokenCount": 20951,
+      "cachedContentTokenCount": 7433,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 20789
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7433
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 101
+        }
+      ],
+      "thoughtsTokenCount": 61,
+      "serviceTier": "standard"
+    }
+  ],
+  "wall_seconds": 134.999
+}

@@ -1,0 +1,31 @@
+Both February vehicle-care events are now scene-verified. The bike was taken in for repairs in mid-February; the car was washed on Monday, February 27th (after not being washed for over a month). The car's dealership checkup was scheduled for "this Friday" relative to a March 10 conversation, so it falls in March, not February. The bike clearly came first.
+
+```json
+{
+  "answer": "The bike was the vehicle you took care of first in February. You took your bike in for repairs in mid-February (a gear-shifting problem the bike shop fixed), whereas the car (your Toyota Corolla) was only washed on Monday, February 27th — after more than a month without a wash — making the bike care earlier in the month. (The car's dealership checkup for the check-engine light was scheduled for 'this Friday' in a March 10 conversation, so it was a March event, not February.)",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I've been having some issues with my bike lately - in mid-February, I had to take it in for repairs because the gears were acting up and I couldn't shift properly."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0011",
+      "event_id": "e0020_0010",
+      "quote": "I'm glad I got my bike repaired back in mid-February. The gears were acting up, and I couldn't shift properly, but the bike shop fixed it for me."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I just washed my current Corolla on Monday, February 27th, after not doing so for over a month - it was getting pretty dirty after that snowstorm we had a few weeks prior!"
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I had to take it to the dealership for a routine checkup this Friday because my friend said the \"check engine\" light came on when she borrowed it."
+    }
+  ],
+  "uncertainty": "Low. The bike repair date is user-stated as 'mid-February' (an approximation, roughly Feb 11–20), and the car wash is user-stated as February 27th with the user noting no wash had occurred for over a month prior — so even at the latest plausible end of 'mid-February', the bike care predates the car care. The dealership checkup ('this Friday') dates to the March 10 conversation and is therefore excluded from February. All dates are user-stated, not assistant estimates.",
+  "tool_failure_status": "No tool failures encountered."
+}
+```

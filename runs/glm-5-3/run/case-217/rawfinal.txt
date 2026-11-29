@@ -1,0 +1,22 @@
+Both purchases are confirmed from source scenes: the Coach designer handbag cost $800 (2023-05-23) and the high-end skincare products cost $500 (2023-05-28). Total: **$1,300**.
+
+```json
+{
+  "answer": "You spent a total of $1,300 on the two items: $800 on the designer Coach handbag and $500 on the high-end skincare products purchased during the Nordstrom anniversary sale ($800 + $500 = $1,300).",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I recently treated myself to a Coach handbag, which costed $800. I'm really loving the quality."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've recently invested $500 in some high-end products during the Nordstrom anniversary sale, and I want to make sure I'm using them correctly."
+    }
+  ],
+  "uncertainty": "Low. Both amounts are directly stated by the user in source scenes, recorded 2023-05-23 and 2023-05-28, both before the 2023-05-30 reference date. No other handbag or high-end skincare purchases appeared in search results, though a search miss is not proof of absence."
+  ,
+  "tool_failure_status": "No tool failures; all search and scene calls returned complete evidence."
+}
+```

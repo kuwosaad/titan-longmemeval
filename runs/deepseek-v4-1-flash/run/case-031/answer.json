@@ -1,0 +1,26 @@
+{
+  "answer": "According to your own words in a conversation on 2023-05-28, you attended your cousin's wedding at the Grand Ballroom, described as having taken place 'last weekend' (i.e., roughly the weekend of May 20-21, 2023). Only the venue name is stated in the remembered record; no city, state, or full street address was ever mentioned for the wedding location, so the Grand Ballroom cannot be localized from memory. (Note: the user's own statement is the sole source; the memory pointer that states it as a distilled 'fact' is derived from that same user turn, not independent corroboration.)",
+  "citations": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0004",
+      "exact_quote": "I think the Lavender Dreams Skincare Set sounds like a great idea. I was just at my cousin's wedding at the Grand Ballroom last weekend, and my mom looked absolutely stunning, I want to get her something that will help her maintain that glow."
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0005",
+      "exact_quote": "I'm sure she looked absolutely stunning at your cousin's wedding, and it's lovely that you want to help her continue to feel confident and beautiful."
+    }
+  ],
+  "uncertainty": {
+    "level": "moderate",
+    "reasons": [
+      "The location is given only as a generic venue name, 'the Grand Ballroom'; no city, region, or address appears anywhere in retrieved memory, so the venue cannot be geographically identified.",
+      "The only evidence is a single passing user remark during a conversation about a Mother's Day/birthday skincare gift (2023-05-28); it was never revisited, confirmed, or elaborated in later scenes of that session or in any other session searched.",
+      "The date is relative ('last weekend') rather than an explicit date, so the wedding occurred approximately 2023-05-20/21, inferred from the 2023-05-28 capture timestamp.",
+      "The distilled memory entry labeling this a verified 'fact' is generated from the same single user turn, so it adds no independent corroboration; the venue claim rests entirely on the user's recollection.",
+      "Searches for alternative wedding/venue mentions (Grand Ballroom, wedding venue, city, reception, cousin married) returned no additional or conflicting venue, so 'Grand Ballroom' is the only location the archive supports."
+    ]
+  },
+  "tool_failure_status": "No tool failures. All search and scene calls completed successfully; the cited scene reported evidence_status 'complete' with no missing source events."
+}

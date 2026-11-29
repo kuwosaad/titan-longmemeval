@@ -1,0 +1,17 @@
+{
+  "answer": "3 days ago. Your first harvest of fresh herbs from the herb garden kit was on Saturday, April 15, 2023 — you said you had 'just harvested' that batch 'today' during a conversation recorded 2023-04-15 18:11 UTC. From that date to the reference date of Tuesday, April 18, 2023 01:48 is 3 calendar days (roughly 2 days 7.5 hours of elapsed time, since the exact hour of the harvest on April 15 is not stated).",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I'm planning to make a salad for dinner tonight and I was wondering if you could give me some recipe suggestions that feature fresh herbs, like basil or thyme. I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0001",
+      "quote": "Congratulations on your first harvest! Fresh herbs can elevate any dish, and salads are a great way to showcase their flavors."
+    }
+  ],
+  "uncertainty": "The only record of the first harvest is the user's 'today' statement in the session recorded 2023-04-15T18:11:00+00:00 (source_agent: benchmark, session conversation0013); the user did not give an explicit calendar date, and the timestamp is the capture/recording time, so the harvest could have occurred any time on April 15 (or, less likely, on the evening of April 14 if timestamps are session-batch aligned). Counting calendar days (Apr 15 → Apr 18) gives 3 days; counting full elapsed days gives ~2 days 7.6 hours, so 'about 3 days' / '2-3 days' is the defensible range. A later mention in the same session (event e0013_0008: 'I've been harvesting a lot of thyme from my garden') refers to ongoing harvesting, not the first batch, and adds no earlier date.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned successfully; two exploratory searches returned zero results (queries 'harvested herbs today herb garden kit' with mode=rough, and 'harvested herbs batch garden' with an event-date filter), which reflects query specificity rather than a tool error."
+}

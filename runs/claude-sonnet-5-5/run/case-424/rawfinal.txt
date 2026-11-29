@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "Your most recent recorded volleyball record is 5-2 (5 wins, 2 losses). You gave it on 2023-06-30 as the record of your team, the Net Ninjas. That replaces the 3-2 you reported on 2023-06-16. I found nothing from after 2023-06-30, so I can't confirm the record as of 2023-07-21.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "our volleyball team, the Net Ninjas, is doing well with a 5-2 record."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "I've been doing pretty well in the volleyball league, we're 3-2 so far!"
+    }
+  ],
+  "uncertainty": "The 5-2 figure is dated 2023-06-30, three weeks before the reference date. The league may have played more games since then. Searches for 'volleyball' dated from 2023-07-01 onward returned nothing. The 5-2 message doesn't say 'recreational league'. It does describe the same volleyball team that you described as being in the league on 2023-06-16.",
+  "tool_failure_status": "No tool failures. All search and scene calls returned results normally."
+}
+```

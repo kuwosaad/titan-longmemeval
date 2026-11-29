@@ -1,0 +1,25 @@
+{
+  "answer": "$5,150 (about $5,000 for the necklace plus $150 for the vanity). This is the sum of the user's own stated figures: the necklace is described as worth $5,000, and the vanity is expected to sell for at least $150. Neither figure is a guaranteed sale price.",
+  "citations": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0007",
+      "event_id": "e0014_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0014",
+      "recorded": "2023-05-23T19:29:00+00:00",
+      "speaker": "user",
+      "quote": "By the way, I'm also thinking of selling my vintage diamond necklace, which is worth $5,000."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0005",
+      "event_id": "e0028_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0028",
+      "recorded": "2023-05-25T06:57:00+00:00",
+      "speaker": "user",
+      "quote": "By the way, I think I can sell it for at least $150, considering I originally bought it for that amount and I've put in some work to restore it."
+    }
+  ],
+  "uncertainty": "(1) The necklace's $5,000 is the user's stated worth, not a documented minimum sale price. The user said the necklace was appraised 'last week' (scene conversation0014:scene:e0014_0001, event e0014_0000), but no appraisal figure appears in the record, so the $5,000 cannot be confirmed as an appraisal value. (2) The vanity's $150 is the user's expectation, and the memory layer itself marks it as not independently verified. It is also a purchase-price anchor, not a confirmed floor. (3) The assistant's vanity ranges ($200–$300, $300–$500, $500–$1,000) are rough assistant estimates, not user figures, and were not used. (4) The user did not state a minimum acceptable price for the necklace, so 'minimum' here means the lowest figures the user gave, not a verified bottom price. (5) Search returned only memory-layer summaries plus source passages; the cited scenes were opened in full and both events were confirmed in their source text.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls returned results. Source passages were marked partial in search output, but the scenes containing the cited events were opened in full with evidence_status 'complete'."
+}

@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "Based on Titan memory, you do not play table tennis with friends at the local park. The records describe tennis. The most specific and most recent statement (recorded 2023-05-23) says you play tennis with friends at the local park every other week, which is roughly twice a month. An earlier conversation (recorded 2023-05-22) mentions \"weekly tennis sessions with friends,\" which conflicts with that. The later, park-specific statement is the better answer. As of the 2023/06/19 reference date, the most recent record is the 2023-05-23 statement, and it describes a planned Sunday session, not a confirmed count of completed sessions.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-23T11:17:00+00:00",
+      "quote": "Oh, and by the way, I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0000",
+      "recorded": "2023-05-22T05:28:00+00:00",
+      "quote": "I was just at the local park last Sunday, and I saw some people playing tennis - reminds me of my own weekly tennis sessions with friends."
+    }
+  ],
+  "uncertainty": "No Titan memory mentions table tennis or ping pong; searches for both returned only tennis, dog park, and unrelated items, so the question's sport appears to be a mismatch with the record. The frequency conflicts: 'every other week' (2023-05-23, park-specific, more recent) versus 'weekly tennis sessions with friends' (2023-05-22, not tied to the park). I weighted the later, more specific statement. Both are user statements in the memory store, and nothing in the retrieved records confirms how many sessions actually happened. The 'weekly' record is a plain recollection without a date for the sessions themselves.",
+  "tool_failure_status": "No tool failures. All searches and scene reads returned results with evidence_status 'complete'."
+}
+```

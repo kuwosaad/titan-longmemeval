@@ -1,0 +1,38 @@
+```json
+{
+  "answer": "10 years. Arcadia High School ran from 2010 to 2014, and the sources place the associate's degree at Pasadena City College in May 2016 and the UCLA bachelor's completion in 2020, so the span from the start of high school to the bachelor's completion is 2010 to 2020. The stated durations add up the same way: about 4 years of high school, about 2 years at PCC (2014 to 2016, inferred), and 4 years at UCLA (2016 to 2020).",
+  "citations": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0003",
+      "event_id": "e0038_0002",
+      "source_agent": "benchmark",
+      "session_id": "conversation0038",
+      "recorded": "2021-08-20T21:27:00+00:00",
+      "quote": "I actually attended UCLA for undergrad after I attended Arcadia High School from 2010 to 2014"
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0005",
+      "recorded": "2021-08-20T04:09:00+00:00",
+      "quote": "I graduated with a Bachelor's in Computer Science from UCLA in 2020, which took me four years to complete."
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0025",
+      "recorded": "2021-08-20T14:38:00+00:00",
+      "quote": "having earned an Associate's degree in Computer Science from Pasadena City College (PCC) in May 2016, before joining UCLA."
+    }
+  ],
+  "uncertainty": [
+    "The PCC attendance dates are not stated. The 2014 to 2016 window is inferred from the end of high school in 2014 and the May 2016 associate's date, and assumes no gap between high school and PCC.",
+    "The years are user-reported and recorded only at year granularity; exact start and end months are unknown.",
+    "The 10-year total assumes continuous enrollment from 2010 to 2020. Any gap would shorten the total. If 'from high school' meant from graduation rather than enrollment, the span would be about 6 years (2014 to 2020).",
+    "Summing only the explicitly stated durations (high school 4 years plus UCLA 4 years) gives 8 years and leaves out the PCC years, so it is not the full total."
+  ],
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally; no conflicting or corrected education dates were found in the retrieved memories."
+}
+```

@@ -1,0 +1,25 @@
+```json
+{
+  "answer": "You had lunch with Emma, a freelance writer (only the first name is recorded). You described her as a potential collaborator on a project you're working on.",
+  "citations": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0014",
+      "recorded": "2023-04-11T22:13:00+00:00",
+      "quote": "I catch up with Emma, a freelance writer, over lunch today and she's now a potential collaborator for a project I'm working on."
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0001",
+      "source_agent": "benchmark",
+      "session_id": "conversation0014",
+      "recorded": "2023-04-11T22:13:00+00:00",
+      "quote": "As for your project, it's great that you've connected with Emma, the freelance writer."
+    }
+  ],
+  "uncertainty": "The reference date 2023-04-18 (Tuesday) makes 'last Tuesday' 2023-04-11. The lunch is placed on that day because the user's message, recorded 2023-04-11T22:13 UTC, says 'over lunch today'; the local timezone is not stated. The record gives only 'Emma' with no surname, and it does not say where the lunch was or who else attended. Searches restricted to 2023-04-11 surfaced no other lunch meeting. A separate memory mentions Emma and Ryan in connection with a Universal Studios visit, but it describes a Friday evening outing, not a lunch, so I excluded it.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```

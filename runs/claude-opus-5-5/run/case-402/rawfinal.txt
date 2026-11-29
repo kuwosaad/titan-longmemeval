@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You have 20 dozen eggs. That's the most recent count you gave, on 2023-03-15. It replaces the 30 dozen you mentioned on 2023-01-11.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "I was thinking of using some of our fresh eggs from the coop - we've got 20 dozen stocked up in the fridge right now."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "I need to start using up some of our eggs, we have a lot stocked up in the fridge - 30 dozen at the moment!"
+    }
+  ],
+  "uncertainty": "Low. The 20-dozen count is from 2023-03-15, the day before the reference date. I found no later mention of the egg count up to 2023-03-16, but your stock may have changed without being mentioned.",
+  "tool_failure_status": "No tool failures. All searches, recent and scene calls returned results normally."
+}
+```

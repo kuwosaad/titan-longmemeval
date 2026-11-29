@@ -1,0 +1,26 @@
+Both events are now scene-grounded:
+
+1. **FarmFresh cancellation** — reported by the user in conversation0004 on 2023-01-05 ("I'm glad I cancelled my monthly grocery delivery subscription from FarmFresh"). No separate earlier cancellation date is stated anywhere in memory; the best available anchor is that recorded day, 2023-01-05.
+2. **Instacart online grocery shopping** — reported in conversation0017 on 2023-02-28 ("I just did an online grocery order from Instacart and had it delivered to my doorstep, and spent around $60 today"), explicitly anchored to that same day.
+
+Interval: 2023-01-05 → 2023-02-28 = 31 days (rest of January to Feb 5) + 23 days (Feb 5 → Feb 28) = **54 days**.
+
+```json
+{
+  "answer": "54 days passed between the day the FarmFresh monthly grocery delivery subscription was cancelled (2023-01-05, the day the user reported cancelling it in conversation0004) and the day the user did the online grocery shopping from Instacart (2023-02-28, the day the user reported the ~$60 Instacart order in conversation0017).",
+  "citations": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0007",
+      "event_id": "e0004_0006",
+      "quote": "By the way, I'm glad I cancelled my monthly grocery delivery subscription from FarmFresh, which I wasn't using frequently enough, and saved $100 per month."
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "By the way, I just did an online grocery order from Instacart and had it delivered to my doorstep, and spent around $60 today."
+    }
+  ],
+  "uncertainty": "The user never stated an explicit date for the FarmFresh cancellation itself (e.g., 'I cancelled it on X date'); the past-tense remark was recorded on 2023-01-05 (session timestamp 2023-01-05T18:23:00+00:00), and no other memory specifies an earlier cancellation date, so 2023-01-05 is used as the cancellation day. The Instacart order is explicitly anchored to its report day ('today', 2023-02-28). If the actual cancellation occurred on some unrecorded day before 2023-01-05, the true gap would be slightly larger than 54 days.",
+  "tool_failure_status": "All Titan tool calls (search x3, scene x2) succeeded; no tool failures."
+}
+```

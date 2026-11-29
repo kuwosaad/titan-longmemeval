@@ -1,0 +1,12 @@
+{
+  "answer": "7 days ago. The 5K charity run was on 2023-03-19, and the reference date is 2023-03-26.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "exact_quote": "I just got back into running and did a 5K charity run today, finishing in 27 minutes and 12 seconds"
+    }
+  ],
+  "uncertainty": "The run date comes from the scene's recorded timestamp (2023-03-19), because the user said \"today\" in that message. A separate scene from 2023-03-14 (conversation0027, e0027_0002) mentions a charity 5K run/walk where the user only helped with registration and handed out water. I treated that as volunteering, not running in the race. It also doesn't give a date for the event. If the question meant that event, the answer would differ.",
+  "tool_failure_status": "No tool failures."
+}

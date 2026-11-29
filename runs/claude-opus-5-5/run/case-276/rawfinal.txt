@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "You watched the Super Bowl 17 days ago, on February 12, 2023, at a friend's house. The reference date is March 1, 2023.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I'm trying to plan a fantasy football draft party and I was thinking of serving some food that's similar to what I had at my friend's house today when we watched the Super Bowl - you know, pizza and wings."
+    }
+  ],
+  "uncertainty": "Low. The date comes from the conversation's timestamp (2023-02-12T06:29 UTC) and the word 'today' in your message, and it matches the real date of Super Bowl LVII (Feb 12, 2023). One small catch: the game was played on the evening of Feb 12 in US time, which would be early Feb 13 in UTC. So 06:29 UTC on Feb 12 is a slightly odd timestamp. Even so, Feb 12 to Mar 1 is 17 days (February 2023 had 28 days). An answer of 16 is only possible if you count from a Feb 13 date.",
+  "tool_failure_status": "none"
+}
+```

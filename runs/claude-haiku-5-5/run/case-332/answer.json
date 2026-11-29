@@ -1,0 +1,31 @@
+{
+  "answer": "Titan does not record an exact Tuesday/Thursday wake-up time. The only recorded Tuesday/Thursday fact is that you wake 15 minutes earlier than your usual time on those days, to meditate and practice yoga. The base times that do appear are not tied to specific weekdays: you recently started waking at 7:00 AM, down from your usual 8:30 AM. If the 7:00 AM figure applies on Tuesdays and Thursdays, that would be about 6:45 AM, but that is my inference, not something you stated.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-27T07:56:00+00:00",
+      "exact_quote": "On Tuesdays and Thursdays, I've also started waking up 15 minutes earlier to meditate and practice some yoga poses"
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0009",
+      "recorded": "2023-05-27T18:20:00+00:00",
+      "exact_quote": "I've recently started waking up at 7:00 AM, which is a big improvement from my usual 8:30 AM wake-up call"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-05-27T07:56:00+00:00",
+      "exact_quote": "I've also been thinking about my meditation practice on Tuesdays and Thursdays"
+    }
+  ],
+  "uncertainty": "The Tuesday/Thursday base wake time is unknown. The 7:00 AM and 8:30 AM times are not tied to weekdays, and it is unclear whether 7:00 AM is your general weekday wake time or only a recent change. Any exact Tuesday/Thursday time (such as 6:45 AM) is an unverified inference. Titan memories are marked unverified, and I did not check the current state beyond these records. The scenes were read with neighbors, and no alarm or base-time statement for Tuesdays/Thursdays turned up in the other searches.",
+  "tool_failure_status": "No tool failures. All searches, recent-memory reads, and scene reads returned results."
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "You baked a lemon blueberry cake for your niece's birthday party. You described it as a recent bake that 'was a huge hit,' noting you were nervous about how it would turn out but that 'the combination of the tangy lemon and sweet blueberries was perfect.' Details beyond that — the niece's age, the party date, cake size/layers/frosting, and whether lemon curd (the topic you were asking about in the same conversation) was actually used in it — were never stated, so they remain unknown rather than inferable. The event date is also unspecified: the only mention is retrospective ('I recently made...'), recorded 2023-05-26, four days before the 2023-05-30 reference date, and no calendar date for the party appears in memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "exact_quote": "That's really helpful, thanks! I've actually had a lot of success with lemon-based desserts in the past - I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit. I was a bit nervous about how it would turn out, but the combination of the tangy lemon and sweet blueberries was perfect. Do you have any tips on how to get the perfect balance of flavors in a lemon dessert?"
+    }
+  ],
+  "uncertainty": "High confidence on the item itself (a lemon blueberry cake) — it is a direct user statement in the source scene, and repeated probing with different anchors (niece, birthday, lemon blueberry cake, birthday party baked dessert, made a cake party hit flavors) surfaced no competing or additional bake for a niece. Residual uncertainty is limited to unstated particulars: no explicit date for the party or the baking, so 'recently' could refer to any point before 2023-05-26; no niece age, cake format (layer count, frosting, decoration), or whether the lemon curd discussed in the same session was used. Note also the same session separately contains a forward-looking plan about lemon desserts (lemon curd-filled cakes/tarts) for a dinner party — that is a distinct, planned event and should not be conflated with the completed niece's-birthday bake.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls succeeded; the cited scene returned evidence_status 'complete' with no missing source event IDs."
+}

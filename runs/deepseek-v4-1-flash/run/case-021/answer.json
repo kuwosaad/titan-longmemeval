@@ -1,0 +1,26 @@
+{
+  "answer": "You completed a **Data Science certification**. It was described as your 'latest certification in Data Science,' which you said you finished 'last month' — i.e., the month before you mentioned it on 2023-05-28, so approximately **April 2023** relative to the 2023-05-30 reference date. The specific certification name and issuing organization were never stated by you; the only concrete name in memory ('Certified Data Scientist, Data Science Council of America') appears solely in the assistant's illustrative LinkedIn example, not as your actual credential. As of 2023-05-28 you still had not added the certification to your LinkedIn profile.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "I need to add my latest certification in Data Science, which I completed last month, to my profile. Do you have any specific tips on how to showcase certifications?"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "In the meantime, I need to update my LinkedIn profile to reflect my latest certification in Data Science, which I completed last month. Do you have any tips on how I can optimize my LinkedIn profile for job opportunities in the data science field?"
+    }
+  ],
+  "uncertainty": {
+    "level": "moderate",
+    "notes": [
+      "The certification subject area (Data Science) is directly user-stated, twice, in the same session (conversation0040, recorded 2023-05-28).",
+      "The exact credential title and issuing organization are unknown — the user never named them; 'Certified Data Scientist, Data Science Council of America (February 2023)' appears only as the assistant's hypothetical LinkedIn example in e0040_0003 and must not be treated as fact.",
+      "The completion month is inferred from the relative phrase 'last month' at the 2023-05-28 statement time (≈April 2023); no absolute completion date was ever stated, so the derived month carries date-attribution uncertainty.",
+      "The credential is recorded only as a self-reported claim; there is no independent verification, and as of 2023-05-28 the user said their LinkedIn profile had not yet been updated to reflect it.",
+      "Distractors excluded: conversation0005 (a different user's IT vocational training, not yet completed, with only assistant-suggested certifications like CompTIA A+/CCNA) and conversation0037 (Food Safety Certification research, no completion claim)."
+    ]
+  },
+  "tool_failure_status": "no tool failures; all search, recent, and scene calls succeeded"
+}

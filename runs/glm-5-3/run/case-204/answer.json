@@ -1,0 +1,17 @@
+{
+  "answer": "You finished the recent 5K run 10 minutes faster than your previous year's time. Your recent 5K time was 35 minutes, compared to last year's 45-minute finish (45 - 35 = 10 minutes, roughly a 22% improvement).",
+  "citations": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I just got back into running and recently finished a 5K in 35 minutes."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "I've done a 5K run last year, but it took me 45 minutes to complete."
+    }
+  ],
+  "uncertainty": "Both times are user-stated and no independent verification exists in memory. The assistant's drafted Facebook post (conversation0023, e0023_0009) describes the recent 5K as 'my first 5K run,' which is draft copy rather than a user statement, creating minor tension with the reported 'last year' run; I treat the user's direct statements as authoritative. Both captures are dated 2023-10-01, within the reference window, and no later updates to these times were found.",
+  "tool_failure_status": "none"
+}

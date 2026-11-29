@@ -1,0 +1,30 @@
+```json
+{
+  "answer": "5 (3 Coursera courses + 2 edX courses), based on the user's own statements before the 2023/05/30 reference time. The total is self-reported, and the sessions do not give course names for the 5.",
+  "citations": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0011",
+      "event_id": "e0015_0010",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T14:39:00+00:00",
+      "quote": "I've completed three courses on Coursera, and I'm excited to dive deeper into CNNs for text classification."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-30T10:29:00+00:00",
+      "quote": "By the way, I've completed two courses on edX so far, which has been really helpful in my current role as a software engineer."
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0007",
+      "event_id": "e0051_0006",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-30T10:29:00+00:00",
+      "quote": "Since I've completed two courses on edX, I'm familiar with the online learning format"
+    }
+  ],
+  "uncertainty": "Scene e0051_0007 (e0051_0006) restates the same two edX completions as e0051_0000, so it is not an additional course. The Coursera claim (e0015_0000: 'I've already completed some courses on Coursera') is consistent with the count of three and adds no separate course. I assumed the Coursera and edX courses are distinct because they are on different platforms, but the transcripts do not name any of the five courses. The Stanford NLP with Deep Learning Specialization is described as in progress (intent to work through assignments; starting the final project), not completed, so it is excluded. No later session states a different total or reports another completion before 2023/05/30. The user's self-reported counts are unverified by any external record.",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results with evidence_status 'complete'."
+}
+```

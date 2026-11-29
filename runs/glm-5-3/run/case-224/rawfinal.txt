@@ -1,0 +1,21 @@
+Investigation complete. The evidence chain is consistent: 500 points reached (user statement, 2023-05-24), conversion rate of 100 points = $1 (user statement, 2023-05-27, still framing the discount as applying to the next purchase), and no recorded FreshMart purchase, point redemption, or balance change between 2023-05-24 and the reference date 2023-05-30 (multiple targeted searches found none). 500 points ÷ 100 points/$1 = $5.
+
+```json
+{
+  "answer": "You will get a $5 discount on your next purchase at FreshMart. You reached 500 FreshMart loyalty points as of 2023-05-24 (the minimum required for a discount), and FreshMart converts loyalty points at 100 points per $1 of discount on the next purchase, so 500 points ÷ 100 points/$1 = $5. No subsequent memory shows any FreshMart purchase, redemption, or balance change between 2023-05-24 and the reference date (2023-05-30); as of 2023-05-27 you still described the discount as applying to your 'next purchase', consistent with the 500 points being unspent.",
+  "citations": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I'm planning to do some grocery shopping this week and I was wondering if you could give me some recipe ideas that use eggs and spinach. Also, by the way, I just reached 500 points, the minimum points required for a discount at FreshMart. I'm looking forward to saving some money on my next purchase."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "I meant FreshMart, it's my local grocery store. I have some points there and every 100 points translate to a $1 discount on my next purchase."
+    }
+  ],
+  "uncertainty": "Moderate-to-low. Both operands are user-stated facts from source scenes: 500 points (stated 2023-05-24) and the 100-points-per-$1 conversion rate (stated 2023-05-27). No later memory indicates a FreshMart purchase, point redemption, or balance change before 2023-05-30, so the $5 figure is computed from the latest known state; however, if you made an unrecorded purchase between 2023-05-27 and 2023-05-30 (earning or redeeming points), the actual discount could differ. Point balances are also not independently verifiable from memory alone.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned successfully with complete evidence."
+}
+```

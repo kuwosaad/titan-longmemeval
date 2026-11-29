@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "14 days. You repotted the previous spider plant on 2023-03-04 and gave Mrs. Johnson the cuttings on 2023-03-18.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "exact_quote": "By the way, I repot the previous spider plant today, and it's now enjoying its new pot with a mix of potting soil and compost."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0009",
+      "event_id": "e0030_0008",
+      "exact_quote": "By the way, I gave my neighbor, Mrs. Johnson, a few cuttings from my spider plant today"
+    }
+  ],
+  "uncertainty": "Low. Both dates come from the session timestamps (2023-03-04 and 2023-03-18) combined with the user saying \"today\" in each message. I did not open the full scenes. I relied on the search-returned source passages, which Titan marked as partial evidence.",
+  "tool_failure_status": "No tool failures."
+}
+```

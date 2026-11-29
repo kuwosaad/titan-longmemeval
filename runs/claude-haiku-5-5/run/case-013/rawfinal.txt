@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "You attended the University of Melbourne (in Australia) for your study abroad program.",
+  "citations": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0009",
+      "event_id": "e0021_0008",
+      "quote": "I actually went there with some friends during my study abroad program at the University of Melbourne."
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0009",
+      "event_id": "e0021_0009",
+      "quote": "It's great to hear that you have fond memories of your study abroad program at the University of Melbourne."
+    }
+  ],
+  "uncertainty": "The answer is grounded in a single conversation (conversation0021, recorded 2023-05-23). The user's statement is in event e0021_0008; the assistant's restatement in e0021_0009 is not independent confirmation. The search results also tagged the extracted fact as 'unverified', and the memory metadata reports source_agent 'benchmark'. The searches found no conflicting account of a different study abroad program. The searches did not establish the program's dates or duration.",
+  "tool_failure_status": "No tool failures. Searches and scene reads all returned results."
+}
+```

@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "About 5 months ago. The user booked the Airbnb roughly three months before the wedding trip, and they said that trip was exactly two months before the reference date (2023/05/21). That puts the booking around December 2022.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    }
+  ],
+  "uncertainty": "The answer comes from adding two user statements: 2 months since the trip plus 3 months of booking lead time. Both are approximate and come from different conversations. Both conversations were recorded on 2023-05-21, so I took 'two months ago' as relative to the reference date. The memory has no exact booking date. I assumed the Airbnb in the question is the Haight-Ashbury one for the best friend's wedding. A separate upcoming San Francisco trip is only in the planning stage, with no booking mentioned.",
+  "tool_failure_status": "No tool failures."
+}
+```

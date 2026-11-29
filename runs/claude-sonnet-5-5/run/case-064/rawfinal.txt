@@ -1,0 +1,14 @@
+```json
+{
+  "answer": "I couldn't find a hamster in your memories, so I can't give you a hamster's name. The only pet your conversations mention is a cat named Luna. If you meant your cat, her name is Luna.",
+  "citations": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0011",
+      "event_id": "e0017_0010",
+      "quote": "By the way, my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment."
+    }
+  ],
+  "uncertainty": "Searches for \"hamster\" returned no results in either the rough or learnings stream, and the other pet-related queries only returned cat content. A hamster could be mentioned in a conversation that retrieval didn't surface. Nothing I found says you own a hamster, so the question may rest on a wrong premise, or you may have meant your cat.",
+  "tool_failure_status": "No tool failures. All search, recent and scene calls succeeded. Several searches returned zero results."
+}
+```

@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a204b4-1012-7733-bdac-06baaf56d256"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll look up the test phrase in the case history."}}
+{"type":"item.started","item":{"id":"item_1","type":"mcp_tool_call","server":"case_evidence","tool":"read_evidence","arguments":{"caseid":"fictional-smoke","view":"history"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"mcp_tool_call","server":"case_evidence","tool":"read_evidence","arguments":{"caseid":"fictional-smoke","view":"history"},"result":{"content":[{"type":"text","text":"{\"text\": \"[e0000_0000 user] The test phrase is blue mango.\", \"total_chars\": 48, \"next_offset\": null}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"blue mango"}}
+{"type":"turn.completed","usage":{"input_tokens":50827,"cached_input_tokens":33280,"cache_write_input_tokens":0,"output_tokens":88,"reasoning_output_tokens":0}}

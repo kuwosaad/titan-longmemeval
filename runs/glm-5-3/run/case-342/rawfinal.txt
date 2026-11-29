@@ -1,0 +1,21 @@
+Both operands are confirmed by user statements in source scenes: the gift was ordered on April 15, and the party was on April 22 — a difference of 7 days.
+
+```json
+{
+  "answer": "7 days. The personalized photo album (from Shutterfly) was ordered on April 15, 2022, and the best friend's 30th birthday party was on April 22, 2022.",
+  "citations": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I just got a great deal on a personalized photo album from Shutterfly last month, I ordered it on the 15th of April for my best friend's birthday and it turned out amazing!"
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0005",
+      "event_id": "e0024_0004",
+      "quote": "I had a great time celebrating my best friend's 30th birthday party recently, it was on the 22nd of April, she loved the personalized photo album I got her."
+    }
+  ],
+  "uncertainty": "Low. Both dates are user-stated in source conversations (order date April 15 corroborated twice: once in conversation0033 e0033_0000 and again as 'I ordered it on the 15th of April and it arrived on the 20th, just in time for her party' in conversation0033 scene e0033_0007). The two events clearly refer to the same best friend and the same photo album gift. Both occurred in April 2022, before the reference date of 2022/05/15, so no later-state reconciliation is needed.",
+  "tool_failure_status": "none"
+}
+```

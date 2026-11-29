@@ -1,0 +1,22 @@
+{
+  "answer": "From earliest to latest, the spectator sports events were: (1) the Los Angeles Lakers vs. Chicago Bulls NBA game at the Staples Center, reported on January 5 as happening “today”; (2) the Georgia vs. Alabama College Football National Championship game, reported on January 15 as watched “yesterday” (about January 14); and (3) the Kansas City Chiefs vs. Buffalo Bills NFL Divisional Round game at Mike’s place, reported on January 22 as watched “last weekend.”",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0005",
+      "event_id": "e0001_0004",
+      "exact_quote": "I just went to a NBA game there with my coworkers today and it was a lot of fun. We watched the Lakers take on the Chicago Bulls and had a blast."
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0002",
+      "exact_quote": "By the way, I'm still riding high from the College Football National Championship game I watched with my family at home yesterday, where Georgia took down Alabama 33-18."
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "exact_quote": "By the way, I'm still on a high from watching the Kansas City Chiefs defeat the Buffalo Bills in the Divisional Round of the NFL playoffs last weekend at my friend Mike's place."
+    }
+  ],
+  "uncertainty": "The relative order is well supported, but exact dates are inferred from relative phrases (“today,” “yesterday,” “last weekend”). The Chiefs game’s exact January date is especially ambiguous; it was before the January 22 report and after the January 14 championship report. The search found only these three explicitly watched spectator events, though a retrieval miss cannot prove no other event was watched. Personal sports activity such as tennis or basketball practice was not counted as a watched event.",
+  "tool_failure_status": "none"
+}

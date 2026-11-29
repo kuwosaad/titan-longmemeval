@@ -1,0 +1,22 @@
+{
+  "answer": "Memory can't confirm that your living room is the cause. I found no record of you reporting sneezing. The only related memory is that you have a cat that sheds heavily and that the cat is in your living room, recorded 2023-05-26, about four days before the reference date. Cat dander is a common sneezing trigger, so the living room is a plausible hypothesis, but it is an inference, not an established finding. Nothing in memory shows that you have allergies.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0003",
+      "event_id": "e0025_0002",
+      "exact_quote": "What are some simple ways to keep my living room dust-free, especially with a cat that sheds a lot?"
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0003",
+      "event_id": "e0025_0003",
+      "exact_quote": "Keep your cat out of the bedroom: If you or a family member suffers from allergies, consider keeping your cat out of the bedroom to reduce exposure to allergens."
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0007",
+      "event_id": "e0025_0006",
+      "exact_quote": "What are some good plants that can thrive in indoor conditions and help purify the air, especially in a room with a cat that sheds a lot?"
+    }
+  ],
+  "uncertainty": "The living-room cat memory is a user-fact record marked unverified and attributed to source_agent 'benchmark'. Its source_event_ids list is empty, so the link to the user's own statement rests on the scene text. The cited scene is a user question about dust, not a statement about sneezing or symptoms. Searches for 'sneezing living room', 'sneezing allergies pet dander', 'user sneezing a lot lately', 'allergy symptoms at home cat hair', and 'sneeze' surfaced no sneezing report from the user. A retrieval miss does not prove that no such report exists. The sneezing may also have a cause unrelated to the living room, such as seasonal pollen, dust, or a cold. The memory set does not show whether the sneezing is worse in the living room than elsewhere.",
+  "tool_failure_status": "No tool failures. Search, recent, and scene calls all returned results. The 'sneeze' compact search returned zero records, which I treated as a retrieval miss rather than a failure."
+}

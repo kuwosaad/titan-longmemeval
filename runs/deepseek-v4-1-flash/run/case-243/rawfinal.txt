@@ -1,0 +1,22 @@
+```json
+{
+  "answer": "24 days.",
+  "reasoning": "The only memory of starting to water the herb garden says the user began that morning routine 'today' in a message recorded 2023-03-22, so the watering start day = 2023-03-22 (Wed). The only memory of a first herb harvest says the user harvested 'today' in a message recorded 2023-04-15, so the harvest day = 2023-04-15 (Sat). Elapsed days = 9 remaining days in March (Mar 23–31) + 15 days in April = 24 days. Note: the harvest is described as coming from an 'herb garden kit' while the watering note says 'my herb garden'; I treated these as the same garden since no other herb garden/watering-start or harvest event exists in memory.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "By the way, I started watering my herb garden every morning today, and I'm excited to see them grow.",
+      "note": "Recorded 2023-03-22T11:41:00+00:00 → watering start day = 2023-03-22"
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I'm excited to use them in different dishes.",
+      "note": "Recorded 2023-04-15T17:48:00+00:00 → first harvest day = 2023-04-15"
+    }
+  ],
+  "uncertainty": "Low-moderate. Both anchor days come from user statements of 'today' tied to the message capture timestamps (no explicit calendar dates were stated), so any capture/write-latency skew would shift the count by at most a day or two. There is also a labeling ambiguity ('my herb garden' vs. 'herb garden kit'); no other watering-start or first-harvest event exists in memory, so they are most plausibly the same garden. If counted as inclusive days (both days counted), the span would be 25 days; the standard exclusive difference is 24.",
+  "tool_failure_status": "No tool failures. All searches and scene reads (conversation0013:scene:e0013_0001 with neighbor, conversation0030:scene:e0030_0001 with neighbor, conversation0030:scene:e0030_0007 with 2 neighbors, plus recent()) completed successfully."
+}
+```

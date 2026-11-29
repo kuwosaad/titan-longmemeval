@@ -1,0 +1,129 @@
+{
+  "caseid": "case-180",
+  "requested_model": "gemini-4-neon",
+  "thinking_level": "HIGH",
+  "error": null,
+  "retryable": false,
+  "turns": 5,
+  "tool_calls": 11,
+  "usage": [
+    {
+      "promptTokenCount": 1977,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 2208,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1977
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 57
+        }
+      ],
+      "thoughtsTokenCount": 174,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 7842,
+      "candidatesTokenCount": 119,
+      "totalTokenCount": 8364,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7842
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 119
+        }
+      ],
+      "thoughtsTokenCount": 403,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 17648,
+      "candidatesTokenCount": 97,
+      "totalTokenCount": 17933,
+      "cachedContentTokenCount": 7843,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 17648
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7843
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 97
+        }
+      ],
+      "thoughtsTokenCount": 188,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 26908,
+      "candidatesTokenCount": 118,
+      "totalTokenCount": 27158,
+      "cachedContentTokenCount": 17649,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 26908
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 17649
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 118
+        }
+      ],
+      "thoughtsTokenCount": 132,
+      "serviceTier": "standard"
+    },
+    {
+      "promptTokenCount": 34617,
+      "candidatesTokenCount": 435,
+      "totalTokenCount": 35968,
+      "cachedContentTokenCount": 26909,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 34617
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 26909
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 435
+        }
+      ],
+      "thoughtsTokenCount": 916,
+      "serviceTier": "standard"
+    }
+  ],
+  "spend_gate_wait_seconds": 2.252483709002263,
+  "wall_seconds": 41.641
+}

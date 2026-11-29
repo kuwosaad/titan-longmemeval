@@ -1,0 +1,28 @@
+I have covered all Emma-related evidence. No other conversations mention Emma by name, and no explicit first-meeting date is recorded. Let me finalize the analysis.
+
+**Investigation summary:**
+- Emma is only mentioned by name in `conversation0010` (recorded 2023-04-11T23:18). The user said they "caught up with Emma, a freelance writer, over lunch today" (i.e., on 2023-04-11) and she became a potential collaborator.
+- In `conversation0035` (recorded 2023-04-11T19:27), the user said they "met a freelance writer at a coffee shop near my office last week and we exchanged numbers to grab lunch sometime" — this unnamed freelance writer is plausibly Emma (the lunch that followed on April 11 matches), but no exact date for that coffee-shop encounter is recorded ("last week" relative to April 11, 2023 = roughly April 3–9, 2023).
+- The only date-anchored meeting with Emma is the lunch on 2023-04-11. From the reference date 2023-04-20, that is 9 days ago (April 11 → April 20). The earlier first encounter at the coffee shop would be roughly 11–17 days ago, but its exact date is unknown.
+
+```json
+{
+  "answer": "9 days ago. The only date-anchored meeting with Emma is the lunch on Tuesday, 2023-04-11 ('I catch up with Emma, a freelance writer, over lunch today'), which is 9 days before the reference date of 2023-04-20. Note: the user's phrasing ('catch up') and a related account of meeting an unnamed freelance writer at a coffee shop 'last week' (likely the same person, i.e., Emma) suggest their first encounter occurred about a week earlier (roughly April 3-9, 2023), which would be approximately 11-17 days ago; however, no exact date for that first encounter is recorded, so 9 days (the recorded lunch meeting) is the best-supported answer.",
+  "citations": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I catch up with Emma, a freelance writer, over lunch today and she's now a potential collaborator for a project I'm working on.",
+      "timestamp": "2023-04-11T23:18:00+00:00"
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "quote": "I met a freelance writer at a coffee shop near my office last week and we exchanged numbers to grab lunch sometime.",
+      "timestamp": "2023-04-11T19:27:00+00:00"
+    }
+  ],
+  "uncertainty": "Moderate. The recorded lunch with Emma on 2023-04-11 (9 days before the reference date) is scene-grounded. However, 'meet' could refer to the first encounter at the coffee shop, which the user dated only as 'last week' relative to 2023-04-11 (approximately April 3-9, 2023, i.e., roughly 11-17 days ago); the identity of that unnamed freelance writer as Emma is a plausible inference, not explicitly stated, and no exact first-meeting date exists in memory.",
+  "tool_failure_status": "None. All search, recent, and scene calls completed successfully."
+}
+```

@@ -1,0 +1,21 @@
+All evidence is verified against full source scenes, with no conflicting marathon times found. Target time: 4h 10min (250 min); actual finish: 4h 22min (262 min). Exceeded by 262 − 250 = **12 minutes**.
+
+```json
+{
+  "answer": "12 minutes. Your marathon target time was 4 hours 10 minutes (250 minutes), and you completed your first full marathon in 4 hours 22 minutes (262 minutes), so you exceeded your target by 262 - 250 = 12 minutes.",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "Oh, and by the way, my target time for the marathon was 4 hours and 10 minutes, so I'm hoping to apply some of that endurance to my triathlon training."
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "By the way, I just completed my first full marathon in 4h 22min, so I'm looking for routes that can help me keep my endurance up while I'm away."
+    }
+  ],
+  "uncertainty": "Low. Both operands are scene-grounded from direct user statements (target time recorded 2023-05-20, finish time recorded 2023-05-25), both prior to the reference date of 2023-05-30, with no conflicting marathon target or finish times found in repeated searches. The arithmetic is straightforward: 4h22m - 4h10m = 12 minutes.",
+  "tool_failure_status": "none - all search, recent, and scene tool calls returned successfully."
+}
+```

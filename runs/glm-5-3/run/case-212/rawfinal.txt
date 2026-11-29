@@ -1,0 +1,31 @@
+All required operands are now scene-grounded: grandma is 75, and the user is 32 (they just entered their 30s and asked whether "32 is considered young or old"). The difference is 75 − 32 = 43 years.
+
+```json
+{
+  "answer": "Your grandma is 43 years older than you (she is 75, you are 32: 75 - 32 = 43). Both facts are from the reference period (2024-02-05): your grandma recently had her 75th birthday celebration, and you indicated you are 32 and still getting used to being in your 30s.",
+  "citations": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0009",
+      "event_id": "e0037_0008",
+      "quote": "Speaking of grandma, I've been thinking about her a lot lately, especially since her 75th birthday celebration. It's amazing how energetic and sharp she still is at her age."
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "What are some must-see places in Europe that are worth visiting, especially for someone in their 30s? And, by the way, do you think 32 is considered young or old in the grand scheme of things?"
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "Oh, and by the way, I'm still getting used to being in my 30s - it feels like just yesterday I was in my 20s!"
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0003",
+      "event_id": "e0037_0002",
+      "quote": "My grandma's 75th birthday celebration was a big deal for us... my mom made an amazing chocolate mocha cake for my birthday, which was just a week after grandma's celebration."
+    }
+  ],
+  "uncertainty": "Moderate-low. The grandma's age of 75 is directly stated by the user. The user's age of 32 is strongly implied (the user explicitly asked whether 32 is young, in a conversation where they said they had just entered their 30s), but the user never said 'I am 32' verbatim. If the user were actually 30 or 31, the difference would be 44 or 45; given the explicit 32 reference, 43 is the best-supported answer. Timing nuance: both birthdays are described as recent as of 2024-02-05, so the 75-vs-32 comparison is consistent at the reference date.",
+  "tool_failure_status": "none"
+}
+```

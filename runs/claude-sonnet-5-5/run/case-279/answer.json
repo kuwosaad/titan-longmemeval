@@ -1,0 +1,12 @@
+{
+  "answer": "3 days ago. You said you harvested your first batch of fresh herbs on 2023-04-15, and the reference date is 2023-04-18.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!"
+    }
+  ],
+  "uncertainty": "Low. The harvest date comes from the conversation's recorded timestamp (2023-04-15 18:11 UTC) combined with your word \"today\", not from an explicit calendar date. A timezone shift could matter, but 3 days is the most likely answer. I found no other mention of a first harvest.",
+  "tool_failure_status": "No tool failures. Every search and scene read returned results. A search with an end date of 2023-04-14 returned nothing."
+}

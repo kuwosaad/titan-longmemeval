@@ -1,0 +1,21 @@
+{
+  "answer": "Cannot be determined from memory, because there is no record of a Porsche 991 Turbo S project. The only project with a recorded start is the Ferrari 288 GTO model, which the user started about three weeks before 2023-05-23 (roughly early May 2023, an estimate from 'about three weeks ago'). So the Ferrari is the only one I can place in time, and I cannot say it was started first.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T20:21:00+00:00",
+      "quote": "I'm working on a model of a 1980s-era Ferrari 288 GTO, started it about three weeks ago on a Sunday afternoon"
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0011",
+      "event_id": "e0000_0010",
+      "source_agent": "benchmark",
+      "recorded": "2023-05-23T20:21:00+00:00",
+      "quote": "I should mention that I started building this model about three weeks ago, on a Sunday afternoon."
+    }
+  ],
+  "uncertainty": "No memory mentions a Porsche 991 Turbo S, 911, 991, or Turbo S model project. I ran about 9 searches across name variants (Porsche 991 Turbo S, Porsche model kit, Porsche 911 scale model, Porsche, 991, 911 Turbo S, Turbo S 991) and found no Porsche hits, so the Porsche's start date is unknown. A retrieval miss is not proof that the Porsche project does not exist, and the user may have started it in a conversation Titan does not index. The Ferrari start date is relative ('about three weeks ago' from a 2023-05-23 recording), so it is an estimate, not an exact date. The Japanese Zero 1/48 model is also mentioned (conversation0038, started about a month before 2023-05-23), but it is not relevant to the question. The Ferrari start is user-stated, not independently verified.",
+  "tool_failure_status": "No tool failures. All search, recent, and scene calls returned results. Porsche queries returned no matching memories, which is a retrieval miss rather than a tool error."
+}

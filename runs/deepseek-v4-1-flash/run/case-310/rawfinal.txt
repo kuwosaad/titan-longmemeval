@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "7 days. The workshop on \"Effective Communication in the Workplace\" took place on January 10th, and the team meeting being prepared for was on January 17th, so the workshop was 7 days before the meeting (Jan 10 Tue → Jan 17 Tue, 2023).",
+  "citations": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I recently attended a workshop on \"Effective Communication in the Workplace\" on January 10th, which was really helpful in improving my active listening and conflict resolution skills."
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0005",
+      "event_id": "e0005_0004",
+      "quote": "I'm glad I attended that workshop on \"Effective Communication in the Workplace\" on January 10th, as it helped me realize the importance of active listening in team meetings."
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I'm preparing for an upcoming team meeting and want to make sure I'm well-prepared to communicate effectively. I remember making a note to myself to practice those skills in my upcoming team meeting on January 17th"
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0011",
+      "event_id": "e0019_0010",
+      "quote": "I remember making a note to myself to practice those skills in my upcoming team meeting on January 17th."
+    }
+  ],
+  "uncertainty": "Both dates are user-stated and neither includes a year: the workshop is only 'January 10th' ('recently attended', session recorded 2023-01-13) and the meeting is 'January 17th' ('upcoming', remembered from a note the user made to themself, session recorded 2023-01-13). The year is inferred as 2023 from the Jan 13, 2023 recording timestamps; since both fall in the same January, the 7-day gap holds regardless of year. The meeting date is not independently corroborated (no calendar/agenda artifact), and the assistant merely mirrored 'January 17th'. Both dates come from the same user's sessions (conversation0005 and conversation0019), which is consistent but not externally verified.",
+  "tool_failure_status": "No tool failures. All searches and scene reads succeeded; no missing source events reported (evidence_status 'complete' for cited scenes)."
+}
+```

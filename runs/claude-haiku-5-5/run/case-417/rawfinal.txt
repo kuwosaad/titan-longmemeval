@@ -1,0 +1,44 @@
+```json
+{
+  "answer": {
+    "previously": "Weekly. In a March 11, 2023 conversation you said you play tennis with friends weekly, and a later memory summarizes this as 'User plays tennis weekly with friends.' (Source passage supports 'weekly tennis sessions with friends'.)",
+    "now": "Every other week. In a July 30, 2023 conversation, one day before the reference date, you said you are planning to play tennis with friends at the local park this Sunday, 'like we do every other week.' That makes it a biweekly routine, on Sundays at the local park."
+  },
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-03-11T18:01:00+00:00",
+      "role": "user",
+      "exact_quote": "By the way, I was just at the local park last Sunday, and I saw some people playing tennis - reminds me of my own weekly tennis sessions with friends."
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0007",
+      "event_id": "e0001_0006",
+      "source_agent": "benchmark",
+      "recorded": "2023-03-11T18:01:00+00:00",
+      "role": "user",
+      "exact_quote": "Yeah, I'm planning to play tennis with my friends this Sunday at the local park."
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "source_agent": "benchmark",
+      "recorded": "2023-07-30T04:03:00+00:00",
+      "role": "user",
+      "exact_quote": "Oh, and by the way, I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week."
+    }
+  ],
+  "uncertainty": [
+    "Only two user statements about frequency were found: March 11, 2023 ('weekly') and July 30, 2023 ('every other week'). Nothing in between or after was found, so the change date is unknown; the shift may have happened at any point between them.",
+    "The 'weekly' answer rests on a single March 2023 statement, and the 'every other week' answer on a single July 2023 statement. Neither reflects a logged count of actual sessions.",
+    "The 'weekly' and 'every other week' labels in the memory summaries are derived from the user's wording. The verbatim user passages are the primary evidence.",
+    "The question's 'now' is interpreted as the most recent statement before the 2023-07-31 reference date (July 30, 2023)."
+  ],
+  "tool_failure_status": {
+    "status": "no_failures",
+    "details": "All search, recent, and scene calls returned results without errors. Scene evidence_status was 'complete' for every scene cited."
+  }
+}
+```

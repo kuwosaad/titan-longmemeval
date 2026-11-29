@@ -1,0 +1,19 @@
+```json
+{
+  "answer": "15 Crash Course videos. This is the user's own count from 2023-09-30, the most recent statement before the 2023-10-05 reference date. An earlier session (2023-08-11) gave 10, then 12. Those counts are older, so I used the latest one.",
+  "citations": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I've been on a learning streak lately, having watched 15 Crash Course videos in the past few weeks."
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I've already finished 10 videos in the past few weeks!"
+    }
+  ],
+  "uncertainty": "The count is the user's self-report, not a verified log. Videos watched between 2023-09-30 and 2023-10-05 aren't covered, and I found no mentions after 2023-09-30. The earlier counts (10 and 12, both from August 11) may overlap with the 15, so I didn't add them together.",
+  "tool_failure_status": "No tool failures. Two date-filtered searches returned zero results, which looks like a date-filter format or coverage issue and not an error. The unfiltered search surfaced the relevant scenes."
+}
+```

@@ -1,0 +1,17 @@
+{
+  "answer": "The average GPA across your undergraduate and graduate studies is 3.83 out of 4.0. This is computed as the mean of two scene-verified operands: your graduate GPA of 3.8/4.0 (Master's in Data Science, University of Illinois at Urbana-Champaign) and your undergraduate GPA of 3.86/4.0 (Computer Science, University of Mumbai, 83% overall with First-Class distinction). (3.8 + 3.86) / 2 = 3.83.",
+  "citations": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign, where I maintained a GPA of 3.8 out of 4.0."
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "I graduated with a First-Class distinction in Computer Science from the University of Mumbai, with an overall percentage of 83%, equivalent to a GPA of 3.86 out of 4.0."
+    }
+  ],
+  "uncertainty": "Both GPA values are user-stated in the original conversations (high reliability, source_type user) and no conflicting, corrected, or later-updated GPA statements were found in memory up to the reference date (2023/05/30 18:42). The undergraduate GPA of 3.86 is the user's own conversion from an 83% percentage score; alternative percentage-to-GPA conversion conventions could yield a different value (e.g., some 10-point or linear scales). The average is a simple arithmetic mean of the two degree GPAs, not a credit-weighted combined GPA. If a weighted average over all courses were intended, the result could differ, but no per-course data exists in memory to support that computation.",
+  "tool_failure_status": "No tool failures. All searches and scene reads (including neighbor scenes) returned complete evidence."
+}

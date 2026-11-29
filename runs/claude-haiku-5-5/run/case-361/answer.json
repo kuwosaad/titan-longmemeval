@@ -1,0 +1,23 @@
+{
+  "answer": "Titan memory does not support the premise that you have a current job at Google. I found no record of a Google employer in any session. The only employment duration recorded is about 4 years and 3 months at NovaTech, described as your current job as of 2023-05-30. Because no Google job is recorded, I can't give the duration you were working before starting at Google. The closest supported figure is that you had been at NovaTech about 4 years and 3 months, which is a different employer and not the time before a Google start.",
+  "citations": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "recorded": "2023-05-30T16:35:00+00:00",
+      "exact_quote": "I've been working at NovaTech for about 4 years and 3 months now."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "source_agent": "benchmark",
+      "session_id": "conversation0029",
+      "recorded": "2023-05-30T16:35:00+00:00",
+      "exact_quote": "I've been working at NovaTech for about 4 years and 3 months now."
+    }
+  ],
+  "uncertainty": "No Google employment appears in any retrieved memory or opened scene. Google hits were only about Google Photos, Google Drive, Google Sheets and Google Calendar, none about employment. Searches covering Google job start, offers, recruiters, first day, Mountain View and current employer returned nothing relevant. The NovaTech statement is from 2023-05-30 and is user-stated, but it is not established whether NovaTech ended or is still ongoing, and no employment history before NovaTech is recorded. A retrieval miss is not proof that no Google job exists, so this is a bounded unknown rather than a confirmed denial. The question's premise may simply be incorrect, or the Google job may be unrecorded.",
+  "tool_failure_status": "No tool failures. All search, recent and scene calls returned results."
+}

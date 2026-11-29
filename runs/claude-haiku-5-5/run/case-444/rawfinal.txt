@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "On Sunday, Admon was assigned to the 8 am – 4 pm (Day Shift) slot in the GM social media agent rotation sheet from the earlier chat (session conversation0011, 2023-05-24). The full Sunday row was: Admon (8 am–4 pm), Magdy (12 pm–8 pm), Ehab (4 pm–12 am), Sara (12 am–8 am).",
+  "citations": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0013",
+      "event_id": "e0011_0013",
+      "exact_quote": "| Sunday | Admon | Magdy | Ehab | Sara |"
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0013",
+      "event_id": "e0011_0013",
+      "exact_quote": "|  | 8 am - 4 pm (Day Shift) | 12 pm - 8 pm (Afternoon Shift) | 4 pm - 12 am (Evening Shift) | 12 am - 8 am (Night Shift) |"
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0013",
+      "event_id": "e0011_0012",
+      "exact_quote": "agents names below:Admon\nMagdy\nEhab\nSara\nMostafa\nNemr\nAdam"
+    }
+  ],
+  "uncertainty": "The sheet was produced by the assistant in the earlier chat, not an agreed or verified schedule. The table in scene e0011_0013 is the last schedule in that session; no later revision appeared in the session's recent memories or in the neighboring scenes. The first search passage was truncated after 'Ehab', so the Sunday Sara entry comes from the full scene read, not the snippet. Event time is 2023-05-24 and the reference date is 2023-05-30; I did not check whether the user later changed this sheet outside Titan.",
+  "tool_failure_status": "No tool failures. The search source passage was partial (truncated), but the full scene read (raw, with neighbors) returned complete evidence with evidence_status 'complete' and no missing source events."
+}
+```

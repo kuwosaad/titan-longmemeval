@@ -1,0 +1,29 @@
+```json
+{
+  "answer": "Based on the user's own statements across two sessions, women hold 20 of the company's 100 leadership positions, which works out to 20%. The user reported on 2023-05-21 that 'women occupy 20 of the leadership positions in our company' (a figure picked up at a gender-equality workshop), and on 2023-05-30 stated that the company has 'a total of 100 leadership positions across the company.' 20/100 = 20%. Note the percentage itself is derived, not stated: no memory records the user or an assistant ever saying '20%' or the company confirming either figure, and the two operands come from different sessions about the same 'our company', so the arithmetic assumes both refer to the same population of leadership roles. The 20-position figure is also secondhand (learned at a workshop rather than from HR or a D&I report), so it may be approximate or dated; HR was to be the authoritative source and no HR-provided figure appears. No later statement in memory revises either number.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "Do you think they'd have data on the demographics of our company's workforce, like the gender ratio? I recently attended a workshop on gender equality and was impressed to learn that women occupy 20 of the leadership positions in our company."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I was thinking about our leadership team and I realized that we have a total of 100 leadership positions across the company."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0001",
+      "quote": "Regarding the number of leadership positions, 100 sounds like a significant number."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0009",
+      "event_id": "e0042_0008",
+      "quote": "I was thinking about our leadership team and I realized that having 100 leadership positions is quite significant."
+    }
+  ],
+  "uncertainty": "Moderate. Both numbers are user-asserted, never independently confirmed (no HR data, D&I report, or assistant computation of a percentage anywhere in memory). The 20-women figure dates from 2023-05-21 and the 100-position total from 2023-05-30; the 20% result presumes both describe the same company's same leadership population, and no scene explicitly ties the two statements together or states the resulting percentage. The 20 figure derives from a workshop mention rather than an official metric, so it may be a round approximation or reflect an earlier reporting period. No later update or contradiction was found, and no alternative percentage for women in leadership appears in memory.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls succeeded and returned complete evidence (evidence_status: complete for all referenced scenes)."
+}
+```

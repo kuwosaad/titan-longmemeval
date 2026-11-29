@@ -1,0 +1,27 @@
+{
+  "answer": "You take yoga classes at Serenity Yoga. Your studio classes there are the primary in-person practice, and you supplement them at home with the Down Dog app on days you can't make it to Serenity Yoga. Your preferred class style at the studio is vinyasa flow. Note: memory does not record which Serenity Yoga location/branch or its address (the assistant in the same conversation explicitly said it did not know which Serenity Yoga you meant), so only the studio name is established.",
+  "citations": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0004",
+      "exact_quote": "I've actually been using Down Dog for my home practice and I really like it. It's been super helpful for me, especially on days when I can't make it to Serenity Yoga."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "exact_quote": "I'm trying to plan a self-care day and was thinking of doing a morning yoga practice at home, then meeting a friend for brunch. Do you have any recommendations for healthy brunch spots near Serenity Yoga?"
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0005",
+      "exact_quote": "It's also fantastic that you have a connection to Serenity Yoga, and that you're able to supplement your studio practice with home practice using Down Dog."
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0007",
+      "event_id": "e0050_0006",
+      "exact_quote": "I usually stick to the vinyasa flow classes, they're my favorite."
+    }
+  ],
+  "uncertainty": "High confidence on the studio name (Serenity Yoga), stated twice by the user on 2023-05-30 in session conversation0050. Open gaps: the specific Serenity Yoga branch/location and class schedule or membership details are not recorded; the assistant in scene e0050_0001 said it did not know which Serenity Yoga the user meant. All evidence comes from a single session dated 2023-05-30T15:30Z, so this reflects the user's practice as of the reference date; no later corrections were found in retrieval.",
+  "tool_failure_status": "No tool failures; all search, scene, and recent calls returned successfully."
+}

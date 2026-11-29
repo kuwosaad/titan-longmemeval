@@ -1,0 +1,31 @@
+Investigation complete. All searches consistently converge: the citrus fruits the user has actually used in their own cocktail recipes are orange, lemon, and lime. Grapefruit, yuzu, and other citrus appeared only in assistant-suggested recipes, never in anything the user reported making.
+
+```json
+{
+  "answer": "You have used 3 different types of citrus fruits in your cocktail recipes: orange, lemon, and lime. (1) Orange — you made homemade orange bitters using orange peels and vodka, and you served Sangria with orange slices at a dinner party two weeks before 2023-05-27. (2) Lemon — that same Sangria was served with lemon slices at that dinner party. (3) Lime — you made a Cucumber Gimlet with lime juice that was a hit at your last party, and you learned to make a classic Daiquiri with fresh lime juice in a mixology class. Grapefruit, yuzu, and other citrus fruits appeared only in recipe suggestions from the assistant, not in recipes you actually made.",
+  "citations": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "quote": "I've been experimenting with bitters lately and recently made my own orange bitters using orange peels and vodka."
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0009",
+      "event_id": "e0031_0008",
+      "quote": "I'm thinking of serving the Sangria in a large pitcher with slices of orange and lemon, just like I did for my dinner party two weeks ago."
+    },
+    {
+      "scene_id": "conversation0048:scene:e0048_0001",
+      "event_id": "e0048_0000",
+      "quote": "I recently made a Cucumber Gimlet by infusing the gin with sliced cucumbers and mixed it with lime juice and simple syrup - it was a hit at my last party!"
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I recently learned how to make a classic Daiquiri the right way, using fresh lime juice and simple syrup in a mixology class."
+    }
+  ],
+  "uncertainty": "Moderate. The count of 3 (orange, lemon, lime) is well supported by direct user statements of things they made or served. Residual uncertainty: (a) the Daiquiri was 'learned' in a mixology class rather than explicitly reported as made at home, though lime is independently confirmed via the Cucumber Gimlet, so the count is unaffected; (b) the user 'liked the sound of' the Orange You Glad It's a Whiskey Sour and expressed interest in a citrus-and-spice honey syrup, but no record confirms they made these — neither would add a new citrus type anyway; (c) memory retrieval may not capture every past conversation, so a fourth citrus type used in an unrecorded session cannot be entirely ruled out. No evidence of the user actually using grapefruit or any other citrus beyond these three.",
+  "tool_failure_status": "none — all search, scene, and recent tool calls returned complete results with no errors or missing evidence."
+}
+```

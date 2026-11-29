@@ -1,0 +1,22 @@
+{
+  "answer": "Harvard University. The poster-presentation statement itself (conversation0008, 2023-05-21 10:23) never names a university — it only says the user 'presented a poster on my thesis research' in education technology 'at my first research conference over the summer.' The university comes from a second session the same day (conversation0012, 2023-05-21 17:29), where the user says 'I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education.' The two statements are linked by the unique shared descriptor 'my first research conference' plus same-day timing and the same EdTech/AI-in-education subject, so the identification is a strong inference rather than a single explicit sentence. Note also that in the Harvard session the user describes attending and seeing projects, not presenting a poster; the poster framing appears only in conversation0008.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "exact_quote": "I'm looking for some information on the latest trends in education technology. I've been interested in this field for a while, and I actually just presented a poster on my thesis research on it at my first research conference over the summer."
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "exact_quote": "I'm looking for some information on the latest developments in education technology. Do you have any updates on recent research in this area? By the way, I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education."
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0011",
+      "event_id": "e0008_0010",
+      "exact_quote": "Regarding feedback, I presented my research at a conference over the summer and received a lot of positive feedback from educators and policymakers."
+    }
+  ],
+  "uncertainty": "Medium-low. No single event states 'I presented my poster at Harvard'; the university attribution rests on combining two same-day user statements that both refer to 'my first research conference' on the same EdTech topic (10:23 UTC vs 17:29 UTC, 2023-05-21). The poster statement does not name any university, and the Harvard statement does not explicitly mention presenting a poster, so a small chance remains that the conference venue and the poster venue are being conflated. No competing university appears anywhere in retrieved memory. Event dates ('over the summer', i.e., presumably summer 2022) are user-stated relative references and not independently dated.",
+  "tool_failure_status": "No tool failures. All search, scene, and recent calls succeeded; all cited scenes reported evidence_status 'complete'."
+}

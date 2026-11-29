@@ -1,0 +1,18 @@
+```json
+{
+  "answer": "June 3 (the 3rd of June). The user said they attended a backyard BBQ party at a colleague's house on that date. This is the only attended June BBQ event I found, so it is the first one by default. The year is not stated in the passage; the conversation was recorded 2023-07-01, so 2023 is the likely year.",
+  "citations": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "source_agent": "benchmark",
+      "session_id": "conversation0040",
+      "recorded": "2023-07-01T06:18:00+00:00",
+      "role": "user",
+      "exact_quote": "I attended a backyard BBQ party at my colleague's house on the 3rd of June, and they had an amazing selection of BBQ sauces."
+    }
+  ],
+  "uncertainty": "The date is user-stated and relies on the user's own wording. The year is not given in the passage and is inferred as 2023 from the recording date. The assistant reply in the same scene disclaims any personal attendance, which is an assistant-side statement and does not change the user's date. A June 10 mention ('the Korean-style BBQ dishes I made on the 10th of June') describes a dish the user cooked, not a BBQ event attended, so I excluded it. Several searches returned no June-specific results, so an earlier attended June BBQ not surfaced by these queries cannot be fully ruled out.",
+  "tool_failure_status": "No tool errors. Date-filtered searches (date_from/date_to 2023-06-01 to 2023-06-30, including date_basis=event) returned zero results, so I relied on unfiltered queries and checked the candidate scene directly."
+}
+```

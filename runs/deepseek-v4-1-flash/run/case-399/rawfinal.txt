@@ -1,0 +1,24 @@
+```json
+{
+  "answer": "As of the reference time (2023-09-30 23:15), the user reports sticking to their daily tidying routine for 4 weeks (about one month) — stated in their most recent session that same day at 17:52 (36th conversation, turn 453): the routine has been going for four weeks and has made a noticeable difference in their apartment.",
+  "citations": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "exact_quote": "By the way, I've been sticking to my daily tidying routine for 4 weeks now, and it's amazing how much of a difference it's made in my apartment."
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0001",
+      "exact_quote": "Congratulations on sticking to your daily tidying routine! That's a great accomplishment, and it's wonderful to hear that it's made a positive impact on your living space."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "exact_quote": "Oh, and by the way, I've been feeling really proud of myself for sticking to my daily tidying routine - it's already been 3 weeks!"
+    }
+  ],
+  "uncertainty": "The 4-week figure is a user-stated, self-reported duration (recorded 2023-09-30T17:52Z, before the 23:15 reference time); no independent log of daily tidying exists. There is one earlier, inconsistent data point: on 2023-06-11T22:24Z the user said the routine had 'already been 3 weeks.' Taken literally, a single unbroken streak would be roughly 16-18 weeks by 2023-09-30, so either the habit lapsed and restarted, the two sessions concern different periods (they are separate sessions with near-identical garage-cleaning framing), or the user's reported week counts are approximate. The answer therefore follows the most recent user-reported count (4 weeks) rather than an arithmetic extrapolation from the June statement.",
+  "tool_failure_status": "no tool failures; all searches, recent-memory reads, and scene reads returned complete evidence (evidence_status: complete for all cited scenes)"
+}
+```

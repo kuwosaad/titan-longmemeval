@@ -1,0 +1,21 @@
+Investigation complete. Two distinct scene-grounded misses were found, each verified in original source conversation text.
+
+```json
+{
+  "answer": "You missed 2 fun runs in March due to work commitments: (1) the weekly 5K fun run on March 5, which you 'had to miss due to work commitments', and (2) a 5K fun run on March 26, missed while you were 'pretty busy with work lately'. These are distinct dates and distinct reported events. Note: in a later conversation (conversation0030) you said you attended 'most' of the weekly 5K fun runs at the local park except March 5; if the March 26 fun run were part of that same weekly park series the two statements would slightly conflict, but the March 26 run is described as one of several missed events (likely a separate one-off event), so 2 is the best-supported count. The 'few events' you mentioned missing around late March may have included non-fun-run activities, but no other missed fun runs in March are recorded.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I've been active in the running community and was able to attend most of the weekly 5K fun runs at the local park, except for the run on March 5th when I had to miss due to work commitments."
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "quote": "By the way, I've been pretty busy with work lately and missed a few events, including a 5K fun run on March 26th."
+    }
+  ],
+  "uncertainty": "Moderate-low. Both misses are scene-grounded in the user's own words, but two caveats remain: (a) the March 26 run's relationship to the weekly park series is unverified — if it were the same weekly series, conversation0030's 'except for the run on March 5th' phrasing would conflict with a March 26 miss, in which case the count could arguably be 1; (b) the user mentioned missing 'a few events' while busy with work, and the identities of the other missed events (which could theoretically include additional fun runs) are not recorded anywhere in memory. No evidence of any third missed March fun run was found despite multiple probes.",
+  "tool_failure_status": "No tool failures. All search, scene (including neighbor expansion), and probe queries returned successfully."
+}
+```

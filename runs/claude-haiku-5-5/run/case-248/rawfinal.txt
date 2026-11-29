@@ -1,0 +1,16 @@
+```json
+{
+  "answer": "About 4 months ago. You attended the Seattle International Film Festival (SIFF) on or about 2021-06-01, and the reference date is 2021-10-02, which is 4 months and 1 day later.",
+  "citations": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "source_agent": "benchmark",
+      "recorded": "2021-06-01T01:58:00+00:00",
+      "exact_quote": "I just saw \"Coda\" at the Seattle International Film Festival today, and I loved it. I attended SIFF for a week, watched 8 films, and even sat in on a panel discussion about film distribution and marketing."
+    }
+  ],
+  "uncertainty": "The date is inferred from the conversation's recorded timestamp (2021-06-01T01:58:00+00:00, which is May 31 evening in Seattle's time zone), not from a date the user stated. The user said 'today', so the event date is the recording date. Under a May 31 local date the answer is still 4 months. No other SIFF attendance events turned up in the searches, and the matches were all from the same session (conversation0041).",
+  "tool_failure_status": "No tool failures. Searches and scene reads returned results normally."
+}
+```
