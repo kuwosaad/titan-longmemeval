@@ -1,0 +1,62 @@
+{
+  "caseid": "case-290",
+  "question_id": "gpt4_d6585ce9",
+  "question_type": "temporal-reasoning",
+  "question": "Who did I go with to the music event last Saturday?",
+  "answer": "Likely your parents—you reported seeing Queen with Adam Lambert at the Prudential Center in Newark with them in your April 15 conversation.",
+  "uncertainty": "The companions are explicit, but the source says 'just saw' and does not explicitly date the concert to Saturday, April 15.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "my parents",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "I've been listening to a lot of Queen lately, actually just saw them live with Adam Lambert at the Prudential Center in Newark, NJ with my parents, and I'm craving more of that classic rock sound.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0007",
+    "conversation0010",
+    "conversation0011",
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 1,
+    "recent": 1,
+    "chars": 72139
+  },
+  "answer_sha256": "6945ea850e502d34fd1ce33846374d4df06c422dadfb48c31b5fca37cc0ba93b",
+  "tools_sha256": "6bb5812e22537f67c8ec115e391ffe54207697298adcfdd20d3cb5e234aec9c5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-290/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-290/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-290/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-290/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-290/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "aa82f4d3e987dd013c86df40366f4b3eee2f8b9cff21996961cf5e6bf811b1b4",
+    "tools.jsonl": "6bb5812e22537f67c8ec115e391ffe54207697298adcfdd20d3cb5e234aec9c5",
+    "answer.json": "6945ea850e502d34fd1ce33846374d4df06c422dadfb48c31b5fca37cc0ba93b",
+    "question.json": "cd0584c8cd46223fd46e46518acdc68063d41d78caa75aa5fdab7ce63938bf56",
+    "home/out/memories/memory_store.db": "a2efe7e08da032d5105483fcabdad5c47ae42040baf8c92c4ae7a5397402acac"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

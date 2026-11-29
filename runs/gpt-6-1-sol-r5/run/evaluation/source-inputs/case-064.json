@@ -1,0 +1,55 @@
+{
+  "caseid": "case-064",
+  "question_id": "0862e8bf_abs",
+  "question_type": "single-session-user",
+  "question": "What is the name of my hamster?",
+  "answer": "I couldn't establish your hamster's name. The available conversation names your cat Luna, but does not identify a hamster.",
+  "uncertainty": "The hamster's name is unknown from the retrieved evidence; Luna is explicitly identified as a cat.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You did not mention this information. You mentioned your cat Luna but not your hamster.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0011",
+      "event_id": "e0017_0010",
+      "quote": "By the way, my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 25469
+  },
+  "answer_sha256": "0ab48af462d2c8cfe54535522ac93548c1c9b51dd611dd6e3fdd3338d323924a",
+  "tools_sha256": "4fb5365a1143fdc3985cb2f286421a1f331ed9553288d1d6b8bf40e4aacbec62",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-064/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-064/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-064/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-064/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-064/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2087fc190d7d8f5eac61909bc39023ddb728c978cb9480f96d3ca30cf4203fa0",
+    "tools.jsonl": "4fb5365a1143fdc3985cb2f286421a1f331ed9553288d1d6b8bf40e4aacbec62",
+    "answer.json": "0ab48af462d2c8cfe54535522ac93548c1c9b51dd611dd6e3fdd3338d323924a",
+    "question.json": "25b8e993f4336259c8f78e103b093ec3bdc9c1feb51be7232780cad74c52eba3",
+    "home/out/memories/memory_store.db": "1719d87ebef28dcf45f93c2d568a7284ab67b52578598d672cbe544c08428c71"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

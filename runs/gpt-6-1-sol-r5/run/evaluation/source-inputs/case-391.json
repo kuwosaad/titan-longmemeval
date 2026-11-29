@@ -1,0 +1,72 @@
+{
+  "caseid": "case-391",
+  "question_id": "618f13b2",
+  "question_type": "knowledge-update",
+  "question": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?",
+  "answer": "You reported six wears, including running errands yesterday, although another statement recorded later that same day says four. The exact total as of June 18 is therefore uncertain.",
+  "uncertainty": "Conflicting user reports: six wears recorded May 30 at 17:45, and four recorded May 30 at 22:16. No subsequent count was found through June 18; neither statement explicitly corrects the other.",
+  "tool_failure_status": "none",
+  "gold_answer": "six",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I just wore my new black Converse to run some errands yesterday, so that's six times now that I've worn them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0011",
+      "event_id": "e0017_0010",
+      "quote": "And, I'm happy to report that I've worn my new black Converse Chuck Taylor All Star sneakers four times already, including to my friend's birthday party last Saturday.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0017",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 45947
+  },
+  "answer_sha256": "a48319a7dca0ac5baafe87894c151aac91607a47c178993ec4faef7bb5c4259a",
+  "tools_sha256": "eb70ad5d76436b8d9a8517563df865d62cbef828de1557c5f22f431d29bcfea4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-391/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-391/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-391/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-391/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-391/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "56eac73bf6a9ce6eabb95eddc60332056cd729cc0801fe8025ef58497c324c72",
+    "tools.jsonl": "eb70ad5d76436b8d9a8517563df865d62cbef828de1557c5f22f431d29bcfea4",
+    "answer.json": "a48319a7dca0ac5baafe87894c151aac91607a47c178993ec4faef7bb5c4259a",
+    "question.json": "d495b211380879b800ea7aebaddaf150ec45675cc0ff86f2a6a014f24a3535c2",
+    "home/out/memories/memory_store.db": "7af8340c9e9f3c7c3571d11bbe91e38969f556882364f993fa6b06602b93a711"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

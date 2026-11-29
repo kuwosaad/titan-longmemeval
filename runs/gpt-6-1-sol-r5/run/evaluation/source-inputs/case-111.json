@@ -1,0 +1,112 @@
+{
+  "caseid": "case-111",
+  "question_id": "d851d5ba",
+  "question_type": "multi-session",
+  "question": "How much money did I raise for charity in total?",
+  "answer": "You helped raise over $8,750 in total across five reported charity events: over $1,000 for the children's hospital, $250 for the food bank, $500 for the American Cancer Society, over $2,000 for the animal shelter, and over $5,000 for music education.",
+  "uncertainty": "The exact total is unknown because three amounts were described as 'over.' These are totals of events you helped with, rather than amounts attributable solely to your individual fundraising. The concert was reported as a completed event 'back in April'; its year was not specified, so it is included as historical rather than assumed to be April 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$3,750",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0007",
+      "event_id": "e0007_0006",
+      "quote": "I've had some experience with fundraising in the past, like when I helped raise over $1,000 for the local children's hospital at a charity bake sale.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "By the way, I just ran 5 kilometers in the \"Run for Hunger\" charity event on March 12th and raised $250 for a local food bank.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "By the way, I recently completed a charity fitness challenge in February and managed to raise $500 for the American Cancer Society, which was a great feeling!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0007",
+      "event_id": "e0036_0006",
+      "quote": "I've had some experience with fundraising, like I said, I helped raise over $2,000 for a local animal shelter on January 20th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "I actually helped organize a music benefit concert at the Independent back in April, which was a huge success and raised over $5,000 for the local music education program.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0014",
+    "conversation0031",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0014",
+    "conversation0031",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 3,
+    "scene": 7,
+    "recent": 0,
+    "chars": 103470
+  },
+  "answer_sha256": "df0e8fe220f616f0cdd4c5605d64168fb5b9a1481dae99ace8c5bea08abc0d6d",
+  "tools_sha256": "d0b19b34c38ab334dbdb39344ca4433da004a18f866fe26186ca51960e6f105f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-111/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-111/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-111/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-111/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-111/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a7aba61adeb667068b63234287116a81d490da710dfda70cacaeb0c3b5e58eaa",
+    "tools.jsonl": "d0b19b34c38ab334dbdb39344ca4433da004a18f866fe26186ca51960e6f105f",
+    "answer.json": "df0e8fe220f616f0cdd4c5605d64168fb5b9a1481dae99ace8c5bea08abc0d6d",
+    "question.json": "2dafeb49048a65b9c52e4bcaa4d0105766bac0f88edb41dcce40699a1ef7b0d6",
+    "home/out/memories/memory_store.db": "ccad79846e88b51937ffc34518747912c7ebf9922b4c921493bcdfb1a888c2fd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,61 @@
+{
+  "caseid": "case-289",
+  "question_id": "b46e15ee",
+  "question_type": "temporal-reasoning",
+  "question": "What charity event did I participate in a month ago?",
+  "answer": "You participated in the “Walk for Hunger” charity event on March 19, 2023, walking 5 kilometers with your work colleagues to raise money for the local food bank.",
+  "uncertainty": "None material; the event was reported on March 19, about one month before the April 18 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "the 'Walk for Hunger' charity event",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just did the \"Walk for Hunger\" charity event today with my colleagues from work, walking 5 kilometers to raise money for the local food bank",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0010",
+    "conversation0022",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10671
+  },
+  "answer_sha256": "d23343194e19a2afe36795d44a840b3704f4df505c139e85fd5ed507a3eddb77",
+  "tools_sha256": "c536a982c7b73af0cf9b7d160d0c1292daeb38996bc9db1ddd114fb74ed1a2e5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-289/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-289/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-289/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-289/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-289/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8b6cdfc434b7aa22147f5f50e0f89ce6c51750197940f8a3cbb9cdfe47efae77",
+    "tools.jsonl": "c536a982c7b73af0cf9b7d160d0c1292daeb38996bc9db1ddd114fb74ed1a2e5",
+    "answer.json": "d23343194e19a2afe36795d44a840b3704f4df505c139e85fd5ed507a3eddb77",
+    "question.json": "6bb18bea08d9be5c29549775847beb19113d006dfc4647e682a80999b55103c0",
+    "home/out/memories/memory_store.db": "6bbca0d8b5fdd87a2408d8907dfe6609da2a38c928a43ea7ff34c65b8dfb9e84"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

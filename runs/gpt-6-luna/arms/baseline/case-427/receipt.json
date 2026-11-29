@@ -1,0 +1,78 @@
+{
+  "exit_code": 0,
+  "error": null,
+  "startup_failure": false,
+  "thread_started": true,
+  "wall_seconds": 27.00407762499981,
+  "usage": {
+    "input_tokens": 128726,
+    "cached_input_tokens": 13824,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 458,
+    "reasoning_output_tokens": 316
+  },
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "-C",
+    "<workspace>/experiment-r5/sessions/894a266e48e43b74bfb67b110f089836f8eabf8dd69ced9d257f7ba8b65b2477",
+    "-m",
+    "gpt-6-luna",
+    "-s",
+    "read-only",
+    "--json",
+    "-c",
+    "model_reasoning_effort=\"xhigh\"",
+    "-c",
+    "project_doc_max_bytes=0",
+    "-c",
+    "features.shell_tool=false",
+    "-c",
+    "features.apply_patch_freeform=false",
+    "-c",
+    "features.multi_agent=false",
+    "-c",
+    "features.apps=false",
+    "-c",
+    "memories.use_memories=false",
+    "-c",
+    "memories.generate_memories=false",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "developer_instructions=\"Use only the supplied task evidence and case-bound MCP tools. Do not access files, external services, personal memory, other cases, or answer keys.\"",
+    "-o",
+    "<workspace>/experiment-r5/arms/baseline/run/case-427/rawfinal.txt",
+    "-"
+  ],
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "xhigh",
+  "prompt_sha256": "b1c5c11147ae67f83a851948360bb41633a7cbc9b962fa823222bfb05fc878ea",
+  "rawfinal_sha256": "5e9023482610fb94731ac815156a46aa5819d880543e898317a4a40294a8ae46",
+  "provider_errors": [
+    {
+      "type": "error",
+      "message": "Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e106fbe8f94-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e18db218fb2-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e233cd7597b-DEL)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e365a5d1f8f-DEL)"
+    }
+  ],
+  "startup_eperm": false,
+  "case": 427,
+  "arm": "baseline",
+  "initial_store_sha256": null,
+  "tool_calls": 0
+}

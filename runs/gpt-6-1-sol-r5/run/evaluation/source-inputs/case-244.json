@@ -1,0 +1,58 @@
+{
+  "caseid": "case-244",
+  "question_id": "gpt4_e072b769",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks ago did I start using the cashback app 'Ibotta'?",
+  "answer": "About 3 weeks ago. You said you'd just downloaded Ibotta on April 16, 2023, which was 20 days before May 6.",
+  "uncertainty": "The start date is inferred from your April 16 statement that you'd just downloaded it; the precise first-use date wasn't stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 weeks ago",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I've just downloaded Ibotta, a cashback app that gives you rebates on certain grocery items, and I want to make sure I get the most out of it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11757
+  },
+  "answer_sha256": "c84fb9247901d57587060ca366152ba6781d17a4f341706fa9e055f2005b346d",
+  "tools_sha256": "fc35077dc7ef92acb12bf357b22fd604df7e752b26b466169cf6216652c2c56e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-244/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-244/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-244/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-244/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-244/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9ff9014ec854199a11ec48f9b3ccb1aef85d4d3b10989732e6b482990943e3d5",
+    "tools.jsonl": "fc35077dc7ef92acb12bf357b22fd604df7e752b26b466169cf6216652c2c56e",
+    "answer.json": "c84fb9247901d57587060ca366152ba6781d17a4f341706fa9e055f2005b346d",
+    "question.json": "021d76a53f05c97a7fb1289fc8a74739e415b567b29c86fc5ca5d90944fa12d0",
+    "home/out/memories/memory_store.db": "0033a8ca98e486000ca1f8edcc8c5018a89dd1e6a3865ba032f57f59c1349cbe"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

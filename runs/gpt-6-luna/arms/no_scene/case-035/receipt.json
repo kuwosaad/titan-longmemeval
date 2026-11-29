@@ -1,0 +1,86 @@
+{
+  "exit_code": 0,
+  "error": null,
+  "startup_failure": false,
+  "thread_started": true,
+  "wall_seconds": 87.88627504099986,
+  "usage": {
+    "input_tokens": 184184,
+    "cached_input_tokens": 147072,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3108,
+    "reasoning_output_tokens": 2359
+  },
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "-C",
+    "<workspace>/experiment-r5/sessions/e1a8740ceed816e4dd7544d8f2d31e16408acb1f7b00857f703c21801438d903",
+    "-m",
+    "gpt-6-luna",
+    "-s",
+    "read-only",
+    "--json",
+    "-c",
+    "model_reasoning_effort=\"xhigh\"",
+    "-c",
+    "project_doc_max_bytes=0",
+    "-c",
+    "features.shell_tool=false",
+    "-c",
+    "features.apply_patch_freeform=false",
+    "-c",
+    "features.multi_agent=false",
+    "-c",
+    "features.apps=false",
+    "-c",
+    "memories.use_memories=false",
+    "-c",
+    "memories.generate_memories=false",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "developer_instructions=\"Use only the supplied task evidence and case-bound MCP tools. Do not access files, external services, personal memory, other cases, or answer keys.\"",
+    "-o",
+    "<workspace>/experiment-r5/arms/no_scene/run/case-035/rawfinal.txt",
+    "-c",
+    "mcp_servers.titan.command=\"/opt/homebrew/opt/python@3.14/bin/python3.14\"",
+    "-c",
+    "mcp_servers.titan.args=[\"<workspace>/experiment-r5/mcp_server.py\", \"--case\", \"35\", \"--arm\", \"no_scene\"]",
+    "-c",
+    "mcp_servers.titan.startup_timeout_sec=60",
+    "-c",
+    "mcp_servers.titan.tool_timeout_sec=120",
+    "-"
+  ],
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "xhigh",
+  "prompt_sha256": "1fa66f30c53464890c583c0ff6cd0ceef7efe45d2a851988e9f7cd9aa9aece07",
+  "rawfinal_sha256": "3c8c1d3c96ca8b3196a7ca08098a4f1503f4f011abbc80931fa13bf487bf9b40",
+  "provider_errors": [
+    {
+      "type": "error",
+      "message": "Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51ce04f4b8fbe-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51ce77b73922a-DEL)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51cf2be228fac-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d022cca8f92-KNU)"
+    }
+  ],
+  "startup_eperm": false,
+  "case": 35,
+  "arm": "no_scene",
+  "initial_store_sha256": "ea6ac104aadaac2ebe89b956ca7498deb3281ae7f9d9bd8961f6a81475f06460",
+  "tool_calls": 6
+}

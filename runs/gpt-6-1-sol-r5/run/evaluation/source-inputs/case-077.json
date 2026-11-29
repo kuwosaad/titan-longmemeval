@@ -1,0 +1,86 @@
+{
+  "caseid": "case-077",
+  "question_id": "aae3761f",
+  "question_type": "multi-session",
+  "question": "How many hours in total did I spend driving to my three road trip destinations combined?",
+  "answer": "15 hours total: 4 hours to the Outer Banks, 5 hours to the mountains in Tennessee, and 6 hours to Washington D.C. (4 + 5 + 6 = 15).",
+  "uncertainty": "Low. The total covers the stated drives to the three destinations; return journeys are not included.",
+  "tool_failure_status": "None.",
+  "gold_answer": "15 hours for getting to the three destinations (or 30 hours for the round trip)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "my recent trip to Outer Banks in North Carolina - it only took me four hours to drive there from my place.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "my recent trip to the mountains in Tennessee - I drove for five hours to get there and it was totally worth it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I drove for six hours to Washington D.C. recently",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0006",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0006",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 39788
+  },
+  "answer_sha256": "fb8a1b12f48313ecf8a714df5c8988f334bca83a7413721cbb1e96410d66cb90",
+  "tools_sha256": "577fcd608994458cddec67e7b0441230d20f0a07bc2b3c6b80edd64e6a24649c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-077/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-077/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-077/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-077/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-077/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ebebaa2375c7e3272783d032db3c3426703b9eba9b2bda54895967a9e4614da4",
+    "tools.jsonl": "577fcd608994458cddec67e7b0441230d20f0a07bc2b3c6b80edd64e6a24649c",
+    "answer.json": "fb8a1b12f48313ecf8a714df5c8988f334bca83a7413721cbb1e96410d66cb90",
+    "question.json": "f04682a5b8587d101863d251e2bc445c331ccae7b7cb1472ce039fb7d6f4ef03",
+    "home/out/memories/memory_store.db": "e739eb995b819a13fec47cfb2c27bb64cb141ae2524932ccc37b5063e37dd5ef"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many weeks have I been taking sculpting classes when I invested in my own set of sculpting tools?
+
+Correct Answer: 3
+
+Model Response: 3 weeks, based on the dated class-start and tool-purchase statements: February 11 to March 4. The record also says “about 6 weeks” on February 11, so the evidence conflicts.
+
+Uncertainty: The February 11 statements conflict: one says classes started that day; another says classes had been underway for about six weeks. The three-week answer follows the stated start date. Scene opening was not exposed, so I relied on search source passages.
+
+Is the model response correct? Answer yes or no only.

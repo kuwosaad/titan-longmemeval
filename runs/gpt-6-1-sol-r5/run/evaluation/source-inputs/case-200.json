@@ -1,0 +1,72 @@
+{
+  "caseid": "case-200",
+  "question_id": "0ea62687",
+  "question_type": "multi-session",
+  "question": "How much more miles per gallon was my car getting a few months ago compared to now?",
+  "answer": "About 2 miles per gallon more in city driving: 30 mpg a few months ago versus 28 mpg now.",
+  "uncertainty": "The latest reported current mileage is from May 24, 2023; no later update was found through the May 30 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "My car was getting 30 miles per gallon in the city a few months ago, so I'm hoping to get back to that.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0009",
+      "event_id": "e0024_0008",
+      "quote": "I've been meaning to do that too, as it can affect my car's fuel efficiency, which is currently at 28 miles per gallon in the city.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0024"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0024"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 27272
+  },
+  "answer_sha256": "dc66496db23c45981c4b4b376b8a92bdacb865a9ad39f69c0239fb619a82fcae",
+  "tools_sha256": "982ee5c2c15d7790b9fa681ba6bb1a544f4d7fcf873a5c6bf60807d51179744a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-200/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-200/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-200/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-200/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-200/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d152877068a704dd9d6fee882d0bfe71288d80182811e1a82c6604ba81f1ca88",
+    "tools.jsonl": "982ee5c2c15d7790b9fa681ba6bb1a544f4d7fcf873a5c6bf60807d51179744a",
+    "answer.json": "dc66496db23c45981c4b4b376b8a92bdacb865a9ad39f69c0239fb619a82fcae",
+    "question.json": "cd176f2eef443f93685d8f0fa147e0fa7ea331a2b8bf1be0ea125c87366ba69b",
+    "home/out/memories/memory_store.db": "8b1a08e6443c7b3eb9350007e79d44c3c62d5ece33f35ed8ada99d2a511b522b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37b-d32f-7c51-afd8-a1dd327a63cd"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5243c4e6afdd1-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5244459cd8fbe-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b524540d5e8fb0-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b524654d868f9e-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5247d89c48e7b-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"17 days ago.\",\"uncertainty\":null,\"citations\":[\"2023-02-12 conversation: You said you watched the Super Bowl at your friend's house “today.” From February 12 to the reference date, March 1, is 17 days.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":131076,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":754,"reasoning_output_tokens":685}}

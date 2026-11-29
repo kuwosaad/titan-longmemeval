@@ -1,0 +1,22 @@
+{
+  "answer": "Emma graduated first (around May 27, 2022), Rachel second (around June 21), and Alex third (about two weeks before July 15, or around July 1).",
+  "citations": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "exact_quote": "My niece Emma just graduated yesterady, and I'm thinking of getting her something special to commemorate the occasion."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "exact_quote": "By the way, I just got back from my friend Rachel's master's degree graduation ceremony yesterday, which was amazing - she must be thrilled to finally have that behind her."
+    },
+    {
+      "scene_id": "conversation0052:scene:e0052_0001",
+      "event_id": "e0052_0000",
+      "exact_quote": "I'm looking for some gift ideas for my cousin Alex, who graduated with a degree in engineering from college about two weeks ago."
+    }
+  ],
+  "uncertainty": "The order follows the dated reports: Emma’s and Rachel’s dates are inferred from “yesterday”; Alex’s date is approximate (“about two weeks ago”). Scene opening was unavailable, so the ordering is based on returned source passages.",
+  "tool_failure_status": "The initial harness invocation could not run because functions.exec did not expose tools.exec_command. Case-bound Titan instructions, recent, and search tools succeeded. Scene opening was not exposed; this was an unavailable capability, not an infrastructure failure."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-337",
+  "question_id": "gpt4_8c8961ae",
+  "question_type": "temporal-reasoning",
+  "question": "Which trip did I take first, the one to Europe with family or the solo trip to Thailand?",
+  "answer": "You took the solo trip to Thailand first, in 2022. The family trip to Europe was last month, April 2023.",
+  "uncertainty": "Low. Dates are inferred from the user's relative dates in conversations recorded May 28, 2023. The Europe statement was recorded later on the reference day.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The solo trip to Thailand",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "By the way, I've had experience traveling solo before, like when I went to Thailand last year and had complete freedom to do whatever I wanted.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "By the way, just last month, I went on a two-week trip to Europe with my parents and younger brother, and it was a really different experience from traveling solo.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22205
+  },
+  "answer_sha256": "e0b6db6d74c0bd4f84417307c54c0a89cfa2ec34d5fbb012ec7ed3cfbb361de9",
+  "tools_sha256": "4fd985f93c9e6e004ff55adec7603bb51f46b057254fff185369c6d07ce3b91d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-337/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-337/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-337/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-337/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-337/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fcf0c5351b9f2c72ac13837ee9932e89ab58818d6bd86b70be76f939e17ed298",
+    "tools.jsonl": "4fd985f93c9e6e004ff55adec7603bb51f46b057254fff185369c6d07ce3b91d",
+    "answer.json": "e0b6db6d74c0bd4f84417307c54c0a89cfa2ec34d5fbb012ec7ed3cfbb361de9",
+    "question.json": "9d53ea81d860e373cc0d07ae6a32795a5f201eff4db456be8daf78c20b48315b",
+    "home/out/memories/memory_store.db": "6463dc6fdbdb2b9d1f810e58a03c3f8d22e22e5ea88807e51ba656158f592ba2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37e-7acb-7c70-bb2d-6e4d8d417b8a"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528851a0e598e-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5288d7c25919e-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528994b6f8f98-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528a7890a8f8c-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528ca2dc28fa1-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"The solo trip to Thailand came first. You said it was last year, while the Europe trip with your family was last month.\",\"uncertainty\":null,\"citations\":[\"2023-05-28T05:31: User said they traveled solo to Thailand “last year”; later clarified this was their own experience.\",\"2023-05-28T20:06: User said they took a two-week trip to Europe with family “just last month.”\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":128100,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":496,"reasoning_output_tokens":386}}

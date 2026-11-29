@@ -1,0 +1,72 @@
+{
+  "caseid": "case-330",
+  "question_id": "e4e14d04",
+  "question_type": "temporal-reasoning",
+  "question": "How long had I been a member of 'Book Lovers Unite' when I attended the meetup?",
+  "answer": "You had been a member for about two weeks when you attended the meetup: you joined three weeks earlier, and the meetup was last week.",
+  "uncertainty": "Approximate duration inferred from relative dates in two conversations recorded on May 28, 2023; the precise meetup date was not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Two weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I recently joined a Facebook group called \"Book Lovers Unite\" three weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I attended a meetup organized by Book Lovers Unite last week",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13554
+  },
+  "answer_sha256": "d41929ca71b63e93b46b850a5c3753fc76099c6e7df9857891c4b25d837c07d2",
+  "tools_sha256": "7a54230b13a47c554456314c135fc72f0415d4caf38213925beafa8c48ab04a5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-330/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-330/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-330/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-330/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-330/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8673917b55bd13c34a584310b26f02fe77823c48ee88e1b24c61a5f3f684dc31",
+    "tools.jsonl": "7a54230b13a47c554456314c135fc72f0415d4caf38213925beafa8c48ab04a5",
+    "answer.json": "d41929ca71b63e93b46b850a5c3753fc76099c6e7df9857891c4b25d837c07d2",
+    "question.json": "e9545b834ac37b0646eba5a86a48e0149d7182cd7b09247b068d51674261ac01",
+    "home/out/memories/memory_store.db": "7fd497d279d3157c3eb01b9c1b9eb82b45fc75c7cc26429a2105ca915a2302f2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

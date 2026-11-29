@@ -1,0 +1,116 @@
+{
+  "caseid": "case-321",
+  "question_id": "a3838d2b",
+  "question_type": "temporal-reasoning",
+  "question": "How many charity events did I participate in before the 'Run for the Cure' event?",
+  "answer": "You participated in four documented charity events before Run for the Cure on October 15: Dance for a Cause (May 1), Walk for Wildlife (June), a charity golf tournament (July 17), and Food for Thought (September 25).",
+  "uncertainty": "The count assumes the stated months refer to the same year; the source passages do not explicitly specify years. It counts documented events, including volunteering, rather than establishing a complete lifetime total. Later reports on the reference date describe these earlier events.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I just participated in the \"Dance for a Cause\" event on May 1st",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I volunteered at the Walk for Wildlife event in June, where we raised awareness and funds for conservation efforts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I attended a charity golf tournament on July 17th, and while I had a blast playing with colleagues, I realized I need to work on my swing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I volunteered at the \"Food for Thought\" charity gala on September 25th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I just ran 5 kilometers in the \"Run for the Cure\" event on October 15th and raised $250 for breast cancer research",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0024",
+    "conversation0030",
+    "conversation0033",
+    "conversation0035",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0024",
+    "conversation0030",
+    "conversation0033",
+    "conversation0035",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 6,
+    "total": 6
+  },
+  "usage": {
+    "search": 6,
+    "scene": 6,
+    "recent": 0,
+    "chars": 183696
+  },
+  "answer_sha256": "5d8bd89edbba7ca0c7a3fd0526c41a4fa02cd338ebb5438efdb10fb64ae809f1",
+  "tools_sha256": "18a9236b555b3e24032b31c9326e1c265433d84b9a3c7a2a518dfe34596bdbcb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-321/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-321/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-321/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-321/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-321/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6fe3ef4e994b30115d637529a97e1ccfa3170f1f9d9c12c2e43615daac890b16",
+    "tools.jsonl": "18a9236b555b3e24032b31c9326e1c265433d84b9a3c7a2a518dfe34596bdbcb",
+    "answer.json": "5d8bd89edbba7ca0c7a3fd0526c41a4fa02cd338ebb5438efdb10fb64ae809f1",
+    "question.json": "23752b4a1d8c7e4f602758f8ec40bd18d362ac1cb8b88c7c19682a9b324a170e",
+    "home/out/memories/memory_store.db": "7bc550c7a28fc1a77b4f803417d58af8a2f06caa3497902885e64b81f1cc9d2b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

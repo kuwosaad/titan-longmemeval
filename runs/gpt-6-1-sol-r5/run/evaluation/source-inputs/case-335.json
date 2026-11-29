@@ -1,0 +1,86 @@
+{
+  "caseid": "case-335",
+  "question_id": "gpt4_9a159967",
+  "question_type": "temporal-reasoning",
+  "question": "Which airline did I fly with the most in March and April?",
+  "answer": "United Airlines has the most explicitly documented flights in March and April: four flight segments on your March 10–12 Chicago trip, with two flights each way.",
+  "uncertainty": "United leads by explicitly documented flight segments. The Hawaii return itinerary and connecting airline are unstated, so a definitive total including unreported return flights cannot be established; an American return mirroring the outbound itinerary could produce a tie.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "United Airlines",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "In March, I took a business trip to Chicago with United Airlines, flying from my hometown to Chicago on the 10th and returning on the 12th, with two flights each way.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I've had a good experience with them before, like when I took a direct flight from my hometown to Las Vegas for a conference in March, from the 15th to the 18th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I took at least 10 Uber rides during my week-long vacation to Hawaii with my family from the 20th to the 27th of April. We flew with American Airlines from our hometown to Honolulu, and then took a connecting flight to Maui.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0022",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0022",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 6,
+    "scene": 5,
+    "recent": 0,
+    "chars": 132651
+  },
+  "answer_sha256": "d12a03fb5eec3ed6bd1e23b23762458b3a500504b59cc89057775f2c87baf1a8",
+  "tools_sha256": "413ca8e8e6c184478fa958e2081642d39d3105fdbca3d00173d70e3aa2bcb725",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-335/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-335/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-335/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-335/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-335/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "58f6fd8bedd79ec696721f45cacc868a902db9b28e12516bbfa0a7f22076e687",
+    "tools.jsonl": "413ca8e8e6c184478fa958e2081642d39d3105fdbca3d00173d70e3aa2bcb725",
+    "answer.json": "d12a03fb5eec3ed6bd1e23b23762458b3a500504b59cc89057775f2c87baf1a8",
+    "question.json": "ac300d51773e27930fa7e1e5dd2a54b07ba30771548190847b45f2ff57a3b0c4",
+    "home/out/memories/memory_store.db": "27800bfcdd0ee201f508ebf96e86a71d5226273497dd7e88b926fec737a488a2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

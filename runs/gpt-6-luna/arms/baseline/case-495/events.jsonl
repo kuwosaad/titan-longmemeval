@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37e-5027-73b2-b0c0-5dfda9a9a0d4"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528380f2dc652-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528404ff959a2-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5284aecd58f8c-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5285a4846c652-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52876dadb8f8e-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Nostalgia\",\"uncertainty\":null,\"citations\":[\"2023-05-29T12:47:00+00:00 — The assistant described Nostalgia as an online store based in India selling traditional Indian fabrics, threads, and embellishments.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":128484,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":195,"reasoning_output_tokens":126}}

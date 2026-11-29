@@ -1,0 +1,72 @@
+{
+  "caseid": "case-172",
+  "question_id": "d905b33f",
+  "question_type": "multi-session",
+  "question": "What percentage discount did I get on the book from my favorite author?",
+  "answer": "20% discount: ($30 − $24) / $30 × 100 = 20%.",
+  "uncertainty": "Low. The calculation connects the matching bookstore purchase described across two conversations.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "20%",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0007",
+      "event_id": "e0033_0006",
+      "quote": "It's actually the new release from my favorite author, which was originally priced at $30.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "By the way, I've been good about budgeting for gifts lately, except for one impulse buy last week when I saw a sale at my favorite bookstore - I got the book for $24 after a discount.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 24493
+  },
+  "answer_sha256": "f9be499fd547bb098225ca9c1ba50f6383be309b798ac41d7d5966458a1649e4",
+  "tools_sha256": "bd3ec180a1d7ba77b1426826250c5c72ba9834821ae3fd78453596adadedbda6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-172/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-172/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-172/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-172/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-172/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ec0b0f5a602e4c73d3ebb5a616f5d35af3ce71f0b7b453ecaa66dcf47f6bd3f7",
+    "tools.jsonl": "bd3ec180a1d7ba77b1426826250c5c72ba9834821ae3fd78453596adadedbda6",
+    "answer.json": "f9be499fd547bb098225ca9c1ba50f6383be309b798ac41d7d5966458a1649e4",
+    "question.json": "749a067d603831ed55fba28dc4d49e9ae8452b29acfd9da8cd1d10a26f168ffc",
+    "home/out/memories/memory_store.db": "f12857136e848b8e51d3f81ae755d39d4e15b424b262d08bff409b79385aa352"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

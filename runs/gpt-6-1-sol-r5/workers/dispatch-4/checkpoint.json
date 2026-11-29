@@ -1,0 +1,715 @@
+{
+  "parent_id": "01a1d550-3510-75b2-8c80-ecd83794ebce",
+  "range": [
+    400,
+    499
+  ],
+  "requested_config": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "fork_turns": "none"
+  },
+  "bootstrap_template": "Run `python3 titan-repair-round5/harness/newtool.py --root titan-repair-round5 --case {case} instructions` using functions.exec and tools.exec_command. Follow the returned instructions; access data only through this case wrapper.",
+  "cases": {
+    "400": {
+      "child": "/root/r5_dispatch_4/r5_reader_400",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-400/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-400/native-final-receipt.json",
+      "raw_final_sha256": "0bdffe291d8efbc66366e631af397511ce20e30f70b0605c2d44380020108b65"
+    },
+    "401": {
+      "child": "/root/r5_dispatch_4/r5_reader_401",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-401/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-401/native-final-receipt.json",
+      "raw_final_sha256": "61e8ed569ae624a902ea17f24b814971ea1293c4b814385d61c78a2d066c4589"
+    },
+    "402": {
+      "child": "/root/r5_dispatch_4/r5_reader_402",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-402/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-402/native-final-receipt.json",
+      "raw_final_sha256": "404eae0d8e1daf602ac207259a66ef9a381046dd46dc1b9c3a8209fe6b21a66b"
+    },
+    "403": {
+      "child": "/root/r5_dispatch_4/r5_reader_403",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-403/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-403/native-final-receipt.json",
+      "raw_final_sha256": "6997daca5b29ab9b4f4277457992fa9387614661e0809b60b9005fcacf3f1201"
+    },
+    "404": {
+      "child": "/root/r5_dispatch_4/r5_reader_404",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-404/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-404/native-final-receipt.json",
+      "raw_final_sha256": "e9ec62c03fac7b117767e0547cb853c7b8179dbcbe847bc97a5e29da88618f38"
+    },
+    "405": {
+      "child": "/root/r5_dispatch_4/r5_reader_405",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-405/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-405/native-final-receipt.json",
+      "raw_final_sha256": "2a0775b8c60c4a4bb03b21986d46e16e04ca5b5dbbdbcebef0153017f8c1349a"
+    },
+    "406": {
+      "child": "/root/r5_dispatch_4/r5_reader_406",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-406/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-406/native-final-receipt.json",
+      "raw_final_sha256": "bebeee48177e5f204c1155ccd3c6e014192f6ae01c8465e355298dea979d1652"
+    },
+    "407": {
+      "child": "/root/r5_dispatch_4/r5_reader_407",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-407/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-407/native-final-receipt.json",
+      "raw_final_sha256": "5caeaf36d6af77e29adb8b4cff72c335b3250d357621389416ccbd489e79fab3"
+    },
+    "408": {
+      "child": "/root/r5_dispatch_4/r5_reader_408",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-408/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-408/native-final-receipt.json",
+      "raw_final_sha256": "00b220402fdae3726d0a43618a06361b9e012876ac043f5b3e731a22f66117cb"
+    },
+    "409": {
+      "child": "/root/r5_dispatch_4/r5_reader_409",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-409/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-409/native-final-receipt.json",
+      "raw_final_sha256": "359b542faf906120b828726f3ce42ff9dc390fd6fcff379cbdbd2b8cd96eee51"
+    },
+    "410": {
+      "child": "/root/r5_dispatch_4/r5_reader_410",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-410/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-410/native-final-receipt.json",
+      "raw_final_sha256": "b457c75052247ff983e79150a51fd2c79f428ea567f57446fecedd8364142aa1"
+    },
+    "411": {
+      "child": "/root/r5_dispatch_4/r5_reader_411",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-411/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-411/native-final-receipt.json",
+      "raw_final_sha256": "d7ca2d11ed7853428958d8798027e80a7df3987f449553d913fdc38cb2217782"
+    },
+    "412": {
+      "child": "/root/r5_dispatch_4/r5_reader_412",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-412/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-412/native-final-receipt.json",
+      "raw_final_sha256": "2198ded93b77ddd15da0b0369c26bdc6e01cab86877d78825335da2c3a4c7284"
+    },
+    "413": {
+      "child": "/root/r5_dispatch_4/r5_reader_413",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-413/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-413/native-final-receipt.json",
+      "raw_final_sha256": "9bbbdded4b7865dc20d739a24a016474a8a85037b8f1ce29d214059c68116770"
+    },
+    "414": {
+      "child": "/root/r5_dispatch_4/r5_reader_414",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-414/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-414/native-final-receipt.json",
+      "raw_final_sha256": "1562270c4af276c770e2e9822af10dc59e3d0d56f3d976b0de0e5c462aeb4918"
+    },
+    "415": {
+      "child": "/root/r5_dispatch_4/r5_reader_415",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-415/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-415/native-final-receipt.json",
+      "raw_final_sha256": "1e3a666ab2f2adfe792d90b94c23dab5fc9084c6e168eaaf539b20fa8523df08"
+    },
+    "416": {
+      "child": "/root/r5_dispatch_4/r5_reader_416",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-416/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-416/native-final-receipt.json",
+      "raw_final_sha256": "eef575924e71742f95be593a0816143ddfc8051f9df76c6af3c5c48ad60b2337"
+    },
+    "417": {
+      "child": "/root/r5_dispatch_4/r5_reader_417",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-417/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-417/native-final-receipt.json",
+      "raw_final_sha256": "3d1b0fa64c4683c736b66b6083a28646418fcb8f3818c1dee40818d163b4557e"
+    },
+    "418": {
+      "child": "/root/r5_dispatch_4/r5_reader_418",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-418/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-418/native-final-receipt.json",
+      "raw_final_sha256": "ac2ed00ee401e914040ac129b181e9ff3a2219e187293e8639add70374462a3f"
+    },
+    "419": {
+      "child": "/root/r5_dispatch_4/r5_reader_419",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-419/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-419/native-final-receipt.json",
+      "raw_final_sha256": "8ed1456cc4ec8dcf2318515e617381bed1422a21980f43482a2e8088068b2eb2"
+    },
+    "420": {
+      "child": "/root/r5_dispatch_4/r5_reader_420",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-420/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-420/native-final-receipt.json",
+      "raw_final_sha256": "b885c0b4008e6c745cde78aaf24512c33dc555dfc9760bee91451d8bb0549128"
+    },
+    "421": {
+      "child": "/root/r5_dispatch_4/r5_reader_421",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-421/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-421/native-final-receipt.json",
+      "raw_final_sha256": "8074301ea2885947782c6e7073cd8a86bfa76d77ed78456cf1354c6a3c8dbaba"
+    },
+    "422": {
+      "child": "/root/r5_dispatch_4/r5_reader_422",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-422/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-422/native-final-receipt.json",
+      "raw_final_sha256": "d9efaf900d4108c318e59505fb9ae958c23605f31ccda5f5f1ee94672cc96c86"
+    },
+    "423": {
+      "child": "/root/r5_dispatch_4/r5_reader_423",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-423/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-423/native-final-receipt.json",
+      "raw_final_sha256": "e0918a55dedebe8e8bb7011204a62813e56ed7e84f4cbdc8fa73d18465b17105"
+    },
+    "424": {
+      "child": "/root/r5_dispatch_4/r5_reader_424",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-424/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-424/native-final-receipt.json",
+      "raw_final_sha256": "a298bfd59a19d3b6c282fdc4911cd27c4ef476d463f4e8e109c1d8fe1f2e78ca"
+    },
+    "425": {
+      "child": "/root/r5_dispatch_4/r5_reader_425",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-425/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-425/native-final-receipt.json",
+      "raw_final_sha256": "44a55a12445d2c61a27589a14eff05634ee0a8c8e154d1f75aa7af483d983d44"
+    },
+    "426": {
+      "child": "/root/r5_dispatch_4/r5_reader_426",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-426/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-426/native-final-receipt.json",
+      "raw_final_sha256": "a7a223fdd9dd653018869e5baf3eba6131bbc269dd4082f2a9d7ea942efcc219"
+    },
+    "427": {
+      "child": "/root/r5_dispatch_4/r5_reader_427",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-427/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-427/native-final-receipt.json",
+      "raw_final_sha256": "e5c8e3971c0c77feeeef6bf770e703653229c1d9a4538de1d9bb1fb6aebaf8da"
+    },
+    "428": {
+      "child": "/root/r5_dispatch_4/r5_reader_428",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-428/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-428/native-final-receipt.json",
+      "raw_final_sha256": "6c78980f50c9172885cd29436ead0bc248a6f0e65a0a56b5554d853f9b0dbea4"
+    },
+    "429": {
+      "child": "/root/r5_dispatch_4/r5_reader_429",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-429/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-429/native-final-receipt.json",
+      "raw_final_sha256": "4ff89381e825efdfacd095e4b1abcd6fba2819decbf9e8001669ff5c57474d57"
+    },
+    "430": {
+      "child": "/root/r5_dispatch_4/r5_reader_430",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-430/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-430/native-final-receipt.json",
+      "raw_final_sha256": "e31c1ad39d866c5b040dd1b279b77ca673a6e7629ec3ea9d8b6b61849fdb6d36"
+    },
+    "431": {
+      "child": "/root/r5_dispatch_4/r5_reader_431",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-431/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-431/native-final-receipt.json",
+      "raw_final_sha256": "79955562fa988641a03a7290c3c8cd361b9bcb0fa7686b022ff05ce50fc8cf25"
+    },
+    "432": {
+      "child": "/root/r5_dispatch_4/r5_reader_432",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-432/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-432/native-final-receipt.json",
+      "raw_final_sha256": "ed8b6fc8f213074a44616931732f376544a9e12b3580d1969ea9a7c1bea7112c"
+    },
+    "433": {
+      "child": "/root/r5_dispatch_4/r5_reader_433",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-433/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-433/native-final-receipt.json",
+      "raw_final_sha256": "4c80039df1d2af1991f1a16fa26448f6223f765ad97fcf0bd3efa885a02cc118"
+    },
+    "434": {
+      "child": "/root/r5_dispatch_4/r5_reader_434",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-434/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-434/native-final-receipt.json",
+      "raw_final_sha256": "e76cfa9e5e645f1d9a19a13e481fba2eaae4710939393ca9bd5e2c67a4535a13"
+    },
+    "435": {
+      "child": "/root/r5_dispatch_4/r5_reader_435",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-435/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-435/native-final-receipt.json",
+      "raw_final_sha256": "fb13a13e7a797cd13611b65d44a647fdea95f9e76ae1cc8e8fd19e5da902a109"
+    },
+    "436": {
+      "child": "/root/r5_dispatch_4/r5_reader_436",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-436/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-436/native-final-receipt.json",
+      "raw_final_sha256": "7427c44e61319e8022e49647bb0af68ace96c0745d5fca2f84231aa0a078cbea"
+    },
+    "437": {
+      "child": "/root/r5_dispatch_4/r5_reader_437",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-437/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-437/native-final-receipt.json",
+      "raw_final_sha256": "41fae1f8fb1c379d70374035596b651d9178ce55c9619f8e15a918de20fb805d"
+    },
+    "438": {
+      "child": "/root/r5_dispatch_4/r5_reader_438",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-438/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-438/native-final-receipt.json",
+      "raw_final_sha256": "36516925bb52cccd1b600f7a721ee0d795362ed564129ff717f04f5a35eefc43"
+    },
+    "439": {
+      "child": "/root/r5_dispatch_4/r5_reader_439",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-439/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-439/native-final-receipt.json",
+      "raw_final_sha256": "6040cdd8dbc5fddab3beba462261feac533c22265f60037c6c6915d40902cb5a"
+    },
+    "440": {
+      "child": "/root/r5_dispatch_4/r5_reader_440",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-440/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-440/native-final-receipt.json",
+      "raw_final_sha256": "cdbe1d20de35ca79e174dc293eff1eaaf70b6025fbcdb04feeb4e3c3d45a1204"
+    },
+    "441": {
+      "child": "/root/r5_dispatch_4/r5_reader_441",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-441/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-441/native-final-receipt.json",
+      "raw_final_sha256": "6cbbf51c86237fe97ec79af4a99e454c3b3f061762b306b31ce56b9b0761a362"
+    },
+    "442": {
+      "child": "/root/r5_dispatch_4/r5_reader_442",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-442/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-442/native-final-receipt.json",
+      "raw_final_sha256": "ee60417741700be7b5df1c183779110bd404b719b4e0ace870cdaef0fdda186e"
+    },
+    "443": {
+      "child": "/root/r5_dispatch_4/r5_reader_443",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-443/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-443/native-final-receipt.json",
+      "raw_final_sha256": "513f3e467da41df843945b66e7d99a375f3ffa9891b774f6ac3d5375c577262b"
+    },
+    "444": {
+      "child": "/root/r5_dispatch_4/r5_reader_444",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-444/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-444/native-final-receipt.json",
+      "raw_final_sha256": "4a9bc7a685f536ea651dac8709f2ead7b6ab8de225fe979445d172001838bb8c"
+    },
+    "445": {
+      "child": "/root/r5_dispatch_4/r5_reader_445",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-445/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-445/native-final-receipt.json",
+      "raw_final_sha256": "6d4cce260edfc0dfdcc1ad89d05e4739b5ca2c7c1461ea00be40c3a264593aa7"
+    },
+    "446": {
+      "child": "/root/r5_dispatch_4/r5_reader_446",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-446/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-446/native-final-receipt.json",
+      "raw_final_sha256": "59e735e83e1c43c31cada0fece572be918293f25a9fd1cdd93b66bb07d4f45ab"
+    },
+    "447": {
+      "child": "/root/r5_dispatch_4/r5_reader_447",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-447/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-447/native-final-receipt.json",
+      "raw_final_sha256": "a2250f27cd56a57ca7726b8791413049fa44450d6fecae377aa84de208d42a94"
+    },
+    "448": {
+      "child": "/root/r5_dispatch_4/r5_reader_448",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-448/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-448/native-final-receipt.json",
+      "raw_final_sha256": "bba14d6f492cb7638a37b4274e0be4d6d659fcdc1f3daf029a2ba26079a408c3"
+    },
+    "449": {
+      "child": "/root/r5_dispatch_4/r5_reader_449",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-449/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-449/native-final-receipt.json",
+      "raw_final_sha256": "5f951b5eab756b600bba1f4dd4e8788c67524b1abcb2588d8e0faf4f64df1f00"
+    },
+    "450": {
+      "child": "/root/r5_dispatch_4/r5_reader_450",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-450/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-450/native-final-receipt.json",
+      "raw_final_sha256": "9922d23f2548feb59ed6125f10d2454023adfa43c08323fa6337a44ad45645b6"
+    },
+    "451": {
+      "child": "/root/r5_dispatch_4/r5_reader_451",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-451/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-451/native-final-receipt.json",
+      "raw_final_sha256": "73a42dc9cc533361cad9734fc9fb37a9a8ed7a51f55d4603cd207e15f6812b4a"
+    },
+    "452": {
+      "child": "/root/r5_dispatch_4/r5_reader_452",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-452/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-452/native-final-receipt.json",
+      "raw_final_sha256": "98af47b13402e330f6dbd5079db5dcb96f42bf77cea549c392fb18c009dc8e27"
+    },
+    "453": {
+      "child": "/root/r5_dispatch_4/r5_reader_453",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-453/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-453/native-final-receipt.json",
+      "raw_final_sha256": "b1068a45a0f771f7d006407be02461238df0591107f87dd52f6cdf9e26d3a785"
+    },
+    "454": {
+      "child": "/root/r5_dispatch_4/r5_reader_454",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-454/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-454/native-final-receipt.json",
+      "raw_final_sha256": "5cd3031f34997aa62bb8130bf073851ee56f0ed8ffac09d1af10948051a1caf6"
+    },
+    "455": {
+      "child": "/root/r5_dispatch_4/r5_reader_455",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-455/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-455/native-final-receipt.json",
+      "raw_final_sha256": "4ff29e8af9c585b6bee550d806a914d7a4b72446e1a00ba14a0d762ee1ce7510"
+    },
+    "456": {
+      "child": "/root/r5_dispatch_4/r5_reader_456",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-456/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-456/native-final-receipt.json",
+      "raw_final_sha256": "c5517cfa90111c39c28a3da9196038fbe923495f32b3491b23399509955cbc88"
+    },
+    "457": {
+      "child": "/root/r5_dispatch_4/r5_reader_457",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-457/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-457/native-final-receipt.json",
+      "raw_final_sha256": "13a11d2e8feab02d2d9a4b6325438c7846f3d25e53b41e5389014814446a6172"
+    },
+    "458": {
+      "child": "/root/r5_dispatch_4/r5_reader_458",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-458/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-458/native-final-receipt.json",
+      "raw_final_sha256": "6afe9eee664d07e7886c9b0b678cc501a236e88daef4f4a7739db10d8a847231"
+    },
+    "459": {
+      "child": "/root/r5_dispatch_4/r5_reader_459",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-459/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-459/native-final-receipt.json",
+      "raw_final_sha256": "cf80ec430f63fc8d7a1315582b34bac630e3062d94e4b19015006dfb54103e28"
+    },
+    "460": {
+      "child": "/root/r5_dispatch_4/r5_reader_460",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-460/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-460/native-final-receipt.json",
+      "raw_final_sha256": "18708bc953e65e3cf718f23439d68255e88005709b31742224a7654cb7a19a81"
+    },
+    "461": {
+      "child": "/root/r5_dispatch_4/r5_reader_461",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-461/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-461/native-final-receipt.json",
+      "raw_final_sha256": "6c4dc34e2d1dcfe1a1b8d59893b47f51661a230cb9158d8a00dbe8fdc92e9797"
+    },
+    "462": {
+      "child": "/root/r5_dispatch_4/r5_reader_462",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-462/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-462/native-final-receipt.json",
+      "raw_final_sha256": "4926fdd8d48cd238586f01fbb74e74c7c0927fbd7037b8c5c83c872352277941"
+    },
+    "463": {
+      "child": "/root/r5_dispatch_4/r5_reader_463",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-463/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-463/native-final-receipt.json",
+      "raw_final_sha256": "14773b750647db6137bfd1fb2e7334f86fe709ced25e0fb4392cb18291940e8c"
+    },
+    "464": {
+      "child": "/root/r5_dispatch_4/r5_reader_464",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-464/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-464/native-final-receipt.json",
+      "raw_final_sha256": "447c50300cbb5cf30eb0fb1cc8fb6e3a4870d5f29c09907dd125f2e74b51ee0e"
+    },
+    "465": {
+      "child": "/root/r5_dispatch_4/r5_reader_465",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-465/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-465/native-final-receipt.json",
+      "raw_final_sha256": "09f6378c96cfb2102e67f31004fbbce86b880bcee4d2d72e775cc1a2cae897af"
+    },
+    "466": {
+      "child": "/root/r5_dispatch_4/r5_reader_466",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-466/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-466/native-final-receipt.json",
+      "raw_final_sha256": "767362f008db7043cc57a189f55ad712fde7fc5610e1ac1c79fca74bf58637f2"
+    },
+    "467": {
+      "child": "/root/r5_dispatch_4/r5_reader_467",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-467/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-467/native-final-receipt.json",
+      "raw_final_sha256": "2acd7830063114888757e198f0851200f4f96884f994f97a5afec0a8c32d7881"
+    },
+    "468": {
+      "child": "/root/r5_dispatch_4/r5_reader_468",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-468/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-468/native-final-receipt.json",
+      "raw_final_sha256": "6d51de18419c98af1b2ea54fbe0b18a94b5188524c423bd7122970c5256bd731"
+    },
+    "469": {
+      "child": "/root/r5_dispatch_4/r5_reader_469",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-469/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-469/native-final-receipt.json",
+      "raw_final_sha256": "2f737a344a62ac7e0b36239140b1f6bd8d0fde970e4441babbe37af867895416"
+    },
+    "470": {
+      "child": "/root/r5_dispatch_4/r5_reader_470",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-470/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-470/native-final-receipt.json",
+      "raw_final_sha256": "568b8e0158481a6267a981669795663606eb316b48643eb7542c5a7638bb999d"
+    },
+    "471": {
+      "child": "/root/r5_dispatch_4/r5_reader_471",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-471/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-471/native-final-receipt.json",
+      "raw_final_sha256": "16e3709744c383a7221b20a153c90b1993846a223ded799def8d5125df2600ed"
+    },
+    "472": {
+      "child": "/root/r5_dispatch_4/r5_reader_472",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-472/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-472/native-final-receipt.json",
+      "raw_final_sha256": "5a50f98c9e2d5ff5ad3938e9a33dc224d4a8b22355226b0785cfcc1a5789498d"
+    },
+    "473": {
+      "child": "/root/r5_dispatch_4/r5_reader_473",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-473/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-473/native-final-receipt.json",
+      "raw_final_sha256": "76abaa8f6f1bee17ef239e16b32dba17f8c3bfbe61dc722c0f2c3ea3f87cf174"
+    },
+    "474": {
+      "child": "/root/r5_dispatch_4/r5_reader_474",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-474/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-474/native-final-receipt.json",
+      "raw_final_sha256": "c79c09f7b061ef2c6c3bd8074f12b7135d17c2d3618ff5138c1c4b11f5bdd27c"
+    },
+    "475": {
+      "child": "/root/r5_dispatch_4/r5_reader_475",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-475/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-475/native-final-receipt.json",
+      "raw_final_sha256": "e9be53a854cb199961c4cb36140c3bae402444c1c8234990a60906afb950e9d6"
+    },
+    "476": {
+      "child": "/root/r5_dispatch_4/r5_reader_476",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-476/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-476/native-final-receipt.json",
+      "raw_final_sha256": "f6d202d182b3194d4581d1ac3e0a9b04ae753751e87e8aa283e987986c71ab2a"
+    },
+    "477": {
+      "child": "/root/r5_dispatch_4/r5_reader_477",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-477/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-477/native-final-receipt.json",
+      "raw_final_sha256": "5fa2a4d78e435ff94b03b314b35445d846a5b696df1d66698f7fd21b5c40d338"
+    },
+    "478": {
+      "child": "/root/r5_dispatch_4/r5_reader_478",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-478/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-478/native-final-receipt.json",
+      "raw_final_sha256": "6c3557f0149bf30fb7cf6855925c717ba5bad7fb4c39e5df333d0413b9a067f9"
+    },
+    "479": {
+      "child": "/root/r5_dispatch_4/r5_reader_479",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-479/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-479/native-final-receipt.json",
+      "raw_final_sha256": "759b43444af3def78db9a20d8f071aa9a33caedf0ff7da37e945d85fbca41dc4"
+    },
+    "480": {
+      "child": "/root/r5_dispatch_4/r5_reader_480",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-480/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-480/native-final-receipt.json",
+      "raw_final_sha256": "76e7b79f75a194b00bb4e429377d89af8872b1416a8f61bd487f7a6299700236"
+    },
+    "481": {
+      "child": "/root/r5_dispatch_4/r5_reader_481",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-481/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-481/native-final-receipt.json",
+      "raw_final_sha256": "cdf14ff594447878588b03375e66f214881a503531fc9dd7e813558a21821474"
+    },
+    "482": {
+      "child": "/root/r5_dispatch_4/r5_reader_482",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-482/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-482/native-final-receipt.json",
+      "raw_final_sha256": "98e37eb7467a32d4966385c32d4486ef28288b407801b37f9393580665fcca04"
+    },
+    "483": {
+      "child": "/root/r5_dispatch_4/r5_reader_483",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-483/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-483/native-final-receipt.json",
+      "raw_final_sha256": "243b0bd3c298cb931219387e49d95ef57dd632a6146c42e13f15fd775d07968e"
+    },
+    "484": {
+      "child": "/root/r5_dispatch_4/r5_reader_484",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-484/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-484/native-final-receipt.json",
+      "raw_final_sha256": "abf8e6421abdd0da82147cc4f15b25ea89ebbd64f8fd5bc949fc59c6291ddccd"
+    },
+    "485": {
+      "child": "/root/r5_dispatch_4/r5_reader_485",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-485/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-485/native-final-receipt.json",
+      "raw_final_sha256": "97296eff315f1e2592601bd2a5cb8e36caf80e22e2703b284e766d845530dcfe"
+    },
+    "486": {
+      "child": "/root/r5_dispatch_4/r5_reader_486",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-486/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-486/native-final-receipt.json",
+      "raw_final_sha256": "68752b0cb58bd196a818141cab5d2154f1e0b36b9bfd92b34e628d8f777ea2d9"
+    },
+    "487": {
+      "child": "/root/r5_dispatch_4/r5_reader_487",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-487/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-487/native-final-receipt.json",
+      "raw_final_sha256": "6661d9c21855167dbc697e87e99d18d7fa82c8eeb5d48253638b37c839697dd2"
+    },
+    "488": {
+      "child": "/root/r5_dispatch_4/r5_reader_488",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-488/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-488/native-final-receipt.json",
+      "raw_final_sha256": "47726dd7a52484bc31b722877361955ecc44882d742496325d1027b9cbab4797"
+    },
+    "489": {
+      "child": "/root/r5_dispatch_4/r5_reader_489",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-489/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-489/native-final-receipt.json",
+      "raw_final_sha256": "e65c8b32a1ee77f3ef3c97e73bdde08aea824fdcafd86dc89d2ca0f5136e09a8"
+    },
+    "490": {
+      "child": "/root/r5_dispatch_4/r5_reader_490",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-490/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-490/native-final-receipt.json",
+      "raw_final_sha256": "d797e1aa290a1ed772a6a1d11986ec5044541f0714e69daa18b35eb2c45a8567"
+    },
+    "491": {
+      "child": "/root/r5_dispatch_4/r5_reader_491",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-491/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-491/native-final-receipt.json",
+      "raw_final_sha256": "41b9b74293636df154502c26f0086616602a33e81bff1d886ab16d9c47c805bc"
+    },
+    "492": {
+      "child": "/root/r5_dispatch_4/r5_reader_492",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-492/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-492/native-final-receipt.json",
+      "raw_final_sha256": "633d5b038405735bf33c88c8fe3c6159e1c1e5ec70311d829fe6b7d235abfe77"
+    },
+    "493": {
+      "child": "/root/r5_dispatch_4/r5_reader_493",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-493/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-493/native-final-receipt.json",
+      "raw_final_sha256": "ef6d1747d8c719b74b498e23a511db62219bec4c225d49e390e6a320d71319f9"
+    },
+    "494": {
+      "child": "/root/r5_dispatch_4/r5_reader_494",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-494/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-494/native-final-receipt.json",
+      "raw_final_sha256": "52d8d52dc01256c007f735c8c255b53375954e3a68e904136556a1710acb2349"
+    },
+    "495": {
+      "child": "/root/r5_dispatch_4/r5_reader_495",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-495/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-495/native-final-receipt.json",
+      "raw_final_sha256": "2046e565ff0111bc95e867a4d80e99bb6057b1c77106396515950259f91ee51e"
+    },
+    "496": {
+      "child": "/root/r5_dispatch_4/r5_reader_496",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-496/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-496/native-final-receipt.json",
+      "raw_final_sha256": "67ea201f0753c3ede4d722e0a9dd052256978cbb82dc1be135861d96a397ad42"
+    },
+    "497": {
+      "child": "/root/r5_dispatch_4/r5_reader_497",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-497/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-497/native-final-receipt.json",
+      "raw_final_sha256": "b3e4fb4e9809ceb0ade4b6fad1266468d2b8d94d46399f7ce9fe8e43d83119f1"
+    },
+    "498": {
+      "child": "/root/r5_dispatch_4/r5_reader_498",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-498/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-498/native-final-receipt.json",
+      "raw_final_sha256": "52774ab1c25e4b37fb683c438a6b9f58e91268171e55a9902157aea1d3fdd221"
+    },
+    "499": {
+      "child": "/root/r5_dispatch_4/r5_reader_499",
+      "status": "collected",
+      "provenance": "titan-repair-round5/run/case-499/delivery-provenance.json",
+      "native_receipt": "titan-repair-round5/run/case-499/native-final-receipt.json",
+      "raw_final_sha256": "720e7789efd78ec102b111d24471b6f1d6692c32e241d1e477d7b767151e8555"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-68c3-7012-a873-60aeda01dcb5"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526c8cea78fa1-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526d09a278f94-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526db7d9938b4-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526eb7b1e7f23-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5270649c5598a-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"The supplied history doesn’t say how many Italian restaurants you’ve tried in your city.\",\n  \"uncertainty\": \"It mentions counts for Korean restaurants, but provides no count for Italian restaurants.\",\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-20T08:03:00+00:00\",\n      \"text\": \"I've tried three different [Korean restaurants] recently.\"\n    },\n    {\n      \"timestamp\": \"2023-05-26T13:19:00+00:00\",\n      \"text\": \"I've tried four different [Korean restaurants] so far.\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":129601,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":1010,"reasoning_output_tokens":857}}

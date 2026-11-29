@@ -1,0 +1,72 @@
+{
+  "caseid": "case-356",
+  "question_id": "gpt4_5438fa52",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, my attendance at a cultural festival or the start of my Spanish classes?",
+  "answer": "Your Spanish classes started first, around February 2023. You attended the cultural festival yesterday, May 26, 2023.",
+  "uncertainty": "The Spanish start date is approximate. The festival was reported later on May 27 than the reference time, but describes an event on May 26; the ordering is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Spanish classes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0005",
+      "event_id": "e0024_0004",
+      "quote": "Since I've been taking Spanish classes for the past three months",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "quote": "I attended a cultural festival in my hometown yesterday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0003",
+    "conversation0024"
+  ],
+  "gold_original_sessions": [
+    "conversation0003",
+    "conversation0024"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20905
+  },
+  "answer_sha256": "ebd497622a919ab8ef02c53415cf4303c04b74f584defe741485a745128abc51",
+  "tools_sha256": "1f69a1f57385b378991ce651a2cea39e9120a5c7d0f4d65c493a980e075ebcb0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-356/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-356/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-356/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-356/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-356/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3da7a239f26f5d71524e4bb8b86bf12d11585a06935ee8303912270207e1590e",
+    "tools.jsonl": "1f69a1f57385b378991ce651a2cea39e9120a5c7d0f4d65c493a980e075ebcb0",
+    "answer.json": "ebd497622a919ab8ef02c53415cf4303c04b74f584defe741485a745128abc51",
+    "question.json": "08d44ca935c3fd96e8cf5c8ac1ce8146990a70244429d5d064e4a06845542341",
+    "home/out/memories/memory_store.db": "026d412c8d9ac87efd3139e14f9aad3a8d80b8c93e39921575fa5dd7fb4e5c34"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

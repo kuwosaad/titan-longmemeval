@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which seeds were started first, the tomatoes or the marigolds?
+
+Correct Answer: Tomatoes
+
+Model Response: The tomatoes were started first: the source says they had been growing since February 20, while the marigold seeds were “just started” in a March 10 message.
+
+Uncertainty: Scene opening was not exposed, so this is based on search-returned source passages. The marigold passage is timestamped 2023-03-10 17:13 UTC; if the 15:30 reference is UTC, that report is later than the cutoff. The reference timezone is unspecified, so the exact as-of timing is uncertain.
+
+Is the model response correct? Answer yes or no only.

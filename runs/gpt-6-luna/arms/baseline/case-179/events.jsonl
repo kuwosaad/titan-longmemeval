@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-55f9-7e53-a2bc-782527bacc8b"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526af8a3c8996-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526b85cdd595e-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526c30dde8fa4-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526d16e620dbf-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526ee1b018f9b-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"2 Marvel movies: Avengers: Endgame and Spider-Man: No Way Home.\",\"uncertainty\":null,\"citations\":[\"2023-05-21: “I just re-watched Avengers: Endgame yesterday.”\",\"2023-05-27: “I also re-watched Spider-Man: No Way Home.”\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":130293,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":332,"reasoning_output_tokens":250}}

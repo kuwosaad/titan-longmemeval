@@ -1,0 +1,59 @@
+{
+  "caseid": "case-411",
+  "question_id": "5831f84d",
+  "question_type": "knowledge-update",
+  "question": "How many Crash Course videos have I watched in the past few weeks?",
+  "answer": "You watched 15 Crash Course videos in the past few weeks, according to your September 30 report.",
+  "uncertainty": "The count is explicitly reported on September 30, 2023; no later update through the October 5 reference date was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "15",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I've been on a learning streak lately, having watched 15 Crash Course videos in the past few weeks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 38669
+  },
+  "answer_sha256": "fb1fde8e77412d3ecc16d4249e18137c162b8fd9fba262a3b2317970119f080e",
+  "tools_sha256": "6d96021433b22d69a9ab3bde247b583a5271c5d3b5848c10aab7a44277832810",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-411/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-411/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-411/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-411/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-411/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e840e3ec0ab69bab3f032df3913f272de7e349f82bdd3a3572118aacc0dc0e92",
+    "tools.jsonl": "6d96021433b22d69a9ab3bde247b583a5271c5d3b5848c10aab7a44277832810",
+    "answer.json": "fb1fde8e77412d3ecc16d4249e18137c162b8fd9fba262a3b2317970119f080e",
+    "question.json": "f7f9befbaef0fa09ef8e156aa0c8ca9eacc9e04bee3f715c0fddfcf50ba9ddf1",
+    "home/out/memories/memory_store.db": "d3e7f466568a70f998429972e9abaca624337aecad6896a88b775ed8a850da3a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

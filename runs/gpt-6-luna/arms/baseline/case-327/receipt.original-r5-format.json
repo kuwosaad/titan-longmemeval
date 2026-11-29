@@ -1,0 +1,79 @@
+{
+  "exit_code": 0,
+  "error": "invalid_reader_final",
+  "startup_failure": false,
+  "thread_started": true,
+  "wall_seconds": 24.400206791999153,
+  "usage": {
+    "input_tokens": 129220,
+    "cached_input_tokens": 8192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 294
+  },
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "-C",
+    "<workspace>/experiment-r5/sessions/ac83a369cb2d898ee4b9f024eac118a3f9a413efa1635c78f3c5023515a13db8",
+    "-m",
+    "gpt-6-luna",
+    "-s",
+    "read-only",
+    "--json",
+    "-c",
+    "model_reasoning_effort=\"xhigh\"",
+    "-c",
+    "project_doc_max_bytes=0",
+    "-c",
+    "features.shell_tool=false",
+    "-c",
+    "features.apply_patch_freeform=false",
+    "-c",
+    "features.multi_agent=false",
+    "-c",
+    "features.apps=false",
+    "-c",
+    "memories.use_memories=false",
+    "-c",
+    "memories.generate_memories=false",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "developer_instructions=\"Use only the supplied task evidence and case-bound MCP tools. Do not access files, external services, personal memory, other cases, or answer keys.\"",
+    "-o",
+    "<workspace>/experiment-r5/arms/baseline/run/case-327/rawfinal.txt",
+    "-"
+  ],
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "xhigh",
+  "prompt_sha256": "e89d79cff841f1c2a1a6e2ec06468855b459356d45618c1916be49db9d6cca05",
+  "rawfinal_sha256": "a2b44c84bf11c6f2facea786e54d799c1404edaea557c6553652e0c45a7bec13",
+  "provider_errors": [
+    {
+      "type": "error",
+      "message": "Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e52dee18fbf-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e5b2f981b55-DEL)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e667eb38fb2-KNU)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e75ba28adb1-DEL)"
+    }
+  ],
+  "startup_eperm": false,
+  "case": 327,
+  "arm": "baseline",
+  "initial_store_sha256": null,
+  "tool_calls": 0,
+  "parse_error": "ValueError: Each citation must be an object"
+}

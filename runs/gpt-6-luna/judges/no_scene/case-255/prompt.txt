@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the six museums I visited from earliest to latest?
+
+Correct Answer: Science Museum, Museum of Contemporary Art, Metropolitan Museum of Art, Museum of History, Modern Art Museum, Natural History Museum
+
+Model Response: {"order": ["Science Museum", "Museum of Contemporary Art", "Museum for the “Ancient Egyptian Artifacts” exhibition (name uncertain; initially identified as the Metropolitan Museum of Art)", "Museum of History", "Modern Art Gallery / Modern Art Museum", "Natural History Museum"], "basis": "Best-supported chronology from the visit reports; the first two may be out of order."}
+
+Uncertainty: ['The Museum of Contemporary Art visit is described as “recently” in a Jan 15 report and “just came back” in a Jan 22 report, so its actual order relative to the Jan 15 Science Museum visit is unclear.', 'The Feb 10 report names the Met, then corrects the mask’s placement without naming the exhibition’s actual venue. A Mar 4 report repeats the Met attribution, so that museum identification remains uncertain.', 'The Abstract Expressionism tour is called a Modern Art Gallery visit on Feb 17 and a Modern Art Museum visit described as happening “today” in a Feb 20 report; these may refer to the same visit, but the name and date differ.', 'Scene opening is not exposed in this session; this answer uses available search source passages and recent evidence.']
+
+Is the model response correct? Answer yes or no only.

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-206",
+  "question_id": "ef9cf60a",
+  "question_type": "multi-session",
+  "question": "How much did I spend on gifts for my sister?",
+  "answer": "You spent about $300 on gifts for your sister: around $200 for a silver Tiffany’s pendant necklace and $100 for a gift card to her favorite spa.",
+  "uncertainty": "The total is approximate because the necklace cost was stated as around $200. The spa day and essential-oil gift set were future plans, so they are excluded.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$300",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "quote": "By the way, I recently got my sister a silver necklace with a small pendant from Tiffany's that cost around $200, and she loved it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "By the way, I got her a gift card to her favorite spa last time, which was $100, and she loved it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 64120
+  },
+  "answer_sha256": "336fd4b152cdfb8cac5fbfccbc3f737efa0235362db670eaf626f0106993b9fe",
+  "tools_sha256": "498555570f6a5857d6342345b7944aafc3c872cea8c8cf0259ec7d8b6e539078",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-206/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-206/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-206/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-206/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-206/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "69288655904f656da33cc27521ba2dec248e7715e091d01df00f8d2e10821f08",
+    "tools.jsonl": "498555570f6a5857d6342345b7944aafc3c872cea8c8cf0259ec7d8b6e539078",
+    "answer.json": "336fd4b152cdfb8cac5fbfccbc3f737efa0235362db670eaf626f0106993b9fe",
+    "question.json": "bd1c26b690ee0646fdd4ccf9c19617baa72c6e113021a46d652e8b94c963bd17",
+    "home/out/memories/memory_store.db": "29c4d95a2995529c6ae19776a035db267b84849813930ae82331878571c6e8f0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

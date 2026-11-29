@@ -1,0 +1,130 @@
+{
+  "caseid": "case-140",
+  "question_id": "caf03d32",
+  "question_type": "single-session-preference",
+  "question": "I've been struggling with my slow cooker recipes. Any advice on getting better results?",
+  "answer": "You already had one success: you said your beef stew was delicious. I don’t have a specific failed recipe recorded, so I can’t pinpoint what’s going wrong. For the cashew-based yogurt you wanted to try, focus on consistency: soak the cashews for at least four hours or overnight, drain and rinse, then blend thoroughly with fresh water. Adjust the water gradually and strain through a clean nut-milk bag or cheesecloth if it remains grainy. Use a starter intended for plant-based yogurt and monitor temperature rather than relying only on elapsed time. Since you’re eating more plant-based meals, lentil curry or black-bean chili also fit your interests.",
+  "uncertainty": "The available conversation records a successful beef stew and plans for cashew yogurt, not a reported cooking failure or a completed yogurt attempt. Technique suggestions were discussed previously but their results were not verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that provide tips and advice specifically tailored to their slow cooker experiences, utilizing their recent success with beef stew and interest in making yogurt in the slow cooker. They might not prefer general slow cooker recipes or advice unrelated to their specific experiences and interests.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "quote": "I recently figured out how to use the slow cooker and made a delicious beef stew. I've been wanting to try more recipes with it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0015",
+      "event_id": "e0050_0014",
+      "quote": "So, I want to try making a slow cooker yogurt with a cashew base. Can you give me some tips on how to soak and blend the cashews to get the right consistency?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0015",
+      "event_id": "e0050_0015",
+      "quote": "Rinse 1 cup of cashews and soak them in water for at least 4 hours or overnight.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0017",
+      "event_id": "e0050_0017",
+      "quote": "You can use either a cheesecloth, nut milk bag, or a fine-mesh sieve to strain the mixture.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0013",
+      "event_id": "e0050_0013",
+      "quote": "Use a vegan yogurt starter or probiotic powder specifically designed for plant-based yogurts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0005",
+      "event_id": "e0050_0005",
+      "quote": "A thermometer gives you precise temperature readings, so you can adjust the heat accordingly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0007",
+      "event_id": "e0050_0006",
+      "quote": "Can you give me some slow cooker recipes that are vegetarian or vegan? I've been trying to eat more plant-based meals lately.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0050"
+  ],
+  "gold_original_sessions": [
+    "conversation0050"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 33035
+  },
+  "answer_sha256": "3821c523653fe18d9ce5f2c004bfa5b8604de493c1fd36da372896f017a931e8",
+  "tools_sha256": "4abd3f481ae2e891c61f0bea8c4a795405b29c4b00d20f4dbbc3d6d51ef62e55",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-140/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-140/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-140/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-140/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-140/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b28edb5a969ba6e9ecf4ef52c514b973a056b82005159fc6a194233badecf664",
+    "tools.jsonl": "4abd3f481ae2e891c61f0bea8c4a795405b29c4b00d20f4dbbc3d6d51ef62e55",
+    "answer.json": "3821c523653fe18d9ce5f2c004bfa5b8604de493c1fd36da372896f017a931e8",
+    "question.json": "f4485051b7b3f8fb17b855697d3babbf7ba7c6d9138a749f4a192e53f7a5ba6c",
+    "home/out/memories/memory_store.db": "219349b3414083516c202fca087c5ee27cd4ddd3b2f2702ecdf8f081c1f07587"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e376-49d3-7292-88c6-032e1826d884"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b606e9e8faa-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b680f87867b-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b741cfa597d-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b845d0f8fbc-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51ba0dc5d8f92-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"yes"}}
+{"type":"turn.completed","usage":{"input_tokens":20353,"cached_input_tokens":16896,"cache_write_input_tokens":0,"output_tokens":5,"reasoning_output_tokens":0}}

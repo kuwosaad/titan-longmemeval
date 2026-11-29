@@ -1,0 +1,72 @@
+{
+  "caseid": "case-210",
+  "question_id": "09ba9854",
+  "question_type": "multi-session",
+  "question": "How much will I save by taking the train from the airport to my hotel instead of a taxi?",
+  "answer": "You would save about $50: the taxi estimate was $60 and your reported train fare was $10 ($60 − $10 = $50).",
+  "uncertainty": "This uses your reported estimates; the $10 train fare was not independently confirmed, and any additional station-to-hotel transport could reduce the savings.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$50",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0007",
+      "event_id": "e0028_0006",
+      "quote": "By the way, I was told that taking a taxi from the airport to my hotel would cost around $60, which is a bit pricey for me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "quote": "I think I got the price from my friend wrong, yeah it's actually $10 to get to my hotel from the airport by train.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 39296
+  },
+  "answer_sha256": "0f296c374b14271b94e0f3c3e11edab77176c2dcfdf9eca72f1766241e50e888",
+  "tools_sha256": "ad9dd217137c798a4b40e6f855ca71e8b8426f79543bdbfeb3abcd4dead4c1e0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-210/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-210/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-210/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-210/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-210/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "18f6a611d22f377044f3beb00f2cda7b509caaeaa750c0dca4524e660669d745",
+    "tools.jsonl": "ad9dd217137c798a4b40e6f855ca71e8b8426f79543bdbfeb3abcd4dead4c1e0",
+    "answer.json": "0f296c374b14271b94e0f3c3e11edab77176c2dcfdf9eca72f1766241e50e888",
+    "question.json": "dca55a39ffde51c5d6be95b5b4c4dc8f009ba18a1dbc49ba211792e4fc33a98e",
+    "home/out/memories/memory_store.db": "217aa7914a7752185252f11f00b776889757ab9ab45afda19d6672da7c7706cb"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

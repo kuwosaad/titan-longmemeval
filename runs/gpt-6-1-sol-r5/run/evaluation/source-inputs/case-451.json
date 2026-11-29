@@ -1,0 +1,58 @@
+{
+  "caseid": "case-451",
+  "question_id": "1903aded",
+  "question_type": "single-session-assistant",
+  "question": "I think we discussed work from home jobs for seniors earlier. Can you remind me what was the 7th job in the list you provided?",
+  "answer": "The 7th job was Transcriptionist.",
+  "uncertainty": "None; verified against the original list.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Transcriptionist.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0001",
+      "quote": "7. Transcriptionist",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 3925
+  },
+  "answer_sha256": "586b94e6c54a0c5c832c1b8dd3652034a61c84584a2d9f053dc4adf1a0a4b31f",
+  "tools_sha256": "06cb11a385bfff3fa0ffb24bec2d6cc51dda1ce951b7cd755eab493935f95319",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-451/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-451/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-451/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-451/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-451/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "848834520c60dd9ad1e27bd42be37cf35bb8268ae3edd21061e27fa32b6be916",
+    "tools.jsonl": "06cb11a385bfff3fa0ffb24bec2d6cc51dda1ce951b7cd755eab493935f95319",
+    "answer.json": "586b94e6c54a0c5c832c1b8dd3652034a61c84584a2d9f053dc4adf1a0a4b31f",
+    "question.json": "1ce91d47227bcce746e831b871e5a14fd76e98dee2cbd22f0be9e11f0f0aa602",
+    "home/out/memories/memory_store.db": "57226089efd36bad995b7698ddf57f56ebdb65a0b94d3aa05690d277e104faa1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

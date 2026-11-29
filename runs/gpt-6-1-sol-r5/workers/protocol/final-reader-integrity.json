@@ -1,0 +1,28 @@
+{
+  "status": "pass_with_recorded_evidence_limits",
+  "reader_freeze_sha256": "90a11c5f9c07ca5cc0adc27183264e99f557cdd0dcb6564c25a9c2c04a22cfa1",
+  "policy_sha256": "9d84d5cd3a58be746ff153fdb1adca59b93bfae294c121d2a826438cf87394c6",
+  "counts": {
+    "reader_freeze_files": 3503,
+    "gate_files": 1977,
+    "code_manifest_files": 459,
+    "reader_cases": 500,
+    "unique_native_readers": 500,
+    "unique_agent_paths": 500,
+    "dispatcher_parents": 5,
+    "children_per_parent": 100,
+    "model_exec_calls": 2161,
+    "mock_wrapper_commands": 2637,
+    "wrapper_actions": {"instructions": 500, "search": 1136, "scene": 995, "recent": 6},
+    "tool_log_action_count_mismatches": 0,
+    "recorded_infrastructure_failures": 0,
+    "multiple_frame_recoveries": 0,
+    "hash_or_identity_mismatches": 0
+  },
+  "limits": [
+    "Actual bootstrap message content is encrypted in native records; claims, spawn parameters and wrapper traces are independently checked.",
+    "Native records establish recorded provenance and terminal delivery, not answer correctness or hidden provider behavior.",
+    "The dated session scan and recorded tool calls cannot exclude unrelated sessions or unrecorded operations.",
+    "Post-reader database logical integrity is audited separately."
+  ]
+}

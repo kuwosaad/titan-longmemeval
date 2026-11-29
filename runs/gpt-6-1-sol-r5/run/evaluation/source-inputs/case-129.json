@@ -1,0 +1,43 @@
+{
+  "caseid": "case-129",
+  "question_id": "60bf93ed_abs",
+  "question_type": "multi-session",
+  "question": "How many days did it take for my iPad case to arrive after I bought it?",
+  "answer": "I couldn't determine how many days your iPad case took to arrive; the available evidence does not establish its purchase or arrival date.",
+  "uncertainty": "Both dates are missing. Searches for iPad and iPad case delivery returned no results. Related original conversations concerned a laptop sleeve and backpack, so their dates cannot establish the iPad case's delivery time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention buying an iPad case.",
+  "citation_checks": [],
+  "opened_original_gold_sessions": [
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 6,
+    "scene": 2,
+    "recent": 0,
+    "chars": 91912
+  },
+  "answer_sha256": "a8670943d060b594d86660d71abaf29097a5db860456454eaef8a7a92f4618b0",
+  "tools_sha256": "debdeff61cb6edb75aa233fea04e59f276ba1664b068ac30ae165c39a303cfc7",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-129/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-129/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-129/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-129/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-129/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6f1f3a16c3c0fcb50ff007458070712235bdaff44575c6198d3fd1b8f36c42eb",
+    "tools.jsonl": "debdeff61cb6edb75aa233fea04e59f276ba1664b068ac30ae165c39a303cfc7",
+    "answer.json": "a8670943d060b594d86660d71abaf29097a5db860456454eaef8a7a92f4618b0",
+    "question.json": "bb616aa271c2880c775a1b91d4828c2c3dd36746aae9576df1dc20237f3a7c5d",
+    "home/out/memories/memory_store.db": "6e3b7f09aeeb72b65675648ae90f2677b66cf0f2a60d6f7373fcc09373a1169f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

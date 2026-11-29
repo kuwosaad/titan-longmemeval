@@ -1,0 +1,74 @@
+{
+  "caseid": "case-238",
+  "question_id": "0bc8ad92",
+  "question_type": "temporal-reasoning",
+  "question": "How many months have passed since I last visited a museum with a friend?",
+  "answer": "About 5 months. You described the Science Museum visit with your chemistry-professor friend on October 22, 2022; the reference date is March 25, 2023.",
+  "uncertainty": "The visit was described as recent in the October 22 conversation, without an exact visit date, so 5 months is approximate. Later retrieved museum visits did not establish a newer visit with a friend.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 5,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0007",
+      "event_id": "e0009_0006",
+      "quote": "By the way, I was thinking about my behind-the-scenes tour of the Science Museum today, and I remembered that I went with a friend who's a chemistry professor.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I was just thinking about my recent visit to the Science Museum and how amazed I was by the complexity of the exhibits during the behind-the-scenes tour.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0011",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0011",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 47329
+  },
+  "answer_sha256": "72346f5b7b420a10bf393ab15a88c6698e032723e653a85948c4fc4ccf9332d6",
+  "tools_sha256": "29546a273e29d21003471669cc0463fac6e576d88f2709006e1b5c3a8c46547b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-238/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-238/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-238/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-238/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-238/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cec8387563429ed62b1644e8ed5baec6c9dc68aa62f10b6848f71c0e0a3fa844",
+    "tools.jsonl": "29546a273e29d21003471669cc0463fac6e576d88f2709006e1b5c3a8c46547b",
+    "answer.json": "72346f5b7b420a10bf393ab15a88c6698e032723e653a85948c4fc4ccf9332d6",
+    "question.json": "581f0901c4d95cd3de12f2ed7add9cc7141d280ea394cf525af206bf671b4f62",
+    "home/out/memories/memory_store.db": "f29e1a34f21586a3eace75fdd0021e7de4eea9ac743af78e653d96002383e6b9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

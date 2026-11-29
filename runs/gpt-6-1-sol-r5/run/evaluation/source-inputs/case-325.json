@@ -1,0 +1,72 @@
+{
+  "caseid": "case-325",
+  "question_id": "982b5123",
+  "question_type": "temporal-reasoning",
+  "question": "How many months ago did I book the Airbnb in San Francisco?",
+  "answer": "You booked it five months ago, around December 2022: the wedding trip was two months ago, and you booked the Airbnb three months before that.",
+  "uncertainty": "Five months is inferred by linking the same best friend's San Francisco wedding across the two conversations and adding two months plus three months; no exact booking date is stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Five months ago",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0025",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 34767
+  },
+  "answer_sha256": "11841b563cfc2e68b55e134e221d5779a7e5f91ccc728da62415f2d41905dd17",
+  "tools_sha256": "07fcfac21dd1a0ba719b49701a90f61a318003dab53f550194c036092f012e06",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-325/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-325/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-325/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-325/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-325/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "dd3807037ff95716bc6ecfdd3d17e0e1e160c5b5ecb9d6fd6c46433a9ce17e79",
+    "tools.jsonl": "07fcfac21dd1a0ba719b49701a90f61a318003dab53f550194c036092f012e06",
+    "answer.json": "11841b563cfc2e68b55e134e221d5779a7e5f91ccc728da62415f2d41905dd17",
+    "question.json": "29486e98985228368369411e2d01801f6b346981037e0055e0d8682a7310489a",
+    "home/out/memories/memory_store.db": "151a412e42154ee8918aa11c72edde30bda358f09ad42ef3ffacd58953366c74"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

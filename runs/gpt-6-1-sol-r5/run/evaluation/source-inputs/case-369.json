@@ -1,0 +1,72 @@
+{
+  "caseid": "case-369",
+  "question_id": "852ce960",
+  "question_type": "knowledge-update",
+  "question": "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+  "answer": "You most recently said Wells Fargo pre-approved you for $400,000, on November 30, 2023. An earlier August 11 statement gave $350,000.",
+  "uncertainty": "The statements conflict; $400,000 is the latest reported amount before the reference date, but the conversation does not explicitly explain the change.",
+  "tool_failure_status": "none",
+  "gold_answer": "$400,000",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "remember when I got pre-approved for $400,000 from Wells Fargo?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "quote": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 23516
+  },
+  "answer_sha256": "89b26d08ccc6e46163756ed9b1c2046695788629c806478591df0f147c5dd413",
+  "tools_sha256": "ebb95704c716a4885000f6f178e151209831f4ec33adf21159fd8265ffc674e6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-369/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-369/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-369/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-369/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-369/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "44b2986c98b658eebf6dd25031299316b92d361ef9a4f4c72854baba3aa025c1",
+    "tools.jsonl": "ebb95704c716a4885000f6f178e151209831f4ec33adf21159fd8265ffc674e6",
+    "answer.json": "89b26d08ccc6e46163756ed9b1c2046695788629c806478591df0f147c5dd413",
+    "question.json": "e7ab42d1f36fc293e699fd1ce72271dd687b327b19eda7b06e6ff8ee2230ee7d",
+    "home/out/memories/memory_store.db": "1c260408724fdc4493bb6d36de95b99f36a3eab341eec0816017bd0c36ff934b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

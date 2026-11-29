@@ -1,0 +1,84 @@
+{
+  "caseid": "case-334",
+  "question_id": "gpt4_b4a80587",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, the road trip to the coast or the arrival of the new prime lens?",
+  "answer": "The new prime lens arrived first, about a month before May 23; the road trip to the coast happened last week. You also said you took that lens on the trip.",
+  "uncertainty": "The exact dates are unspecified. The lens statements were recorded later on May 23 than the reference time, but describe events that had already happened.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The arrival of the new prime lens",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "I'm especially interested in mastering my 50mm lens that I got a month ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I just got back from a road trip to the coast with friends last week and took some amazing shots of the cliffs and beaches.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0005",
+      "event_id": "e0011_0004",
+      "quote": "I took it with me on the coastal trip and got some great portraits of my friends.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 21650
+  },
+  "answer_sha256": "cd8047da519a056bddcc8e72d23a33d38f163df7640359be296566c557d7b11e",
+  "tools_sha256": "eb8e2feb7169572dec75395000868cd4c1ad009a9cfc0a091d890ffa7ccdc259",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-334/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-334/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-334/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-334/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-334/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "552d77508fca2b5bc1e8ff1c6d754f40009bf2b8e8a0afd906f8d9b840af8d4a",
+    "tools.jsonl": "eb8e2feb7169572dec75395000868cd4c1ad009a9cfc0a091d890ffa7ccdc259",
+    "answer.json": "cd8047da519a056bddcc8e72d23a33d38f163df7640359be296566c557d7b11e",
+    "question.json": "a953b7d9c44f0189eb7ce81c42a936dbfb0182666c158281b93c3011b7f65e7d",
+    "home/out/memories/memory_store.db": "25ab90ad8c96736433af8ade9bfdca0dabed4a6fc225d415594f4927e520264a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

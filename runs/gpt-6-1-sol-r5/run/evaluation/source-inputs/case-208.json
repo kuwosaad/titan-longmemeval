@@ -1,0 +1,72 @@
+{
+  "caseid": "case-208",
+  "question_id": "bc149d6b",
+  "question_type": "multi-session",
+  "question": "What is the total weight of the new feed I purchased in the past two months?",
+  "answer": "70 pounds total: 50 pounds of layer feed plus 20 pounds of organic scratch grains.",
+  "uncertainty": "Both purchases were described as recent on May 22, 2023; exact purchase dates were not stated. The total includes scratch grains as feed.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "70 pounds",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I'm wondering if you can help me calculate the cost per pound of the layer feed I recently purchased. I got a 50-pound batch, and I'm trying to track my expenses for the farm.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "By the way, I also bought 20 pounds of organic scratch grains for my chickens recently, and I've noticed an improvement in the quality of eggs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 66273
+  },
+  "answer_sha256": "f8472c63246e01ac862d6be15d41f847291b1f235318091758ca0343a38fe993",
+  "tools_sha256": "d383ed46dedbf3a934a05e6cb618d5632e20d924004bf694adde908bcc3fdc76",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-208/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-208/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-208/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-208/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-208/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "34b8af5e61b2c890f15d90d7f50db0e9a6ddbdc95349cb8c9cfee72ac6a12231",
+    "tools.jsonl": "d383ed46dedbf3a934a05e6cb618d5632e20d924004bf694adde908bcc3fdc76",
+    "answer.json": "f8472c63246e01ac862d6be15d41f847291b1f235318091758ca0343a38fe993",
+    "question.json": "13f2bfa43f0db4fa3bd5fc998eccdcdc7ef993d059f7b51a5f6c8f9125853df4",
+    "home/out/memories/memory_store.db": "04599b0160c00b381deaeb8d51abb47a61415fe00fa17ac8a275f61ab3877d1c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

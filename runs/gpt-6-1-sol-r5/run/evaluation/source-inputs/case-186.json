@@ -1,0 +1,59 @@
+{
+  "caseid": "case-186",
+  "question_id": "9ee3ecd6",
+  "question_type": "multi-session",
+  "question": "How many points do I need to earn to redeem a free skincare product at Sephora?",
+  "answer": "You need 300 points total to redeem a free skincare product at Sephora.",
+  "uncertainty": "This is the total required, based on your statement on May 29, 2023; it does not specify how many additional points you still need.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "100",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0007",
+      "event_id": "e0045_0006",
+      "quote": "I'm really close to redeeming a free skincare product from Sephora, I just need a total of 300 points and I'm all set!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10508
+  },
+  "answer_sha256": "9ac5cb1268e62b0cf99bab9eea4829f76d9c8898626aaf54789ec13d50d49f3b",
+  "tools_sha256": "344aaddfd8375a39492bcac7d234733d9683e331e397cf40cf8fabce0b93fec8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-186/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-186/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-186/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-186/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-186/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cad9eed1750fd336ff0769e41fe42823134d98abfb24207e9b6b3bc79423399a",
+    "tools.jsonl": "344aaddfd8375a39492bcac7d234733d9683e331e397cf40cf8fabce0b93fec8",
+    "answer.json": "9ac5cb1268e62b0cf99bab9eea4829f76d9c8898626aaf54789ec13d50d49f3b",
+    "question.json": "5245650820c5b33fd2f0a256a202c25fe3de318b50333349b7fdeab36a989658",
+    "home/out/memories/memory_store.db": "58479b1756d676eee035fbc049a6c289abc5b5cf591e3a9168aa52148596cd23"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-267",
+  "question_id": "6e984301",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks have I been taking sculpting classes when I invested in my own set of sculpting tools?",
+  "answer": "About 9 weeks when you bought your sculpting tools on March 4, 2023: you reported about 6 weeks of classes on February 11, three weeks earlier.",
+  "uncertainty": "Approximate and inferred from the dated reports. An earlier statement in the February 11 conversation said classes started that day, but the later statement explicitly reported about 6 weeks; the answer uses that later report.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "By the way, I've been taking sculpting classes at a local art studio for about 6 weeks now, and I'm really enjoying the process of learning and experimenting with different materials and techniques.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "I actually got my own set of sculpting tools today, including a modeling tool set, a wire cutter, and a sculpting mat.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0040",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 35326
+  },
+  "answer_sha256": "dc3b556eaf5004c403d2502ee933475fd8a7a2a663be83b395253159e3896a5a",
+  "tools_sha256": "fed55971154f43a8cebb40f9302fc72a6c60d6eee437cb2e55bc47b4be3d0aa6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-267/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-267/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-267/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-267/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-267/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5756081691e6810a612af9c144af50046477f88ec6c66b150aa3c932c6bdf49d",
+    "tools.jsonl": "fed55971154f43a8cebb40f9302fc72a6c60d6eee437cb2e55bc47b4be3d0aa6",
+    "answer.json": "dc3b556eaf5004c403d2502ee933475fd8a7a2a663be83b395253159e3896a5a",
+    "question.json": "eec1a59a5e925cfe20a866640552362d07c41f0071406e547281c8d3af82e3a5",
+    "home/out/memories/memory_store.db": "d5df3c8f493b3fc131b2a7142a72b88916a41c3c801d5d0156027afc8724f508"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

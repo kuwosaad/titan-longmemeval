@@ -1,0 +1,58 @@
+{
+  "caseid": "case-484",
+  "question_id": "5809eb10",
+  "question_type": "single-session-assistant",
+  "question": "I'm looking back at our previous conversation about the Bajimaya v Reward Homes Pty Ltd case. Can you remind me what year the construction of the house began?",
+  "answer": "Construction of the house began in 2014, according to the case summary you shared.",
+  "uncertainty": "None about what the previous conversation stated; the underlying case facts were not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2014.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "The construction of the house began in 2014, and the contract was signed between the parties in 2015.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 14454
+  },
+  "answer_sha256": "fbe233d9d2c67d721e196a2475d5dbba7df3c1f0be052c12c3b726b08fdd78a5",
+  "tools_sha256": "126929803a6b3f186631ce22116b348538cfc889159dfb64cc451de1c8e097f1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-484/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-484/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-484/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-484/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-484/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "abde923f5634d2cd0a7f035569878c132e245dbedb5b58ff3d5238edfe2f8205",
+    "tools.jsonl": "126929803a6b3f186631ce22116b348538cfc889159dfb64cc451de1c8e097f1",
+    "answer.json": "fbe233d9d2c67d721e196a2475d5dbba7df3c1f0be052c12c3b726b08fdd78a5",
+    "question.json": "6ede8590be016ec33e5380eb6e1a9f8f3cb02e12400fe0321d71f676b5ac2d2e",
+    "home/out/memories/memory_store.db": "360e9712d96e170a52b38703ef0c8b6485e7c82b78596aa11b76b79bafd95b83"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

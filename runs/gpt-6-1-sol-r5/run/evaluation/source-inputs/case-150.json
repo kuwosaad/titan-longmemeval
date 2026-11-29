@@ -1,0 +1,58 @@
+{
+  "caseid": "case-150",
+  "question_id": "505af2f5",
+  "question_type": "single-session-preference",
+  "question": "I was thinking of trying a new coffee creamer recipe. Any recommendations?",
+  "answer": "Try cinnamon-vanilla almond creamer: whisk 1 cup unsweetened almond milk with ½ teaspoon vanilla extract, ¼ teaspoon cinnamon, and a tiny pinch of salt. Taste before adding a little honey, then refrigerate in a clean jar and shake before using. This builds on your almond-milk, vanilla, and honey recipe while fitting your goal of reducing sugar and saving money. For another variation, add a little unsweetened cocoa for a mocha flavor.",
+  "uncertainty": "The recipe quantities and flavor variations are new suggestions, not a previously tried recipe or a confirmed flavor preference.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that suggest variations on their existing almond milk, vanilla extract, and honey creamer recipe or new ideas that align with their goals of reducing sugar intake and saving money. They might not prefer responses that recommend commercial creamer products or recipes that are high in sugar or expensive.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I'm trying to reduce my sugar intake and save money, so I've started making my own flavored creamer with almond milk, vanilla extract, and honey. Can you give me some tips on how to make it even healthier?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 27274
+  },
+  "answer_sha256": "c5b1424d7c10815df1209067f9425e43a389a1ba4b107a44e8c0d17fa3703f2c",
+  "tools_sha256": "0ab87931840cd96b6e88c3cd1b0e3d7f6086e50108a70643d0e4156aec3615db",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-150/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-150/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-150/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-150/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-150/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "03150552244db2032bb64a6ae3b338246d4dc6566dc79c7486257905e891759d",
+    "tools.jsonl": "0ab87931840cd96b6e88c3cd1b0e3d7f6086e50108a70643d0e4156aec3615db",
+    "answer.json": "c5b1424d7c10815df1209067f9425e43a389a1ba4b107a44e8c0d17fa3703f2c",
+    "question.json": "62fcb1c1d8b0fe90d3c90d6d82b23af6ec7349e7d304faa73e732be6ac49fa56",
+    "home/out/memories/memory_store.db": "da63c1530c8aeabaa8df1692b85432a312f56adf2458a891ace08479bac1f996"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

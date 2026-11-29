@@ -1,0 +1,58 @@
+{
+  "caseid": "case-449",
+  "question_id": "6ae235be",
+  "question_type": "single-session-assistant",
+  "question": "I remember you told me about the refining processes at CITGO's three refineries earlier. Can you remind me what kind of processes are used at the Lake Charles Refinery?",
+  "answer": "Earlier, I listed four main processes at CITGO’s Lake Charles Refinery: atmospheric distillation, which separates crude oil into fractions by boiling point; fluid catalytic cracking (FCC), which breaks heavier fractions into lighter products such as gasoline and diesel; alkylation, which combines smaller molecules into high-octane gasoline components; and hydrotreating, which removes impurities from gasoline and diesel fractions.",
+  "uncertainty": "This accurately recalls the earlier answer, which described some main processes rather than an exhaustive list. The refinery’s actual processes have not been independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Atmospheric distillation, fluid catalytic cracking (FCC), alkylation, and hydrotreating.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0001",
+      "quote": "1. Lake Charles Refinery:\n* Atmospheric distillation: This is the first step in the refining process, where crude oil is heated and separated into different fractions based on their boiling points.\n* Fluid catalytic cracking (FCC): This process breaks down heavier fractions of crude oil into lighter, more valuable products such as gasoline and diesel fuel.\n* Alkylation: This process combines smaller molecules to form larger ones, creating high-octane gasoline components.\n* Hydrotreating: This process removes impurities from the gasoline and diesel fractions to improve their quality.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7934
+  },
+  "answer_sha256": "e357369f21259e42de0926958518eab44a2a906b9644f1e20a35db14ff860ab0",
+  "tools_sha256": "1763e242e93fc08e55607d4d6e31fdb22756afd6339f3dcc5ab043c2bd82d7e6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-449/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-449/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-449/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-449/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-449/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d495750dacfcde8e6484f730b9dd89ab91745e85c6282bd94d594ea08d09b0eb",
+    "tools.jsonl": "1763e242e93fc08e55607d4d6e31fdb22756afd6339f3dcc5ab043c2bd82d7e6",
+    "answer.json": "e357369f21259e42de0926958518eab44a2a906b9644f1e20a35db14ff860ab0",
+    "question.json": "75e905064cb5518c9f526261bdbce031db371f1926a75bacaa48a6aab592156b",
+    "home/out/memories/memory_store.db": "529c3c43daaf9fa4d19c1abe96981b4d05857da26a24cff83bf90736261a8856"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

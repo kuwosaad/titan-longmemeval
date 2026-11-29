@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which event did I attend first, the 'Effective Time Management' workshop or the 'Data Analysis using Python' webinar?
+
+Correct Answer: 'Data Analysis using Python' webinar
+
+Model Response: The “Data Analysis using Python” webinar came first: it was described as happening about two months before May 24, while the workshop was described as happening the previous Saturday.
+
+Uncertainty: The dates are given relatively, not exactly. The workshop account was recorded at 16:55 UTC on May 24, after the 08:02 reference time; it describes an event from the previous Saturday. The ordering follows those reported event times. Scene opening was not exposed, so these citations come from native search source passages.
+
+Is the model response correct? Answer yes or no only.

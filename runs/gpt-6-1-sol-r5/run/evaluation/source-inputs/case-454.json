@@ -1,0 +1,58 @@
+{
+  "caseid": "case-454",
+  "question_id": "0e5e2d1a",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about binaural beats for anxiety and depression. Can you remind me how many subjects were in the study published in the journal Music and Medicine that found significant reductions in symptoms of depression, anxiety, and stress?",
+  "answer": "The study was described in our previous conversation as involving 38 subjects.",
+  "uncertainty": "This verifies what the previous conversation stated; the underlying study was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "38 subjects",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0003",
+      "quote": "Another study published in the journal Music and Medicine involved 38 subjects who listened to binaural beats for 30 minutes daily for three weeks. The study found significant reductions in symptoms of depression, anxiety, and stress.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8488
+  },
+  "answer_sha256": "fc28177a2ea394140a529c8ac21d01d721411a2ce57cba7b1641c05ad044acce",
+  "tools_sha256": "b5fd4e481633b4af4d6e4e554da2fe256eba93cafc79853b0c214a0528d26f67",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-454/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-454/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-454/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-454/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-454/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6fe225141297287c2519e65861db0d78e1c506bb926d7b810b127d4ebbbb0eb5",
+    "tools.jsonl": "b5fd4e481633b4af4d6e4e554da2fe256eba93cafc79853b0c214a0528d26f67",
+    "answer.json": "fc28177a2ea394140a529c8ac21d01d721411a2ce57cba7b1641c05ad044acce",
+    "question.json": "8e473b45a5a7d1f214633f6e7821e84901b3c7b57a4f08acc0d5071b697f7f9d",
+    "home/out/memories/memory_store.db": "770f63989a17a22d83f6e1b990b2cfec86611757b44a21cf288cf93c2d88208b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

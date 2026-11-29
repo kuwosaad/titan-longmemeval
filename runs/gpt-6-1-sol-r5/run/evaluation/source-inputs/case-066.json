@@ -1,0 +1,55 @@
+{
+  "caseid": "case-066",
+  "question_id": "bc8a6e93_abs",
+  "question_type": "single-session-user",
+  "question": "What did I bake for my uncle's birthday party?",
+  "answer": "I couldn't establish what you baked for your uncle's birthday party. You did mention making a lemon blueberry cake for your niece's birthday party.",
+  "uncertainty": "The verified source specifies your niece, not your uncle; no uncle-specific baking evidence was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You did not mention this information. You mentioned baking for your niece's birthday party but not your uncle's",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0003",
+      "event_id": "e0015_0002",
+      "quote": "I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0015"
+  ],
+  "gold_original_sessions": [
+    "conversation0015"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 42675
+  },
+  "answer_sha256": "9112d9d7ea713d38810478615a2aa71a24682ecd40ea3e76a5dd6df2b10f2de3",
+  "tools_sha256": "31cf0376cc5d43f8df5063b59a0a0d95de4fb4ec8969bfb7f26a62a9d0738784",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-066/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-066/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-066/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-066/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-066/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "00a885b00f394cce761482b3f47f7b3b35420850b901d59a3b04c6d17ef296c0",
+    "tools.jsonl": "31cf0376cc5d43f8df5063b59a0a0d95de4fb4ec8969bfb7f26a62a9d0738784",
+    "answer.json": "9112d9d7ea713d38810478615a2aa71a24682ecd40ea3e76a5dd6df2b10f2de3",
+    "question.json": "f58532856f9249e5efb6c1de9816242f7c50dd801442da9f1c064c47f01c99fd",
+    "home/out/memories/memory_store.db": "1d1975987cf036457185adf4fd436fe2c8f26a7718b8145c53711f0a829900c1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

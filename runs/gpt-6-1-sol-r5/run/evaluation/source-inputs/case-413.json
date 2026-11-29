@@ -1,0 +1,59 @@
+{
+  "caseid": "case-413",
+  "question_id": "affe2881",
+  "question_type": "knowledge-update",
+  "question": "How many different species of birds have I seen in my local park?",
+  "answer": "32 different species of birds.",
+  "uncertainty": "The latest explicit count found was reported on May 29, 2023; no later update was found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "32",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0003",
+      "event_id": "e0024_0002",
+      "quote": "I just saw a Northern Flicker in my local park last weekend, which brings my total species count to 32.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0024"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 39712
+  },
+  "answer_sha256": "ed449618aa104056e7809ae53f86699dd267af53785c83d7d47e7174f4e7294c",
+  "tools_sha256": "887e44441b1ffa79d81d895d949eb552189f59b273852bec0f8f18fdd6df5aea",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-413/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-413/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-413/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-413/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-413/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6347a5e20ef179bd38790e5598c1e31214cd9f68bbdd2e40c04755a4891a509c",
+    "tools.jsonl": "887e44441b1ffa79d81d895d949eb552189f59b273852bec0f8f18fdd6df5aea",
+    "answer.json": "ed449618aa104056e7809ae53f86699dd267af53785c83d7d47e7174f4e7294c",
+    "question.json": "71d6d559805369cb6115eaf41f3565847f12c5fe163c4fd326607553b8b24d25",
+    "home/out/memories/memory_store.db": "9e4b28993b94ba9978553d7e71b3459bca113837b2bb6ec7bdfbf291e8616e5e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

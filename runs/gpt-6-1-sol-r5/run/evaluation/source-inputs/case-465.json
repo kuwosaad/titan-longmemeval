@@ -1,0 +1,58 @@
+{
+  "caseid": "case-465",
+  "question_id": "71a3fd6b",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning my trip to Speyer again and I wanted to confirm, what's the phone number of the Speyer tourism board that you provided me earlier?",
+  "answer": "The phone number I provided for Speyer Tourismus Marketing GmbH was +49 (0) 62 32 / 14 23 - 0.",
+  "uncertainty": "Confirmed as the number previously provided; its current validity has not been verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "+49 (0) 62 32 / 14 23 - 0",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0003",
+      "quote": "Phone: +49 (0) 62 32 / 14 23 - 0",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 5866
+  },
+  "answer_sha256": "d64e75db9ccc5d6d846557a8eb3f1a91e0121bc9354d656cc12405428680a4c8",
+  "tools_sha256": "9f4baa0fe0ce2a603db80ca106b6671dc1efc4d172205ae81c9bba8408cfef3a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-465/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-465/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-465/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-465/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-465/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b4ce8c36d758f6f36629236e808db58881ff5dc3453a992b35ce7c133128471f",
+    "tools.jsonl": "9f4baa0fe0ce2a603db80ca106b6671dc1efc4d172205ae81c9bba8408cfef3a",
+    "answer.json": "d64e75db9ccc5d6d846557a8eb3f1a91e0121bc9354d656cc12405428680a4c8",
+    "question.json": "3b0f7d998f7c2cf27fb0e9bc3d93605e4ed9cad74fad9f80bf5024fbdda73aa6",
+    "home/out/memories/memory_store.db": "97a7ccfdd50c66a9a61a49cc88328c54cbf92070cef5c9bb074d4e60c492ce71"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

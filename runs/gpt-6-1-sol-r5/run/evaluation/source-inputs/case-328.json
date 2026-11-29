@@ -1,0 +1,72 @@
+{
+  "caseid": "case-328",
+  "question_id": "c8090214",
+  "question_type": "temporal-reasoning",
+  "question": "How many days before I bought the iPhone 13 Pro did I attend the Holiday Market?",
+  "answer": "7 days before.",
+  "uncertainty": "None material; one week equals 7 days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I attended the annual Holiday Market at the local mall a week before Black Friday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "I got my iPhone 13 Pro at a discounted price of $800 from Best Buy on Black Friday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22725
+  },
+  "answer_sha256": "2a1c7c6e6bc5b8c597b58d1da011c3bf81e7b432f86535b2ee0010d795acfc1a",
+  "tools_sha256": "ea6675d566f1620eeaae1e82cd1577f52d78d84198a1548111c94485ad40148e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-328/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-328/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-328/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-328/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-328/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ac336247c2fd2e9717b667f89693ca2ad9d8c4fa20ab92dcf129b76a68a6b80e",
+    "tools.jsonl": "ea6675d566f1620eeaae1e82cd1577f52d78d84198a1548111c94485ad40148e",
+    "answer.json": "2a1c7c6e6bc5b8c597b58d1da011c3bf81e7b432f86535b2ee0010d795acfc1a",
+    "question.json": "c76cb949963f3ad7813e4a6bb8e5e5aea6e37cc83af770733e2c4260a90637f7",
+    "home/out/memories/memory_store.db": "9eca28ccb618003819044a7b06d80d92ccb2f217f1eb2d35f93bc996574081e6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

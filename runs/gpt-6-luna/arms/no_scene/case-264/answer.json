@@ -1,0 +1,92 @@
+{
+  "answer": {
+    "ordered_events": [
+      {
+        "date": "2023-03-18",
+        "event": "Billie Eilish at Wells Fargo Center in Philadelphia, with your sister.",
+        "date_basis": "You said you had just returned from the concert that day.",
+        "citations": [
+          "C1"
+        ]
+      },
+      {
+        "date": "2023-03-25",
+        "event": "A free outdoor concert series in a park; the performers were not named.",
+        "date_basis": "You said you attended it that day.",
+        "citations": [
+          "C2"
+        ]
+      },
+      {
+        "date": "By 2023-04-01; exact event date unknown",
+        "event": "A music festival in Brooklyn, where you saw Glass Animals.",
+        "date_basis": "You said you had just returned from the festival in an April 1 conversation.",
+        "citations": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "date": "2023-04-08",
+        "event": "A jazz night at a local bar.",
+        "date_basis": "You said you attended it that day.",
+        "citations": [
+          "C5"
+        ]
+      }
+    ],
+    "date_unresolved": [
+      {
+        "event": "Queen with Adam Lambert at the Prudential Center in Newark, with your parents.",
+        "date_basis": "You mentioned on April 15 that you had just seen them, but did not give the concert date, so its place relative to the dated events above is uncertain.",
+        "citations": [
+          "C6"
+        ]
+      }
+    ]
+  },
+  "citations": [
+    {
+      "id": "C1",
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "exact_quote": "By the way, I just got back from an amazing Billie Eilish concert at the Wells Fargo Center in Philly with my sister today"
+    },
+    {
+      "id": "C2",
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "exact_quote": "I attended a free outdoor concert series in the park today and discovered some great new talent"
+    },
+    {
+      "id": "C3",
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "exact_quote": "I just got back from a music festival in Brooklyn with a group of friends, featuring a lineup of my favorite indie bands."
+    },
+    {
+      "id": "C4",
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0002",
+      "exact_quote": "I've actually seen Glass Animals live at the music festival in Brooklyn, and they were amazing!"
+    },
+    {
+      "id": "C5",
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "exact_quote": "I've also really enjoyed some smaller local music nights, like a jazz night at a local bar today, enjoying live music in a more intimate setting."
+    },
+    {
+      "id": "C6",
+      "scene_id": "conversation0049:scene:e0049_0001",
+      "event_id": "e0049_0000",
+      "exact_quote": "I've been listening to a lot of Queen lately, actually just saw them live with Adam Lambert at the Prudential Center in Newark, NJ with my parents"
+    }
+  ],
+  "uncertainty": [
+    "The April 8 mention of the Billie Eilish show in Philly appears to refer to the March 18 concert, rather than establish another show; it gives no new event date.",
+    "The Brooklyn festival and Queen + Adam Lambert show have no explicit event dates. The available evidence cannot place the Queen show securely among the dated events.",
+    "Scene opening was not exposed, so this answer relies on search results and their original source passages. Searches for the earlier part of the two-month window found no additional event, but that does not prove none occurred."
+  ],
+  "tool_failure_status": "No tool failures. Scene opening was unavailable; the permitted search/recent evidence fallback was used."
+}

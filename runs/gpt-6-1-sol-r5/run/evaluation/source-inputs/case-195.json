@@ -1,0 +1,84 @@
+{
+  "caseid": "case-195",
+  "question_id": "92a0aa75",
+  "question_type": "multi-session",
+  "question": "How long have I been working in my current role?",
+  "answer": "About 1 year and 5 months in your current role as Senior Marketing Specialist, as of May 30, 2023. This is inferred by subtracting the 2 years and 4 months before your promotion from your 3 years and 9 months at the company.",
+  "uncertainty": "Approximate; assumes the 2 years and 4 months before promotion refers to tenure at the same company. An exact promotion date was not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "1 year and 5 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I've been in marketing for a while now, started as a Marketing Coordinator and worked my way up to Senior Marketing Specialist after 2 years and 4 months.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0003",
+      "event_id": "e0033_0002",
+      "quote": "I've been thinking about my 3 years and 9 months experience in the company",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "As a Senior Marketing Specialist in the company, I've been feeling a bit stuck.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0029",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 50616
+  },
+  "answer_sha256": "0952f481903d7e3edba6eee8002498a5300b5252bd37c5d33d9f89eaf530af00",
+  "tools_sha256": "eb10dfd15f15573ba6bd4779c2048377039d924388d3932f920ee1ec549d6b04",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-195/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-195/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-195/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-195/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-195/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9212318389ecad21f1c5901491b0ca5ba3215240cd3e83ff2ea9616f8e338884",
+    "tools.jsonl": "eb10dfd15f15573ba6bd4779c2048377039d924388d3932f920ee1ec549d6b04",
+    "answer.json": "0952f481903d7e3edba6eee8002498a5300b5252bd37c5d33d9f89eaf530af00",
+    "question.json": "e9811b8981571abbb949219611c3877ca57e3f01843dfbdf317bc0dcff76125c",
+    "home/out/memories/memory_store.db": "2afce475c0ea7643c35f94d9fe10639009e7c68e42dfc2cf13511c37f66a7feb"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

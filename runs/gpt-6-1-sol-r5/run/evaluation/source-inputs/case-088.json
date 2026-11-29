@@ -1,0 +1,100 @@
+{
+  "caseid": "case-088",
+  "question_id": "gpt4_15e38248",
+  "question_type": "multi-session",
+  "question": "How many pieces of furniture did I buy, assemble, sell, or fix in the past few months?",
+  "answer": "Four items, counting the mattress: a West Elm coffee table bought, a Casper mattress ordered, an IKEA home-office bookshelf assembled about two months ago, and a kitchen table fixed by tightening its wobbly leg. I found no confirmed furniture sale.",
+  "uncertainty": "The total is three if mattresses are excluded from furniture. The mattress purchase/order is confirmed; its delivery is not. The coffee-table reports give inconsistent acquisition timing, but describe the same West Elm wooden table with metal legs, counted once. No confirmed sale was found; retrieval cannot prove none occurred.",
+  "tool_failure_status": "No tool failures. Some combined search output was truncated; the scenes supporting every counted item were opened and read.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I just got a new coffee table from West Elm about three weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "last week I finally took the plunge and ordered one from Casper. It's supposed to arrive next Wednesday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I finally assembled that IKEA bookshelf for my home office about two months ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0002",
+      "quote": "I finally got around to fixing the wobbly leg on my kitchen table last weekend - it was driving me crazy for months, and all it took was a few minutes with a screwdriver to tighten the screw.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0027",
+    "conversation0032",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0027",
+    "conversation0032",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 15,
+    "scene": 6,
+    "recent": 0,
+    "chars": 177936
+  },
+  "answer_sha256": "6cb1eea95fe2e0a077990880b9ad9bdc3e252e0d7df9b6028d6713199fab7175",
+  "tools_sha256": "7b8266bad2cb5919b9ddb7f4f7c26ba0d389e48501c7ba75864798ba8243c416",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-088/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-088/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-088/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-088/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-088/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f111625aa1d2a045c4bb49fbd5d8d5c2a75bfe59368952530899e856261d9cb9",
+    "tools.jsonl": "7b8266bad2cb5919b9ddb7f4f7c26ba0d389e48501c7ba75864798ba8243c416",
+    "answer.json": "6cb1eea95fe2e0a077990880b9ad9bdc3e252e0d7df9b6028d6713199fab7175",
+    "question.json": "5a38e365a4041723c5b643888ffba1b4372b25fdebe723e8a664f80d39b424bf",
+    "home/out/memories/memory_store.db": "8c5a137f4acc558864f550cce242d63e2753806522a86b7ebb801852f1e1bd41"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

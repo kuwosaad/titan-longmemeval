@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many weeks have I been accepted into the exchange program when I started attending the pre-departure orientation sessions?
+
+Correct Answer: one week
+
+Model Response: One week: you were accepted on March 20 and had started attending orientation by March 27, a 7-day gap.
+
+Uncertainty: The dates omit the year; I interpret them as 2023 based on the April 19, 2023 reference date.
+
+Is the model response correct? Answer yes or no only.

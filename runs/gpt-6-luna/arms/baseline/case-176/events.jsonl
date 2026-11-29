@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37b-9fd8-7312-861c-a216c8292156"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523e9af3ef465-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523f23ba65504-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523fe5c1954e8-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5240e39648fad-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5242809b48f8e-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"About 50 hours per week: the usual 40 hours plus 10 extra during peak campaign seasons.\",\"uncertainty\":null,\"citations\":[\"2023-05-24: You said you usually work 40 hours a week.\",\"2023-05-29: You said you increase your hours by 10 per week during peak campaign seasons.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":131076,"cached_input_tokens":8192,"cache_write_input_tokens":0,"output_tokens":404,"reasoning_output_tokens":317}}

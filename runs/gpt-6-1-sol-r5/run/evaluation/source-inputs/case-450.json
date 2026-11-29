@@ -1,0 +1,58 @@
+{
+  "caseid": "case-450",
+  "question_id": "7e00a6cb",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning my trip to Amsterdam again and I was wondering, what was the name of that hostel near the Red Light District that you recommended last time?",
+  "answer": "It was International Budget Hostel, which I recommended near Amsterdam’s Red Light District.",
+  "uncertainty": "None about the name in the prior recommendation; its current location and amenities were not checked.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "International Budget Hostel",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0001",
+      "quote": "4. International Budget Hostel: This hostel is situated near the famous Red Light District and offers affordable dormitory-style rooms and private rooms.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 6086
+  },
+  "answer_sha256": "ef8f46984dc2f7bc028cce551671a3539698549d84f990b83c8f8f6eea257599",
+  "tools_sha256": "61e98a94a3763bb902716c3bd2a4df27d87f898206683a227f8a5c8e151b8fc6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-450/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-450/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-450/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-450/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-450/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e04c94ed699b779ce2705801b6e813af02f11a3755bb5bb928c16a5a1555cbb7",
+    "tools.jsonl": "61e98a94a3763bb902716c3bd2a4df27d87f898206683a227f8a5c8e151b8fc6",
+    "answer.json": "ef8f46984dc2f7bc028cce551671a3539698549d84f990b83c8f8f6eea257599",
+    "question.json": "ee6ed15924d1976fe1567cdc7c4f1b7a1ed648f27c9e989bfafc3837a7453f41",
+    "home/out/memories/memory_store.db": "3c1152280d10e66b9c4596b1d2241d296c0b246d5cdee65c4178d4d4a9be01ce"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

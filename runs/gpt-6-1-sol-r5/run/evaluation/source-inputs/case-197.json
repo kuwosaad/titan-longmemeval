@@ -1,0 +1,72 @@
+{
+  "caseid": "case-197",
+  "question_id": "1c549ce4",
+  "question_type": "multi-session",
+  "question": "What is the total cost of the car cover and detailing spray I purchased?",
+  "answer": "The total cost was $140 ($120 for the car cover + $20 for the detailing spray).",
+  "uncertainty": "None material; both purchase prices are stated directly by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$140",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0009",
+      "event_id": "e0021_0008",
+      "quote": "I remember it cost me $120, and it's been working great in protecting my car's paint from the elements.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0011",
+      "event_id": "e0033_0010",
+      "quote": "I've had good experiences with detailing sprays in the past, like the one I got from Amazon for $20 that removed tar and bug stains from my car's paint.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0021",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0021",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13029
+  },
+  "answer_sha256": "ae1ce7263a272df42a110191ccc10899a7416961be92e5269a08f0773eff402a",
+  "tools_sha256": "6bd428cf088301d3c8c7f43ca5ebc56dbe8f35af5cbc9deec01f1cf2f91ec993",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-197/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-197/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-197/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-197/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-197/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4115f1af8818aba70f5d39e1a8341d67a8380e2886db1ccfd06e2af9114d919a",
+    "tools.jsonl": "6bd428cf088301d3c8c7f43ca5ebc56dbe8f35af5cbc9deec01f1cf2f91ec993",
+    "answer.json": "ae1ce7263a272df42a110191ccc10899a7416961be92e5269a08f0773eff402a",
+    "question.json": "024b424c331d8c268b0ca80d64d925eda1bbe055777340a5a438aaf9f3ec56ce",
+    "home/out/memories/memory_store.db": "4078848f6f09b32f603393f0ccc4e76f8f6bc3a047d1687bd2845c1e1e4a7807"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

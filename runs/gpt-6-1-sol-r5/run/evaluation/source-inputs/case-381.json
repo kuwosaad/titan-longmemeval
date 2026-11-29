@@ -1,0 +1,60 @@
+{
+  "caseid": "case-381",
+  "question_id": "0f05491a",
+  "question_type": "knowledge-update",
+  "question": "How many stars do I need to reach the gold level on my Starbucks Rewards app?",
+  "answer": "You need 120 stars to reach Gold level, according to your latest correction on July 30, 2023.",
+  "uncertainty": "An earlier July 11 statement said 125 stars; the later July 30 correction supersedes it.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 120,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "Actually, I need 120 stars to reach the gold level, not 300.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 33631
+  },
+  "answer_sha256": "a59bfca48c86749c195d3a070d9fa2da7d930616ceeaaa111bd5f898ea497625",
+  "tools_sha256": "d2bac467e5069d47c76c495ff5617638988247e59473eb73f764e65a37a996c7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-381/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-381/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-381/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-381/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-381/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e3266771730b88aec12abf998d10793784dcdbb7d7059f90d2656d81f3b938f0",
+    "tools.jsonl": "d2bac467e5069d47c76c495ff5617638988247e59473eb73f764e65a37a996c7",
+    "answer.json": "a59bfca48c86749c195d3a070d9fa2da7d930616ceeaaa111bd5f898ea497625",
+    "question.json": "71647f06a649c27ed33a85f717397d3060fb4dc50fd02085ecea3bb55a83ca3c",
+    "home/out/memories/memory_store.db": "4183735fac344a4678484187190f7b46934b9348fcce44befde7a2f950af5d6b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

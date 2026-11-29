@@ -1,0 +1,56 @@
+{
+  "caseid": "case-361",
+  "question_id": "gpt4_93159ced_abs",
+  "question_type": "temporal-reasoning",
+  "question": "How long have I been working before I started my current job at Google?",
+  "answer": "I can't determine how long you worked before joining Google. The available source says you had been working at NovaTech for about 4 years and 3 months; it does not establish a Google job or when it began.",
+  "uncertainty": "The Google start date and duration of work preceding it are unsupported by the retrieved evidence. NovaTech tenure cannot be treated as pre-Google experience.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. From the information provided, You haven't started working at Google yet.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0011",
+      "event_id": "e0029_0010",
+      "quote": "I've been working at NovaTech for about 4 years and 3 months now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 6,
+    "scene": 1,
+    "recent": 0,
+    "chars": 82810
+  },
+  "answer_sha256": "76a9758cceed8e2f4c5f7aa03d7de9c1775b95435ad3b60fbd3103a9dbd5c76d",
+  "tools_sha256": "1697260c6709fb7369d237d72201e32e0244f4f5e3dbfb9bff621e91692c12f8",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-361/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-361/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-361/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-361/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-361/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4f1ca9e047ed4fe3453feab0f3bf2ed8a2b44697b5c1f99303c6fa56079da0bc",
+    "tools.jsonl": "1697260c6709fb7369d237d72201e32e0244f4f5e3dbfb9bff621e91692c12f8",
+    "answer.json": "76a9758cceed8e2f4c5f7aa03d7de9c1775b95435ad3b60fbd3103a9dbd5c76d",
+    "question.json": "36a7651cd9a5bcd5a854e20dfef36c847d0b5d561bf134c1524e40635f5a5d6d",
+    "home/out/memories/memory_store.db": "acfbb3089644d16628dd0f06555a2775045eacd9ead760ebfd3b5394cd883776"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

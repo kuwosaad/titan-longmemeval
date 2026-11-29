@@ -1,0 +1,58 @@
+{
+  "caseid": "case-052",
+  "question_id": "8e9d538c",
+  "question_type": "single-session-user",
+  "question": "How many skeins of worsted weight yarn did I find in my stash?",
+  "answer": "You found 17 skeins of worsted weight yarn in your stash.",
+  "uncertainty": "None; the original user message explicitly states the quantity found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "17",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0003",
+      "event_id": "e0034_0002",
+      "quote": "What about the yarn I already have? Can I use some of my worsted weight yarn for the amigurumi toys? I have a stash of 17 skeins that I found recently, and I'd love to use them up.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7670
+  },
+  "answer_sha256": "6446e4dc03566747bc9863cfb1ce7072458524d2b359285a3dfe03d0894cb6a9",
+  "tools_sha256": "de91a5af225e7afcceb8bebe90d4d2fd274a4aa47c3a19a8b03d10add2138f2e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-052/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-052/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-052/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-052/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-052/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "28059f29ee847f1c67dc6af54368977118e02b539c2258e51fcfbff068813487",
+    "tools.jsonl": "de91a5af225e7afcceb8bebe90d4d2fd274a4aa47c3a19a8b03d10add2138f2e",
+    "answer.json": "6446e4dc03566747bc9863cfb1ce7072458524d2b359285a3dfe03d0894cb6a9",
+    "question.json": "5c174b45a1c1af6d194d2ae9e5c59598fcfd32995aa59c47c37dc9e83cc83fa0",
+    "home/out/memories/memory_store.db": "b30d8f5b4828ab522c2c95d405a4b574660ccdf17e6b3de969d1a7b7faa4e840"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

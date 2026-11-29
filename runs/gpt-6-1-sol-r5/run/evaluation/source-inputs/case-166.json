@@ -1,0 +1,72 @@
+{
+  "caseid": "case-166",
+  "question_id": "4f54b7c9",
+  "question_type": "multi-session",
+  "question": "How many antique items did I inherit or acquire from my family members?",
+  "answer": "Five family heirloom items or sets: an antique tea set from cousin Rachel, a vintage typewriter from your dad, a vintage diamond necklace from your grandmother, an antique music box from your great-aunt, and a set of depression-era glassware from your mom.",
+  "uncertainty": "Counts each set as one item and interprets antique items broadly to include the vintage family heirlooms; only the tea set and music box are explicitly called antique.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I have an antique tea set from my cousin Rachel and a vintage typewriter that belonged to my dad.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I'm trying to get my grandmother's vintage diamond necklace insured, but I'm not sure where to start. I inherited it recently, along with a few other family heirlooms, including an antique music box from my great-aunt and a set of depression-era glassware from my mom.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0021",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0021",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 57626
+  },
+  "answer_sha256": "8317b2d0c974f9b65522bba26ad4ca0b3e44bc9a992388a44ced499d19ea6ea6",
+  "tools_sha256": "97d6f81f7e72733455c87433377444f019f93bb863a58c3e704587cf0e5c13ac",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-166/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-166/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-166/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-166/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-166/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7c2dcaabfc6d6bb6011e3ee2e89fafe6fe9e21f24b2a3eccedb608f7c1702769",
+    "tools.jsonl": "97d6f81f7e72733455c87433377444f019f93bb863a58c3e704587cf0e5c13ac",
+    "answer.json": "8317b2d0c974f9b65522bba26ad4ca0b3e44bc9a992388a44ced499d19ea6ea6",
+    "question.json": "fdba5b0ad9a355e036d7ab2de6e94ef21a94c4d9170608cf7d65b862e778faed",
+    "home/out/memories/memory_store.db": "fbb420b433ddc903eaae0e8431469b9d9550afa67eecb8bf12b0549dda859c80"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-393",
+  "question_id": "c4ea545c",
+  "question_type": "knowledge-update",
+  "question": "Do I go to the gym more frequently than I did previously?",
+  "answer": "Yes. You reported going three times a week—Tuesdays, Thursdays, and Saturdays—on June 1, 2023. By August 15, you reported consistently going four times a week, an increase of one visit per week.",
+  "uncertainty": "The latest explicit frequency found was reported on August 15, 2023; continued frequency through September 1 is not independently confirmed.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "I go to the gym on Tuesdays, Thursdays, and Saturdays.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I've been consistent with my gym routine - four times a week, actually.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22563
+  },
+  "answer_sha256": "ccd90a45e9921ddee240c82e5dafa31c6c8fe47ff7e3353bdefff671866cb7af",
+  "tools_sha256": "4a63be19df486d02afea05e3a6d080b5c6dbf601d718133790b4f74af86df505",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-393/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-393/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-393/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-393/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-393/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cd40aa6f27b9f7c302a32acb80d3c1d1165307892c6c67327ea1d30b184faf13",
+    "tools.jsonl": "4a63be19df486d02afea05e3a6d080b5c6dbf601d718133790b4f74af86df505",
+    "answer.json": "ccd90a45e9921ddee240c82e5dafa31c6c8fe47ff7e3353bdefff671866cb7af",
+    "question.json": "25243582183e05925f2d4c7d77941bf79eda39894525af507aae04ea66c7d541",
+    "home/out/memories/memory_store.db": "a3623c5d18109f094266bf33bb95951c9a97a6731413a8b5a12662015df855a2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

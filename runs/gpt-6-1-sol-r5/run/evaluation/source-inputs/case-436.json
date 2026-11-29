@@ -1,0 +1,57 @@
+{
+  "caseid": "case-436",
+  "question_id": "6aeb4375_abs",
+  "question_type": "knowledge-update",
+  "question": "How many Italian restaurants have I tried in my city?",
+  "answer": "I don't have a confirmed count of Italian restaurants you've tried in your city. You mentioned trying four Korean restaurants, which doesn't establish an Italian restaurant count.",
+  "uncertainty": "The Italian restaurant count is unknown from the retrieved evidence; it should not be inferred as four or zero.",
+  "tool_failure_status": "No tool failures. One broad search response was truncated; the relevant original scenes were read successfully.",
+  "gold_answer": "The information provided is not enough. You mentioned trying Korean restaurants but not Italian restaurants.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0002",
+      "quote": "By the way, have you tried any good Korean restaurants in my city lately? I've tried four different ones so far, and I'm always looking for new recommendations.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0032",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0032",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 0,
+    "chars": 105953
+  },
+  "answer_sha256": "ce83e83a86c4f115819788a33a86bbe740c46dd3656e04507634ff911bd0661e",
+  "tools_sha256": "91433008a19a9d9a6e591ef411e3c2bd76f2f681b3195297982f41eb9331a25e",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-436/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-436/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-436/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-436/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-436/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "02d768a430f009beb9c7e8f07e6790b02102c35023d783d9daa114262a6f1f01",
+    "tools.jsonl": "91433008a19a9d9a6e591ef411e3c2bd76f2f681b3195297982f41eb9331a25e",
+    "answer.json": "ce83e83a86c4f115819788a33a86bbe740c46dd3656e04507634ff911bd0661e",
+    "question.json": "ee43f93ba478d2106826e01cc014a31b897fa9c992a94bd34787686eab35b05c",
+    "home/out/memories/memory_store.db": "c5aeb117f9f2e83c352cc84f7c1be78abc639b561bdf6387b22093b88995559e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

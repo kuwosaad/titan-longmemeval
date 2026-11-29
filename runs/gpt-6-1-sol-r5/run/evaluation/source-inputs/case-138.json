@@ -1,0 +1,106 @@
+{
+  "caseid": "case-138",
+  "question_id": "195a1a1b",
+  "question_type": "single-session-preference",
+  "question": "Can you suggest some activities that I can do in the evening?",
+  "answer": "Since you prefer winding down by 9:30 pm, try an easy evening walk, some gentle yoga, or 30–45 minutes of painting or knitting. You could experiment with fabric in your acrylic paintings or start a simple knitting project after finishing your purple scarf. Later, switch to reading, quiet music, or a short journal entry. Finish with the Headspace “Sleep” meditation you wanted to try. A simple structure: an outdoor or creative activity early in the evening, then quiet relaxation as 9:30 approaches.",
+  "uncertainty": "The activities and timing are suggestions based on remembered interests, not established evening habits. Winding down by 9:30 pm does not necessarily mean going to sleep at 9:30 pm.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer suggestions that involve relaxing activities that can be done in the evening, preferably before 9:30 pm. They would not prefer suggestions that involve using their phone or watching TV, as these activities have been affecting their sleep quality.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0005",
+      "event_id": "e0045_0004",
+      "quote": "I prefer winding down by 9:30 pm to prepare for a good night's sleep.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I'm planning to start a new exercise routine and was wondering if you could recommend some outdoor activities that are easy on the joints? By the way, I've noticed a significant improvement in my flexibility after 8 weeks of yoga classes, which I finished recently.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "Do you have any suggestions for incorporating fabric into my paintings?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I just finished a beautiful purple scarf with a subtle texture today and I'm feeling inspired to start something new.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0011",
+      "event_id": "e0045_0010",
+      "quote": "I'd like to try the \"Sleep\" guided meditation by Headspace.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 4,
+    "recent": 0,
+    "chars": 44321
+  },
+  "answer_sha256": "0aae355c16af2782b393389a1bbd4b9906a8d590c4610d7275a42e2a268050bc",
+  "tools_sha256": "401d02161ab9d5a78e6a100396ca1ecf53f1311ef6d0acd1b9dc255b6ed0747f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-138/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-138/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-138/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-138/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-138/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e3e9ef2c1c02dd0f2661fedc073d291f108029fb237c6b73992fbbd254493af6",
+    "tools.jsonl": "401d02161ab9d5a78e6a100396ca1ecf53f1311ef6d0acd1b9dc255b6ed0747f",
+    "answer.json": "0aae355c16af2782b393389a1bbd4b9906a8d590c4610d7275a42e2a268050bc",
+    "question.json": "33a99c387a0e3677f49e50b5c70dea2ebdf187e9891db7d69cb0d69a6f36174a",
+    "home/out/memories/memory_store.db": "f4195f7cf9f3cdc4cd2e2c0d0a7a08fd17436b1c5c40d944f04d85d14612cd03"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

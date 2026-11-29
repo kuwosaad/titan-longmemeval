@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many months have passed since I last visited a museum with a friend?
+
+Correct Answer: 5
+
+Model Response: About 5 months.
+
+Uncertainty: The Science Museum visit with a friend is described as recent in the 2022-10-22 exchange, but its exact visit date is not stated. Search also found a January museum lecture with no companion specified and a February tour with the user's dad, but neither establishes a later visit with a friend. The estimate is therefore about five months.
+
+Is the model response correct? Answer yes or no only.

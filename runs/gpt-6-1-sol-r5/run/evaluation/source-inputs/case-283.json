@@ -1,0 +1,72 @@
+{
+  "caseid": "case-283",
+  "question_id": "gpt4_e414231e",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I fixed my mountain bike and the day I decided to upgrade my road bike's pedals?",
+  "answer": "4 days passed, from March 15, 2023, when you fixed your mountain bike, to March 19, 2023, when you decided to upgrade your road bike's pedals.",
+  "uncertainty": "Low; both statements say 'today,' anchored to their respective conversation dates.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 days. 5 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "Oh, and by the way, I finally got around to fixing that flat tire on my mountain bike today - replaced the inner tube, cleaned the chain, and it's been running smoothly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "Speaking of which, I decided to upgrade my road bike's pedals to clipless pedals today, specifically the Shimano Ultegra pedals.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0024"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0024"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 31936
+  },
+  "answer_sha256": "6442e7fe5ec9da072ca9d7ec3105c71a028f2df98dfbac98e108c76814bba4c2",
+  "tools_sha256": "e11d585ec158ad1ae841b1f9e69c5ae9aac3dc88e821867aac8a6e5677eb391d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-283/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-283/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-283/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-283/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-283/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0583607d0cd04f8b858f2df3afec3f9092789721b8cad789d18be901df4134ce",
+    "tools.jsonl": "e11d585ec158ad1ae841b1f9e69c5ae9aac3dc88e821867aac8a6e5677eb391d",
+    "answer.json": "6442e7fe5ec9da072ca9d7ec3105c71a028f2df98dfbac98e108c76814bba4c2",
+    "question.json": "b23702cd6a64821a613949cad96c9bd02f13d4f1f75b21e90dc3df17abe2c5df",
+    "home/out/memories/memory_store.db": "6077dc31cd6a7335abfa5d737d5e7f97c5d4050aea876c43098bc0f9d4ac07da"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

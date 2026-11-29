@@ -1,0 +1,58 @@
+{
+  "caseid": "case-303",
+  "question_id": "gpt4_8279ba03",
+  "question_type": "temporal-reasoning",
+  "question": "What kitchen appliance did I buy 10 days ago?",
+  "answer": "You bought a smoker on March 15, 2023, ten days before the reference date.",
+  "uncertainty": "The March 15 source says you 'got' the smoker; it does not explicitly say 'bought'.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a smoker",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "By the way, I just got a smoker today and I'm excited to experiment with different types of wood and meats today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 51354
+  },
+  "answer_sha256": "92cd1f0e8038ff5d1ceca2a81bcab82f2417d3270be84579aab94ce3c402137b",
+  "tools_sha256": "abacfa6ce8fc4aa8689cb6ce6bfc0a76a0d445df07386a847d82c803187b4247",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-303/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-303/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-303/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-303/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-303/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d628d286b79668e1e94e5f9881d3be59db630c244fcf5b5e05413afbc6ef8112",
+    "tools.jsonl": "abacfa6ce8fc4aa8689cb6ce6bfc0a76a0d445df07386a847d82c803187b4247",
+    "answer.json": "92cd1f0e8038ff5d1ceca2a81bcab82f2417d3270be84579aab94ce3c402137b",
+    "question.json": "f9515fe07cb6191c23606f1c79d1e9c0ce87b0970629472461ce46399b9bad1c",
+    "home/out/memories/memory_store.db": "86f6247c5b7fc7ebd48ef35822c370295dfe23955d749db33a2cd281dfd0fe77"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

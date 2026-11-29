@@ -1,0 +1,72 @@
+{
+  "caseid": "case-242",
+  "question_id": "9a707b81",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I attend a baking class at a local culinary school when I made my friend's birthday cake?",
+  "answer": "You attended the baking class 26 days ago, on March 20, 2022. Your friend's birthday cake was a separate event on April 10, five days ago.",
+  "uncertainty": "The class date follows from 'yesterday' in the March 21 conversation. The evidence does not establish that the birthday cake was made during the class; it dates that cake to April 10.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "21 days. 22 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I've been obsessed with strawberries lately, especially after that amazing baking class I took at a local culinary school yesterday.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0011",
+      "event_id": "e0046_0010",
+      "quote": "By the way, I just baked a chocolate cake for my friend's birthday party today that turned out amazing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 37657
+  },
+  "answer_sha256": "ca04cb2c848393917b7fda200875a9dfa723ce567465196feb97a29a6dc51ff3",
+  "tools_sha256": "b6c635622629fd465709a3606df69e6b801bfc7a0a818a7c66f5ebbbe814ce3d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-242/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-242/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-242/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-242/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-242/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8fa3e2866db524106400e510206840fe7af52c9e5fad08fb9f01e070dc153aa1",
+    "tools.jsonl": "b6c635622629fd465709a3606df69e6b801bfc7a0a818a7c66f5ebbbe814ce3d",
+    "answer.json": "ca04cb2c848393917b7fda200875a9dfa723ce567465196feb97a29a6dc51ff3",
+    "question.json": "42e5da0853647084692217c19af7c3b691cf966d39ba11430c3d672adcbc63b7",
+    "home/out/memories/memory_store.db": "85a8172bc864fce6b44faa3a39245c043f4c546ed8773cf126cfab927564e2eb"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

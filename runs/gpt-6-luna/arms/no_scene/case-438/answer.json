@@ -1,0 +1,17 @@
+{
+  "answer": "I can’t confirm how often you see Dr. Johnson: the available memories refer to Dr. Smith. The latest explicit statement says you see Dr. Smith every week, though an earlier statement says every two weeks.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "exact_quote": "I see what you're doing here, but I think it's a bit too structured for me. I'd rather have some flexibility in my schedule. Can you help me come up with a more general plan to prioritize my tasks and set boundaries, rather than a strict schedule? And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "exact_quote": "I've been trying to prioritize self-care activities like yoga and meditation, and it's been helping with my anxiety levels. Do you think these activities can also help with sleep quality? And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+    }
+  ],
+  "uncertainty": "Neither available statement identifies Dr. Johnson. For Dr. Smith, the two frequency statements conflict; weekly is the latest explicit statement found, dated 2023-05-24, and may not establish the schedule on 2023-06-16.",
+  "tool_failure_status": "No tool failures. Scene opening was not exposed, so the answer uses available native source passages."
+}

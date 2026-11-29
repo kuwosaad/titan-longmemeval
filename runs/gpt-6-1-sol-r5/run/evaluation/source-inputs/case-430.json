@@ -1,0 +1,60 @@
+{
+  "caseid": "case-430",
+  "question_id": "ba61f0b9",
+  "question_type": "knowledge-update",
+  "question": "How many women are on the team led by my former manager Rachel?",
+  "answer": "6 women, based on your latest statement on July 20, 2023.",
+  "uncertainty": "An earlier January 18 statement described half of the 10-person team as women (5); the later July 20 statement gives 6 and is the latest evidence before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "6",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "my former manager Rachel's team is a great example of a diverse team, with 6 women out of 10 people.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 29501
+  },
+  "answer_sha256": "81c771ca63654ddcc79e136877df0141cd990209052d367a23c31c6e7e6ad3ae",
+  "tools_sha256": "ce16bc0e54053857f5956f5ca44abbb30f29270ed5cc96496a9d45edd287cf3c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-430/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-430/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-430/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-430/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-430/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4f3cad28670aead5c5c03ef0932b0b1d9ef41a405c1727440bcf0ed12ac249d5",
+    "tools.jsonl": "ce16bc0e54053857f5956f5ca44abbb30f29270ed5cc96496a9d45edd287cf3c",
+    "answer.json": "81c771ca63654ddcc79e136877df0141cd990209052d367a23c31c6e7e6ad3ae",
+    "question.json": "67703c63ca9d9345baffed1d85d31b5825d7b1178e43bc68601dbf89a5445b96",
+    "home/out/memories/memory_store.db": "f95af2b6caf90bc9d31dfabca2be08c29f65c950e7399e63bbc780cab450d9d9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

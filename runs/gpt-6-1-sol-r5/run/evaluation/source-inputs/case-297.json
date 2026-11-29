@@ -1,0 +1,60 @@
+{
+  "caseid": "case-297",
+  "question_id": "gpt4_fa19884d",
+  "question_type": "temporal-reasoning",
+  "question": "What is the artist that I started to listen to last Friday?",
+  "answer": "The artist’s name is unknown. On Friday, March 31, you said you had started enjoying an unnamed bluegrass band featuring a banjo player.",
+  "uncertainty": "The source matches last Friday relative to April 5, but does not name the band or artist. The surrounding conversation contains recommendations, not an identification.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a bluegrass band that features a banjo player",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0011",
+      "event_id": "e0033_0010",
+      "quote": "I recently discovered a bluegrass band that features a banjo player and started enjoying their music today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0027",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 5,
+    "scene": 2,
+    "recent": 0,
+    "chars": 93475
+  },
+  "answer_sha256": "856ad4f467e875597247e02401544cb3eda592d823e4431c5ede8054b09b2274",
+  "tools_sha256": "6948fef5d6a456d972777d6979b22729aae97e27a02ff70682afcf7cec1abc57",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-297/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-297/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-297/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-297/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-297/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9f2c95a4790492546111e8b9ae054ac80db7e216835d1339df85ec30c18631e7",
+    "tools.jsonl": "6948fef5d6a456d972777d6979b22729aae97e27a02ff70682afcf7cec1abc57",
+    "answer.json": "856ad4f467e875597247e02401544cb3eda592d823e4431c5ede8054b09b2274",
+    "question.json": "59d5022c7d6891738dc24169b05d24a32f8f45327530734c00ec0f6786e3b2d5",
+    "home/out/memories/memory_store.db": "09f62ae93e351e17872f7b8d4fdfc6361c8b912ea32522921ba8346db673ac0b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

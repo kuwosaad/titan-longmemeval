@@ -1,0 +1,17 @@
+{
+  "answer": "2 sports are directly supported: swimming and tennis.",
+  "citations": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "exact_quote": "I'm looking to find a local pool that offers lap swimming hours. I used to swim competitively in college, and I'm looking to get back into it as a way to stay active and relieve stress."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "exact_quote": "I'm actually thinking of incorporating some strength training into my routine as well. Can you recommend some exercises that would be beneficial for my tennis game, considering I used to play tennis competitively in high school?"
+    }
+  ],
+  "uncertainty": "Soccer appears in memory as a sport played recently, but the retrieved evidence does not say it was played competitively. Scene opening was not exposed, so the count relies on search passages and may omit other sports.",
+  "tool_failure_status": "No explicit tool errors. Scene opening was unavailable. Date-bounded searches returned no hits, while unbounded searches found the cited passages."
+}

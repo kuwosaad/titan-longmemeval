@@ -1,0 +1,58 @@
+{
+  "caseid": "case-296",
+  "question_id": "gpt4_468eb064",
+  "question_type": "temporal-reasoning",
+  "question": "Who did I meet with during the lunch last Tuesday?",
+  "answer": "You met with Emma, a freelance writer, over lunch last Tuesday, April 11.",
+  "uncertainty": "Low. The source was recorded on April 11, 2023, the Tuesday before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Emma",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "By the way, I catch up with Emma, a freelance writer, over lunch today and she's now a potential collaborator for a project I'm working on.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014"
+  ],
+  "gold_original_sessions": [
+    "conversation0014"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11103
+  },
+  "answer_sha256": "603e987463f40cbfad75584aec4c3820a9d34bab1c1325964d7bfbc4e478bd3d",
+  "tools_sha256": "c2a41be9c22e1d9243fc7d5c1bb8b1c53622c23fbdc8b5d8e71e85ae754d6ed4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-296/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-296/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-296/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-296/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-296/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a27a9f348d505e76fe8d705a33b7a28658e95e523c8d4be3e5e6de6bd418615a",
+    "tools.jsonl": "c2a41be9c22e1d9243fc7d5c1bb8b1c53622c23fbdc8b5d8e71e85ae754d6ed4",
+    "answer.json": "603e987463f40cbfad75584aec4c3820a9d34bab1c1325964d7bfbc4e478bd3d",
+    "question.json": "61f5add973c54f93d14834d9815aa89133e29c3078cdef4eaa7c419055974434",
+    "home/out/memories/memory_store.db": "7f3aa9947352a28c03734aed678fd2eb5196faf8a362009503e004bba9584a2e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

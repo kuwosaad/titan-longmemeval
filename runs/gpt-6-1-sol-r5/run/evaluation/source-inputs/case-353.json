@@ -1,0 +1,72 @@
+{
+  "caseid": "case-353",
+  "question_id": "gpt4_1a1dc16d",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, the meeting with Rachel or the pride parade?",
+  "answer": "The meeting with Rachel happened first, on April 10th; the pride parade was on May 1st.",
+  "uncertainty": "The year is implicit in the conversation context. The parade was reported later on the reference date, but its stated event date was May 1st.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The meeting with Rachel",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "quote": "I'm planning to discuss this with my mentor, Rachel, who I had a meeting with on April 10th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I recently attended a pride parade in my city on May 1st, and it got me thinking about the importance of diversity and inclusion in all aspects of life.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0032",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0032",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 19688
+  },
+  "answer_sha256": "8aa586e279f3e1f869b019e18b36d8845641d2f396e639600f8f1813869eca34",
+  "tools_sha256": "62c8922ae8c48d8d0d2d6bf44c202f834dfe62f5e604766152b0f02762717bba",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-353/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-353/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-353/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-353/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-353/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8f5fbbf49bd3940f088de2bdbe9302133f8f2d5eae01fa9df6827aae4a92f6f9",
+    "tools.jsonl": "62c8922ae8c48d8d0d2d6bf44c202f834dfe62f5e604766152b0f02762717bba",
+    "answer.json": "8aa586e279f3e1f869b019e18b36d8845641d2f396e639600f8f1813869eca34",
+    "question.json": "7b3a858d58b492d0337020c225ae1d8a601602e2964e95b553a88aeea5807c02",
+    "home/out/memories/memory_store.db": "6295eac3108b50e7392a36e9fd86797916d2ce545f32b2e951b6e9ca0002e87c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-056",
+  "question_id": "29f2956b",
+  "question_type": "single-session-user",
+  "question": "How much time do I dedicate to practicing guitar every day?",
+  "answer": "You dedicate 30 minutes every day to practicing guitar.",
+  "uncertainty": "None material; directly stated by you on May 21, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "30 minutes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "By the way, I've been practicing guitar for 30 minutes daily, and it's been helping me progress nicely.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0011"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11744
+  },
+  "answer_sha256": "a189ec1f1005820433a7d12ac4a409212d09e7672778a815736587854608bf0a",
+  "tools_sha256": "6f04ba0d3b7afcf35d8309326f3b435e63ebf16516e9e72cd7b0645bc3373e9a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-056/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-056/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-056/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-056/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-056/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1ecc3559defc09da5c92179656e4d2bfb39e086470c68e493863f15eb1505b70",
+    "tools.jsonl": "6f04ba0d3b7afcf35d8309326f3b435e63ebf16516e9e72cd7b0645bc3373e9a",
+    "answer.json": "a189ec1f1005820433a7d12ac4a409212d09e7672778a815736587854608bf0a",
+    "question.json": "8160a7e87b0e761c7aacd8c9a6cee150e05f304012a54aed0d8f23c2c98c5c21",
+    "home/out/memories/memory_store.db": "e48378041b1dd5713e25ce361455fcd1a736b2319dcc95d4ef9fc3ab855148ab"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

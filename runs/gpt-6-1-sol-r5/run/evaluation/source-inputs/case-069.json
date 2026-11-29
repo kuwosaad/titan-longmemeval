@@ -1,0 +1,55 @@
+{
+  "caseid": "case-069",
+  "question_id": "f4f1d8a4_abs",
+  "question_type": "single-session-user",
+  "question": "What did my dad gave me as a birthday gift?",
+  "answer": "I couldn't determine what your dad gave you for your birthday from the available conversations. The birthday gift explicitly mentioned was a new stand mixer from your sister.",
+  "uncertainty": "Your dad's birthday gift is unknown; the sister's gift cannot be attributed to him.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You did not mention this information. You mentioned receiving a birthday gift from your sister, but not your dad.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "I actually got my new stand mixer as a birthday gift from my sister last month, and it's been a game-changer for making caramel.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 5,
+    "scene": 2,
+    "recent": 0,
+    "chars": 100686
+  },
+  "answer_sha256": "1fe0037edb87f3a151756472bcd3b7877eb0c085a0ae1519c1103fcd452a0531",
+  "tools_sha256": "f61ef3f9d4da3c6005370ac7091d606e15f09e7073783534691c0d89bddd9664",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-069/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-069/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-069/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-069/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-069/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ab9d476848c176f22abf9ae9ccdd80583b481494076264776f96290a79e8efc0",
+    "tools.jsonl": "f61ef3f9d4da3c6005370ac7091d606e15f09e7073783534691c0d89bddd9664",
+    "answer.json": "1fe0037edb87f3a151756472bcd3b7877eb0c085a0ae1519c1103fcd452a0531",
+    "question.json": "10a7b434b41e002378b1dd30ebb01ed46705b0b290f77e0a4449cee7550c2dab",
+    "home/out/memories/memory_store.db": "e6fc1af4f91bb463436b4d71808611fd181d6fb8854f9dca1042da7ee45f3e22"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

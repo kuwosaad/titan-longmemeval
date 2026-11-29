@@ -1,0 +1,72 @@
+{
+  "caseid": "case-352",
+  "question_id": "gpt4_0a05b494",
+  "question_type": "temporal-reasoning",
+  "question": "Who did I meet first, the woman selling jam at the farmer's market or the tourist from Australia?",
+  "answer": "The farmer's-market jam maker came first: you described meeting him two weeks earlier on a Saturday morning, before meeting the Australian tourist last Thursday. However, the source calls the jam maker 'he', so I cannot confirm the question's description of a woman.",
+  "uncertainty": "Chronology is clear if the question refers to this jam maker; the source does not establish a woman selling jam. Exact calendar date for 'two weeks ago on a Saturday' is approximate.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "the woman selling jam at the farmer's market",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0003",
+      "event_id": "e0036_0002",
+      "quote": "I had a lovely conversation with a jam maker at the farmer's market two weeks ago on a Saturday morning, and it got me inspired to try out some new dishes. He also recommended some flavor combinations that I want to try out.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "Speaking of Sydney, I actually met a tourist from Australia last Thursday on the subway when I was on my way to work.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 5,
+    "scene": 2,
+    "recent": 0,
+    "chars": 76030
+  },
+  "answer_sha256": "1f230a004a47d243320bd9d768ac22590498a925d9c87975acd832ca794a4794",
+  "tools_sha256": "c14887b236f5ddbc9a0e6a48bf4c029999c703016dbf75eff6ab48b309dd0d3f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-352/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-352/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-352/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-352/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-352/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8e6e2402d450b16358801825211637fac85ec62220ae77c5ab741581801ed2b7",
+    "tools.jsonl": "c14887b236f5ddbc9a0e6a48bf4c029999c703016dbf75eff6ab48b309dd0d3f",
+    "answer.json": "1f230a004a47d243320bd9d768ac22590498a925d9c87975acd832ca794a4794",
+    "question.json": "0441d85f4c39069936ca2945acc02f7d585fb2eb95c196a86b5df79012d82d54",
+    "home/out/memories/memory_store.db": "f39497425036deb890a6bfcd4a7104b440a5aeaa3c5c4a9011600fd805284da4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

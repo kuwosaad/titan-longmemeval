@@ -1,0 +1,57 @@
+{
+  "caseid": "case-128",
+  "question_id": "eeda8a6d_abs",
+  "question_type": "multi-session",
+  "question": "How many fish are there in my 30-gallon tank?",
+  "answer": "I can't establish the fish count for a 30-gallon tank. Your latest explicit stocking report was for a 20-gallon tank: 16 fish—10 neon tetras, 5 golden honey gouramis, and 1 pleco.",
+  "uncertainty": "The retrieved original conversations identify a 20-gallon community tank, not a 30-gallon tank. Sixteen is supported for the 20-gallon tank as reported May 28, 2023; it cannot confidently be assigned to a 30-gallon tank.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention that you have a 30-gallon tank.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I'm thinking of adding some live plants to my new 20-gallon tank, which currently has 10 neon tetras, 5 golden honey gouramis, and a small pleco catfish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 66039
+  },
+  "answer_sha256": "fc1569ff53313d7b7b12f9b2def226413119e10aee4d28315b0594093ee1e8e7",
+  "tools_sha256": "e4644614861a41d420fb76bcd64e22e8389954e6b1605e743b5dbfc507f4b85d",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-128/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-128/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-128/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-128/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-128/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "531e4e87990e1cd2464a09fd1abfbaa9bc7fbcc0221a7eee020274410329590e",
+    "tools.jsonl": "e4644614861a41d420fb76bcd64e22e8389954e6b1605e743b5dbfc507f4b85d",
+    "answer.json": "fc1569ff53313d7b7b12f9b2def226413119e10aee4d28315b0594093ee1e8e7",
+    "question.json": "e1eeeb360d4c46a69f1811d9f3854a03f7ee2e8cc60605bf8e32cc794b7a4783",
+    "home/out/memories/memory_store.db": "21a563b1e9b9a87817a2acfc3f2943ccf981b39c09b5594581161fbffdc62495"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

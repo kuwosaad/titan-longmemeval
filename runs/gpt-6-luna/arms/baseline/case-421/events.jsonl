@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e374-776a-7850-b2e5-7623ab0c9cd9"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51878aeb08fac-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b518803f9a8fa7-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5188a7f168f95-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5189a69f791ce-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b518b49e83550d-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Two free nights.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-30T12:28:00+00:00\",\n      \"evidence\": \"You said you'd accumulated enough points for two free night's stays at any Hilton property.\"\n    },\n    {\n      \"timestamp\": \"2023-05-29T16:07:00+00:00\",\n      \"evidence\": \"Earlier, you said you had enough points for a single free night; the later May 30 statement updates that to two.\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":127845,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":637,"reasoning_output_tokens":491}}

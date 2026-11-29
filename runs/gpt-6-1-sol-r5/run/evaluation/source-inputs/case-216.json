@@ -1,0 +1,59 @@
+{
+  "caseid": "case-216",
+  "question_id": "a08a253f",
+  "question_type": "multi-session",
+  "question": "How many days a week do I attend fitness classes?",
+  "answer": "Three days a week: Zumba on Tuesdays and Thursdays, and weightlifting on Saturdays.",
+  "uncertainty": "Low; the user explicitly stated the weekly schedule.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 days.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I attend Zumba classes on Tuesdays and Thursdays at 6:30 pm, and a weightlifting class on Saturdays at 10 am.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0028",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 21925
+  },
+  "answer_sha256": "62e154a7f5ea34b04e58124b304780241795a336ecccf42aa8dec306823f0bc0",
+  "tools_sha256": "7159c674605c88ece9c46277aefa9739b54799706e57d8e0d2f7ab491260c3d4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-216/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-216/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-216/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-216/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-216/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "797b225f033f589c133a760bae2a35e1942b1b7b5edbcad20da88152c4b53ba0",
+    "tools.jsonl": "7159c674605c88ece9c46277aefa9739b54799706e57d8e0d2f7ab491260c3d4",
+    "answer.json": "62e154a7f5ea34b04e58124b304780241795a336ecccf42aa8dec306823f0bc0",
+    "question.json": "17af0a1a684111f233beb97c89ac4a678c0a99d4bc9f678317037fdcc9bfa788",
+    "home/out/memories/memory_store.db": "5d529eb3911661e7895bfc0f7aedb0af82012a194faa144ccb29ebe6f6853f76"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

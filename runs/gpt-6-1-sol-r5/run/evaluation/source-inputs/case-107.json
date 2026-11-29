@@ -1,0 +1,86 @@
+{
+  "caseid": "case-107",
+  "question_id": "129d1232",
+  "question_type": "multi-session",
+  "question": "How much money did I raise in total through all the charity events I participated in?",
+  "answer": "The reported total across your charity events was $5,850: $250 from the charity walk, $600 from the charity yoga event, and $5,000 from the Bike-a-Thon for Cancer Research. This includes the Bike-a-Thon team's total and the yoga event's total, rather than only money you raised individually.",
+  "uncertainty": "The documented event total is $5,850. Your individual contribution to the $5,000 team total and $600 yoga event total was not specified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$5,850",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I recently participated in a charity walk and managed to raise $250 through sponsors",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I just helped organize a charity yoga event that raised $600 for a local animal shelter.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "quote": "I recently participated in a Bike-a-Thon for Cancer Research and my team managed to raise $5,000!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0041",
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0041",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 100860
+  },
+  "answer_sha256": "4a0b93443d55299cd912fbe023c78cbb52a89ebed5f105ea9f708dd456484d82",
+  "tools_sha256": "0b677a8e15e016b1cd842b1a55e0e645d1a9e68bb904da5928630db69547932c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-107/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-107/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-107/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-107/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-107/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "db594d6026eade4eddbd24f977b1420c6e1bdb1c9eade45101450d551c0e6a42",
+    "tools.jsonl": "0b677a8e15e016b1cd842b1a55e0e645d1a9e68bb904da5928630db69547932c",
+    "answer.json": "4a0b93443d55299cd912fbe023c78cbb52a89ebed5f105ea9f708dd456484d82",
+    "question.json": "2fd0125181f3f09cbf8c747a4fa48194a2c591c958c43212e0edc5ca3685ab58",
+    "home/out/memories/memory_store.db": "228c4a99dd064b13fef13d4a74347d4f8b5f407e32469f6ed90c1171aed123b2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

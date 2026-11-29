@@ -1,0 +1,58 @@
+{
+  "caseid": "case-050",
+  "question_id": "76d63226",
+  "question_type": "single-session-user",
+  "question": "What size is my new Samsung TV?",
+  "answer": "Your new Samsung TV is 55 inches.",
+  "uncertainty": "None material; the size is explicitly stated in your original message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "55-inch",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0005",
+      "event_id": "e0008_0004",
+      "quote": "I actually just set up my new Samsung 55-inch 4K smart TV on Saturday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10392
+  },
+  "answer_sha256": "385a5bfeedb8d024c969f2d4187d69589e1294cf6eb8c5b70641ea05a0e2ffe6",
+  "tools_sha256": "7678da75f898e90f42cf682d99f0be1f59c3e0881b4406c1ababb39554c457f4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-050/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-050/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-050/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-050/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-050/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "825bf2d1c5bc0b61836404c5460e7e04629c9b9373374fcc6b148603880714aa",
+    "tools.jsonl": "7678da75f898e90f42cf682d99f0be1f59c3e0881b4406c1ababb39554c457f4",
+    "answer.json": "385a5bfeedb8d024c969f2d4187d69589e1294cf6eb8c5b70641ea05a0e2ffe6",
+    "question.json": "20ae54cde2bee2f061657e54ac228185062dc277d97202aa707c86924a7729bd",
+    "home/out/memories/memory_store.db": "82420f29da6de366ad3540534a27e127cc66bd731487e97ea457ab825450ccc8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

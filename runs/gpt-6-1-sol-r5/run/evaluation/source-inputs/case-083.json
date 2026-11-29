@@ -1,0 +1,86 @@
+{
+  "caseid": "case-083",
+  "question_id": "46a3abf7",
+  "question_type": "multi-session",
+  "question": "How many tanks do I currently have, including the one I set up for my friend's kid?",
+  "answer": "You have 3 tanks: the 5-gallon tank with Finley, the 20-gallon community tank named Amazonia, and the 1-gallon guppy tank you set up for your friend's kid.",
+  "uncertainty": "The 5-gallon tank is later called the old tank, but there is no explicit statement that it was retired; a later question considers transferring bacteria from it. The separate quarantine tank was only contemplated and is excluded.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "I have a 5-gallon tank with a solitary betta fish named Finley, which I got from my cousin.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I've finally set up my 20-gallon freshwater community tank, which I've named \"Amazonia\", and it's been doing well so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0011",
+      "event_id": "e0008_0010",
+      "quote": "I've also been taking care of a small 1-gallon tank that I set up for a friend's kid, which has a few guppies and some plants.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008",
+    "conversation0017",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0017",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 103759
+  },
+  "answer_sha256": "a56412a2a569afdb1119f5ba1c98f5c4a60b3b8c3f26961ba5de8968d349503f",
+  "tools_sha256": "89046a2fbd249659d166f19dac44cf7118daa5cff9f4daa26fd6dc4990cee847",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-083/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-083/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-083/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-083/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-083/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "76be9ce9c87b387ca34f2a89a0f024aee0a07dc3ea95f084db65a9024508e6bf",
+    "tools.jsonl": "89046a2fbd249659d166f19dac44cf7118daa5cff9f4daa26fd6dc4990cee847",
+    "answer.json": "a56412a2a569afdb1119f5ba1c98f5c4a60b3b8c3f26961ba5de8968d349503f",
+    "question.json": "1fed1ce09f5ff590448919b650043e1e2a4ca1f798e4d6ff3e0292908d7d90b6",
+    "home/out/memories/memory_store.db": "847ce03883f255c63d84f09b724339cbf14d3f81459630b7b32be0a9defc2038"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

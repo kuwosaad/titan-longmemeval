@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which device did I set up first, the smart thermostat or the new router?
+
+Correct Answer: new router
+
+Model Response: Likely the new router: you said you got it on January 15, before explicitly saying you set up the smart thermostat on February 10. The router’s exact installation date isn’t stated.
+
+Uncertainty: The router was dated as obtained and already improving Wi-Fi, but its installation date wasn’t explicitly given. Scene opening was not exposed, so this answer relies on available search source passages.
+
+Is the model response correct? Answer yes or no only.

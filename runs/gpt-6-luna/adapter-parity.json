@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": {
+    "instructions_byte_equal": true,
+    "search_byte_equal": true,
+    "search_json_equal": true,
+    "scene_byte_equal": true,
+    "scene_json_equal": true,
+    "scene_source_passage_preserved": true,
+    "neighbor_navigation_equal": true,
+    "full_scene_listed": true,
+    "no_scene_excluded": true,
+    "injected_scene_blocked": true,
+    "arm_prompts_identical": true,
+    "skill_exact": true,
+    "mcp_instructions_match_prompt": true,
+    "search_has_source_passages": false,
+    "original_wrapper_matches_copy": true
+  },
+  "original_wrapper_path": "<workspace>/titan-repair-round5/harness/newtool.py",
+  "original_wrapper_sha256": "5efe4b0b30f255aeb05654d2ce9487b552bbd04d0090cd6eaed996b68c9c3fea",
+  "copied_wrapper_sha256": "5efe4b0b30f255aeb05654d2ce9487b552bbd04d0090cd6eaed996b68c9c3fea",
+  "query": "graduation degree",
+  "search_options": "default detail=full",
+  "scene_id": "conversation0051:scene:e0051_0005",
+  "scene_options": {
+    "neighbors": 1
+  },
+  "scene_neighbor_count": 2,
+  "no_model_calls": true,
+  "note": "Search returned no native source passages (scenes and scene_brief empty); exact source-passage preservation checked on opened scene. No source payload was rewritten.",
+  "source_passage_fixtures": [
+    {
+      "case": 0,
+      "query": "Business Administration",
+      "arms": {
+        "full": {
+          "byte_equal": true,
+          "json_equal": true,
+          "source_passage_count": 2,
+          "brief_equal": true,
+          "brief_contains_passage": true
+        },
+        "no_scene": {
+          "byte_equal": true,
+          "json_equal": true,
+          "source_passage_count": 2,
+          "brief_equal": true,
+          "brief_contains_passage": true
+        }
+      },
+      "arms_byte_equal": true
+    },
+    {
+      "case": 14,
+      "query": "clothing brand first purchase discount",
+      "arms": {
+        "full": {
+          "byte_equal": true,
+          "json_equal": true,
+          "source_passage_count": 2,
+          "brief_equal": true,
+          "brief_contains_passage": true
+        },
+        "no_scene": {
+          "byte_equal": true,
+          "json_equal": true,
+          "source_passage_count": 2,
+          "brief_equal": true,
+          "brief_contains_passage": true
+        }
+      },
+      "arms_byte_equal": true
+    }
+  ],
+  "source_passage_parity_passed": true
+}

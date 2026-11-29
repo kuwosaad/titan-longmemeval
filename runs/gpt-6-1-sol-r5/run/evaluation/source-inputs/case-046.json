@@ -1,0 +1,58 @@
+{
+  "caseid": "case-046",
+  "question_id": "19b5f2b3",
+  "question_type": "single-session-user",
+  "question": "How long was I in Japan for?",
+  "answer": "You were in Japan for two weeks, traveling solo around the country.",
+  "uncertainty": "None about the duration; exact travel dates were not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "two weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0003",
+      "event_id": "e0037_0002",
+      "quote": "I actually visited Fushimi Inari Shrine when I was in Japan a few months ago. I spent two weeks traveling solo around the country and it was an incredible experience.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11362
+  },
+  "answer_sha256": "feb9c64a03a31448be8982458ba473c829578f886435b4a58010ba5a5bcff287",
+  "tools_sha256": "52cffff1c0e57add2e9a977ce274e10700a257855344a9f093caff5ef931cd6e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-046/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-046/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-046/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-046/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-046/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "96435f646f0c4f5747637b04e9d114115f8ae21e346a099b1624b654f683129b",
+    "tools.jsonl": "52cffff1c0e57add2e9a977ce274e10700a257855344a9f093caff5ef931cd6e",
+    "answer.json": "feb9c64a03a31448be8982458ba473c829578f886435b4a58010ba5a5bcff287",
+    "question.json": "e64e34000c2c20a332593f3aa97eca45272fe5215373dc4712140081da6d1538",
+    "home/out/memories/memory_store.db": "7387a76ba51ba83c7ea5a70725e79a536864731388491f855cc393bb31965766"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

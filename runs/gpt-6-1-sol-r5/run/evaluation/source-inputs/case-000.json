@@ -1,0 +1,58 @@
+{
+  "caseid": "case-000",
+  "question_id": "e47becba",
+  "question_type": "single-session-user",
+  "question": "What degree did I graduate with?",
+  "answer": "You graduated with a degree in Business Administration.",
+  "uncertainty": "The degree level was not specified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Business Administration",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0051:scene:e0051_0005",
+      "event_id": "e0051_0004",
+      "quote": "I graduated with a degree in Business Administration, which has definitely helped me in my new role.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9153
+  },
+  "answer_sha256": "820697cdf0e95cabb9d7572201ad74e7607dd383b1e2198908cee559e693afc6",
+  "tools_sha256": "de938c4c1f8651d0d9472da5df305215e8c4992faa2f9929f9580d76a6fa73e3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-000/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-000/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-000/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-000/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-000/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2f808046990203e1051a160851222b00a66d55af10dc4d900b4ae7496cbb5048",
+    "tools.jsonl": "de938c4c1f8651d0d9472da5df305215e8c4992faa2f9929f9580d76a6fa73e3",
+    "answer.json": "820697cdf0e95cabb9d7572201ad74e7607dd383b1e2198908cee559e693afc6",
+    "question.json": "04b31657b7edff31dbd0388cd7eecd27beb8684ccd42ad844517203a7394581b",
+    "home/out/memories/memory_store.db": "f265b6b53d6b7de5c8794f0a39d849da7c98d8db8c6bc3a50171ec1dadaf5b54"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

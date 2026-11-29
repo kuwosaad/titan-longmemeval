@@ -1,0 +1,59 @@
+{
+  "caseid": "case-377",
+  "question_id": "a1eacc2a",
+  "question_type": "knowledge-update",
+  "question": "How many short stories have I written since I started writing regularly?",
+  "answer": "You had completed 7 short stories since you started writing regularly, according to your latest explicit total on May 30, 2023.",
+  "uncertainty": "No later completed total was found before June 20. On June 16, you described another short story as still in progress, so it cannot be added to the completed count.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "seven",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, I've been writing regularly for three months now, and it's been amazing - I've even managed to complete 7 short stories since I started.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 37435
+  },
+  "answer_sha256": "97fb0c5171faa56336d7caa722272fde499d230537dccf74c90ec85e65907529",
+  "tools_sha256": "074b3d4346d1bd2ccf4f8639d6d81c4eddbdd2b4f33f7fc0ede11d33a50d890c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-377/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-377/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-377/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-377/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-377/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1aa0ef4a94c9a49fcb8551741d8401f8fc5aef60af251a0af78d56c0f33311c1",
+    "tools.jsonl": "074b3d4346d1bd2ccf4f8639d6d81c4eddbdd2b4f33f7fc0ede11d33a50d890c",
+    "answer.json": "97fb0c5171faa56336d7caa722272fde499d230537dccf74c90ec85e65907529",
+    "question.json": "1bb79413db1c4da34f67f0e77e2a8f01274a7e50243c5581760ea0e7031df417",
+    "home/out/memories/memory_store.db": "e78a6fda0154595158247d7a04c0653b2a986c0a057fb1ae863c4b41a7088fd0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

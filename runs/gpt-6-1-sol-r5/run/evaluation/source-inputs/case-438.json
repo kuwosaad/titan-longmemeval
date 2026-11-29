@@ -1,0 +1,57 @@
+{
+  "caseid": "case-438",
+  "question_id": "2698e78f_abs",
+  "question_type": "knowledge-update",
+  "question": "How often do I see Dr. Johnson?",
+  "answer": "I couldn't establish how often you see Dr. Johnson. Your latest statement about therapy says you see Dr. Smith every week; I can't assume these are the same person.",
+  "uncertainty": "No relevant evidence for Dr. Johnson was found. An earlier statement described Dr. Smith sessions every two weeks, but the later May 24 statement says weekly.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned seeing Dr. Smith but not Dr. Johnson.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 50143
+  },
+  "answer_sha256": "50afbe9ee85da9f0e22012ef67bec620383f31c347a0885f36a1910325c1ccb8",
+  "tools_sha256": "301942544e4dc104348112e2871203eb64453beb5bd021dbc4a3368bed354f5a",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-438/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-438/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-438/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-438/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-438/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2d8a8784bbbe486cddfc0fd0f26bcb7c8d339f03e6bd999f37a19b67a0f2e8dd",
+    "tools.jsonl": "301942544e4dc104348112e2871203eb64453beb5bd021dbc4a3368bed354f5a",
+    "answer.json": "50afbe9ee85da9f0e22012ef67bec620383f31c347a0885f36a1910325c1ccb8",
+    "question.json": "27baf8d38fc526601f7229bc691a21167982f73ea301167761675d0bf462147a",
+    "home/out/memories/memory_store.db": "a32ca881bff9323b0a651fb04c5c61729770194a7392f1246855c279f3c39b59"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

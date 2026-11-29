@@ -1,0 +1,74 @@
+{
+  "caseid": "case-236",
+  "question_id": "b46e15ed",
+  "question_type": "temporal-reasoning",
+  "question": "How many months have passed since I participated in two charity events in a row, on consecutive days?",
+  "answer": "About 2 months have passed. The consecutive charity events were the 24-Hour Bike Ride on February 14, 2023, and the Books for Kids book drive on February 15, 2023—2 months and 3 days before April 18, 2023.",
+  "uncertainty": "Event dates are inferred from each source's recorded date and the user's word \"today.\"",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm feeling a bit tired today, just got back from the \"24-Hour Bike Ride\" charity event, where I cycled for 4 hours non-stop to raise money for a local children's hospital.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I volunteered at the \"Books for Kids\" charity book drive event at my local library today, helping to sort and pack over 500 books for underprivileged kids in the neighborhood.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0027",
+    "conversation0044",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 5
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 24067
+  },
+  "answer_sha256": "722b4e19d8bffc22a2c499d38e33c1024272f1e668fc5b5009e2de6609039dc4",
+  "tools_sha256": "198c8dd964da8a08004fac1425ac254563e3c100d393672ee5da485bfcc4ddd8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-236/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-236/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-236/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-236/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-236/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "41c1b6ad398f56e49367df55447999ba969246661c4e65e0d7f1cc0fcf222a6f",
+    "tools.jsonl": "198c8dd964da8a08004fac1425ac254563e3c100d393672ee5da485bfcc4ddd8",
+    "answer.json": "722b4e19d8bffc22a2c499d38e33c1024272f1e668fc5b5009e2de6609039dc4",
+    "question.json": "1e4a56696897767b37f2f4c4e24eae6937ec05c0a2bcd5800278329c08e6c798",
+    "home/out/memories/memory_store.db": "f9235922cff9d11b44273dbdbcf56b6174ddd40adf26f10fee2528a447b425d7"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

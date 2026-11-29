@@ -1,0 +1,58 @@
+{
+  "caseid": "case-486",
+  "question_id": "4388e9dd",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous chat and I was wondering, what was Andy wearing in the script you wrote for the comedy movie scene?",
+  "answer": "Andy was wearing an untidy, stained white shirt.",
+  "uncertainty": "None; the original script explicitly describes his shirt.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Andy was wearing an untidy, stained white shirt.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0001",
+      "quote": "He wears an untidy, stained white shirt.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002"
+  ],
+  "gold_original_sessions": [
+    "conversation0002"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12716
+  },
+  "answer_sha256": "b7a2fc841f72ae21dbc2f5d391b27e09e178deae3982d9431010a030a5a051ac",
+  "tools_sha256": "d13c555a8d5f0dd420c42dad0c1017652a26a62f318e39bf4aa57549ecb3ce75",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-486/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-486/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-486/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-486/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-486/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "07cb7844fcd1e0f39c28c669277c6012fcec9efe85a21f18ecaf665f03f07a3f",
+    "tools.jsonl": "d13c555a8d5f0dd420c42dad0c1017652a26a62f318e39bf4aa57549ecb3ce75",
+    "answer.json": "b7a2fc841f72ae21dbc2f5d391b27e09e178deae3982d9431010a030a5a051ac",
+    "question.json": "48d89d9862544b2dfbaa3285fadcb26fa6d3f454492049cc5339adb3600e6c77",
+    "home/out/memories/memory_store.db": "2dede60b5bce21fd7f68d8db047ee94874923cd582be240b5e8238c541088069"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

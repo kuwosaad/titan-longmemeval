@@ -1,0 +1,72 @@
+{
+  "caseid": "case-366",
+  "question_id": "6a1eabeb",
+  "question_type": "knowledge-update",
+  "question": "What was my personal best time in the charity 5K run?",
+  "answer": "You reported 27:12 for the completed charity 5K on May 23. In a later May 30 conversation about another charity 5K, you described your personal best as 25:50, making that the latest stated best by the reference date.",
+  "uncertainty": "The completed charity race was explicitly timed at 27:12; the later 25:50 personal best does not identify when or in which race it was achieved.",
+  "tool_failure_status": "No tool failures. One broad search output was truncated; both relevant source scenes were read completely.",
+  "gold_answer": "25 minutes and 50 seconds (or 25:50)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "I've been doing some running lately, and I'm happy to say that I recently set a personal best time in a charity 5K run with a time of 27:12.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm training for another charity 5K run coming up and I was wondering if you could give me some tips on how to improve my endurance. By the way, I'm hoping to beat my personal best time of 25:50 this time around.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 40556
+  },
+  "answer_sha256": "51534ea6e6c827d7d2d4cf3b39ff7c6a92558796dc700b8fde99c3aa66e9b89d",
+  "tools_sha256": "f54946a6b44670f7d2cc47ae8c6c01788ee11d5cd792acab01802406a564c9d0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-366/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-366/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-366/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-366/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-366/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "94cc2150f9d8ee9d07caa5d52eb6ce07e287980ae349706b6e8f47331e03840e",
+    "tools.jsonl": "f54946a6b44670f7d2cc47ae8c6c01788ee11d5cd792acab01802406a564c9d0",
+    "answer.json": "51534ea6e6c827d7d2d4cf3b39ff7c6a92558796dc700b8fde99c3aa66e9b89d",
+    "question.json": "bb0fbfe836cbe442dcd8166458df5626489ac99429a8861a0d3548335712d3bd",
+    "home/out/memories/memory_store.db": "2e04fa4b8588c2db3101ff0dbcdfe2099afe26d1de27b5afc22a227df39e4612"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

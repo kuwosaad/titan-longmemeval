@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the six museums I visited from earliest to latest?
+
+Correct Answer: Science Museum, Museum of Contemporary Art, Metropolitan Museum of Art, Museum of History, Modern Art Museum, Natural History Museum
+
+Model Response: ["Museum of Contemporary Art", "Science Museum", "Museum of History", "Modern Art Gallery", "Modern Art Museum", "Natural History Museum"]
+
+Uncertainty: The Contemporary Art visit is only dated as “recently” in the Jan 15 conversation and “just came back” in the Jan 22 conversation, so its exact date and order relative to the Science Museum visit are unclear; those first two could swap. The Modern Art Gallery and Modern Art Museum reports describe the same exhibition, but name different venues and give different date anchors (Feb 17 and “today” in a Feb 20 conversation). The Met attribution is contradicted by the user's correction, so I did not count it as one of the six.
+
+Is the model response correct? Answer yes or no only.

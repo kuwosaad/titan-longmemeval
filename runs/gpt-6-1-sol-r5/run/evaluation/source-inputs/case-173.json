@@ -1,0 +1,72 @@
+{
+  "caseid": "case-173",
+  "question_id": "7405e8b1",
+  "question_type": "multi-session",
+  "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+  "answer": "Your first HelloFresh order had a 40% discount, which was higher than the 20% discount you reported on an UberEats order by 20 percentage points. However, I cannot confirm the comparison specifically with your first UberEats order: the source describes that order as 'last week,' without identifying it as your first.",
+  "uncertainty": "The percentage discount on your first UberEats order is not established by the retrieved source conversations. The 20% discount applies to a reported order from the previous week.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, last week I got 20% off my UberEats order, which was awesome!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 4,
+    "scene": 4,
+    "recent": 0,
+    "chars": 74906
+  },
+  "answer_sha256": "da80853952199bb7cd39d2444feac979f065c8b5823c5b2220887b5e623437e2",
+  "tools_sha256": "f5fb47cfa0e5052d9a87e4dffa3931c41fd022f0f3541311eae1c3a5b4068420",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-173/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-173/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-173/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-173/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-173/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b87129ae99b273a5760a3c7ed8539695ccf0be41a1c7d684e88f39ca3aff0f75",
+    "tools.jsonl": "f5fb47cfa0e5052d9a87e4dffa3931c41fd022f0f3541311eae1c3a5b4068420",
+    "answer.json": "da80853952199bb7cd39d2444feac979f065c8b5823c5b2220887b5e623437e2",
+    "question.json": "6ad434dbc62eb34e05095edca089c12dac040a9fc533b484359c6d2e19fbf0bd",
+    "home/out/memories/memory_store.db": "e886dd55df23f29ffbc4aa834cb0b22f0ceda416c0e06678c87166d76e13aa1a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

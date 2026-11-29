@@ -1,0 +1,98 @@
+{
+  "created_at": "2026-11-13T14:24:22.145631+00:00",
+  "experiment": "titan-repair-round5",
+  "target": {
+    "strictly_greater_than_percent": 97.5,
+    "minimum_rubric_correct": 488,
+    "denominator": 500
+  },
+  "prior_round": "<workspace>/titan-repair-round4",
+  "previous_report_sha256": "1370d668ece12fb257b193cb53e620eb072903b43a8d57076c5d263edd508a4d",
+  "previous_summary_sha256": "322c61148b629e3fb83039394ed90a70ba1da226067248e032d303a931ef31a3",
+  "previous_rubric_correct": 475,
+  "previous_source_credit": 410,
+  "prior_strict_single_frame": {
+    "rubric_correct": 474,
+    "source_credit": 409
+  },
+  "best_prior_rubric_correct": 477,
+  "starting_production_commit": "36a442bb8a1cf5204b2e41a16b9f05b20700ecab",
+  "starting_code_source": "Exact R4 frozen code plus one brief allocation fix and its generic fixture test.",
+  "starting_code_manifest_sha256": "f1a8efd5ad2f5fd9f602a01b4fbd217f38e71a49d2e4095351b8bf7944b48208",
+  "code_manifest_sha256": "35ff2eb9cc81a13e6bc7a2bbac186c59d1bf2ad1621cd9046aca32261113ec37",
+  "scope": "Preserve leading compiled fact then existing bounded reserved source passages under existing brief item/character limits. No source text or ranking mutation; full memories array remains unchanged, while the shared brief changes in both compact and full responses. R4 product workflow and save prompts unchanged.",
+  "changed_product_files": [
+    "app/retrieval_pipeline/brief.py"
+  ],
+  "new_tests": [
+    "tests/test_source_brief_reservation.py"
+  ],
+  "selected_cases": 0,
+  "selected_scenes": 0,
+  "compiler_scope": "No extraction requests; no newly verified causal extraction omissions; preserve prior saved material.",
+  "save_calls": 0,
+  "reviewer": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "advisor": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "medium"
+  },
+  "coding": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "high"
+  },
+  "reader": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "fork_turns": "none",
+    "one_valid_final_per_case": true
+  },
+  "rubric_judge": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "prompt": "Exact frozen original LongMemEval rubric including uncertainty"
+  },
+  "source_audit": "Same separate original-source protocol; no prior labels or repair details in judge inputs.",
+  "embedding_model": {
+    "name": "nomic-embed-text:v1.5",
+    "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "verified_live": true
+  },
+  "reader_skill_sha256": "c23c79d0ed4ef1025750cba08a0fbb42dc596280c38856aebee8fc5aa62ed8bc",
+  "native_parent_thread_id": "01a1cf39-a269-7a33-8fd0-a0aa5d3903cb",
+  "reader_delivery_policy": "canonical-terminal-with-strict-sensitivity",
+  "delivery_policy_details": "Declare before dispatch: strict single-final-frame collector is normal path. For multiple final-labelled frames in one original task, only the unique original task_complete.last_agent_message matching terminal frame and actual parent notification may be recovered if every preserved R4 structural/accounting guard passes. Preserve all frames, no new model call/replacement/quality selection. Otherwise administrative zero. Report both primary and strict original single-frame sensitivity for all recovered deliveries. Binding file created after gate, before dispatch, hashes contract/gate/helper.",
+  "constraints": [
+    "Prior rounds and public main immutable.",
+    "Independent copied case stores; all previous logical memory/source rows and histories/questions retained.",
+    "Only generic operation changes; no answer-conditioned rules, new feature/tool/agent pass or benchmark-specific vocabulary.",
+    "No semantic answer or judge reruns, best-of selection or quality feedback.",
+    "Full500 denominator and all regressions retained.",
+    "No new saving without an independently verified new omission and separately frozen original-material selection.",
+    "No new commit/push/deployment authorized in this loop."
+  ],
+  "interpretation": "Targeted development and fresh-reader experiment, not held-out or proof of isolated causal answer gain. Only deterministic representation mechanism is directly established. Existing instruction rewrite and unrelated event identity patch excluded.",
+  "verification": {
+    "source_tests_passed": 968,
+    "source_tests_skipped": 3,
+    "source_subtests_passed": 202,
+    "harness_tests_passed": 42,
+    "independent_sol_tests_passed": 84,
+    "independent_sol_subtests_passed": 9,
+    "independent_fictional_fixtures": 10,
+    "excluded_legacy_harness_tests": {
+      "test_preparation_r3.py": 2,
+      "test_replay.py": 10,
+      "test_round2.py": 1
+    }
+  },
+  "reviewed_limitations": [
+    "Later compiled facts can be displaced by source passages under the same hard budgets.",
+    "A source passage need not fit after the leading fact; no unconditional source-coverage guarantee.",
+    "Only selected reserved passages move ahead of later facts; unreserved later sources may still not display.",
+    "Full memory arrays remain byte-equivalent in fixtures, not the entire full response: shared brief intentionally changes.",
+    "No promise of answer gains or488; case255exhibitscompactshape butpreviousfullresultsalsoavailable."
+  ]
+}

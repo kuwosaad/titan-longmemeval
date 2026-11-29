@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37b-62cc-7892-81d5-9fcd6d19eb7c"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5238b7ecf8fbf-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523944f0cb237-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5239f88748faa-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523aeefc6897e-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523c9abe38fa0-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Spotify\",\"uncertainty\":null,\"citations\":[{\"timestamp\":\"2023-05-20T10:20:00+00:00\",\"quote\":\"I've been listening to their songs a lot on Spotify lately.\"}],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129371,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":308,"reasoning_output_tokens":246}}

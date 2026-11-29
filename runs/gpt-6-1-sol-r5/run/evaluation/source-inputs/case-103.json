@@ -1,0 +1,84 @@
+{
+  "caseid": "case-103",
+  "question_id": "eeda8a6d",
+  "question_type": "multi-session",
+  "question": "How many fish are there in total in both of my aquariums?",
+  "answer": "17 fish total: 10 neon tetras + 5 golden honey gouramis + 1 pleco in the 20-gallon aquarium, plus Bubbles the betta in the other aquarium.",
+  "uncertainty": "The total uses the reported existing fish. Additional schooling fish were only being considered, so they are not counted; no subsequent stocking change was found before the reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 17,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I'm thinking of adding some live plants to my new 20-gallon tank, which currently has 10 neon tetras, 5 golden honey gouramis, and a small pleco catfish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "By the way, I also upgraded my old 10-gallon tank, which has my betta fish, Bubbles.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "quote": "I'll consider adding some schooling fish, but I'll make sure to introduce them in a group and provide plenty of hiding places.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 59747
+  },
+  "answer_sha256": "fc1f07c68212b0ec05febb47cd3268418d3ce9a309b1dd05d234946658f07d8a",
+  "tools_sha256": "1800609d31db9613c4e799124fcc1d45b1917c9b773b6be45e45a11a8392135b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-103/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-103/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-103/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-103/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-103/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cd245c2327ff7027a6b7480250aad1f19f02101d5c9a7427baca9896776f0fb2",
+    "tools.jsonl": "1800609d31db9613c4e799124fcc1d45b1917c9b773b6be45e45a11a8392135b",
+    "answer.json": "fc1f07c68212b0ec05febb47cd3268418d3ce9a309b1dd05d234946658f07d8a",
+    "question.json": "f836bcfd0b1479d7bfaff2818326059ac64d2711f57fc448b15be4096f18c311",
+    "home/out/memories/memory_store.db": "2b11d409a6bdb924be746ed7788c55547043dfad3e75076ef88f3d84b41bea9f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

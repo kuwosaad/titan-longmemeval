@@ -1,0 +1,70 @@
+{
+  "caseid": "case-462",
+  "question_id": "1d4da289",
+  "question_type": "single-session-assistant",
+  "question": "I was thinking about our previous conversation about data privacy and security. You mentioned that companies use two-factor authentication to enhance security. Can you remind me what kind of two-factor authentication methods you were referring to?",
+  "answer": "I was referring to biometric authentication, such as fingerprints or facial recognition, and one-time passwords (OTPs) used as an additional verification step.",
+  "uncertainty": "The earlier conversation did not specify how OTPs were delivered.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I mentioned biometric authentication or one-time passwords (OTP) as examples of two-factor authentication methods.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0001",
+      "quote": "3. Two-factor authentication: Requiring two-factor authentication, such as biometric authentication or one-time passwords (OTP), enhances security by ensuring that only authorized users can access sensitive data.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0005",
+      "quote": "Additionally, many companies are implementing easier and more efficient security measures, such as fingerprint, facial recognition, or two-factor authentication, that simplify the process without sacrificing security.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9238
+  },
+  "answer_sha256": "4542093012f82170150f5c04840d9c5c2a9bf855cf580fc4de14a997a08e8edc",
+  "tools_sha256": "309ab745313a581ecd503a6c048d74ff351d6bece50d71cbd689915b4a926f85",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-462/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-462/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-462/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-462/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-462/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "807c43eaebdfbe43adc07d34ddd0d2878cc417ab19f196cfebcbfc95ef0a6b98",
+    "tools.jsonl": "309ab745313a581ecd503a6c048d74ff351d6bece50d71cbd689915b4a926f85",
+    "answer.json": "4542093012f82170150f5c04840d9c5c2a9bf855cf580fc4de14a997a08e8edc",
+    "question.json": "d0a4b9893f77d636a75f7d8b588fcb13d67605300db2f528bea6d22d9e2c9c1a",
+    "home/out/memories/memory_store.db": "d086c4dac0f8101e3d012d826a09a20fda45f66d5e5f2fe8ce59d1fecd02b49f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

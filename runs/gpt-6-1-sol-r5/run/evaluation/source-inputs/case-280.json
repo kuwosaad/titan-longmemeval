@@ -1,0 +1,70 @@
+{
+  "caseid": "case-280",
+  "question_id": "gpt4_85da3956",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks ago did I attend the 'Summer Nights' festival at Universal Studios Hollywood?",
+  "answer": "About 3 weeks ago, if your July 15 statement that you had 'just got back' places the visit around that date; August 5 is 21 days later. The exact attendance date is not established. An assistant's unsupported claim that the visit was already three weeks earlier on July 15 would instead imply about 6 weeks ago.",
+  "uncertainty": "The July 15, 2023 source confirms attendance but supplies no user-stated exact date. Approximately 3 weeks is inferred from 'just got back'; approximately 6 weeks relies on an unconfirmed assistant statement.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 weeks ago",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "By the way, I just got back from an amazing day at Universal Studios Hollywood - we had so much fun at the \"Summer Nights\" festival with my friends Rachel and Mike, especially in the Wizarding World of Harry Potter!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0001",
+      "quote": "I didn't know you went to Universal Studios Hollywood three weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 31688
+  },
+  "answer_sha256": "b61424afb0047d3060c44729d4729da14b7a7eda82e2c0c009e3639bf1f2b387",
+  "tools_sha256": "5242dff87c9a95dceeda46e3fb1c9942b6fa59bbc297a8aa8ffc6b3cf866070b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-280/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-280/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-280/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-280/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-280/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3ca7c9b9d90eff6428817b9eee77e2a36233988d6f289988815be069ad63cc46",
+    "tools.jsonl": "5242dff87c9a95dceeda46e3fb1c9942b6fa59bbc297a8aa8ffc6b3cf866070b",
+    "answer.json": "b61424afb0047d3060c44729d4729da14b7a7eda82e2c0c009e3639bf1f2b387",
+    "question.json": "9f8af16ca0229f3a7bf3df3c9377b6dbce61f30427c64513e4c8c408368b4746",
+    "home/out/memories/memory_store.db": "0df0c3d696959b5f3178c8d303fb01b8d097c8218082c2658ecc27652c7b0f2e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

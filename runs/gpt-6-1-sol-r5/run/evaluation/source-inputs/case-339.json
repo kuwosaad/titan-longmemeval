@@ -1,0 +1,72 @@
+{
+  "caseid": "case-339",
+  "question_id": "gpt4_7de946e7",
+  "question_type": "temporal-reasoning",
+  "question": "Which health issue did I deal with first, the persistent cough or the skin tag removal?",
+  "answer": "You dealt with the persistent cough first: you visited Dr. Smith about it on February 10, before the skin tag removal on February 22.",
+  "uncertainty": "The year was not explicitly stated for either date; the reported February dates establish the ordering.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Persistent cough",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I've been dealing with a persistent cough for the past three weeks, which led me to visit my primary care physician, Dr. Smith, on February 10th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0007",
+      "event_id": "e0027_0006",
+      "quote": "Also, I had a minor surgical procedure to remove a skin tag on my neck on February 22nd, and I'm just happy that it's all healed up now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0027",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20848
+  },
+  "answer_sha256": "1f73682a0699b0c29739ea6b45321d354efd9e194a7481bfe19859bcf8d42f3f",
+  "tools_sha256": "53bc7bd0068b2df84544d2fa8cc9c1106e7b69036d8565a1d7712e6e1baf9807",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-339/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-339/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-339/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-339/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-339/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bbc4ded52497c3c546fa5ff46a69b3be34a308727bed29a553bc7c7ac544f3f7",
+    "tools.jsonl": "53bc7bd0068b2df84544d2fa8cc9c1106e7b69036d8565a1d7712e6e1baf9807",
+    "answer.json": "1f73682a0699b0c29739ea6b45321d354efd9e194a7481bfe19859bcf8d42f3f",
+    "question.json": "496a7b2be2ecc3e231e5c0d45fe233f185923f54fc15df49242d4eba1f9c147e",
+    "home/out/memories/memory_store.db": "c7dc93b86970e90a6f71b148d68bf63a5df26cedf3dc0b19e537295df0f874be"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

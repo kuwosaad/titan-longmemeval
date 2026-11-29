@@ -1,0 +1,84 @@
+{
+  "caseid": "case-205",
+  "question_id": "60159905",
+  "question_type": "multi-session",
+  "question": "How many dinner parties have I attended in the past month?",
+  "answer": "You attended 3 identifiable dinner parties in the past month: Alex's international potluck (May 20), Mike's BBQ and football gathering (around May 7), and Sarah's Italian feast (the week before May 22).",
+  "uncertainty": "The count covers the three distinct, dated dinner parties established by the conversations. Relative dates are interpreted from the May 21 and May 22 reports. A separate mention of your own recent BBQ lacks a precise date or evidence establishing it as another distinct dinner party, so it is not added.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "three",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0005",
+      "event_id": "e0004_0004",
+      "quote": "I've also had experience with dinner parties that are more low-key, like the ones we had at Alex's place yesterday, where we had a potluck and tried out different cuisines from around the world, and also at Mike's place, where we had a BBQ and watched a football game together.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0003",
+      "event_id": "e0004_0002",
+      "quote": "I've also had a great experience with a BBQ theme, like the one we had at Mike's place two weeks ago, where we watched a football game together.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I attended a lovely Italian feast at Sarah's place last week, and it inspired me to try out some new dishes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 143224
+  },
+  "answer_sha256": "fed57517714e43d065969bc477a444be49596f52b81fea3b37fee129fe2ac6df",
+  "tools_sha256": "76a73152dc491156be655b78e908d613a69cb86048353b8020de98d8e2f6a114",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-205/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-205/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-205/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-205/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-205/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c3606b1f07144e2f3796e005dc3f974c12151229e2124e6aa3d9f71487d7f0ec",
+    "tools.jsonl": "76a73152dc491156be655b78e908d613a69cb86048353b8020de98d8e2f6a114",
+    "answer.json": "fed57517714e43d065969bc477a444be49596f52b81fea3b37fee129fe2ac6df",
+    "question.json": "7f3c3b587464f5412709b7c905c9495f5a75287b54d3e379c86f799841103f7e",
+    "home/out/memories/memory_store.db": "5e71fbb7550c3ebf69375ff2a3a0bdb036555403f4963cfbd5a43522040e23dc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

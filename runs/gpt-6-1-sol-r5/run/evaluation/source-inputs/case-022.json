@@ -1,0 +1,58 @@
+{
+  "caseid": "case-022",
+  "question_id": "6b168ec8",
+  "question_type": "single-session-user",
+  "question": "How many bikes do I own?",
+  "answer": "You own three bikes: a road bike, a mountain bike, and a commuter bike.",
+  "uncertainty": "Low; directly stated on May 27, 2023, with no later ownership update found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "three",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0004",
+      "quote": "By the way, speaking of my bikes, I've got three of them - a road bike, a mountain bike, and a commuter bike - and I've been using them for different types of rides.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 37567
+  },
+  "answer_sha256": "dd396824bd806f67b373e6dd807047e31a4b0c4610b6870a0ca26d2f836b1868",
+  "tools_sha256": "5547d0e8472d0b9d3831fa4814b7197b578c43d359e7b1b8926f145a93850df2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-022/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-022/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-022/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-022/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-022/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7a5da0842bf298a5efa16c833fdd63e03d6ce852d50e13ba31f1e1d811e054c3",
+    "tools.jsonl": "5547d0e8472d0b9d3831fa4814b7197b578c43d359e7b1b8926f145a93850df2",
+    "answer.json": "dd396824bd806f67b373e6dd807047e31a4b0c4610b6870a0ca26d2f836b1868",
+    "question.json": "ce7411c99d53a06d370bbb4696c7887625c537da2bd55ccf6f33f1de11196c25",
+    "home/out/memories/memory_store.db": "3f55a99b1288cefbcfc05384af224a5f20335ab5222aabd808f257e0aff71d93"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

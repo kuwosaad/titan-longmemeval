@@ -1,0 +1,58 @@
+{
+  "caseid": "case-497",
+  "question_id": "1de5cff2",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous conversation about high-end fashion brands, and I was wondering if you could remind me of the brand that uses wild rubber sourced from the Amazon rainforest?",
+  "answer": "The brand was Veja, the French sneaker brand that uses wild rubber sourced from the Amazon rainforest.",
+  "uncertainty": "None about which brand was named in the previous conversation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Veja",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0007",
+      "event_id": "e0041_0007",
+      "quote": "Veja - This French brand produces eco-friendly sneakers using organic cotton, recycled plastic bottles, and wild rubber sourced from the Amazon rainforest.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 4124
+  },
+  "answer_sha256": "3fc2c8dbcd261e8cfbb2695fffb24f7677d30d4563a51362b3bf2d2ba4976139",
+  "tools_sha256": "72ca6ed2c95b8ea91414960bce0e4094417cc88cab051e59cdcb916f8cb489bd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-497/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-497/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-497/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-497/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-497/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f075f8958f6a763f975c730371eee3eb95cead65971cfe547ec331202d003c5e",
+    "tools.jsonl": "72ca6ed2c95b8ea91414960bce0e4094417cc88cab051e59cdcb916f8cb489bd",
+    "answer.json": "3fc2c8dbcd261e8cfbb2695fffb24f7677d30d4563a51362b3bf2d2ba4976139",
+    "question.json": "ef1e7deef805aa36ceb42dd90fbe647d44f43a2df4b3946eff5c2d79e5a59a37",
+    "home/out/memories/memory_store.db": "c45430a6a1acbc8b1b70a86ae08dcfac49c3d690ff81ce41770a5b454f697120"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

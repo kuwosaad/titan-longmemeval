@@ -1,0 +1,59 @@
+{
+  "caseid": "case-387",
+  "question_id": "45dc21b6",
+  "question_type": "knowledge-update",
+  "question": "How many of Emma's recipes have I tried out?",
+  "answer": "You have tried 3 of Emma's recipes.",
+  "uncertainty": "The latest explicit count found was reported on May 30, 2023; no later update was found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "By the way, I've tried out 3 of Emma's recipes so far, and they're all amazing!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0015",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 37455
+  },
+  "answer_sha256": "c6c1a88fb64e7bbca531e80bb5f975f50fa5437cbaa8c4698499b95523077cf8",
+  "tools_sha256": "d38f871a2ca4439e41fd6bf8bd99ccb335edb6256f63bd73c9ab2834413fd084",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-387/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-387/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-387/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-387/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-387/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "282b9679a9c04cc4610a44efe51524741ae22b48156eef8027529c4282600d34",
+    "tools.jsonl": "d38f871a2ca4439e41fd6bf8bd99ccb335edb6256f63bd73c9ab2834413fd084",
+    "answer.json": "c6c1a88fb64e7bbca531e80bb5f975f50fa5437cbaa8c4698499b95523077cf8",
+    "question.json": "c9798576f6cf5da1454ea675b4b3b115b341402db014e4ec0c5b7f3525b0ce2c",
+    "home/out/memories/memory_store.db": "bb1595ace3f446bcc707f6434d44410e2652664bd46d52d6c1bbc21356f44ff5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

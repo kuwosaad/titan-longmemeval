@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-210",
+    "status": "supported_success",
+    "reason": "Opened e0028_0006 reports the approximately $60 taxi fare; e0013_0006 reports $10 for the airport-to-hotel train, reaffirmed in e0013_0008. The reported-fare comparison is $60 − $10 = $50. The answer appropriately retains the uncertainty about actual fares and additional transport. Both quotations match their canonical saved events and original history and occur in the cited events actually opened."
+  },
+  {
+    "caseid": "case-211",
+    "status": "supported_conditional",
+    "reason": "Opened e0019_0000 establishes 542 YouTube views, e0019_0004 identifies that tutorial as the user's most popular YouTube video, and e0014_0000 establishes 1,456 views for Luna's TikTok video. The arithmetic is correct: 542 + 1,456 = 1,998. However, conversation0014 calls the TikTok video popular without establishing it as the most popular; the relevant history search found no ranking confirmation. The reader explicitly preserves this material uncertainty, so the requested total depends on that assumption. All three quotations match original and canonical saved text in the cited events actually opened."
+  },
+  {
+    "caseid": "case-212",
+    "status": "supported_success",
+    "reason": "Opened e0037_0002 establishes grandma's 75th birthday and the user's birthday a week afterward. Opened conversation0044 supplies the personal age context: e0044_0000 says the user is in their 30s, e0044_0002 asks whether 32 is young or old, and e0044_0004 continues discussing accommodation in relation to their age. This supports the contextual inference of 32 and the approximate completed-year difference 75 − 32 = 43. The answer explicitly identifies that inference rather than presenting an explicit age declaration. Both quotations are authentic in original and canonical saved history and were opened in their cited events."
+  },
+  {
+    "caseid": "case-213",
+    "status": "supported_success",
+    "reason": "Opened e0026_0008 directly identifies the user as 32 on May 25, 2023; opened e0034_0000 directly states completion of the Berkeley bachelor's degree at 25. Therefore the difference between stated ages is 32 − 25 = 7 years. No relevant age correction appeared in the case-history search. The birthday caveat does not change this stated-age arithmetic. Both quotations match original and canonical saved events and the cited events were actually opened."
+  },
+  {
+    "caseid": "case-214",
+    "status": "supported_success",
+    "reason": "Opened e0030_0000 records the brother's $100 graduation gift card. Opened e0034_0006 directly confirms $100 for the coworker's baby clothes and toys, resolving the earlier approximate recollection in e0030_0010. These are separate gifts totaling $200, not the broader $500 gift-spending figure. Both quotations match original and canonical saved text in their cited events actually opened."
+  }
+]

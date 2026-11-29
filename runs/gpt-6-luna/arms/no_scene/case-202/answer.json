@@ -1,0 +1,17 @@
+{
+  "answer": "You saved $300: the heels were stated to retail for $500 and you bought them for $200.",
+  "citations": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "exact_quote": "By the way, I've noticed that some designer brands can be really pricey, like Jimmy Choo heels, which I know originally retailed for $500."
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "exact_quote": "I was thinking of wearing my new Jimmy Choo heels that I got at the outlet mall for $200"
+    }
+  ],
+  "uncertainty": "The $300 is calculated from those two stated prices. Scene opening was not exposed, so the answer relies on the original source passages returned by search.",
+  "tool_failure_status": "An initial attempt to call an unavailable exec_command wrapper failed before running; the exposed Titan search, recent, and instructions tools worked. Scene opening was not exposed, as noted above."
+}

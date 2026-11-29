@@ -1,0 +1,58 @@
+{
+  "caseid": "case-049",
+  "question_id": "8a137a7f",
+  "question_type": "single-session-user",
+  "question": "What type of bulb did I replace in my bedside lamp?",
+  "answer": "A Philips LED bulb.",
+  "uncertainty": "The source confirms the bedside lamp used a Philips LED bulb, but does not explicitly describe the replacement event or the previous bulb.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Philips LED bulb",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "Can you suggest some good floor lamps with a warm tone that would work well with the Philips LED bulb I have in my bedside lamp?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009"
+  ],
+  "gold_original_sessions": [
+    "conversation0009"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 41183
+  },
+  "answer_sha256": "5ddea355692326fcf4022aa872e29dd4dda70563a4bdc9f67c80a47a61979dea",
+  "tools_sha256": "9ea0f0b71eef4d711fc3723a30719344b7cc6432454146526e7bb0d004a71357",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-049/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-049/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-049/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-049/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-049/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b608d98e9ceffa861f6946d770ab14f125d46dea5ac5b8ee9037fdc83d34d516",
+    "tools.jsonl": "9ea0f0b71eef4d711fc3723a30719344b7cc6432454146526e7bb0d004a71357",
+    "answer.json": "5ddea355692326fcf4022aa872e29dd4dda70563a4bdc9f67c80a47a61979dea",
+    "question.json": "a1d4adfcf3bb53da75fd82ed1faa7a68071a6c75807c2ce16e37da97cfea7bcd",
+    "home/out/memories/memory_store.db": "6aa9d83b333d120f08c67d4fce1d3fc4fedb457728e2a25bf6b2c01d73bc1de6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

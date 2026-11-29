@@ -1,0 +1,8 @@
+{"type":"thread.started","thread_id":"01a1e379-2c5c-76b3-a8b8-8cec45f0f429"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52007ea918fb9-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5200f0d6a6ce7-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5201bc8a4197f-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5202c19a859a2-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"answer\": \"Friday.\",\n  \"uncertainty\": \"An earlier message on June 16 said Thursday, but later messages on June 30 said Friday, so Friday appears to be the updated schedule.\",\n  \"citations\": [\n    \"2023-06-16: “I have a cocktail-making class on Thursday.”\",\n    \"2023-06-30: “I have a cocktail-making class on Fridays”; later: “my class on Friday.”\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130095,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":427,"reasoning_output_tokens":312}}

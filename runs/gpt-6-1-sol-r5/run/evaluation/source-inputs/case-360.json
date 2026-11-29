@@ -1,0 +1,72 @@
+{
+  "caseid": "case-360",
+  "question_id": "gpt4_70e84552_abs",
+  "question_type": "temporal-reasoning",
+  "question": "Which task did I complete first, fixing the fence or purchasing three cows from Peter?",
+  "answer": "I can confirm that you fixed the fence three weeks before May 21, 2023, but I cannot determine which task came first because I found no evidence dating the purchase of three cows from Peter.",
+  "uncertainty": "The available cow discussion concerns a prospective new cow, not a confirmed purchase of three cows from Peter. It cannot establish the requested chronology.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned fixing the fence but did not mention purchasing cows from Peter.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0049:scene:e0049_0001",
+      "event_id": "e0049_0000",
+      "quote": "By the way, I just fixed that broken fence on the east side of my property three weeks ago, where my goats like to graze, and it's been a huge relief to have them safe and secure.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0005",
+      "event_id": "e0013_0004",
+      "quote": "I'm thinking of also offering some milk and cheese products if I can finalize the purchase of a new cow soon.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0049"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0049"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 5,
+    "scene": 3,
+    "recent": 0,
+    "chars": 96294
+  },
+  "answer_sha256": "337ee4b3dc97312e56b8eb23c363d5bb5c1f086f89c82295fdf62855a0b7b0e7",
+  "tools_sha256": "19bb02b8c9d51a07025defb6c7304584245a158d7868521710a06c1958392e4b",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-360/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-360/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-360/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-360/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-360/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2d2778528bf0718749e1c7005228504b81b05b2b0bf567d04613c1ddbca8b86b",
+    "tools.jsonl": "19bb02b8c9d51a07025defb6c7304584245a158d7868521710a06c1958392e4b",
+    "answer.json": "337ee4b3dc97312e56b8eb23c363d5bb5c1f086f89c82295fdf62855a0b7b0e7",
+    "question.json": "dcaf6846f745867d64a4184d025fc73155afcc91603438acc3ecfe34eaf925a5",
+    "home/out/memories/memory_store.db": "17895cbc2a0f680a779d02121458f1a97778515da14bbb0c212bf185fb6566e9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

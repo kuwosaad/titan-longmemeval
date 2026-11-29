@@ -1,0 +1,72 @@
+{
+  "caseid": "case-322",
+  "question_id": "gpt4_93159ced",
+  "question_type": "temporal-reasoning",
+  "question": "How long have I been working before I started my current job at NovaTech?",
+  "answer": "You had been working for approximately 4 years and 9 months before joining NovaTech: 9 years of professional experience minus about 4 years and 3 months at NovaTech.",
+  "uncertainty": "Calculated from your stated durations, so approximate; assumes the 9 years includes your NovaTech tenure.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 years and 9 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0002",
+      "quote": "I've been working professionally for 9 years",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0005",
+      "event_id": "e0000_0004",
+      "quote": "I've been working at NovaTech for about 4 years and 3 months now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 0,
+    "chars": 69878
+  },
+  "answer_sha256": "dfc252248ccd0f77e70bfbd19a43e45ca63aa4aed92e2d3e89b63edf13c1f961",
+  "tools_sha256": "b4881e83323cbced3d9cd4b311b4a60eed0a0eefbf103d054d0b1f7fd044f134",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-322/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-322/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-322/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-322/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-322/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "948e212a6343bc5aba8d36392684caf89d03b3933dd2ca37125717e9097df1d3",
+    "tools.jsonl": "b4881e83323cbced3d9cd4b311b4a60eed0a0eefbf103d054d0b1f7fd044f134",
+    "answer.json": "dfc252248ccd0f77e70bfbd19a43e45ca63aa4aed92e2d3e89b63edf13c1f961",
+    "question.json": "4644e54c1ce00c4802a5da4a0e187b955f468db68ee1a96f8617cff7eb59df41",
+    "home/out/memories/memory_store.db": "66a7b9ca9b3ced597441dec1bdb1ba813d1f317dd84f0d84eddcbb030397bd3e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

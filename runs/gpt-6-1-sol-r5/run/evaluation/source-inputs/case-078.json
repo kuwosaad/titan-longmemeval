@@ -1,0 +1,86 @@
+{
+  "caseid": "case-078",
+  "question_id": "gpt4_f2262a51",
+  "question_type": "multi-session",
+  "question": "How many different doctors did I visit?",
+  "answer": "You visited 3 different doctors: Dr. Patel (ENT specialist), Dr. Lee (dermatologist), and Dr. Smith (primary care physician).",
+  "uncertainty": "Count reflects the distinct doctors documented before the reference date; the colonoscopy consultation was discussed as a future appointment and was not counted.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I visited three different doctors: a primary care physician, an ENT specialist, and a dermatologist.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "I just got diagnosed with chronic sinusitis by an ENT specialist, Dr. Patel, and she prescribed a nasal spray.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "By the way, I just got back from a follow-up appointment with my dermatologist, Dr. Lee, to get a biopsy on a suspicious mole on my back, and thankfully it was benign.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "By the way, I recently had a UTI and was prescribed antibiotics by my primary care physician, Dr. Smith, so I'm not sure if that's still affecting me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0005",
+    "conversation0012"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0005",
+    "conversation0012"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 5
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 90320
+  },
+  "answer_sha256": "16efe4f2e014d0d3043a2c15f8bea93445328de77b5d6df3a377134dd05f9fc6",
+  "tools_sha256": "93c3dd149f06f3171b004e8ca0c4837d41e684808f325461ab0e91b965b79c9c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-078/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-078/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-078/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-078/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-078/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "72ef0cf60383e97cc2bf3f73b1483eb0b69912b00a8d181b683c662b7f2a75e7",
+    "tools.jsonl": "93c3dd149f06f3171b004e8ca0c4837d41e684808f325461ab0e91b965b79c9c",
+    "answer.json": "16efe4f2e014d0d3043a2c15f8bea93445328de77b5d6df3a377134dd05f9fc6",
+    "question.json": "d0f707103baba2172637f29654cbea114c49f3e6ba8d3a319d054fda279bade5",
+    "home/out/memories/memory_store.db": "fdd05f06f3fa77cecbbbc8a3fdb555cf6c658315f4473f829257f040f1541a0e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

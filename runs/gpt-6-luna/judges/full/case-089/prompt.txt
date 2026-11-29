@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. 
+
+Question: How many times did I bake something in the past two weeks?
+
+Correct Answer: 4
+
+Model Response: Likely 8 times: 5 are clearly tied to dates within the window, and 3 more depend on uncertain timing.
+
+Uncertainty: The 5 clearly date-anchored episodes are the baguette reported May 24, the sourdough bread reported May 24, the cookies reported May 28, and the cake and baguette reported May 30. The pie was mentioned in a May 20 scene but its baking date is unstated; the May 21 cake is only described as “recently”; and the other sourdough bake was on Tuesday before May 21 (May 16), whose time is unknown relative to the exact May 16 23:45 cutoff. Counting those three as in-window gives 8; the evidence does not pin down an exact rolling 14-day total.
+
+Is the model response correct? Answer yes or no only.

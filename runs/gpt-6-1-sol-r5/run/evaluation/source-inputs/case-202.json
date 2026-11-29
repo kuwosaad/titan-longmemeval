@@ -1,0 +1,72 @@
+{
+  "caseid": "case-202",
+  "question_id": "bb7c3b45",
+  "question_type": "multi-session",
+  "question": "How much did I save on the Jimmy Choo heels?",
+  "answer": "You saved $300 on the Jimmy Choo heels: $500 original retail price minus $200 paid, a 60% discount.",
+  "uncertainty": "Low; savings calculated from the user-stated purchase and original retail prices.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$300",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "I was thinking of wearing my new Jimmy Choo heels that I got at the outlet mall for $200",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "like Jimmy Choo heels, which I know originally retailed for $500.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13657
+  },
+  "answer_sha256": "6159ad278683af07d0b4bf0fa14cbe8a8ad36f1901c33ebce9bee522206ba1a9",
+  "tools_sha256": "8cffc07235ac93e271a11dd0957b8461e9388fdcae82b4a11282df4daad0ef08",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-202/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-202/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-202/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-202/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-202/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5860499176c5ad833a1c538c8d4177344974c91ecf40df2060350fd2d8d9d3e4",
+    "tools.jsonl": "8cffc07235ac93e271a11dd0957b8461e9388fdcae82b4a11282df4daad0ef08",
+    "answer.json": "6159ad278683af07d0b4bf0fa14cbe8a8ad36f1901c33ebce9bee522206ba1a9",
+    "question.json": "4682e1dc8504c4fab24f662e5c94aff394bf22bed7b46e4b8af7c85e4a021232",
+    "home/out/memories/memory_store.db": "c1737d1553696de2f551a953a0cbd5f657201a5c77ee7030976e106259b3c5ac"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37a-d253-7e33-adb7-052de18d8cc7"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522a2cd628fb2-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522ab2a028f8e-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522b59df2898a-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522c648938f8c-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522e1ec89c652-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"We settled on “Fissionator.”\",\"uncertainty\":null,\"citations\":[\"2023-05-30T17:19:00+00:00: You called “Fissionator” a really cool name and then continued discussing its design under that name.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":130540,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":327,"reasoning_output_tokens":255}}

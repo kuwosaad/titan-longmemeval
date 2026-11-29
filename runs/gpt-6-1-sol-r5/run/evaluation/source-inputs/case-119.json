@@ -1,0 +1,86 @@
+{
+  "caseid": "case-119",
+  "question_id": "2b8f3739",
+  "question_type": "multi-session",
+  "question": "What is the total amount of money I earned from selling my products at the markets?",
+  "answer": "You earned $495 in total from the reported market sales: $225 from homemade jam, $150 from 20 potted herb plants at $7.50 each, and $120 from fresh organic herbs.",
+  "uncertainty": "This is the total reported sales revenue; production costs were not provided, so net profit cannot be calculated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$495",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I just sold 15 jars of my homemade jam at the Homemade and Handmade Market on May 29th, earning $225.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I just sold 20 potted herb plants at the Summer Solstice Market for $7.5 each",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0046:scene:e0046_0001",
+      "event_id": "e0046_0000",
+      "quote": "I even sold 12 bunches of fresh organic herbs from my backyard garden at the farmers' market on May 15th, earning a total of $120.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0042",
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0042",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 65535
+  },
+  "answer_sha256": "7be052607493e6953d1a3019797a24b50ff17965c92eae9cb546fc68fc13afe8",
+  "tools_sha256": "9691f276f11ccbc6fa352e35eef2fe2886205a2938d4a1d5ecbf957cdc9d4073",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-119/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-119/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-119/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-119/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-119/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "20f656a7c30a664528de1b9de963b064448f8cf6c6012d3ca650fd9c6235cd7b",
+    "tools.jsonl": "9691f276f11ccbc6fa352e35eef2fe2886205a2938d4a1d5ecbf957cdc9d4073",
+    "answer.json": "7be052607493e6953d1a3019797a24b50ff17965c92eae9cb546fc68fc13afe8",
+    "question.json": "3f65feb79d9b3935e70ecc06ee22fa7922ba839cf0d0af3f221390388e7d364b",
+    "home/out/memories/memory_store.db": "97c0ee20162b573d202653544683d5895f389b89db0df470af1e759f2eea4b56"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

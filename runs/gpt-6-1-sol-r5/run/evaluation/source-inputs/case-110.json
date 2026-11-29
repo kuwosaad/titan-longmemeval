@@ -1,0 +1,86 @@
+{
+  "caseid": "case-110",
+  "question_id": "a9f6b44c",
+  "question_type": "multi-session",
+  "question": "How many bikes did I service or plan to service in March?",
+  "answer": "Two distinct bikes: your road bike, serviced at Pedal Power on March 10 (also receiving chain maintenance), and your commuter hybrid bike, whose front tire you planned to replace during March.",
+  "uncertainty": "The commuter tire replacement was planned, not confirmed completed. Another road-chain maintenance mention gives March 22 despite a March 20 capture date; that inconsistency does not affect the count of distinct bikes.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0007",
+      "event_id": "e0035_0006",
+      "quote": "I'm glad I got my road bike serviced at Pedal Power on March 10th, they replaced the worn-out brake pads and cables, and it's made a big difference in my rides.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I'm looking into getting a new tire for my commuter bike. I've been having some issues with the front tire, and I think it is time to replace it this month, before April comes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "By the way, my road bike has been running great since I cleaned and lubricated the chain on March 2nd - it's been shifting smoothly and quietly!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0017",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0017",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 92511
+  },
+  "answer_sha256": "a4520a9cdafaa4580f53d36de39ad8e771a6f44cd1817f376e07d71e270342a4",
+  "tools_sha256": "179303ca502205999291ecacfa859b697c887b862d5eae4e4f64f6c1b3e9cac1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-110/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-110/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-110/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-110/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-110/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bf52a3bf1f2b70e66fa390b676f1db919e0a15ac23df3ad1ae20063f0f5f1d84",
+    "tools.jsonl": "179303ca502205999291ecacfa859b697c887b862d5eae4e4f64f6c1b3e9cac1",
+    "answer.json": "a4520a9cdafaa4580f53d36de39ad8e771a6f44cd1817f376e07d71e270342a4",
+    "question.json": "63401fd54d2060139d1f575c63dad8ae1fdd4cf513d56f0e690cc9404247ac95",
+    "home/out/memories/memory_store.db": "e1d66291cae630c09cd93f4183bf494225a87835edfc5c2a5389b0dd07d284aa"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

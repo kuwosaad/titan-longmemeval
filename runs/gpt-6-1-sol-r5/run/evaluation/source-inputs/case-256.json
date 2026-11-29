@@ -1,0 +1,72 @@
+{
+  "caseid": "case-256",
+  "question_id": "gpt4_1e4a8aeb",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I attended the gardening workshop and the day I planted the tomato saplings?",
+  "answer": "6 days passed, from April 15, 2023 (gardening workshop) to April 21, 2023 (planting tomato saplings).",
+  "uncertainty": "None material; both events were reported as occurring today in scenes recorded April 15 and April 21, respectively.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "6 days. 7 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "By the way, I attended a gardening workshop in my neighborhood today where I learned about companion planting and crop rotation, and it's been really helpful in planning my garden layout.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I just planted 12 new tomato saplings today and I'm excited to see them grow.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13651
+  },
+  "answer_sha256": "5407988e7b4dd83fdaf7e169708241d26e1fb02839c071a101369fa728b3e85d",
+  "tools_sha256": "348ca9510cb9ad2137d63fe8683be344e9e6ece2a7d65c5c1bb65c31af0ffba9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-256/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-256/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-256/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-256/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-256/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "87aba22726bafdad351f681d658be670c7e697ca792acf3b9912b5aefa7e4917",
+    "tools.jsonl": "348ca9510cb9ad2137d63fe8683be344e9e6ece2a7d65c5c1bb65c31af0ffba9",
+    "answer.json": "5407988e7b4dd83fdaf7e169708241d26e1fb02839c071a101369fa728b3e85d",
+    "question.json": "29dbb19b106e23588988947d985bb6a285b3ec7d4d531a12792ccd309b28d392",
+    "home/out/memories/memory_store.db": "8836e7319ef8950ffa97aab91f10c12bfadf136b22c9e0e53ac37b052aaedb5b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

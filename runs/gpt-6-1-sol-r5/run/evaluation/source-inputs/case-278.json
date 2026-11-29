@@ -1,0 +1,58 @@
+{
+  "caseid": "case-278",
+  "question_id": "gpt4_7ddcf75f",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I go on a whitewater rafting trip in the Oregon mountains?",
+  "answer": "3 days ago, on June 17, 2023.",
+  "uncertainty": "Low; the statement was recorded June 17, 2023 and says the trip happened today. June 20 minus June 17 is 3 calendar days.",
+  "tool_failure_status": "None.",
+  "gold_answer": "3 days ago. 4 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "By the way, I just got back from an amazing whitewater rafting trip in the Oregon mountains with a group of coworkers today, and I wish I had a waterproof camera to capture some of the thrilling moments on the river.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10210
+  },
+  "answer_sha256": "61deff805765388bc995eb616a9b2cafed8d0fcfd6bf398c0e77adbd4916acc8",
+  "tools_sha256": "826c8becb6412bddf14bfa6847eaf929d9ad042f190c9cd518615b70691700f7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-278/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-278/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-278/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-278/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-278/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "240ecb5ae5676e9d8a492be6073818975d1f8edf80eca332ec6535b2c31c6355",
+    "tools.jsonl": "826c8becb6412bddf14bfa6847eaf929d9ad042f190c9cd518615b70691700f7",
+    "answer.json": "61deff805765388bc995eb616a9b2cafed8d0fcfd6bf398c0e77adbd4916acc8",
+    "question.json": "bb41b4b3bc1bdf061810cc1e6f09f557f671af1a5ff90683c529d3cc7c3f1aec",
+    "home/out/memories/memory_store.db": "846a74cf5ccadc8a01894b9b059246583cc0267e511dfc7ea3eb57d508469240"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

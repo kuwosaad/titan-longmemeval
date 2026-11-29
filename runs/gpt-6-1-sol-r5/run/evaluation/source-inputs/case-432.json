@@ -1,0 +1,71 @@
+{
+  "caseid": "case-432",
+  "question_id": "5c40ec5b",
+  "question_type": "knowledge-update",
+  "question": "How many times have I met up with Alex from Germany?",
+  "answer": "Twice, according to your latest explicit count. The planned Berlin meetup was not confirmed as completed.",
+  "uncertainty": "The count is explicitly confirmed on September 30, 2023; no later completed meetup was found before the October 30 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "We've met up twice.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0050:scene:e0050_0001",
+      "event_id": "e0050_0000",
+      "quote": "I've got a friend Alex from there who I met at a music festival, and we've met up twice already - he's really cool.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0050:scene:e0050_0009",
+      "event_id": "e0050_0008",
+      "quote": "I'm also planning to meet up with my friend Alex from Germany while I'm in Berlin, we've met up twice before and it'll be great to catch up with him again.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0050"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0050"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30714
+  },
+  "answer_sha256": "4a91a8643f444716029871e9b466a1bb1487eb33dedad294d40a96fd6c9d7ea3",
+  "tools_sha256": "9311addcfb9b7df416e19699520e71bd77c52b0cbd94ec6545a09aa215c4777a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-432/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-432/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-432/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-432/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-432/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7470c31503456bfff3c7070a9a88fd3e40ceb33dfe14c61728477b8af7a28e59",
+    "tools.jsonl": "9311addcfb9b7df416e19699520e71bd77c52b0cbd94ec6545a09aa215c4777a",
+    "answer.json": "4a91a8643f444716029871e9b466a1bb1487eb33dedad294d40a96fd6c9d7ea3",
+    "question.json": "8df15842c4f874cebe70c901a65a0ad4cb53108f9764bef63638b8e53af90d0c",
+    "home/out/memories/memory_store.db": "5f20f8abf78b0f828f9b734292d62e84203f0064b4b32217d1d6833de6465d1b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

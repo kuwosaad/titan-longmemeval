@@ -1,0 +1,72 @@
+{
+  "caseid": "case-259",
+  "question_id": "gpt4_61e13b3c",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks passed between the time I sold homemade baked goods at the Farmers' Market for the last time and the time I participated in the Spring Fling Market?",
+  "answer": "About 3 weeks passed—22 days, or 3 weeks and 1 day—from February 26, 2023, to March 20, 2023.",
+  "uncertainty": "Dates are inferred from 'today' in the February 26 conversation and 'yesterday' in the March 21 conversation. February 26 is the latest Farmers' Market baked-goods sale found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "By the way, today I sold homemade baked goods like muffins, scones, and cookies at the Farmers' Market, and I'm thinking of increasing my prices slightly for the next event.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I had a great conversation with a local boutique owner at the Spring Fling Market at the downtown park yesterday, where I was selling my handmade jewelry and candles.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0031",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0031",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 40699
+  },
+  "answer_sha256": "a3c6f986fd8d28e447a2e76dba8f8345b2cc4717d924f90aebab444132d25972",
+  "tools_sha256": "21affc0a8103b94db8488e6270d6bcccc093aa4a130d5e4d2e61e1cd4d3fcccb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-259/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-259/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-259/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-259/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-259/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d2cb0ea50a4e10ef683a32bc34c25369ec128af6998919bda35ba7f44f6d0f22",
+    "tools.jsonl": "21affc0a8103b94db8488e6270d6bcccc093aa4a130d5e4d2e61e1cd4d3fcccb",
+    "answer.json": "a3c6f986fd8d28e447a2e76dba8f8345b2cc4717d924f90aebab444132d25972",
+    "question.json": "b3fcc16a9dc15e9ef10cfa48db69f21af5d3c5521024422ee59fddc2bf0f1c4b",
+    "home/out/memories/memory_store.db": "e1ee5591fa28a21e32589c4044c15426ef9362b54b18a34d215c8fad65489d34"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-416",
+  "question_id": "0ddfec37",
+  "question_type": "knowledge-update",
+  "question": "How many autographed baseballs have I added to my collection in the first three months of collection?",
+  "answer": "You added 15 autographed baseballs in your first three months of collecting.",
+  "uncertainty": "None; the user explicitly stated the count and three-month period.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "15",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "that's 15 autographed baseballs since I started collecting three months ago!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9161
+  },
+  "answer_sha256": "330fa9f9b81ea2ec0f70fab0fb4f39e504cd0fa5675d4a7592ea725ee94f1e91",
+  "tools_sha256": "554996e16da53cd57657c72ecfdb0ab819cb4630237efba69f37b15a70c30141",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-416/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-416/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-416/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-416/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-416/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "180d5a49128694c2e8eeff9601eb0b705746616cf559a00fafed1b8f3f150455",
+    "tools.jsonl": "554996e16da53cd57657c72ecfdb0ab819cb4630237efba69f37b15a70c30141",
+    "answer.json": "330fa9f9b81ea2ec0f70fab0fb4f39e504cd0fa5675d4a7592ea725ee94f1e91",
+    "question.json": "18cd46465a124dd49d5a37d3ae1ce9065b731a59a72cc4315aa58893dd0984ed",
+    "home/out/memories/memory_store.db": "9b238ab8172a115bbd11ef341d8da74f257ca235e2455b23b414ddbebe81ee1e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

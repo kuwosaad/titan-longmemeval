@@ -1,0 +1,58 @@
+{
+  "caseid": "case-145",
+  "question_id": "09d032c9",
+  "question_type": "single-session-preference",
+  "question": "I've been having trouble with the battery life on my phone lately. Any tips?",
+  "answer": "Start by checking Settings → Battery to see which apps use the most power. Turn on battery saver, lower screen brightness, shorten the screen timeout, and limit background activity or location access for apps that don't need it. Restart your phone and update its software and apps. If it still drains quickly while idle, check battery health or have the battery assessed. You mentioned recently buying a portable power bank, so keep that charged for backup while you investigate. What phone model do you have, and does it drain mainly during use or while idle?",
+  "uncertainty": "The retrieved history confirms ownership of charging accessories but does not establish the phone model, battery health, or cause of the drain. The troubleshooting steps are general advice, not a diagnosis.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that build upon their previous mention of purchasing a portable power bank, such as suggestions on how to optimize its use, like ensuring it's fully charged before use. They might also appreciate tips on utilizing battery-saving features on their phone. The user may not prefer responses that suggest alternative solutions or unrelated advice.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I'm looking for some advice on the best way to organize my tech accessories, like my new portable power bank and wireless charging pad, when I'm traveling.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 48724
+  },
+  "answer_sha256": "b4229c6489b7f44ba6210d01d2a994c6b3061a5a8c0d329569cb3b04cd28d26c",
+  "tools_sha256": "f06a94c8c0d9aba5a0ee5c2e8867c969b7131b01cbf47b849299da3558f05662",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-145/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-145/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-145/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-145/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-145/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "75e94aac3946ed9c1bcde6d93ae6f81aab149f31a963c79f5c45b35dece7091b",
+    "tools.jsonl": "f06a94c8c0d9aba5a0ee5c2e8867c969b7131b01cbf47b849299da3558f05662",
+    "answer.json": "b4229c6489b7f44ba6210d01d2a994c6b3061a5a8c0d329569cb3b04cd28d26c",
+    "question.json": "de96b9df659301c206d58519b17ebe3e86961497ff8cdf4294fd9b77546a0a3a",
+    "home/out/memories/memory_store.db": "a1a835cf4cb6731596c99e3217be963ed581d5287239ec0e94f5c6bbcc02fc90"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

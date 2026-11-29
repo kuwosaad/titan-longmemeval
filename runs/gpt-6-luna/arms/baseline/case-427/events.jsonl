@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e377-f754-7193-8e6f-6389777ffca6"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e106fbe8f94-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e18db218fb2-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e233cd7597b-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e365a5d1f8f-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e506fb08fb9-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Your previous goal was to reach level 100 in Apex Legends before the end of the year.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-06-16T04:38:00+00:00\",\n      \"quote\": \"I'm determined to reach level 100 before the end of the year.\"\n    },\n    {\n      \"timestamp\": \"2023-09-30T15:46:00+00:00\",\n      \"quote\": \"my current goal is to reach level 150\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":128726,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":458,"reasoning_output_tokens":316}}

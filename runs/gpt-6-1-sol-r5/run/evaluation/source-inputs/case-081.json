@@ -1,0 +1,98 @@
+{
+  "caseid": "case-081",
+  "question_id": "gpt4_a56e767c",
+  "question_type": "multi-session",
+  "question": "How many movie festivals that I attended?",
+  "answer": "You attended 4 movie festivals: Austin Film Festival, Seattle International Film Festival, Portland Film Festival, and AFI Fest in Los Angeles.",
+  "uncertainty": "Four distinct festivals are supported by the recorded conversations before the reference date; this counts participation and volunteering as attendance.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I attended four movie festivals.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "I recently participated in the 48-hour film challenge at the Austin Film Festival, where my team and I had to write, shoot, and edit a short film within 48 hours",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "I got to discuss the unique narrative structure of \"The Weight of Water\" with the director himself at a Q&A session after the screening at the Seattle International Film Festival",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I even volunteered at the Portland Film Festival, where I helped with event coordination and got to meet some industry professionals.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I just got back from AFI Fest in LA, where I attended a screening of \"Joker\" and got to see Todd Phillips and Joaquin Phoenix during the Q&A session",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0029",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0029",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 6
+  },
+  "usage": {
+    "search": 5,
+    "scene": 6,
+    "recent": 0,
+    "chars": 139263
+  },
+  "answer_sha256": "d29fcbc56219733a16087235a8338a87673b8735b89883c738224e337d71d38c",
+  "tools_sha256": "09ee0519d8f15e13b8507c76290ebace509146cc2cc2152094e42a9d3ccdf19e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-081/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-081/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-081/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-081/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-081/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "09d395b2a4c016a6d7f7997a60707e095ac112a748e7bed580476da7c20351f9",
+    "tools.jsonl": "09ee0519d8f15e13b8507c76290ebace509146cc2cc2152094e42a9d3ccdf19e",
+    "answer.json": "d29fcbc56219733a16087235a8338a87673b8735b89883c738224e337d71d38c",
+    "question.json": "21e6d3d66519d46fc2e150e17b04e92e7d96c42dbe0945cf733ceeb35301aa68",
+    "home/out/memories/memory_store.db": "d2c843faf1b85f20915795a350f5cbcff77bceefd832199261d5fb00847eb0c4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-198",
+  "question_id": "6c49646a",
+  "question_type": "multi-session",
+  "question": "What is the total distance I covered in my four road trips?",
+  "answer": "You covered 3,000 miles in total across your four road trips: 1,800 miles across Durango, Breckenridge, and Santa Fe, plus 1,200 miles on your Yellowstone trip.",
+  "uncertainty": "None material; total calculated as 1,800 + 1,200 miles.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3,000 miles",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0009",
+      "event_id": "e0017_0008",
+      "quote": "Since I've covered a total of 1,800 miles on my recent three road trips, including a solo trip to Durango, a weekend trip to Breckenridge, and a family trip to Santa Fe",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just got back from an amazing 4-day trip to Yellowstone National Park with my family last month, where we covered a total of 1,200 miles.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0017",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 23525
+  },
+  "answer_sha256": "7c39c10420bf90f80feb373465b06638122bc9f225c079d5a9e3799407a2b287",
+  "tools_sha256": "45f86b59dbcca707195e109f2577117e51357d2df2fc4aac0a182256443e7924",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-198/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-198/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-198/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-198/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-198/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "73b0f9dcbdab9ac5feb6036f8771d7d2b872890c498cfdfbfb7a369674918d6a",
+    "tools.jsonl": "45f86b59dbcca707195e109f2577117e51357d2df2fc4aac0a182256443e7924",
+    "answer.json": "7c39c10420bf90f80feb373465b06638122bc9f225c079d5a9e3799407a2b287",
+    "question.json": "20ada7fab97c0b9cbddf1fade4172f1abee059516905c2ade7bf1f109b53c300",
+    "home/out/memories/memory_store.db": "97befabc2568f8ed95b7770f41675fd64428da8afd87b17feb82546f86edc681"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

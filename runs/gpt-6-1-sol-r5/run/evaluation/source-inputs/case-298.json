@@ -1,0 +1,59 @@
+{
+  "caseid": "case-298",
+  "question_id": "9a707b82",
+  "question_type": "temporal-reasoning",
+  "question": "I mentioned cooking something for my friend a couple of days ago. What was it?",
+  "answer": "You baked a chocolate cake for your friend's birthday party, using espresso powder to intensify the chocolate flavor.",
+  "uncertainty": "Low; directly stated in the April 10 conversation, two days before the reference date.",
+  "tool_failure_status": "No tool failures; one broad search output was truncated, but the cited source event was read in full.",
+  "gold_answer": "a chocolate cake",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "quote": "By the way, I just baked a chocolate cake for my friend's birthday party last weekend that turned out amazing. It was a new recipe I found online that used espresso powder to intensify the chocolate flavor.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0012"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 56422
+  },
+  "answer_sha256": "81b584011640139bd79a97183cbda12f5ec90aea11d57c26daea97e45b1f1b44",
+  "tools_sha256": "117312d4c5f9a9d3d3b05c94aa54e16b4b919cf744dbd0826793779d4bf67ddc",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-298/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-298/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-298/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-298/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-298/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "aeeadbb794caecdd9d041267af25540dd4ddbecdaead6762eb35a2a446194ea3",
+    "tools.jsonl": "117312d4c5f9a9d3d3b05c94aa54e16b4b919cf744dbd0826793779d4bf67ddc",
+    "answer.json": "81b584011640139bd79a97183cbda12f5ec90aea11d57c26daea97e45b1f1b44",
+    "question.json": "cf4c51e9501f55721187b136defd42954ab39abd441da8a05ebe2e18c0a87a22",
+    "home/out/memories/memory_store.db": "c5888bf6770502cac282971a0f946f8a0f854f9f6f770f46199061800ff0e6c4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

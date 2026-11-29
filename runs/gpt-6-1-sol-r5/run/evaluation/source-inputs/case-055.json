@@ -1,0 +1,58 @@
+{
+  "caseid": "case-055",
+  "question_id": "4100d0a0",
+  "question_type": "single-session-user",
+  "question": "What is my ethnicity?",
+  "answer": "Your ethnicity is mixed Irish and Italian.",
+  "uncertainty": "None; explicitly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "A mix of Irish and Italian",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0049:scene:e0049_0003",
+      "event_id": "e0049_0002",
+      "quote": "it's interesting to consider how my mixed ethnicity - Irish and Italian - has shaped my upbringing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0049"
+  ],
+  "gold_original_sessions": [
+    "conversation0049"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10899
+  },
+  "answer_sha256": "d6cad7c4dfb963b66f2b7adfd077a59abc1902d3a1eba10b09afbf48a131b398",
+  "tools_sha256": "6c2d5af69f302cc013d99cdfe2461ed7c20fd6fb45dc1925c798b28b15558553",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-055/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-055/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-055/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-055/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-055/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "64b94bc8931e0a13009fb96cd6900d4a114a6399d0c23a418d0b2bf72d55ae00",
+    "tools.jsonl": "6c2d5af69f302cc013d99cdfe2461ed7c20fd6fb45dc1925c798b28b15558553",
+    "answer.json": "d6cad7c4dfb963b66f2b7adfd077a59abc1902d3a1eba10b09afbf48a131b398",
+    "question.json": "8c52a783dcfab93bfcc08a0d9f0b34c97d62d47a3293afbc2c53ec8db1c7b34f",
+    "home/out/memories/memory_store.db": "43bc5fbc15250ca0a77bc003132857f5ede01768041f7719e7282c8a24e7b4ad"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

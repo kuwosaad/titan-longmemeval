@@ -1,0 +1,59 @@
+{
+  "caseid": "case-305",
+  "question_id": "gpt4_68e94288",
+  "question_type": "temporal-reasoning",
+  "question": "What was the social media activity I participated 5 days ago?",
+  "answer": "You participated in the #PlankChallenge social media challenge on March 15, 2023, five days before the reference date.",
+  "uncertainty": "None material; the user stated 'today' in the conversation recorded March 15, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You participated in a social media challenge called #PlankChallenge.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I participated in a social media challenge called #PlankChallenge today, and it was a great way to stay motivated!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0031",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 15499
+  },
+  "answer_sha256": "a2a9df1ef8fe339e11e49f21864c212e58f391b7aa8a9880d095734acd5cc1e6",
+  "tools_sha256": "db1556b315701973871635b044325aa324bd559a6bf3e8bb42afe825582ccc56",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-305/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-305/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-305/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-305/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-305/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "78092f6ac0815c38804504ffc9c4fa368033c6bf1f6b791c1430fa6d5a2d8c93",
+    "tools.jsonl": "db1556b315701973871635b044325aa324bd559a6bf3e8bb42afe825582ccc56",
+    "answer.json": "a2a9df1ef8fe339e11e49f21864c212e58f391b7aa8a9880d095734acd5cc1e6",
+    "question.json": "6c26d1005ef118ffb480d7bde28a15e265ad45a0f752b7b980a72ab7766c9f1f",
+    "home/out/memories/memory_store.db": "e2a66d10a3a48fc1bc07bf74f7671f1628175bf89bfdab42c5f7a6b543f98139"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

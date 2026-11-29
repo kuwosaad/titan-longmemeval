@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which event happened first, my participation in the #PlankChallenge or my post about vegan chili recipe?
+
+Correct Answer: You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.
+
+Model Response: Your post about the vegan chili recipe happened first. You said on March 10 that you shared it “yesterday,” while you said on March 15 that you participated in the #PlankChallenge “today.”
+
+Uncertainty: The chili post’s March 9 date is inferred from “yesterday”; its exact date wasn’t stated directly.
+
+Is the model response correct? Answer yes or no only.

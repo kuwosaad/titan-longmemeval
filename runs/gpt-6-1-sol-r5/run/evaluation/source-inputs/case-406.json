@@ -1,0 +1,59 @@
+{
+  "caseid": "case-406",
+  "question_id": "0e4e4c46",
+  "question_type": "knowledge-update",
+  "question": "What is my current highest score in Ticket to Ride?",
+  "answer": "Your current highest score in Ticket to Ride is 132 points.",
+  "uncertainty": "The latest explicit high score found was reported on May 25, 2023; no later update was found through the June 10 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "132 points",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0048:scene:e0048_0009",
+      "event_id": "e0048_0008",
+      "quote": "I just got my highest score in Ticket to Ride - 132 points!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0048"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0048"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 32465
+  },
+  "answer_sha256": "0813fc4ddb34bca2ff791694ab5102e0334ee15653ff3043ba7fc8578878930d",
+  "tools_sha256": "454adef79c452cf3b28cdbd2d0a83da02a483e4e8ce386a079db61ead01d8cba",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-406/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-406/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-406/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-406/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-406/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3709ef624e7cd96d3075741888985c4275749c9fe9099eeb891e1c4458d589da",
+    "tools.jsonl": "454adef79c452cf3b28cdbd2d0a83da02a483e4e8ce386a079db61ead01d8cba",
+    "answer.json": "0813fc4ddb34bca2ff791694ab5102e0334ee15653ff3043ba7fc8578878930d",
+    "question.json": "da675130bcc48ed2c86f6ca060252c9d01ac62f197d9c2299621bc9005e70606",
+    "home/out/memories/memory_store.db": "79dd6de7c650530c443c50627cc9cca1071c8608664c1692011efb8f3c82fca9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

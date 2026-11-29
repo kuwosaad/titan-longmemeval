@@ -1,0 +1,72 @@
+{
+  "caseid": "case-226",
+  "question_id": "21d02d0d",
+  "question_type": "multi-session",
+  "question": "How many fun runs did I miss in March due to work commitments?",
+  "answer": "You missed two fun runs in March due to work commitments: March 5 and March 26.",
+  "uncertainty": "Two distinct missed fun runs are documented; no additional March fun-run absences were found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, I've been active in the running community and was able to attend most of the weekly 5K fun runs at the local park, except for the run on March 5th when I had to miss due to work commitments.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0001",
+      "event_id": "e0003_0000",
+      "quote": "By the way, I've been pretty busy with work lately and missed a few events, including a 5K fun run on March 26th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0003",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0003",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 36195
+  },
+  "answer_sha256": "17454023c31021d668661b8db95d288b3b4e9c1d703531dc0971b957725eebab",
+  "tools_sha256": "d61a14ebe4c2a439f9b7527ac4be7929b51e885812bac0e383d99e541022290a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-226/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-226/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-226/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-226/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-226/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "43850cbd3e1c7cc760d4a08d0e19d96f20b9b11dba05cbd0817092980c61b3c6",
+    "tools.jsonl": "d61a14ebe4c2a439f9b7527ac4be7929b51e885812bac0e383d99e541022290a",
+    "answer.json": "17454023c31021d668661b8db95d288b3b4e9c1d703531dc0971b957725eebab",
+    "question.json": "8104eaaa3cdc0872b898c7cbe5fa416c4d8e89349a35a8dfb1aac1c70247aa05",
+    "home/out/memories/memory_store.db": "fbaa09c3238bd71382903375f82df134fc835a39c2f77294b10ea3e6308c7169"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

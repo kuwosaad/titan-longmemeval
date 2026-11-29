@@ -1,0 +1,84 @@
+{
+  "caseid": "case-116",
+  "question_id": "edced276",
+  "question_type": "multi-session",
+  "question": "How many days did I spend in total traveling in Hawaii and in New York City?",
+  "answer": "15 days total: 10 days in Hawaii and 5 days in New York City.",
+  "uncertainty": "Low. The Hawaii duration is stated as 'the 10-day' in the immediate follow-up about the completed family trip.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "15 days",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "By the way, I just got back from an amazing island-hopping trip to Hawaii with my family and it got me thinking about this.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0003",
+      "event_id": "e0020_0002",
+      "quote": "With my family, we had to plan everything out for the 10-day so far in advance, and it was hard to make changes on the fly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "By the way, I recently got back from a solo trip to New York City for five days and I was able to save a lot by staying at a hostel and eating at local cafes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0020"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0020"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 35915
+  },
+  "answer_sha256": "e03e931efed35537228d8cf2fe6910e1adcabd8d0a7bec73b2ab089439867312",
+  "tools_sha256": "50c32495ceeb0fe7d2e8a8687e9643f7db056b9d8a245a281e56d3125d89d84f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-116/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-116/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-116/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-116/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-116/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fdcbf454f817efac331d0721db81e2b98405937303e2fe8253fd81d972791431",
+    "tools.jsonl": "50c32495ceeb0fe7d2e8a8687e9643f7db056b9d8a245a281e56d3125d89d84f",
+    "answer.json": "e03e931efed35537228d8cf2fe6910e1adcabd8d0a7bec73b2ab089439867312",
+    "question.json": "53a1b7e47f7823400ec54203268aaa936cde0e76ccb5acd94e374bb683291a6a",
+    "home/out/memories/memory_store.db": "3fdf4e219fef47bc280b84b463b3f6db2fab6c883385336072dc664b3abd7bbe"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

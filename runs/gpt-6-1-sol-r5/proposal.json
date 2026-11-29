@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-11-13T14:20:19.647881+00:00",
+  "state": "focused_implementation_and_preparation_only",
+  "prior_round": "<workspace>/titan-repair-round4",
+  "prior_rubric": 475,
+  "prior_strict_frame_rubric": 474,
+  "target_correct": 488,
+  "denominator": 500,
+  "scope": "Preserve the existing reserved original-source lane across compact/brief display budgets; keep R4 workflow, save prompt, embeddings, reader and grading protocols. No new feature or answer-specific heuristic.",
+  "mechanism_evidence": [
+    "../titan-repair-next-review/sol/mechanism-review.md",
+    "../titan-repair-next-review/sol/compact-baseline.json"
+  ],
+  "candidate_changes": [
+    "Brief source selection under existing item and character budgets; exact implementation pending independent review."
+  ],
+  "excluded_changes": [
+    "Astra candidate workflow is archived for hypothesis testing, not selected.",
+    "Session-qualified event dedup fix has no demonstrated R4 incidence; retained separately, excluded from R5."
+  ],
+  "selected_cases": [],
+  "selected_scenes": [],
+  "save_calls_authorized": 0,
+  "save_rationale": "No additional causal extraction omission found among current misses. Preserve prior memories and original scenes; do not duplicate available facts.",
+  "reader_policy": "One original fresh Sol/high attempt per case; no quality reruns or answer-conditioned final choice. Declare canonical original terminal delivery policy before any dispatch and report strict original-frame sensitivity.",
+  "gate_before_full_run": [
+    "Generic failing baseline plus passing treatment and negative controls.",
+    "Independent Sol/Astra review of exact implementation.",
+    "Focused and shared-contract tests pass.",
+    "Isolated500stores rows/scenes identical to finalR4; copied histories/questions unchanged.",
+    "Code, prompts, stores, native delivery rules and grading frozen."
+  ],
+  "claim_limits": [
+    "No promise of488; six clear evidence-use misses alone cannot bridge target.",
+    "Targeted development, not heldout.",
+    "Availability repair does not establish causal answer recovery.",
+    "Keep all regressions and full500 denominator."
+  ],
+  "prior_final_integrity_sha256": "5b74ef832c551792506ef0827c926245881e0808c110a2d1fdb06757bbd675ad"
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-470",
+  "question_id": "1b9b7252",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about mindfulness techniques. You mentioned some great resources for guided imagery exercises, can you remind me of the website that had free exercises like 'The Mountain Meditation' and 'The Body Scan Meditation'?",
+  "answer": "The website was Mindful.org (https://www.mindful.org/).",
+  "uncertainty": "The prior recommendation is confirmed; current website availability was not checked.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Mindful.org.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0003",
+      "quote": "2. Mindful.org: This website includes guided imagery exercises that you can use for free, such as \"The Mountain Meditation\" and \"The Body Scan Meditation.\"",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9404
+  },
+  "answer_sha256": "8ea661f348654b1d531ebd6f51d698f73bf0e88a80993b55423d8cee49e5ec94",
+  "tools_sha256": "164a80e4ddc99230264c34a1ce986ee234ba44db4c72b6c149843fe7bbc6c320",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-470/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-470/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-470/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-470/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-470/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c9c4d523c129e85c34021cb18df70d3c3d1ab1333c67986668b4b6e4962b29b2",
+    "tools.jsonl": "164a80e4ddc99230264c34a1ce986ee234ba44db4c72b6c149843fe7bbc6c320",
+    "answer.json": "8ea661f348654b1d531ebd6f51d698f73bf0e88a80993b55423d8cee49e5ec94",
+    "question.json": "0fb22acc7b4c4477497f3fc4e3556582c4a69de31270a80707fe940b508bfa02",
+    "home/out/memories/memory_store.db": "55a58446ee3616a14c92df0be2660312ff29262a1201611d170e47b2dbffcc7f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

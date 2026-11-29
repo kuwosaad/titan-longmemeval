@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-da8e-7730-8ec1-5899f1be6492"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5211bcb2ae063-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52124d9e28fb3-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5213109aa59e8-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521422d6fd220-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5215e9b638fbf-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"5 online courses total: 3 on Coursera and 2 on edX.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-23T14:39:00+00:00\",\n      \"quote\": \"I've completed three courses on Coursera.\"\n    },\n    {\n      \"timestamp\": \"2023-05-30T10:29:00+00:00\",\n      \"quote\": \"I've completed two courses on edX so far.\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130971,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":425,"reasoning_output_tokens":291}}

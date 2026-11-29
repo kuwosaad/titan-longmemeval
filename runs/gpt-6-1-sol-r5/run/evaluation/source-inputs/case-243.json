@@ -1,0 +1,72 @@
+{
+  "caseid": "case-243",
+  "question_id": "gpt4_1d4ab0c9",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I started watering my herb garden and the day I harvested my first batch of fresh herbs?",
+  "answer": "24 days passed, from March 22, 2023, to April 15, 2023.",
+  "uncertainty": "Low; both events were stated as happening today, with source dates March 22 and April 15, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "24 days. 25 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "By the way, I started watering my herb garden every morning today, and I'm excited to see them grow.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I'm excited to use them in different dishes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13437
+  },
+  "answer_sha256": "d87cdb3544faf503600dcb824cf40be73edc50dc6dfe1e2336787ec971ee4cb3",
+  "tools_sha256": "e6807df345cf14343aa06241da0582d14f7bd5106a5f34ea8a66c28a78a0d045",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-243/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-243/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-243/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-243/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-243/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0a4299bb5cf14df05d1d822e616910d226c25e59f51c6b12057dd08022e8d4ff",
+    "tools.jsonl": "e6807df345cf14343aa06241da0582d14f7bd5106a5f34ea8a66c28a78a0d045",
+    "answer.json": "d87cdb3544faf503600dcb824cf40be73edc50dc6dfe1e2336787ec971ee4cb3",
+    "question.json": "84b80a62e0475beab528f9899c2f8331a20df814337f3e17b0c4021e9f50df34",
+    "home/out/memories/memory_store.db": "3f75cce2a57f848d2cd86b6d521ffd94e172ea8436c2ac6629350e21fee8ee6e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

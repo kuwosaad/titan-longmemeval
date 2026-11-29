@@ -1,0 +1,59 @@
+{
+  "caseid": "case-368",
+  "question_id": "830ce83f",
+  "question_type": "knowledge-update",
+  "question": "Where did Rachel move to after her recent relocation?",
+  "answer": "Rachel moved back to the suburbs.",
+  "uncertainty": "The specific suburb was not named in the source statement.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "the suburbs",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "My friend Rachel actually just moved back to the suburbs again",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0031",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 20103
+  },
+  "answer_sha256": "2b59a7a70838f22521316ec94a3838adf4682bb71470fcb3b5ca7a6d698ff22e",
+  "tools_sha256": "0b3d75b0522a6d23950d7bc43df403a02e1617da83e875c2d55d5adbbb06ca35",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-368/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-368/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-368/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-368/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-368/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "089d96404d4e706ea9f53616ca3804e01796015d24646557923ec7565b84b43d",
+    "tools.jsonl": "0b3d75b0522a6d23950d7bc43df403a02e1617da83e875c2d55d5adbbb06ca35",
+    "answer.json": "2b59a7a70838f22521316ec94a3838adf4682bb71470fcb3b5ca7a6d698ff22e",
+    "question.json": "9e99f4ccc79739e1daccfec38d976f3096224a727af1acfa806e6f5df4900890",
+    "home/out/memories/memory_store.db": "513a12db4f2b60b965dc7c5bd35af167e0bfb4b56adee038f992ac53464ae535"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,22 @@
+{
+  "answer": "I can’t determine Rachel’s age when you get married from the available evidence: neither Rachel’s age nor your marriage timing is stated.",
+  "citations": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "exact_quote": "my friend Rachel's getting married next year, and it's got me thinking about my own life goals."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "exact_quote": "I'm 32 now, and I've been noticing some signs of aging on my skin."
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0009",
+      "event_id": "e0009_0008",
+      "exact_quote": "As someone who's 32, I want to make sure I'm taking the right steps to achieve my career goals before I turn 35."
+    }
+  ],
+  "uncertainty": "The age-35 statement is about career goals, not a marriage plan. Without Rachel’s age and your intended wedding timing, her age then can’t be calculated.",
+  "tool_failure_status": "An initial attempt to call unavailable tools.exec_command failed with a TypeError before any command ran. Subsequent case-bound MCP searches, scene reads, and recent-memory lookup succeeded."
+}

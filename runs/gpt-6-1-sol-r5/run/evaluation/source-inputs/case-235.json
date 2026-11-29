@@ -1,0 +1,58 @@
+{
+  "caseid": "case-235",
+  "question_id": "71017276",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks ago did I meet up with my aunt and receive the crystal chandelier?",
+  "answer": "About 4 weeks ago, on March 4, 2023.",
+  "uncertainty": "The March 4 scene directly confirms receiving the chandelier that day; it does not separately describe meeting up with the aunt. March 4 to the April 1 reference date is 28 calendar days, or 4 weeks.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 4,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "By the way, I also got a stunning crystal chandelier from my aunt today, which used to belong to my great-grandmother - it's got intricate etchings and sparkling droplets that catch the light.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 27750
+  },
+  "answer_sha256": "3179759427b43740d261293b7580ab1fbe47a0880c226401d03b7db32c2705b9",
+  "tools_sha256": "777e07ba3e85d22d9d013f2543c61e6c440eb087457fbac42a85349520d2d7cd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-235/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-235/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-235/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-235/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-235/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0febaf65da0d3e83d67981976b335de57a2ab1f9991cc01cfbb212ece3a95476",
+    "tools.jsonl": "777e07ba3e85d22d9d013f2543c61e6c440eb087457fbac42a85349520d2d7cd",
+    "answer.json": "3179759427b43740d261293b7580ab1fbe47a0880c226401d03b7db32c2705b9",
+    "question.json": "241d4c7e486c04f78e7c12a9e50376096017eee134d9a77f45cf99c67635693e",
+    "home/out/memories/memory_store.db": "56e34449ef7cc66ea678ad9034dd954e6948c1175068bedea371d180a8ff1e23"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

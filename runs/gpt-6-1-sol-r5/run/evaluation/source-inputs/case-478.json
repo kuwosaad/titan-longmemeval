@@ -1,0 +1,58 @@
+{
+  "caseid": "case-478",
+  "question_id": "e982271f",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous chat. Can you remind me of the name of the last venue you recommended in the list of popular venues in Portland for indie music shows?",
+  "answer": "The last venue was Revolution Hall.",
+  "uncertainty": "None; the complete original list confirms Revolution Hall was last.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Revolution Hall",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0003",
+      "event_id": "e0034_0003",
+      "quote": "9. Alberta Street Pub\n10. Revolution Hall",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9571
+  },
+  "answer_sha256": "9498821a246184aba5f9edb11daa7ce693810b6a331d4c8cd83e290bdd8dac7b",
+  "tools_sha256": "7fd4ac48f2845c89ea8ec17cea9b4f1c77bd32aded6478c65b23cb34ffa00a36",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-478/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-478/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-478/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-478/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-478/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9d8c22689b358dc28a5c34fee3c6594537ab9e98df29f42c110ab873a1c45109",
+    "tools.jsonl": "7fd4ac48f2845c89ea8ec17cea9b4f1c77bd32aded6478c65b23cb34ffa00a36",
+    "answer.json": "9498821a246184aba5f9edb11daa7ce693810b6a331d4c8cd83e290bdd8dac7b",
+    "question.json": "a6355740786fdaac7cbcf6ad01917ba67b5e3ad779ecaeced6f2ef6d18e92c8c",
+    "home/out/memories/memory_store.db": "1c23ef42a05d4766f0587ec5bc3a608f32413a0b69081273147ffd668a87137e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

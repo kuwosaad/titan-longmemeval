@@ -1,0 +1,72 @@
+{
+  "caseid": "case-193",
+  "question_id": "0100672e",
+  "question_type": "multi-session",
+  "question": "How much did I spend on each coffee mug for my coworkers?",
+  "answer": "You spent $12 per coffee mug: $60 total divided by 5 mugs.",
+  "uncertainty": "The $12 figure is the average cost per mug, inferred by treating the two statements as referring to the same purchase.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$12",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I once spent $60 on some coffee mugs for my coworkers",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "quote": "I purchased 5 coffee mugs with funny quotes related to our profession, one for each of them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0036",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 11229
+  },
+  "answer_sha256": "1f7ffde72d10c3be0f6e98aa5d378f1ccb9c65206a4b9cb4e3ab55459cec0b2d",
+  "tools_sha256": "2b7c4feb867ebea4b4054ea3c587878521b017db2f157b001baa7794efbbcdd7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-193/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-193/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-193/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-193/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-193/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7e655e7cc8c47c6359122f2198b70340245e41c719eafb8587038a719b5da6eb",
+    "tools.jsonl": "2b7c4feb867ebea4b4054ea3c587878521b017db2f157b001baa7794efbbcdd7",
+    "answer.json": "1f7ffde72d10c3be0f6e98aa5d378f1ccb9c65206a4b9cb4e3ab55459cec0b2d",
+    "question.json": "85fa8211284d060b3baf1267eea6b235546b83a3208cc2ea89578ff13017bb98",
+    "home/out/memories/memory_store.db": "62da42a93e4df488756cf170146afed6400b9521ab0b6f7dc41388967c7c2def"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

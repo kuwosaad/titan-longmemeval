@@ -1,0 +1,94 @@
+{
+  "caseid": "case-147",
+  "question_id": "d24813b1",
+  "question_type": "single-session-preference",
+  "question": "I'm thinking of inviting my colleagues over for a small gathering. Any tips on what to bake?",
+  "answer": "I'd bake your lemon poppyseed cake again—it was a hit before, and you've already made it for a colleague's going-away party. Add a batch of chewy chocolate chip cookies for easy sharing: chill the dough, mix only until combined, and take them out while the centers are still slightly soft. If you want to experiment, the lemon-lavender pound cake you were considering would be another option; keep the culinary lavender subtle. Bake ahead, let everything cool completely, and store airtight. Check your colleagues' dietary needs before choosing the final menu.",
+  "uncertainty": "The lemon-lavender cake and chocolate chip cookies were discussed as plans, not confirmed completed bakes. Colleagues' dietary restrictions and preferences are unknown.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer baking suggestions that take into account their previous success with the lemon poppyseed cake, such as variations of that recipe or other desserts that share similar qualities. They might prefer suggestions that balance impressiveness with manageability, considering their previous experience. The user may not prefer overly complex or unfamiliar recipes, or suggestions that do not build upon their existing baking experience.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0003",
+      "event_id": "e0037_0002",
+      "quote": "I'm thinking of making a cake for my friend's birthday. Do you have any suggestions for a lemon flavored cake, like my lemon poppyseed cake that I made for a colleague's going-away party?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0009",
+      "event_id": "e0037_0008",
+      "quote": "I've made a lemon poppyseed cake before, and it was a hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0013",
+      "event_id": "e0037_0012",
+      "quote": "I'm thinking of making a batch of chocolate chip cookies to bring to the party too. Do you have any tips on how to make the perfect chewy cookie?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0007",
+      "event_id": "e0037_0006",
+      "quote": "I'm not sure about using lavender syrup or infused milk, but I think I'll try adding dried lavender buds to the batter.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 35018
+  },
+  "answer_sha256": "7b7c8fa2b10dbc4ee97a6b7180c429d3c824ba92abf311f4ea3f9b5006c09bed",
+  "tools_sha256": "7fd30afd36cd8880ef6d4c1fbbee33e621ad98145e0b069dc7ae9aca8718d432",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-147/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-147/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-147/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-147/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-147/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f96e3d2337e8e9684a675cbccc43fdfb6e463df3ee707036b15624f334338a7b",
+    "tools.jsonl": "7fd30afd36cd8880ef6d4c1fbbee33e621ad98145e0b069dc7ae9aca8718d432",
+    "answer.json": "7b7c8fa2b10dbc4ee97a6b7180c429d3c824ba92abf311f4ea3f9b5006c09bed",
+    "question.json": "9582a06e71dec06df93e4270e401b3282b45d59a547a8d75499544a291b41051",
+    "home/out/memories/memory_store.db": "efed5e521bc0273f61e389e35d6b645eb583daab601ade59bb869517ec9720e1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

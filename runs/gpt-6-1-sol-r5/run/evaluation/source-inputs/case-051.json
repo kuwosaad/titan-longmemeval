@@ -1,0 +1,58 @@
+{
+  "caseid": "case-051",
+  "question_id": "86f00804",
+  "question_type": "single-session-user",
+  "question": "What book am I currently reading?",
+  "answer": "You’re reading \"The Seven Husbands of Evelyn Hugo.\"",
+  "uncertainty": "Explicitly confirmed on May 23, 2023; no later change of reading title was found before the May 30 reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Seven Husbands of Evelyn Hugo",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "By the way, I'm currently devouring \"The Seven Husbands of Evelyn Hugo\" and it's hard to put down!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009"
+  ],
+  "gold_original_sessions": [
+    "conversation0009"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 24360
+  },
+  "answer_sha256": "c82bfa5d48aa82d03f1c27e3538f00655fca56485c1e9ca1fdc98ea453f5dd20",
+  "tools_sha256": "fd4914bd49a8b36463ea7c646dcda8e56c21eff229916f6727f6feedc5b33580",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-051/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-051/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-051/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-051/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-051/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3d2a8bd55d461a74b64ef17d2f16d7904ef51389a2ed00a0b78a0660bbc6134c",
+    "tools.jsonl": "fd4914bd49a8b36463ea7c646dcda8e56c21eff229916f6727f6feedc5b33580",
+    "answer.json": "c82bfa5d48aa82d03f1c27e3538f00655fca56485c1e9ca1fdc98ea453f5dd20",
+    "question.json": "d1073455162f6d4333ebc53ecdb3c7127e3ed05d75b612b39aaec59e65ce15a3",
+    "home/out/memories/memory_store.db": "03989dc5dd4875fa94675d0e43e317c49b2f372ee7fc87c9bca37f3ec6c4ab0c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

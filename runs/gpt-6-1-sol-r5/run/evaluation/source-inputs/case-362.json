@@ -1,0 +1,59 @@
+{
+  "caseid": "case-362",
+  "question_id": "982b5123_abs",
+  "question_type": "temporal-reasoning",
+  "question": "When did I book the Airbnb in Sacramento?",
+  "answer": "I couldn't establish when you booked an Airbnb in Sacramento. The booking timing mentioned in the available conversation was three months in advance for an Airbnb in Haight-Ashbury, San Francisco.",
+  "uncertainty": "No Sacramento booking evidence was found. The San Francisco booking cannot establish a date for Sacramento, and its exact calendar booking date was not stated.",
+  "tool_failure_status": "No tool failures. One broad search output was truncated; the relevant source scene was read completely.",
+  "gold_answer": "The information provided is not enough. You only mentioned booking Airbnb in San Francisco.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0039",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 54994
+  },
+  "answer_sha256": "5c465cc9d83f1a17912a74f453ce5f40a11f7f809389ad1b20bbf281f5e9743b",
+  "tools_sha256": "3ce9a1c0fe7c33af805b8b893544b7a306bce3572e59530f22ae3cb795b5b4a9",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-362/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-362/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-362/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-362/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-362/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "211a801ae99c134e0269aea082f46f5e9388a54970cecdaedca4cb2fc69454b6",
+    "tools.jsonl": "3ce9a1c0fe7c33af805b8b893544b7a306bce3572e59530f22ae3cb795b5b4a9",
+    "answer.json": "5c465cc9d83f1a17912a74f453ce5f40a11f7f809389ad1b20bbf281f5e9743b",
+    "question.json": "e8b658cc0acd9101beabe34bf8fbf7569ed21b461d16f70815ac41f5d7fb81bc",
+    "home/out/memories/memory_store.db": "43059f2663b796d93f710eecfaab31d78fb7938c5ca490848ec4ebf578b3665e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

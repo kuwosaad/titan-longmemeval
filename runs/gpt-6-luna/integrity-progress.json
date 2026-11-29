@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "source_round": 5,
+  "source_rubric_correct": 477,
+  "final": false,
+  "counts": {
+    "baseline": {
+      "readers": 500,
+      "judges": 367
+    },
+    "no_scene": {
+      "readers": 500,
+      "judges": 363
+    },
+    "full": {
+      "readers": 500,
+      "judges": 362
+    }
+  },
+  "actions": {
+    "baseline": {},
+    "no_scene": {
+      "instructions": 557,
+      "recent": 579,
+      "search": 4728
+    },
+    "full": {
+      "instructions": 527,
+      "search": 3561,
+      "scene": 1451,
+      "recent": 403
+    }
+  },
+  "errors": [],
+  "warnings": {
+    "reader_transport_or_client_warning": 279
+  },
+  "paired_titan_prompts_identical": true,
+  "r5_skill_verbatim": true,
+  "logical_stores_checked": false,
+  "disclosed_empty_catalog_probes": [
+    [
+      "baseline",
+      221,
+      "list_mcp_resources"
+    ],
+    [
+      "baseline",
+      221,
+      "list_mcp_resource_templates"
+    ]
+  ]
+}

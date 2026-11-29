@@ -1,0 +1,72 @@
+{
+  "caseid": "case-101",
+  "question_id": "b3c15d39",
+  "question_type": "multi-session",
+  "question": "How many days did it take for me to receive the new remote shutter release after I ordered it?",
+  "answer": "It took 5 days: you ordered it on February 5 and received it on February 10.",
+  "uncertainty": "None material; elapsed days calculated from the two user-stated dates.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5 days. 6 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0011",
+      "event_id": "e0000_0010",
+      "quote": "By the way, I also ordered a new remote shutter release online on February 5th, after I realized I lost my old one during a photo walk.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just got a new remote shutter release that arrived on February 10th, and it's been a game-changer.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13443
+  },
+  "answer_sha256": "e0a679193286592204d46e1d552c4a0eec785db39d724189649d50b48492504e",
+  "tools_sha256": "666a26d6a83ca7a01b13d547254b6d24957ed134495d0c059ae1ca0353e63e22",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-101/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-101/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-101/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-101/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-101/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1e603dd6219b31ade232c6e83495e0ea93d61a70e1163951a3d7fc286c3b3a66",
+    "tools.jsonl": "666a26d6a83ca7a01b13d547254b6d24957ed134495d0c059ae1ca0353e63e22",
+    "answer.json": "e0a679193286592204d46e1d552c4a0eec785db39d724189649d50b48492504e",
+    "question.json": "f9a22dd5427b5d8138c5d732fc1fcefc3586dcc1394a19a2c8e67e9844a7ed40",
+    "home/out/memories/memory_store.db": "eb7f4d588f4bd147372edfe05028c127cf8e72894a234db70d8142f51b0bfb7f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

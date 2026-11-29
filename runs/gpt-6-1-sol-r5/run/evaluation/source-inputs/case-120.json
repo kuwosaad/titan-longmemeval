@@ -1,0 +1,87 @@
+{
+  "caseid": "case-120",
+  "question_id": "1a8a66a6",
+  "question_type": "multi-session",
+  "question": "How many magazine subscriptions do I currently have?",
+  "answer": "You currently have 2 magazine subscriptions: The New Yorker and Architectural Digest. Forbes is excluded because you canceled it in early March.",
+  "uncertainty": "The count is based on the subscriptions identified in the available conversations; no additional active magazine subscriptions were found.",
+  "tool_failure_status": "No tool failures. One broad search output was truncated; all cited source scenes were read in full.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I've been loving my subscription to The New Yorker magazine, which I subscribed to in early February",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "By the way, I'm also getting Architectural Digest, which I love for home decor inspiration.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I just canceled my Forbes magazine subscription in early March because I wasn't finding the articles that interesting",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0010",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0010",
+    "conversation0011",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 79065
+  },
+  "answer_sha256": "8f74e8cdb7a60c91e3cdbb07ed9f40a652ad3cc1efe4ac5a9442cc9344aaff67",
+  "tools_sha256": "773d1e1171934086b52be607327c8d0989da0029e1a6609a163b64063a3ad54e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-120/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-120/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-120/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-120/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-120/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2570d462c7a6cea88e57b03aa7d06bbf3c165f33162d0ae366f7ab00e77fe43f",
+    "tools.jsonl": "773d1e1171934086b52be607327c8d0989da0029e1a6609a163b64063a3ad54e",
+    "answer.json": "8f74e8cdb7a60c91e3cdbb07ed9f40a652ad3cc1efe4ac5a9442cc9344aaff67",
+    "question.json": "571e6c29be67454cc15555b156f754f2fcdc1c94ca63a7dc50baf05ce71e45d3",
+    "home/out/memories/memory_store.db": "e1b75c017a8844ad67b3350d497b85b46ee7f9eaeff11501616a80b88e3b04b3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

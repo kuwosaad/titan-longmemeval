@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Who graduated first, second and third among Emma, Rachel and Alex?
+
+Correct Answer: Emma graduated first, followed by Rachel and then Alex.
+
+Model Response: [{"rank": 1, "name": "Emma"}, {"rank": 2, "name": "Rachel"}, {"rank": 3, "name": "Alex"}]
+
+Uncertainty: Alex's date is approximate. The June 22 user message says cousin John graduated that day, while later assistant replies in that exchange call the graduate Alex; it does not establish that John and Alex are the same person. The ranking uses the user's direct statement about Alex on July 15, which places his graduation about two weeks earlier.
+
+Is the model response correct? Answer yes or no only.

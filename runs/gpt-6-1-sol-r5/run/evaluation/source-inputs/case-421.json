@@ -1,0 +1,60 @@
+{
+  "caseid": "case-421",
+  "question_id": "7401057b",
+  "question_type": "knowledge-update",
+  "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "answer": "You can redeem two free nights at any Hilton property, according to your latest statement on May 30, 2023.",
+  "uncertainty": "Your May 29 statement mentioned one free night; the later May 30 statement updates this to two. No later change was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Two",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 40111
+  },
+  "answer_sha256": "ed15d5e6bc6db21d884b4b3154236069d5956fbe964ebaf6cb852643e8bc9077",
+  "tools_sha256": "c7cab1f61f608d806d04aa70c980cb15f20b136326eea000692bc84ffd2cbf51",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-421/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-421/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-421/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-421/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-421/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "46d29b55460cace87fc54234202a494451373cd6841c6e72cb9f7c1539cc5c59",
+    "tools.jsonl": "c7cab1f61f608d806d04aa70c980cb15f20b136326eea000692bc84ffd2cbf51",
+    "answer.json": "ed15d5e6bc6db21d884b4b3154236069d5956fbe964ebaf6cb852643e8bc9077",
+    "question.json": "af81eacd5c733976d9454722470f738c4e06a40fc15a9ad35481a65734141207",
+    "home/out/memories/memory_store.db": "d766aa322402350c9cd23b3cb06049c7e0a71db3ebaeb6845bc79a6397566605"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-53c3-7430-af4d-b8d912c86788"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526aadc0a8f94-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526b4dfa58fa0-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526becfee8f94-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526cf3c49979f-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526e9f9098f9a-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"About two months.\",\n  \"uncertainty\": \"Approximate: you said you had been bird watching for about three months, and that the workshop was about a month earlier.\",\n  \"citations\": [\n    \"2023-05-21 08:56: You said you had been getting into bird watching for about three months.\",\n    \"2023-05-21 20:08: You said you attended the bird watching workshop a month earlier.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":127937,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":1301,"reasoning_output_tokens":1184}}

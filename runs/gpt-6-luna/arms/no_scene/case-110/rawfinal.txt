@@ -1,0 +1,17 @@
+{
+  "answer": "2 distinct bikes: the road bike was serviced, and the commuter bike had a tire replacement planned for March.",
+  "citations": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "exact_quote": "I'm planning a long ride this weekend and wanted to check the weather forecast for Saturday. Can you tell me if it's supposed to be sunny or rainy? By the way, I'm really looking forward to the ride after getting my road bike serviced at Pedal Power on March 10th - it's been running so smoothly since then!"
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "exact_quote": "I'm looking into getting a new tire for my commuter bike. I've been having some issues with the front tire, and I think it is time to replace it this month, before April comes."
+    }
+  ],
+  "uncertainty": "The commuter bike’s tire replacement was a plan, not confirmed as completed; counting it as service gives two bikes. A separate passage mentions road-bike chain work on March 22, after the March 20 reference date, so I excluded it.",
+  "tool_failure_status": "No tool failures. Scene opening was not exposed; answer is based on search/recent evidence and native source passages."
+}

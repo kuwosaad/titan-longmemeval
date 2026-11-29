@@ -1,0 +1,72 @@
+{
+  "caseid": "case-196",
+  "question_id": "3fe836c9",
+  "question_type": "multi-session",
+  "question": "How much more was the pre-approval amount than the final sale price of the house?",
+  "answer": "The pre-approval amount was $25,000 more than the final sale price ($350,000 − $325,000).",
+  "uncertainty": "The amounts are explicit; the purchase was reported before the pre-approval conversation, so their connection to the same house is inferred from the question.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$25,000",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I recently got pre-approved for a mortgage and the lender said I can borrow up to $350,000.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "By the way, the final sale price was $325,000, which I think is a great deal considering the community pool and playground in the subdivision.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 33518
+  },
+  "answer_sha256": "4e917ec468141ab9509e7153dd6ed2b3fe601093fdbcb9e0a5298179b75b0020",
+  "tools_sha256": "4a9fbc71b1f26917dc8bb9f1e6c5b0d29399bd0b6c1e38fe7d0da06334d59cae",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-196/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-196/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-196/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-196/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-196/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a7ec71415976a50322ed051fd78bb18e45d1607a173b7d5ece9b7b2718009cba",
+    "tools.jsonl": "4a9fbc71b1f26917dc8bb9f1e6c5b0d29399bd0b6c1e38fe7d0da06334d59cae",
+    "answer.json": "4e917ec468141ab9509e7153dd6ed2b3fe601093fdbcb9e0a5298179b75b0020",
+    "question.json": "5e4f10b91a3da768685ed4b655bbfb96566c80b686364c9539af8daa02f748d3",
+    "home/out/memories/memory_store.db": "c0580a0e0f62c997543d5daa9e5b8d882b0b9fef50f6a27b505d29c4de7fbd1c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

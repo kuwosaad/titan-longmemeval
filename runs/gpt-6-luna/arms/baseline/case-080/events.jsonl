@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37b-e227-7a21-b6a4-2251c26919b5"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b524532e6e596f-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52460ffad8fac-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5246b7b215993-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5247c19d554ba-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52493abf38faa-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"3: orange, lemon, and lime.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-05-21: The user said they made orange bitters using orange peels and vodka.\",\n    \"2023-05-27: The user described Sangria with orange and lemon slices, as they had served at a dinner party.\",\n    \"2023-05-30: The user described making a Cucumber Gimlet with lime juice.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":129103,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":878,"reasoning_output_tokens":758}}

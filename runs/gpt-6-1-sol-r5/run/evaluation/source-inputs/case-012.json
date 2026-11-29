@@ -1,0 +1,58 @@
+{
+  "caseid": "case-012",
+  "question_id": "c960da58",
+  "question_type": "single-session-user",
+  "question": "How many playlists do I have on Spotify?",
+  "answer": "You have 20 playlists on Spotify, according to your May 20 statement.",
+  "uncertainty": "No later confirmed count was found before the May 30 reference time. Creating a relaxing playlist was discussed as a plan, without confirmed completion.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "20",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0003",
+      "event_id": "e0004_0002",
+      "quote": "Also, by the way, I have 20 playlists on Spotify already, and I'm looking to organize them better - do you have any tips on how to categorize them?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004"
+  ],
+  "gold_original_sessions": [
+    "conversation0004"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 40251
+  },
+  "answer_sha256": "253917dd0c3b1bb1bc0ec2d48f5f02f48606d8661f9d96ac806f7425b132a785",
+  "tools_sha256": "acb2e180bbdfd7082eb667a73fc7bbf128330399d90b0d2c2b3b099c4dd3a784",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-012/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-012/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-012/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-012/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-012/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "15e72fe597d4fb7d4edcbc9136d0f58d0d0e8155f8f44ac732be4d2326a0ce3c",
+    "tools.jsonl": "acb2e180bbdfd7082eb667a73fc7bbf128330399d90b0d2c2b3b099c4dd3a784",
+    "answer.json": "253917dd0c3b1bb1bc0ec2d48f5f02f48606d8661f9d96ac806f7425b132a785",
+    "question.json": "c6b1d8d1c69edcc6204d8ab65db62d7ec4fd2bd98cd31104e51478e521f8d92a",
+    "home/out/memories/memory_store.db": "21f3f26c94eb2da06582482b47a761167cb1527c15fd0a1be5017bfd5b647c45"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

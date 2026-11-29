@@ -1,0 +1,72 @@
+{
+  "caseid": "case-164",
+  "question_id": "cc06de0d",
+  "question_type": "multi-session",
+  "question": "For my daily commute, how much more expensive was the taxi ride compared to the train fare?",
+  "answer": "The taxi ride cost $6 more than your daily train fare: $12 versus $6. It was twice as expensive (100% more).",
+  "uncertainty": "None material. The comparison uses your explicitly corrected $6 daily train fare; the earlier $9.14 figure was an assistant estimate.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$6",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I'm trying to find ways to reduce my daily commute expenses. I've been tracking my costs and I had a bit of a setback last Wednesday when I missed my train by 5 minutes and had to take a taxi, which cost me $12.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0002",
+      "quote": "That's a good estimate. My daily train fare is actually $6. I'm curious, can you help me figure out how much I would save if I were to start cycling to the station instead of taking the train?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 18055
+  },
+  "answer_sha256": "d6ba54deb3d5e0a4901f3837b2e5a698683b3154db85f14ef8f4dd4602c2b08b",
+  "tools_sha256": "2dec07cd36e9de749103953e78ca9972b00ec6f80f6418cee8be1903138b6352",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-164/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-164/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-164/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-164/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-164/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8809274c5b3cee45ca761180a457ca6f3b90a88b08f6321761beee5088cccf2c",
+    "tools.jsonl": "2dec07cd36e9de749103953e78ca9972b00ec6f80f6418cee8be1903138b6352",
+    "answer.json": "d6ba54deb3d5e0a4901f3837b2e5a698683b3154db85f14ef8f4dd4602c2b08b",
+    "question.json": "97bf9fcfd2edf67ed1fbc6b375113a48783cd90cc685dd7900c38b86ea195da8",
+    "home/out/memories/memory_store.db": "4bbe8271f16b1af269703d8a44bec97e0a39abe8a596685a220e46dd7a0855ef"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

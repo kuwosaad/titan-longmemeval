@@ -1,0 +1,84 @@
+{
+  "caseid": "case-187",
+  "question_id": "3fdac837",
+  "question_type": "multi-session",
+  "question": "What is the total number of days I spent in Japan and Chicago?",
+  "answer": "For the two trips, 11 days total using elapsed time: Japan April 15–22 = 7 days, plus Chicago = 4 days. Counting both April 15 and April 22 as days visited gives 12 days instead.",
+  "uncertainty": "The date-counting convention is unspecified. This calculation covers the explicitly dated Japan trip and four-day Chicago trip; a separate statement about approximately five months living in Tokyo means a precise lifetime total across both places cannot be established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "11 days (or 12 days, if April 15th to 22nd is considered as 8 days)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I went to Japan before from April 15th to 22nd, and I fell in love with the city.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0003",
+      "event_id": "e0016_0002",
+      "quote": "I'm actually looking for some good Italian restaurants, I had some great Italian food during my last 4-day trip to Chicago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "By the way, I've been living in Tokyo for about 5 months now, and it's been a big adjustment, but I'm loving it so far!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 40151
+  },
+  "answer_sha256": "ba4c6295695538bfcd3222471d3782f3ec2a4037fb334c64d43f56a0c63f9322",
+  "tools_sha256": "8ffeaa2e22a6b2c44abb584c362434bdba6fee247131b34acd66ddb16f524e15",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-187/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-187/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-187/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-187/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-187/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "68dd40004b9c351308a600f3f2500d29349123ca65028c14f38bdd12af791961",
+    "tools.jsonl": "8ffeaa2e22a6b2c44abb584c362434bdba6fee247131b34acd66ddb16f524e15",
+    "answer.json": "ba4c6295695538bfcd3222471d3782f3ec2a4037fb334c64d43f56a0c63f9322",
+    "question.json": "f2a1b733accc67be06ee71c91d19f8c581cadbbf1189afe2f8645209539c2130",
+    "home/out/memories/memory_store.db": "1ebcfc4dcb70e480b8417c6d5259260a0e6a34e40a8091442b155277740fe5af"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

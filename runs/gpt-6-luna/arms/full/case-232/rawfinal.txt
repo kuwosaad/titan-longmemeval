@@ -1,0 +1,27 @@
+{
+  "answer": "For the later Narita-to-Shinjuku estimate, the bus would save about $151–$241 per trip ($180–$270 taxi minus the $29 bus). An earlier, less specific comparison implied savings of about $40–$50 ($60 taxi minus a $10–$20 bus).",
+  "citations": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0003",
+      "exact_quote": "Cost: ¥3,200 (around $29 USD) one way"
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0003",
+      "exact_quote": "Cost: Around ¥20,000-30,000 (around $180-270 USD) one way, depending on traffic"
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0007",
+      "event_id": "e0005_0006",
+      "exact_quote": "taking a taxi from the airport to my hotel would cost around $60"
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0007",
+      "event_id": "e0005_0007",
+      "exact_quote": "The fare is around $10-$20, depending on the route and destination."
+    }
+  ],
+  "uncertainty": "The estimates come from different planning exchanges. The later Narita figures compare fares to Shinjuku Station, and the hotel’s exact location and any onward fare are unspecified. The earlier $60 taxi and $10–$20 bus figures were generic estimates.",
+  "tool_failure_status": "Case-bound MCP search, recent, and scene tools worked. An initial attempt to call an unavailable exec_command tool failed; no needed evidence retrieval failed."
+}

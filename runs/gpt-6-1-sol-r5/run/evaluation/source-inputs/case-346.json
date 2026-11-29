@@ -1,0 +1,72 @@
+{
+  "caseid": "case-346",
+  "question_id": "gpt4_4cd9eba1",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks have I been accepted into the exchange program when I started attending the pre-departure orientation sessions?",
+  "answer": "You had been accepted for 1 week (7 days): accepted March 20, then began pre-departure orientation March 27.",
+  "uncertainty": "Uses the stated dates, assuming the same year. The year is unstated, and the description of March 27 as Friday does not match 2023, but March 20 to March 27 is 7 days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "one week",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I submitted my application to the exchange program on February 10th and got accepted on March 20th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I've been attending pre-departure orientation sessions at my home university every Friday since 3/27",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0021"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0021"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 16057
+  },
+  "answer_sha256": "5490a47cbf35555180c5ecd39d3d43ef1c06e6d72723c664309b01fadb467495",
+  "tools_sha256": "4460c486488885bd0240a24a6185c41d9d161dd63e1748fe6e9054d4d2cb8317",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-346/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-346/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-346/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-346/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-346/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5b3a8092bf78a6ad0009a680066bca54112fedc60598bc8cb20196c3311a5e84",
+    "tools.jsonl": "4460c486488885bd0240a24a6185c41d9d161dd63e1748fe6e9054d4d2cb8317",
+    "answer.json": "5490a47cbf35555180c5ecd39d3d43ef1c06e6d72723c664309b01fadb467495",
+    "question.json": "3ec61b6a23e5643aeaae9c9886e85a9d2bd3eb846894dd6d2dea5b4c3f1d878a",
+    "home/out/memories/memory_store.db": "cb3fed371c196b8aae8cea5a8c8b1d2a00c02d6149b7205445b69579e1f92796"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

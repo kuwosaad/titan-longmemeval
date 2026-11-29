@@ -1,0 +1,59 @@
+{
+  "caseid": "case-425",
+  "question_id": "06db6396",
+  "question_type": "knowledge-update",
+  "question": "How many projects have I completed since starting painting classes?",
+  "answer": "You have completed 5 projects since starting painting classes.",
+  "uncertainty": "The latest explicit total found was 5, reported on October 9, 2023. No later completion update was found before the November 8, 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "By the way, I just finished my 5th project since starting painting classes, and I'm feeling pretty accomplished!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0003",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 21383
+  },
+  "answer_sha256": "f4ab9a13dcb6d33ec8634da9b3701d77984905d32e4f3a5c3823962adb181bb8",
+  "tools_sha256": "386be50ec9b71047ebbb53881f2a853a172622e115bffd7cd8fe8b552b2b6373",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-425/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-425/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-425/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-425/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-425/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2ebc644e0d082afe6e580f29edd6c6ac84ab7a14422acb0443098ef18708e73e",
+    "tools.jsonl": "386be50ec9b71047ebbb53881f2a853a172622e115bffd7cd8fe8b552b2b6373",
+    "answer.json": "f4ab9a13dcb6d33ec8634da9b3701d77984905d32e4f3a5c3823962adb181bb8",
+    "question.json": "e2d317e89d35e873fa07f4a0c569b05cd2d89839c9eef8b485c3da2c1a5ab4d2",
+    "home/out/memories/memory_store.db": "c2bb56f9d8ece7efb9c653979293f6f125963f52c5fa95732b93aabe3a0d08d2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

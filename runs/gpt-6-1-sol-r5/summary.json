@@ -1,0 +1,257 @@
+{
+  "experiment": "titan-repair-round5",
+  "denominator": 500,
+  "rubric": {
+    "correct": 477,
+    "percent": 95.4,
+    "strict_single_frame_correct": 477,
+    "target_correct": 488,
+    "target_met": false
+  },
+  "source_credit": {
+    "correct": 410,
+    "percent": 82.0,
+    "supported_success": 409,
+    "supported_with_quote_error": 1,
+    "strict_single_frame_correct": 410
+  },
+  "vs_r4": {
+    "rubric_before": 475,
+    "rubric_after": 477,
+    "rubric_gains": [
+      "case-070",
+      "case-288",
+      "case-303",
+      "case-391"
+    ],
+    "rubric_losses": [
+      "case-232",
+      "case-267"
+    ],
+    "source_before": 410,
+    "source_after": 410,
+    "source_gains": 9,
+    "source_losses": 9,
+    "r4_strict_single_frame_rubric": 474,
+    "r4_strict_single_frame_source": 409
+  },
+  "vs_best_r2": {
+    "rubric_before": 477,
+    "rubric_after": 477,
+    "rubric_gains": [
+      "case-288",
+      "case-368",
+      "case-391"
+    ],
+    "rubric_losses": [
+      "case-232",
+      "case-255",
+      "case-267"
+    ],
+    "source_before": 408,
+    "source_after": 410,
+    "source_gains": 13,
+    "source_losses": 11
+  },
+  "selected_save": {
+    "cases": [],
+    "scenes": 0,
+    "requests": 0,
+    "new_memories": 0,
+    "save_tokens": 0,
+    "reason": "No newly verified causal extraction omission. All previous memories and original scenes retained."
+  },
+  "treatment": {
+    "modified_product_files": [
+      "app/retrieval_pipeline/brief.py"
+    ],
+    "new_tests": [
+      "tests/test_source_brief_reservation.py"
+    ],
+    "reader_workflow_identical_to_r4": true,
+    "save_prompt_identical_to_r4": true,
+    "no_new_feature": true,
+    "behavior": "Keep leading compiled fact, then consider existing bounded reserved source passages before later facts consume brief budgets. Shared brief changes in compact and full responses; full memory arrays remain invariant in matched fixtures.",
+    "exclusions": [
+      "Shortened Astra workflow candidate not applied.",
+      "Session-qualified event identity patch has zero demonstrated R4 incidence and is retained separately, excluded from R5."
+    ]
+  },
+  "verification": {
+    "source_tests_passed": 968,
+    "source_tests_skipped": 3,
+    "source_subtests_passed": 202,
+    "harness_tests_passed": 42,
+    "independent_sol_focused_tests_passed": 84,
+    "independent_sol_subtests_passed": 9,
+    "independent_fictional_fixtures": 10,
+    "native_readers": 500,
+    "native_judges": 150,
+    "primary_administrative_zeros": 0,
+    "format_amended_deliveries": 0,
+    "judge_same_turn_compactions": [
+      "source-026"
+    ],
+    "code_files_frozen": 459,
+    "gate_files_frozen": 1977,
+    "reader_output_files_frozen": 3503,
+    "source_packet_checked_quote_flags": 992,
+    "public_main_commit": "36a442bb8a1cf5204b2e41a16b9f05b20700ecab"
+  },
+  "models": {
+    "review": "gpt-6.1-sol/high",
+    "advisor": "gpt-6-astra/medium",
+    "coding": "gpt-6.1-terra/high",
+    "reader": "gpt-6.1-sol/high",
+    "rubric_judges": "gpt-6-astra/high",
+    "source_judges": "gpt-6-astra/high"
+  },
+  "reader_usage": {
+    "cases": 500,
+    "telemetry_complete": 500,
+    "input_tokens": {
+      "n": 500,
+      "total": 92738185,
+      "mean": 185476.37,
+      "median": 162102.5,
+      "p95": 363204.7999999997,
+      "min": 119195,
+      "max": 623451
+    },
+    "cached_input_tokens": {
+      "n": 500,
+      "total": 84850176,
+      "mean": 169700.352,
+      "median": 149504.0,
+      "p95": 320051.19999999995,
+      "min": 103168,
+      "max": 576896
+    },
+    "cache_write_input_tokens": {
+      "n": 500,
+      "total": 0,
+      "mean": 0,
+      "median": 0.0,
+      "p95": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "output_tokens": {
+      "n": 500,
+      "total": 372371,
+      "mean": 744.742,
+      "median": 646.5,
+      "p95": 1384.1999999999998,
+      "min": 282,
+      "max": 2067
+    },
+    "reasoning_output_tokens": {
+      "n": 500,
+      "total": 13468,
+      "mean": 26.936,
+      "median": 16.0,
+      "p95": 102.24999999999977,
+      "min": 0,
+      "max": 261
+    },
+    "total_tokens": {
+      "n": 500,
+      "total": 93110556,
+      "mean": 186221.112,
+      "median": 162706.5,
+      "p95": 363962.0999999997,
+      "min": 119718,
+      "max": 625518
+    },
+    "uncached_input_tokens": {
+      "n": 500,
+      "total": 7888009,
+      "mean": 15776.018,
+      "median": 12123.5,
+      "p95": 40398.29999999999,
+      "min": 3585,
+      "max": 70271
+    },
+    "native_tool_calls": {
+      "n": 500,
+      "total": 2161,
+      "mean": 4.322,
+      "median": 4.0,
+      "p95": 7.0,
+      "min": 3,
+      "max": 12
+    },
+    "titan_tool_calls": {
+      "n": 500,
+      "total": 2137,
+      "mean": 4.274,
+      "median": 4.0,
+      "p95": 10.0,
+      "min": 2,
+      "max": 21
+    },
+    "reader_turn_seconds": {
+      "n": 500,
+      "total": 15975.46,
+      "mean": 31.95092,
+      "median": 28.605,
+      "p95": 53.18479999999999,
+      "min": 16.76,
+      "max": 80.955
+    },
+    "claim_to_start_seconds": {
+      "n": 500,
+      "total": 259181.49115,
+      "mean": 518.3629823,
+      "median": 530.0362660000001,
+      "p95": 1006.0333257499996,
+      "min": 2.903371,
+      "max": 1234.540686
+    },
+    "claim_to_completion_seconds": {
+      "n": 500,
+      "total": 275128.46715,
+      "mean": 550.2569343,
+      "median": 560.7226565,
+      "p95": 1057.88166435,
+      "min": 23.667616,
+      "max": 1266.114686
+    }
+  },
+  "remaining_rubric_misses": [
+    "case-060",
+    "case-071",
+    "case-086",
+    "case-089",
+    "case-092",
+    "case-094",
+    "case-111",
+    "case-122",
+    "case-134",
+    "case-171",
+    "case-173",
+    "case-186",
+    "case-216",
+    "case-230",
+    "case-232",
+    "case-242",
+    "case-255",
+    "case-263",
+    "case-267",
+    "case-293",
+    "case-294",
+    "case-301",
+    "case-437"
+  ],
+  "conclusion": "Target unmet, prior best rubric tied, source credit unchanged versus R4. Bounded display mechanism repaired; fresh-reader gains do not establish causal benchmark improvement. No further saving or pipeline-only full cycle justified by current reviewed evidence; not a performance ceiling.",
+  "limitations": [
+    "Targeted development, not held-out.",
+    "Fresh-reader and model-judge variation; no isolated causal gain claim.",
+    "Later facts can be displaced and tight budgets can still exclude sources.",
+    "Full-response briefs intentionally change; full memory array invariance is fixture-tested, not entire-response invariance.",
+    "Source support remains model-judged; frozen quote flags and hashes do not independently prove semantic truth.",
+    "No administrative zeros means usable completed deliveries, not absence of transient provider 403/retry warnings.",
+    "One source judge compacted within the same original turn; no replacement or semantic rerun.",
+    "No new experimental changes committed or pushed."
+  ]
+}

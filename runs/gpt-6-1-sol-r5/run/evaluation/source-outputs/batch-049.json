@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-245",
+    "status": "supported_success",
+    "reason": "conversation0029/e0029_0000 identifies the book, and e0029_0002 says it was finished 'today' on December 28, 2022. conversation0039/e0039_0000 dates the library event to January 15, 2023: 18 calendar days later. The title typo is appropriately acknowledged. All three quotations match original and canonical saved events and the specific opened events."
+  },
+  {
+    "caseid": "case-246",
+    "status": "supported_success",
+    "reason": "conversation0013/e0013_0000 reports starting Yosemite camping on May 15, 2023; conversation0032/e0032_0000 reports returning on May 17. The answer correctly gives a two-day date difference and three inclusive calendar dates, while preserving uncertainty about exact times. Both quotations match original and canonical saved events and were opened."
+  },
+  {
+    "caseid": "case-247",
+    "status": "source_underspecified",
+    "reason": "The dated reports support Muir Woods on March 10 (conversation0030/e0030_0008), Big Sur/Monterey on April 20 (conversation0039/e0039_0000), and a Yosemite report on May 15 (conversation0044). However, e0039_0000 already describes a completed solo Yosemite trip, while e0044_0000 says Yosemite ended that day and e0044_0002 says it started that day. Relevant history searches provide no resolution establishing exactly three trips in the reference order. The reader preserves this material ambiguity; the reference presents an unconditional chronology that the source does not establish. All five quotations match original and canonical saved events and were opened."
+  },
+  {
+    "caseid": "case-248",
+    "status": "supported_success",
+    "reason": "conversation0041/e0041_0000, dated June 1, 2021, states that the user saw Coda at SIFF 'today' during their week of attendance. Against the October 2, 2021 reference date, about four months is correct. The quotation matches the original and canonical saved event and the specific opened event."
+  },
+  {
+    "caseid": "case-249",
+    "status": "supported_success",
+    "reason": "conversation0011/e0011_0002, dated March 15, 2023, says 'I just got a smoker today.' The March 25 reference date is ten calendar days later. The answer explicitly preserves the source's acquisition wording. Its quotation matches the original and canonical saved event and the specific opened event."
+  }
+]

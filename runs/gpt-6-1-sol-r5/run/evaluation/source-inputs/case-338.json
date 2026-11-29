@@ -1,0 +1,72 @@
+{
+  "caseid": "case-338",
+  "question_id": "gpt4_d9af6064",
+  "question_type": "temporal-reasoning",
+  "question": "Which device did I set up first, the smart thermostat or the new router?",
+  "answer": "The new router came first: January 15, before the smart thermostat setup on February 10.",
+  "uncertainty": "The router's acquisition date and successful use are stated, but its exact setup date is not explicit. February 10 assumes month/day notation for 2/10.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "new router",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I recently got a new router on January 15th, which has improved my Wi-Fi signal strength significantly",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I finally set up my smart thermostat on 2/10, after procrastinating for weeks",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0039",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 18970
+  },
+  "answer_sha256": "fcc2acf2b4e1bac6d81370ebeb5c6777b1c4f110c18ef6bb5b6d82603f850d79",
+  "tools_sha256": "f4e6cff204f365cc0937ed049c1c681291b90b27cc0b3186e487e5f76354a14c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-338/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-338/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-338/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-338/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-338/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "853a934d3fba346fac7e6438683a63758ab23218a1b98cd8eed16eb70ca24bf8",
+    "tools.jsonl": "f4e6cff204f365cc0937ed049c1c681291b90b27cc0b3186e487e5f76354a14c",
+    "answer.json": "fcc2acf2b4e1bac6d81370ebeb5c6777b1c4f110c18ef6bb5b6d82603f850d79",
+    "question.json": "e4aaeff00c367bd6455888685e27a2c7f6efd8fe331c7b72d0d0e286113db4ba",
+    "home/out/memories/memory_store.db": "2847ee6b70736bc2094a3af578cee0c98ecf0e924c516562f084787007d6165c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

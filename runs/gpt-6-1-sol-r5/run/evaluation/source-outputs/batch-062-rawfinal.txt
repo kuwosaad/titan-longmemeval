@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-310",
+    "status": "supported_success",
+    "reason": "Opened conversation0005/e0005_0000 states the workshop occurred January 10; conversation0019/e0019_0000 states the upcoming meeting was January 17. The elapsed interval is seven days. The answer explicitly preserves the source anomaly that the meeting statement was recorded January 13 at 13:59, after the 12:09 reference time; both events are in the supplied history. Both quotations match original and canonical saved events and the specific opened events."
+  },
+  {
+    "caseid": "case-311",
+    "status": "supported_success",
+    "reason": "Opened conversation0027/e0027_0000 dates St. Mary's mass January 2, and conversation0023/e0023_0006 dates the cathedral service February 1, corroborated by original e0023_0000. January 2 to February 1 is 30 days. The response correctly preserves the inconsistency between service labels and the 2023 calendar while using the explicit historical dates. Both quotations are exact in original, canonical saved, and opened cited events."
+  },
+  {
+    "caseid": "case-312",
+    "status": "supported_success",
+    "reason": "Conversation0031/e0031_0008 explicitly dates starting work with real-estate agent Rachel to February 15; conversation0041/e0041_0000 dates seeing the loved house to March 1, with e0041_0002 confirming the agent and house connection. Both cited events were opened, including e0041_0000 through neighboring-scene retrieval. The March 2, 2022 source context supports the disclosed year inference, and the elapsed interval is 14 days. Both quotations match original and canonical saved events exactly."
+  },
+  {
+    "caseid": "case-313",
+    "status": "supported_success",
+    "reason": "Opened conversation0047/e0047_0000 describes tomato seedlings from indoor seed-starting since February 20; conversation0010/e0010_0000 says the recently started marigold seeds arrived March 3. This supports tomatoes first. The answer appropriately leaves the exact marigold sowing date unstated. Both quotations match original and canonical saved text in the specific opened events. Both source sessions were recorded March 10 at 17:13, later than the 15:30 reference time, but describe the supplied historical seed-starting events."
+  },
+  {
+    "caseid": "case-314",
+    "status": "supported_success",
+    "reason": "Opened conversation0017/e0017_0000 explicitly dates the local Holi celebration February 26, and conversation0025/e0025_0000 dates St. Mary's mass March 19. Their March 2023 context supports the disclosed year inference; February 26 to March 19 is 21 days. The response correctly uses the user's local celebration date. Both quotations match original, canonical saved, and opened cited events. The Holi statement was recorded March 26 at 12:48, after the 12:05 reference time, but is present in the supplied history."
+  }
+]

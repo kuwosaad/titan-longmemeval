@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-100",
+    "status": "supported_success",
+    "reason": "Opened e0040_0000 records Dr. Smith on March 3 for bronchitis; e0001_0000 records Dr. Thompson on March 20 for the knee follow-up. These establish two completed March visits. Opened conversation0012 describes the same primary-care episode, an April 1 EMG, and physical therapy; e0001_0006 and e0040_0008 describe prospective appointments. Relevant history searches revealed no additional completed March doctor visit. Both quotations match the original and canonical saved events and the specific cited events opened."
+  },
+  {
+    "caseid": "case-101",
+    "status": "supported_success",
+    "reason": "Opened e0000_0010 explicitly dates the replacement remote shutter release order to February 5; opened e0028_0000 dates its arrival to February 10. The original history corroborates the same purchase, including e0000_0000 and e0028_0010. February 10 minus February 5 is five elapsed days. Both citations match the original and canonical saved text in the specific events opened."
+  },
+  {
+    "caseid": "case-102",
+    "status": "supported_conditional",
+    "reason": "Opened e0013_0000 establishes continuous Fitbit use, e0030_0000 establishes glucose testing three times daily, and e0040_0008 establishes nebulizer use twice daily; e0040_0010 only proposes increasing its frequency. Opened e0014_0000/e0014_0002 establish ongoing Phonak hearing-aid use and substantial reliance, but do not establish daily frequency. The reader explicitly infers daily hearing-aid use and counts the pair as one device category, so four daily devices remains conditional on that material frequency inference. Original conversation0028 confirms daily Fitbit breathing sessions, not an explicit daily hearing-aid schedule. All four quotations pass original, canonical, and specific-opened-event checks."
+  },
+  {
+    "caseid": "case-103",
+    "status": "supported_success",
+    "reason": "Opened e0010_0000 establishes 10 neon tetras, five golden honey gouramis, and one pleco in the 20-gallon tank; opened e0035_0000 establishes Bubbles in the other tank. The total is 10 + 5 + 1 + 1 = 17. In e0010_0004 and e0035_0004/e0035_0008, additional schooling fish remain prospective. Searches of the original history revealed no subsequent stocking change. All three quotations match original and canonical text in their specific opened events."
+  },
+  {
+    "caseid": "case-104",
+    "status": "supported_success",
+    "reason": "Opened e0041_0000 and e0001_0002 establish Monday BodyPump; e0001_0000/e0001_0004 establish Tuesday and Thursday Zumba; e0043_0000/e0043_0006 establish Saturday Hip Hop Abs; e0043_0002 establishes Sunday yoga. This recurring schedule totals 1 + 2 + 1 + 1 = five classes. Original e0039_0000 independently confirms Sunday yoga at 6 PM. Other exercise discussions concern home routines or a temporary recovery period, not additional recurring classes or a replacement schedule. All four citations match original and canonical text in the specific events opened."
+  }
+]

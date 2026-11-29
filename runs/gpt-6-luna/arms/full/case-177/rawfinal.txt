@@ -1,0 +1,17 @@
+{
+  "answer": "Based on the available statements, you are 2.5 years older (32 − 29.5 = 2.5 years).",
+  "citations": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "exact_quote": "I'm currently 32 years old"
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "exact_quote": "the average age of employees in my department is 29.5 years old"
+    }
+  ],
+  "uncertainty": "You stated your age on May 25, five days before the May 30 reference date. I found no later age update, so the calculation assumes you were still 32 on May 30.",
+  "tool_failure_status": "No tool calls failed. Date-bounded searches returned no matches, so they do not establish whether your age changed by the reference date."
+}

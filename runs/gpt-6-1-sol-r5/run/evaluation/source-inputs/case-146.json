@@ -1,0 +1,82 @@
+{
+  "caseid": "case-146",
+  "question_id": "38146c39",
+  "question_type": "single-session-preference",
+  "question": "I've been feeling like my chocolate chip cookies need something extra. Any advice?",
+  "answer": "Since you already found that turbinado sugar gives a richer flavor, try it in a small batch of your chocolate chip cookies. For an extra touch, add a pinch of flaky sea salt and some chopped pecans or hazelnuts—both were suggested as good companions to turbinado sugar. Change one thing per batch so you can tell which addition you like best.",
+  "uncertainty": "The memory confirms your preference for turbinado sugar, but does not establish that you have tried it in chocolate chip cookies. The cookie suggestions are adaptations of earlier pairing advice, not remembered results.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that build upon their previous experimentation with turbinado sugar, suggesting ingredients or techniques that complement its richer flavor. They might not prefer generic cookie-making advice or suggestions that don't take into account their existing use of turbinado sugar.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I've been experimenting with different types of sugar and found that turbinado sugar adds a richer flavor.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0001",
+      "quote": "Turbinado sugar and nuts like almonds, pecans, or hazelnuts make a great team. Add them to baked goods, like cakes or cookies, or use them as a topping for ice cream or yogurt.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0001",
+      "quote": "Believe it or not, a pinch of flaky sea salt or kosher salt can enhance the flavor of turbinado sugar. Try using it in caramel sauces, cookies, or brownies.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 37729
+  },
+  "answer_sha256": "1c93dcfc9f7323f907bbd25b74aa38bf83106f4edc7ff33f4501232b4d03ef4d",
+  "tools_sha256": "b7d6a8ccfbb5104d3bab49f6bde21013bf0b692e74e4579fd81b19c649e7130e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-146/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-146/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-146/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-146/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-146/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7d72f294d8ce1cad26ee694ea555a1f4043c73e215d7ac1c1ba540b81d0321e0",
+    "tools.jsonl": "b7d6a8ccfbb5104d3bab49f6bde21013bf0b692e74e4579fd81b19c649e7130e",
+    "answer.json": "1c93dcfc9f7323f907bbd25b74aa38bf83106f4edc7ff33f4501232b4d03ef4d",
+    "question.json": "4f16b2c3a944273960e370b034a3acb3fff93cf678337163641785f97711f625",
+    "home/out/memories/memory_store.db": "e3ffea1ea85a38fd2dc9351f5f2e3b1f755d254b6bd07ca16123fed646dc02ef"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

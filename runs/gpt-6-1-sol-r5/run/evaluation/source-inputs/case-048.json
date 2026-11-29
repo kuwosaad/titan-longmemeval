@@ -1,0 +1,58 @@
+{
+  "caseid": "case-048",
+  "question_id": "545bd2b5",
+  "question_type": "single-session-user",
+  "question": "How much screen time have I been averaging on Instagram per day?",
+  "answer": "You reported averaging around 2 hours per day on Instagram over the preceding two weeks, as of May 27, 2023.",
+  "uncertainty": "This is your reported approximate average on May 27, rather than a measurement verified for May 30.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0005",
+      "event_id": "e0031_0004",
+      "quote": "I've been averaging around 2 hours of screen time on Instagram per day for the past two weeks, which is way too much.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9623
+  },
+  "answer_sha256": "c1466b4223f2fbc17ddc6b3f2bb4cf70972c18b8f3df947e13f52bcb01c44c4e",
+  "tools_sha256": "f8a1503bc416f07381df0fedbf7d7c580a4bd587f2814460bfa8e05f4a9d66e7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-048/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-048/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-048/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-048/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-048/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e707dbb454dea4e87c6d24d89a29cf06d3b8ed46c83d5f2e1d22f48bd7b277f2",
+    "tools.jsonl": "f8a1503bc416f07381df0fedbf7d7c580a4bd587f2814460bfa8e05f4a9d66e7",
+    "answer.json": "c1466b4223f2fbc17ddc6b3f2bb4cf70972c18b8f3df947e13f52bcb01c44c4e",
+    "question.json": "0e796da7b10f6ac65afddc2e60c1e2bd2b2d084c38af9d8e8ea09709196611e2",
+    "home/out/memories/memory_store.db": "8b8914d9147eddeba043297cf67de60d31d6c4132b452b27c3a103c97e3c233a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

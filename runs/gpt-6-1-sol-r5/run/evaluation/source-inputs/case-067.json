@@ -1,0 +1,67 @@
+{
+  "caseid": "case-067",
+  "question_id": "19b5f2b3_abs",
+  "question_type": "single-session-user",
+  "question": "How long was I in Korea for?",
+  "answer": "I couldn't establish how long you were in Korea. The available conversations discuss planning a Seoul trip for July, but do not state a completed stay or its duration.",
+  "uncertainty": "The duration of any past Korea visit is unknown from the retrieved source conversations. The two-week solo trip mentioned elsewhere was explicitly to Japan.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You did not mention this information. You mentioned staying in Japan, but not in Korea.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0003",
+      "event_id": "e0019_0002",
+      "quote": "I'm planning to travel to Seoul in July, and I'm flexible with my travel dates.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0009",
+      "event_id": "e0023_0008",
+      "quote": "I'm actually thinking of visiting South Korea.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 76356
+  },
+  "answer_sha256": "8765897c3e6a35718ceeb9db67fbeac7f81d7d40711406171a22c7ce388ec934",
+  "tools_sha256": "2e3acba63af6801bbaf5c1a20372cb9b6a2fa7dacefd63bdb990d54092579d24",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-067/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-067/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-067/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-067/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-067/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ca3d8b7c2807a43525cd5cf4734461134cf111021e92b6d1c7045243bd26b6fe",
+    "tools.jsonl": "2e3acba63af6801bbaf5c1a20372cb9b6a2fa7dacefd63bdb990d54092579d24",
+    "answer.json": "8765897c3e6a35718ceeb9db67fbeac7f81d7d40711406171a22c7ce388ec934",
+    "question.json": "f3759ab192f4c19b07e5d7ec2f001440b64f617c03a5925c2ec0b58e54cc49bc",
+    "home/out/memories/memory_store.db": "2a56c2e5c67ed49b095110e113f113536cb700b2f7d3942e92afbd85aa046392"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

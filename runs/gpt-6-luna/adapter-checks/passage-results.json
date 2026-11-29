@@ -1,0 +1,44 @@
+[
+  {
+    "case": 0,
+    "query": "Business Administration",
+    "arms": {
+      "full": {
+        "byte_equal": true,
+        "json_equal": true,
+        "source_passage_count": 2,
+        "brief_equal": true,
+        "brief_contains_passage": true
+      },
+      "no_scene": {
+        "byte_equal": true,
+        "json_equal": true,
+        "source_passage_count": 2,
+        "brief_equal": true,
+        "brief_contains_passage": true
+      }
+    },
+    "arms_byte_equal": true
+  },
+  {
+    "case": 14,
+    "query": "clothing brand first purchase discount",
+    "arms": {
+      "full": {
+        "byte_equal": true,
+        "json_equal": true,
+        "source_passage_count": 2,
+        "brief_equal": true,
+        "brief_contains_passage": true
+      },
+      "no_scene": {
+        "byte_equal": true,
+        "json_equal": true,
+        "source_passage_count": 2,
+        "brief_equal": true,
+        "brief_contains_passage": true
+      }
+    },
+    "arms_byte_equal": true
+  }
+]

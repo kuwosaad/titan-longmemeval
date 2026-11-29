@@ -1,0 +1,44 @@
+{
+  "source_round": 5,
+  "source_root": "<workspace>/titan-repair-round5",
+  "original_rubric_score": 477,
+  "cases": 500,
+  "reader_model": "gpt-6-luna",
+  "reader_effort": "xhigh",
+  "judge_model": "gpt-6.1-terra",
+  "judge_effort": "high",
+  "conditions": {
+    "baseline": "all original histories, no Titan",
+    "no_scene": "unchanged R5 search/recent including native source passages; scene tool disabled",
+    "full": "unchanged R5 search/recent/scene including neighbor navigation"
+  },
+  "paired_titan_prompts_byte_identical": true,
+  "r5_skill_verbatim": true,
+  "r5_wrapper_unmodified": true,
+  "interface": "MCP delegates unchanged original R5 run_action; command-to-tool transport note is identical in both Titan modes",
+  "all_fresh_readers": true,
+  "all_fresh_judges": true,
+  "no_answer_quality_reruns": true,
+  "reader_output_parser": "unmodified frozen R5 harness.reader.parse_final",
+  "judge_prompt": "unmodified frozen R5 harness.evaluate.renderer and hypothesis",
+  "judge_label_format": "whole yes/no case-insensitive with optional single terminal period or exclamation",
+  "reader_seconds_limit": 1200,
+  "judge_seconds_limit": 600,
+  "source_identity": {
+    "source_root": "<workspace>/titan-repair-round5",
+    "source_round": 5,
+    "source_rubric_correct": 477,
+    "cases": 500,
+    "code_files_verified": 459,
+    "code_manifest_sha256": "35ff2eb9cc81a13e6bc7a2bbac186c59d1bf2ad1621cd9046aca32261113ec37",
+    "source_preflight_sha256": "5558c9f518b9fecb1a41866c274407ee3989b9c3d0b950258177809314f182d9",
+    "wrapper_sha256": "5efe4b0b30f255aeb05654d2ce9487b552bbd04d0090cd6eaed996b68c9c3fea",
+    "skill_sha256": "c23c79d0ed4ef1025750cba08a0fbb42dc596280c38856aebee8fc5aa62ed8bc",
+    "embedding": {
+      "name": "nomic-embed-text:v1.5",
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+    },
+    "source_gate_members_verified": 1977,
+    "source_preparation_sha256": "3060a8d0982d7c49ec8bab7b4c5a82cc8e038af7bf18f2a53fe56c3900a30da9"
+  }
+}

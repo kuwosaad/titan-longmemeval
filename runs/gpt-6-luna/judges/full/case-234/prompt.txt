@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which three events happened in the order from first to last: the day I helped my friend prepare the nursery, the day I helped my cousin pick out stuff for her baby shower, and the day I ordered a customized phone case for my friend's birthday?
+
+Correct Answer: First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.
+
+Model Response: ["First — helped a friend prepare the nursery (2023-02-05).", "Second — helped a cousin pick out items for her baby shower (2023-02-10).", "Third — ordered a customized phone case for a friend's birthday (2023-02-20)."]
+
+Uncertainty: Low. The scenes are timestamped 2023-02-05, 2023-02-10, and 2023-02-20, respectively; the user describes the events as happening “today.”
+
+Is the model response correct? Answer yes or no only.

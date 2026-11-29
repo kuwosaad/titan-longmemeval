@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e376-42b2-7000-9087-814f6b3aa875"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b5e5e238f8f-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b6759825a1d-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b72bde48fb2-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b819ece5464-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b9c3ff3df32-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Memrise.\",\"uncertainty\":null,\"citations\":[\"2023-05-25T11:38:00+00:00: The assistant said Memrise uses mnemonics to help learners memorize words, phrases, and grammatical concepts.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129984,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":196,"reasoning_output_tokens":130}}

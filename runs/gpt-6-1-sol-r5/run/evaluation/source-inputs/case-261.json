@@ -1,0 +1,72 @@
+{
+  "caseid": "case-261",
+  "question_id": "2ebe6c90",
+  "question_type": "temporal-reasoning",
+  "question": "How many days did it take me to finish 'The Nightingale' by Kristin Hannah?",
+  "answer": "It took you 21 days to finish The Nightingale by Kristin Hannah, from January 10 to January 31, 2023.",
+  "uncertainty": "The 21-day duration is calculated from the dates of the two source conversations.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "21 days. 22 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "I've been on a roll with reading lately, and I just started \"The Nightingale\" by Kristin Hannah today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I just finished a historical fiction novel, \"The Nightingale\" by Kristin Hannah, today and I'm in the mood for something similar.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13790
+  },
+  "answer_sha256": "4956cb3ee58e3efbd2821b37dfd897d02e967d87fd9c2bcde423b8f67650a533",
+  "tools_sha256": "f36ca48ae32c61d4826f80159db0eb52f682f358423622d2b14a4eb9740c7695",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-261/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-261/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-261/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-261/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-261/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8922928b30bf742f822df1a13222e12938f23c7523f58ae00000bbc41833316a",
+    "tools.jsonl": "f36ca48ae32c61d4826f80159db0eb52f682f358423622d2b14a4eb9740c7695",
+    "answer.json": "4956cb3ee58e3efbd2821b37dfd897d02e967d87fd9c2bcde423b8f67650a533",
+    "question.json": "05ec2087cfac4c5e79d14d9416d890839669d2caee010ae3a7a91c57f20f37de",
+    "home/out/memories/memory_store.db": "1964d7466f9cba971604af0ea071c10a1d58ad779cb3c70f47b54dd91641b6ac"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

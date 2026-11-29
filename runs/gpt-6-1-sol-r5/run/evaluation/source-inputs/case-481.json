@@ -1,0 +1,58 @@
+{
+  "caseid": "case-481",
+  "question_id": "7a8d0b71",
+  "question_type": "single-session-assistant",
+  "question": "I'm looking back at our previous chat about the DHL Wellness Retreats campaign. Can you remind me how much was allocated for influencer marketing in the campaign plan?",
+  "answer": "The DHL Wellness Retreats campaign plan allocated $2,000 for influencer marketing.",
+  "uncertainty": "None; the allocation is explicitly stated in the original campaign plan.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$2,000",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0000",
+      "event_id": "e0016_0000",
+      "quote": "Budget:\n\n* Influencer marketing: $2,000",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 21450
+  },
+  "answer_sha256": "12ace5a5be11aca3d4338b963487d65fb24941c1ef54978a49f57159adbfd65f",
+  "tools_sha256": "f077b52a3a794b13cad3d902a3c3a95e9689da60eac5baa0ca728541030ffe72",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-481/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-481/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-481/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-481/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-481/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "53603f840b89fbbe98910d637051e982b0dd157662e46afe4eb608587caaf53f",
+    "tools.jsonl": "f077b52a3a794b13cad3d902a3c3a95e9689da60eac5baa0ca728541030ffe72",
+    "answer.json": "12ace5a5be11aca3d4338b963487d65fb24941c1ef54978a49f57159adbfd65f",
+    "question.json": "7946babb910f7862b3d14746766e4539915f6515a94cb12814635d50408aca65",
+    "home/out/memories/memory_store.db": "dacb019627da3251f348c82abd133ab1e43a306f724c056702f063b6f4f1e9c6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

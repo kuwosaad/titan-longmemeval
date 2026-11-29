@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-bed7-74f2-b8f2-7b545eea3780"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520e86ce8898b-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520f26c958fac-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520fbba5159db-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5210e8f668fbe-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521287c16595a-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"You had been collecting vintage cameras for three months as of May 21, 2023—about three months and nine days by May 30, assuming that estimate was exact.\",\n  \"uncertainty\": \"The history says “three months” but does not give an exact start date.\",\n  \"citations\": [\n    \"2023-05-21T22:01:00+00:00 — You said, “I've been collecting vintage cameras for three months now.”\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130904,"cached_input_tokens":8192,"cache_write_input_tokens":0,"output_tokens":453,"reasoning_output_tokens":331}}

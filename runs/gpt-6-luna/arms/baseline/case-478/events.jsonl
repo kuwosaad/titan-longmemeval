@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e375-52c8-76e2-b6cd-d4ce4e4f9633"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519d56a2a54d2-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519de18688f95-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519e81b4e8fa1-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519f8b9928f92-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a11ed361b64-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Revolution Hall\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-05-25T18:47:00+00:00: The list of popular Portland indie music venues ends with “10. Revolution Hall.”\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":131180,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":199,"reasoning_output_tokens":122}}

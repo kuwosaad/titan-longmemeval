@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37b-a049-7942-93c8-1dd1593e6d65"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523ea891159f3-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523f3da895489-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523fff9ff49d6-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5241099e8d04b-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5242cc8838fa1-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"You most recently increased your morning coffee limit, from one cup to two.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-05-25T12:35:00+00:00: You said you had “cut back to just one cup in the morning.”\",\n    \"2023-05-26T19:25:00+00:00: You said, “I have increased the limit to two cups.”\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":129847,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":460,"reasoning_output_tokens":340}}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-307",
+  "question_id": "gpt4_2487a7cb",
+  "question_type": "temporal-reasoning",
+  "question": "Which event did I attend first, the 'Effective Time Management' workshop or the 'Data Analysis using Python' webinar?",
+  "answer": "You attended the 'Data Analysis using Python' webinar first, about two months before May 24, 2023. The 'Effective Time Management' workshop was last Saturday, May 20, 2023.",
+  "uncertainty": "The webinar's exact date is unspecified. The workshop was reported later on the reference date, but describes an event before that date. The event order is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "'Data Analysis using Python' webinar",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0003",
+      "event_id": "e0020_0002",
+      "quote": "I participated in a webinar on \"Data Analysis using Python\" two months ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0011",
+      "event_id": "e0040_0010",
+      "quote": "I've been attending various workshops and lectures, like the workshop on \"Effective Time Management\" at the local community center last Saturday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0020",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0020",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22520
+  },
+  "answer_sha256": "68b3a1990b26f86a10d3ab01a7986e706a8595b1dce337475b3f75609069c4ce",
+  "tools_sha256": "98faf7a54c8aa18f545bc94e9053c326c74148935abe1a1a885b1a9c33aa0e6d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-307/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-307/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-307/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-307/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-307/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "69566157ffdf3db415f2e98b5c4e60565ee6c40c5263f81217efb34d1a890f57",
+    "tools.jsonl": "98faf7a54c8aa18f545bc94e9053c326c74148935abe1a1a885b1a9c33aa0e6d",
+    "answer.json": "68b3a1990b26f86a10d3ab01a7986e706a8595b1dce337475b3f75609069c4ce",
+    "question.json": "98f6a18e44219dc6b4303fe59da16f3d14f49112f612d8e3a40c21a7bb0fa5c1",
+    "home/out/memories/memory_store.db": "cd0b8b626b363437fb444cf4a0b719f03a442cd56e3ae649428adb8596565652"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

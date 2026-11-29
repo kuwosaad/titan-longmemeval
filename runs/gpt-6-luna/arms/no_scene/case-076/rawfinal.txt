@@ -1,0 +1,22 @@
+{
+  "answer": "The documented total is $185: $25 for the chain, $40 for the bike lights, and $120 for the helmet.",
+  "citations": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0003",
+      "event_id": "e0000_0002",
+      "exact_quote": "Actually, I remember taking my bike in for a tune-up on April 20th because the gears were getting stuck. The mechanic told me I needed to replace the chain, which I did, and it cost me $25. While I was there, I also got a new set of bike lights installed, which were $40. Can you help me create a bike maintenance schedule to ensure I don't miss anything important?"
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0007",
+      "event_id": "e0010_0006",
+      "exact_quote": "I've had good experiences with the local bike shop downtown where I bought my Bell Zephyr helmet for $120. They did a great job with the tune-up last time, and the mechanic was knowledgeable and friendly. I might just go back there for my next tune-up."
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0009",
+      "event_id": "e0000_0008",
+      "exact_quote": "I've been using a Bell Zephyr helmet for my daily commutes, which I got from the local bike shop downtown on April 10th. It's been a great investment, and I feel much safer on the roads. Speaking of safety, I've also installed new bike lights, which I got done when I took my bike in for a tune-up on April 20th. They're really bright and make me more visible to motorists, especially during early morning rides."
+    }
+  ],
+  "uncertainty": "This is the total of explicitly priced expenses found. No separate tune-up labor or bike-cleaner cost is stated, so the all-in total could be higher. Repeated mentions of the $40 lights refer to the same installation and were counted once. Scene opening was not exposed; the total relies on source passages returned by search.",
+  "tool_failure_status": "No tool failures."
+}

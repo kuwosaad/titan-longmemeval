@@ -1,0 +1,72 @@
+{
+  "caseid": "case-266",
+  "question_id": "gpt4_ec93e27f",
+  "question_type": "temporal-reasoning",
+  "question": "Which mode of transport did I use most recently, a bus or a train?",
+  "answer": "A train. Your most recent recorded use was a two-hour train journey to visit family in the countryside on March 3, 2023; your bus travel was mentioned earlier, on February 27.",
+  "uncertainty": "Low for the recorded history. No later bus or train journey was found before the May 2 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "train",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0011",
+      "event_id": "e0026_0010",
+      "quote": "I've actually been taking a lot of trains lately, especially for shorter distances. In fact, I took a train ride to visit my family in the countryside just recently, on March 3rd, and it was a nice 2-hour journey.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "quote": "I've taken a lot of buses lately for shorter distances, and I've noticed it's a more eco-friendly option.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0026"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 50594
+  },
+  "answer_sha256": "c8d43d06d21bcc326258f73254c540260680174d3c0f3ace119af19149e355eb",
+  "tools_sha256": "56caac9c2950cd0d0abeb548184162d76591c02beafbd06371975e2027dfdb77",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-266/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-266/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-266/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-266/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-266/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "706ca9a7cf25916331444ba96013cacac2e27468785531f5c911c6a7caab7bd5",
+    "tools.jsonl": "56caac9c2950cd0d0abeb548184162d76591c02beafbd06371975e2027dfdb77",
+    "answer.json": "c8d43d06d21bcc326258f73254c540260680174d3c0f3ace119af19149e355eb",
+    "question.json": "8d2ef7923d044da4cd3709c5d1d61bdde1bc1b78587b63d71e2b1a9de2412862",
+    "home/out/memories/memory_store.db": "3c43132640aedf77eef77b81b6b82525e7d2db05cd3e6897bc3371bc655a9781"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

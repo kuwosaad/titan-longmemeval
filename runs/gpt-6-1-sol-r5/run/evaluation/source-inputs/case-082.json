@@ -1,0 +1,72 @@
+{
+  "caseid": "case-082",
+  "question_id": "6cb6f249",
+  "question_type": "multi-session",
+  "question": "How many days did I take social media breaks in total?",
+  "answer": "17 days total: 7 days in mid-January plus 10 days in mid-February.",
+  "uncertainty": "Low; total reflects the two reported completed breaks.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "17 days",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I even took a week-long break from it in mid-January, and it was really refreshing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "I've been making an effort to cut down on social media lately - I actually just got back from a 10-day break in mid-February.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0021",
+    "conversation0022"
+  ],
+  "gold_original_sessions": [
+    "conversation0021",
+    "conversation0022"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 38725
+  },
+  "answer_sha256": "d805053826094e588561ecb7892daef66ec37a2aad05de9bd2397986b46a1bfe",
+  "tools_sha256": "ad7789833bb4f33cd2e489e0179622e46fc0f24e92a24aef662ad6b23cb4a2e7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-082/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-082/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-082/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-082/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-082/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fa5cd10772ab02911efa716a5f1a19d1d7671715dbceb831f16b34a7b6a1043f",
+    "tools.jsonl": "ad7789833bb4f33cd2e489e0179622e46fc0f24e92a24aef662ad6b23cb4a2e7",
+    "answer.json": "d805053826094e588561ecb7892daef66ec37a2aad05de9bd2397986b46a1bfe",
+    "question.json": "49937865bd41c76de9ba3f1cdadd2bfd65e1a18dcb62fe5aae7673ca50ebf302",
+    "home/out/memories/memory_store.db": "195ab0a65ed9325847dba1a613646356e624827e0e55cb3febb3ca891543fa63"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

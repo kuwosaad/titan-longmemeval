@@ -1,0 +1,58 @@
+{
+  "caseid": "case-026",
+  "question_id": "0862e8bf",
+  "question_type": "single-session-user",
+  "question": "What is the name of my cat?",
+  "answer": "Your cat's name is Luna.",
+  "uncertainty": "None; explicitly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Luna",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0011",
+      "event_id": "e0027_0010",
+      "quote": "By the way, my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10345
+  },
+  "answer_sha256": "20ac4bca73e2544cde88508f1c17493cfecc4b1dcd5a6f7cecd7eef0d22fed68",
+  "tools_sha256": "c444095dbc71b831ca55d546632bca01cd7ca444965250f3baa68ea8220a8d67",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-026/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-026/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-026/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-026/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-026/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e33e74fbcb371ce8e9e59856b0ebefebd8e1cc60ec69caa32f22137064fbe58b",
+    "tools.jsonl": "c444095dbc71b831ca55d546632bca01cd7ca444965250f3baa68ea8220a8d67",
+    "answer.json": "20ac4bca73e2544cde88508f1c17493cfecc4b1dcd5a6f7cecd7eef0d22fed68",
+    "question.json": "e102e33d32a50965d234f0c3c56829ad85a6dbc4fa1a5fbe85283c9a03e7a7a6",
+    "home/out/memories/memory_store.db": "95744d321bcdf873f20f837a9b4805476435d66bb874b704b4a4604d7100dc93"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

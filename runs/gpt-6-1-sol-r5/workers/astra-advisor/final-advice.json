@@ -1,0 +1,30 @@
+{
+  "recommendation": "Stop further pipeline-only runs on current evidence; finish blind source audit and integrity reporting, then reconcile frozen results.",
+  "rubric_independently_counted": {
+    "correct": 477,
+    "total": 500,
+    "percent": 95.4,
+    "required": 488,
+    "additional_net_required": 11,
+    "R4_correct": 475,
+    "gains": ["case-070", "case-288", "case-303", "case-391"],
+    "losses": ["case-232", "case-267"],
+    "administrative_zeros": 0,
+    "label_freeze_sha256_verified": "90f00bd32fefb7073a90dee14f0270e56052a9b76e05cf7e98a91c2ecbf3fdf1"
+  },
+  "mechanism_conclusion": "Existing source reservations survive the shared bounded brief in actual traces; hard budgets still limit coverage.",
+  "mechanism_inventory_from_sol_review": {"search_calls": 1136, "full_calls": 1116, "mixed_calls": 873, "mixed_calls_displaying_source": 845, "compact_calls": 20, "compact_calls_with_sources": 17},
+  "causal_answer_gain_established": false,
+  "case303": "Evidence-use recovery does not exercise the changed mixed-hit branch in any of its four queries.",
+  "new_causal_compile_omissions_in_sol_review": 0,
+  "new_replay_targets": [],
+  "new_general_fix_justified": false,
+  "source_audit": "pending independent freeze; no unfinished outputs read",
+  "limits": ["Sol event/citation and trace/store audits not independently repeated", "rubric changes are not source-support changes", "fresh-reader development run is not held out or causally isolated", "no universal accuracy ceiling established"],
+  "next_actions": ["complete blind source audit", "freeze and reconcile source results", "complete final integrity reporting", "report unmet target and bounded repair without further quality retries"],
+  "provider_calls": 0,
+  "reader_calls": 0,
+  "save_calls": 0,
+  "judge_calls": 0,
+  "source_or_store_edits": 0
+}

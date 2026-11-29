@@ -1,0 +1,72 @@
+{
+  "caseid": "case-314",
+  "question_id": "2a1811e2",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed between the Hindu festival of Holi and the Sunday mass at St. Mary's Church?",
+  "answer": "21 days passed between the Holi celebration on February 26 and Sunday mass on March 19, 2023.",
+  "uncertainty": "The calculation uses the user's stated local Holi celebration date, with 2023 inferred from the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "21 days. 22 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "I just attended the Holi celebration at my local temple on February 26th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I just got back from Sunday mass at St. Mary's Church on March 19th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017",
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0017",
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22494
+  },
+  "answer_sha256": "b07953a4e0216d583ffa9fcbb34a6276faa013db7348302e2f8c60d23241f591",
+  "tools_sha256": "0eb326fd558bbd8cb788fdbb3ecbd3f521bc7f64affb0a13c5d8381653c44a66",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-314/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-314/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-314/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-314/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-314/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "48bf90633023fb25eaa6978ce32162cde2de01cc2378da10df87ccb6f6570f31",
+    "tools.jsonl": "0eb326fd558bbd8cb788fdbb3ecbd3f521bc7f64affb0a13c5d8381653c44a66",
+    "answer.json": "b07953a4e0216d583ffa9fcbb34a6276faa013db7348302e2f8c60d23241f591",
+    "question.json": "07ffe386918335db7798a3b0a0b6fdc6bd602068e5fb735deac51bf818a980fc",
+    "home/out/memories/memory_store.db": "6dcff83ae13e3ea1b6028eed1a8a6bd004fdf0067ad61e5496764b53323718b6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,69 @@
+{
+  "caseid": "case-437",
+  "question_id": "031748ae_abs",
+  "question_type": "knowledge-update",
+  "question": "How many engineers do I lead when I just started my new role as Software Engineer Manager?",
+  "answer": "When you first described the new role, you said you led 4 engineers. The recorded title was Senior Software Engineer, rather than Software Engineer Manager.",
+  "uncertainty": "The initial-role statement on May 25 says 4 engineers; a later statement on May 27 says 5. The question's 'just started' wording points to the initial count of 4, while the exact Manager title is not confirmed by these sources.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned starting the role as Senior Software Engineer but not Software Engineer Manager.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0011",
+      "event_id": "e0039_0010",
+      "quote": "I apologize for the confusion! I lead a team of 4 engineers in my new role as Senior Software Engineer.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "I've been enjoying my role as Senior Software Engineer for a while, especially the part where I now lead a team of five engineers",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0039",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 38010
+  },
+  "answer_sha256": "ba6cf047ac0290b1a7b68b619b61c97a9eaddb2e933771f553e7bb4b9bf616c3",
+  "tools_sha256": "8d1dacbfc6a25eaa4fcce73a3e3fa8104b404cfbb8dc6d83775e6b23b0d2ff37",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-437/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-437/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-437/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-437/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-437/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e506ab451a8a4474f83e23f662b2f28b212176dda8ad5858e0d8dc532aa5cdda",
+    "tools.jsonl": "8d1dacbfc6a25eaa4fcce73a3e3fa8104b404cfbb8dc6d83775e6b23b0d2ff37",
+    "answer.json": "ba6cf047ac0290b1a7b68b619b61c97a9eaddb2e933771f553e7bb4b9bf616c3",
+    "question.json": "0ea4d2553a11ea751b6de2b6da4ae2501f3efca19e988fe4460e3aaa26d34d66",
+    "home/out/memories/memory_store.db": "2731ac76e6360a2241dfff2ce7dde77e3037bfc0e4b9309169a78df32ffeb431"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

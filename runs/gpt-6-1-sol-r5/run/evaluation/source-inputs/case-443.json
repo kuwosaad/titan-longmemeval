@@ -1,0 +1,60 @@
+{
+  "caseid": "case-443",
+  "question_id": "07741c45",
+  "question_type": "knowledge-update",
+  "question": "Where do I currently keep my old sneakers?",
+  "answer": "Your latest stated location is a shoe rack in your closet.",
+  "uncertainty": "The May 29 statement places them in the closet's shoe rack, superseding May 25's under-bed location. Later in the May 29 conversation, you also describe storing them in a shoe rack as a future plan, so the wording is somewhat inconsistent. No later sneaker-location update was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "in a shoe rack in my closet",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "By the way, I need to organize my closet this weekend, and I'm looking forward to get rid of some of my old sneakers in a shoe rack in it, they're currently taking up space.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 4,
+    "recent": 0,
+    "chars": 34067
+  },
+  "answer_sha256": "77cf9923eeb45609b7c3c6ab24a3d7a55197d934ffd825d23901c129ec0e1262",
+  "tools_sha256": "08b132877466b5705e183387830140bcb9fc5f82b6233f0f327591d617c65e80",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-443/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-443/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-443/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-443/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-443/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ee72e1ce568ec56bdf5a4376459200e6d84e753f323496c0e472019697ae9d63",
+    "tools.jsonl": "08b132877466b5705e183387830140bcb9fc5f82b6233f0f327591d617c65e80",
+    "answer.json": "77cf9923eeb45609b7c3c6ab24a3d7a55197d934ffd825d23901c129ec0e1262",
+    "question.json": "f88fbb69756ca3dc95beb06e462dc97bc1ecb40cbee90c31c5a6536ab1d95868",
+    "home/out/memories/memory_store.db": "baf327212c7fd76d79e65dbeb3cea6aeef437ff8faf9791dd1f43acd447d1486"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

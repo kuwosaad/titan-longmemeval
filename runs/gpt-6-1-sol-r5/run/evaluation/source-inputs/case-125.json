@@ -1,0 +1,101 @@
+{
+  "caseid": "case-125",
+  "question_id": "81507db6",
+  "question_type": "multi-session",
+  "question": "How many graduation ceremonies have I attended in the past three months?",
+  "answer": "You attended 3 graduation ceremonies in the past three months: Emma's preschool graduation, Alex's leadership development program graduation, and Rachel's master's degree graduation. Jack's graduation is excluded because you missed it.",
+  "uncertainty": "Low; all three attended events are explicitly described within the three-month window, although exact dates are not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "I just attended my little cousin Emma's preschool graduation about two months ago!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I just attended my colleague Alex's graduation from a leadership development program at work a few weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0001",
+      "event_id": "e0031_0000",
+      "quote": "I just attended my best friend Rachel's master's degree graduation ceremony a couple of weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I'm still feeling a bit guilty about missing my nephew Jack's eighth grade graduation ceremony last month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0016",
+    "conversation0027",
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0003",
+    "conversation0010",
+    "conversation0016",
+    "conversation0027",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 4,
+    "recent": 0,
+    "chars": 75784
+  },
+  "answer_sha256": "80fbb476740a356a9adc62134cef25751195f4db86dee55451a642f07944ea8b",
+  "tools_sha256": "a154ed96533d402fda8149936115fac03530c90a846d22f6afe3158afbb1dd28",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-125/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-125/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-125/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-125/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-125/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "02b2b2d167e989a4e2fa7eb30a11b1ae8fce08d9d1146a464fdd74cdc7eb1bbb",
+    "tools.jsonl": "a154ed96533d402fda8149936115fac03530c90a846d22f6afe3158afbb1dd28",
+    "answer.json": "80fbb476740a356a9adc62134cef25751195f4db86dee55451a642f07944ea8b",
+    "question.json": "010fa58aba190885f3cd441d4bc0db9a85d3567f4b01aae2b0fc1458b407faf0",
+    "home/out/memories/memory_store.db": "77ec4f823acb8a115a84512c515111c0b6deb3593d21cba21dcda521e4cbef56"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

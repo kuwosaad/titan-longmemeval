@@ -1,0 +1,73 @@
+{
+  "caseid": "case-306",
+  "question_id": "gpt4_2655b836",
+  "question_type": "temporal-reasoning",
+  "question": "What was the first issue I had with my new car after its first service?",
+  "answer": "The first recorded issue after your car's first service was a GPS system problem on March 22. You returned it to the dealership, which replaced the entire GPS system; it then worked flawlessly.",
+  "uncertainty": "The GPS issue is directly confirmed before the reference time. Its status as the first issue is inferred from the available history; the March 15 service date was reported later on April 10.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "GPS system not functioning correctly",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0003",
+      "event_id": "e0017_0002",
+      "quote": "By the way, I recently had an issue with my car's GPS system on 3/22, and I had to take it back to the dealership to get it fixed. They replaced the entire system, and now it's working flawlessly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "By the way, I just got my car serviced for the first time on March 15th, and it was a great experience.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0012",
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 37199
+  },
+  "answer_sha256": "830396bbde623cafea74d4d6dfe52058723be16e18d50108ec51e61a37b63e93",
+  "tools_sha256": "e92c1b31d88b07239b9d86af839839b348bf453812c900de3c1dfb69201f79be",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-306/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-306/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-306/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-306/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-306/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0aec79345feaea9986ac94dcb76a1e3636425d627709cee3ebe16bbcc1f901f5",
+    "tools.jsonl": "e92c1b31d88b07239b9d86af839839b348bf453812c900de3c1dfb69201f79be",
+    "answer.json": "830396bbde623cafea74d4d6dfe52058723be16e18d50108ec51e61a37b63e93",
+    "question.json": "53cd3a3e1bad45eff73851712d3278c6d8e0a3b8690b5e2d9e47dffaff8a45b6",
+    "home/out/memories/memory_store.db": "4a297195ab89124421d886fb1d62bca0d8e41e188a262a640cc8f69996620ba8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

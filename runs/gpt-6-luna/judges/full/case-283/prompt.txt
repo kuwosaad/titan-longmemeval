@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days passed between the day I fixed my mountain bike and the day I decided to upgrade my road bike's pedals?
+
+Correct Answer: 4 days. 5 days (including the last day) is also acceptable.
+
+Model Response: 4 days (March 15 to March 19, 2023).
+
+Uncertainty: Low. The source scenes are dated March 15 and March 19, and both events are described as happening “today.”
+
+Is the model response correct? Answer yes or no only.

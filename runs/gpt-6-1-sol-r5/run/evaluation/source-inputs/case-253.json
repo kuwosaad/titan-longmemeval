@@ -1,0 +1,72 @@
+{
+  "caseid": "case-253",
+  "question_id": "gpt4_7a0daae1",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks passed between the day I bought my new tennis racket and the day I received it?",
+  "answer": "1 week (7 days), from March 10 to March 17, 2023.",
+  "uncertainty": "Low; dates are grounded in the source scene timestamps and the user's statements that each event happened today.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "1 week",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0007",
+      "event_id": "e0009_0006",
+      "quote": "By the way, I just bought a new tennis racket online today, and I'm planning to try it out during my tennis lessons this Saturday.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I just received my new tennis racket today and I'm excited to try out some new techniques.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0012"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0012"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 14076
+  },
+  "answer_sha256": "71f42fec62d0b3acdb6ee930fce8289a1ad1fa3fd3b02de54b39c392e7b4720f",
+  "tools_sha256": "a8ea5a95bd3f1eb5ff47a2afeea5dc1028d2284b7e697def62c1a692b89967bb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-253/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-253/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-253/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-253/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-253/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8f1c86b7223f2959a601a10c07bf09759ea00cc7f7bd80052ebc8bb57c8f5ec3",
+    "tools.jsonl": "a8ea5a95bd3f1eb5ff47a2afeea5dc1028d2284b7e697def62c1a692b89967bb",
+    "answer.json": "71f42fec62d0b3acdb6ee930fce8289a1ad1fa3fd3b02de54b39c392e7b4720f",
+    "question.json": "588a753db7619685bd26511735c9c77334556141de3d5854de1a8a0815280eea",
+    "home/out/memories/memory_store.db": "a7eabcd6ea0b9ac546ea9ac1670d59f18e08c16ecce027fbab39f1629be2ee2f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

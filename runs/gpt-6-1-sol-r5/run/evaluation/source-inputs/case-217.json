@@ -1,0 +1,72 @@
+{
+  "caseid": "case-217",
+  "question_id": "f0e564bc",
+  "question_type": "multi-session",
+  "question": "What is the total amount I spent on the designer handbag and high-end skincare products?",
+  "answer": "You spent $1,300 total: $800 on the Coach handbag plus $500 on high-end skincare products.",
+  "uncertainty": "None; both amounts are explicitly stated in the original user messages.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$1,300",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "By the way, I recently treated myself to a Coach handbag, which costed $800.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've recently invested $500 in some high-end products during the Nordstrom anniversary sale, and I want to make sure I'm using them correctly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 16390
+  },
+  "answer_sha256": "82bdc61eaf54754604aaaf87b7f78885c0c17376b0ec2279154dbafde242f435",
+  "tools_sha256": "3530a1364c8c9eedea30e272fbdadd6d880b0206bbdcbe7c71d580e8f2b381df",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-217/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-217/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-217/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-217/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-217/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ed16d07f99da3dd4f0531693ff0fa39b37060367fc31a9e07c0a758f39a929de",
+    "tools.jsonl": "3530a1364c8c9eedea30e272fbdadd6d880b0206bbdcbe7c71d580e8f2b381df",
+    "answer.json": "82bdc61eaf54754604aaaf87b7f78885c0c17376b0ec2279154dbafde242f435",
+    "question.json": "0838ed6b5aac432aed67a528777a694cbe1fb070b2e384715e2514cc8f521733",
+    "home/out/memories/memory_store.db": "884331caf6bd5c5d2cae6a169ea867d0b8b635180a0920e5f73dd35e30de71dd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

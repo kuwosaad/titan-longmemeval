@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-0662-7060-a6e2-7c003dd9abdd"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51fc56cc78f8c-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51fcd0df88fa1-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51fd7e923898d-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51fe91bf08f9b-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52005b91c8fa4-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Construction of the house began in 2014.\",\"uncertainty\":null,\"citations\":[\"2023-05-30 conversation, Bajimaya v Reward Homes Pty Ltd case summary: “The construction of the house began in 2014.”\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129475,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":211,"reasoning_output_tokens":144}}

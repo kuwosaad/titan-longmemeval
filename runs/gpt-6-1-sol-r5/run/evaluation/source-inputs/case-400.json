@@ -1,0 +1,59 @@
+{
+  "caseid": "case-400",
+  "question_id": "e61a7584",
+  "question_type": "knowledge-update",
+  "question": "How long have I had my cat, Luna?",
+  "answer": "You've had Luna for about 9 months as of November 30, 2023.",
+  "uncertainty": "The duration is approximate, as stated by the user.",
+  "tool_failure_status": "none",
+  "gold_answer": "9 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0007",
+      "event_id": "e0031_0006",
+      "quote": "I've had my cat, Luna, for about 9 months now",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9782
+  },
+  "answer_sha256": "b7f57fe5fa4d4b5f4b0ae5765dd2c915f6bce8dd85e71d080cd1ec1b354a11ef",
+  "tools_sha256": "985fc410ce729306c4685abf4647d98d48e4f19aefdf5ac57d9d238f30ff94d4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-400/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-400/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-400/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-400/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-400/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8144d8216d54280d3a56fee08c62f6cacf389e889399822a9124b3e30fb3d929",
+    "tools.jsonl": "985fc410ce729306c4685abf4647d98d48e4f19aefdf5ac57d9d238f30ff94d4",
+    "answer.json": "b7f57fe5fa4d4b5f4b0ae5765dd2c915f6bce8dd85e71d080cd1ec1b354a11ef",
+    "question.json": "e2007e4a2a0f8c174ef4add6a544af00fb4b2bfd1c5e3d8cb872ef49c2b3a13b",
+    "home/out/memories/memory_store.db": "ab54d54f2d74fbf569c7964ead67334380be1341c7c84a80e1aa51d604d5b256"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

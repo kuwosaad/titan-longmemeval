@@ -1,0 +1,72 @@
+{
+  "caseid": "case-357",
+  "question_id": "gpt4_c27434e8",
+  "question_type": "temporal-reasoning",
+  "question": "Which project did I start first, the Ferrari model or the Japanese Zero fighter plane model?",
+  "answer": "You started the Japanese Zero fighter plane model first—about a month before May 29, compared with about three weeks before May 29 for the Ferrari 288 GTO.",
+  "uncertainty": "The start dates are approximate, but the stated durations support the Japanese Zero being started first.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Japanese Zero fighter plane model",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm also building a 1/48 scale Japanese Zero fighter plane, which I started about a month ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I'm working on a model of a 1980s-era Ferrari 288 GTO, started it about three weeks ago on a Sunday afternoon",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15790
+  },
+  "answer_sha256": "32c2716b1f4ac1ef59b2405d5d793f253b4bb28a5e0517b0dc1990dc1922c3f6",
+  "tools_sha256": "9cf8c3c8bbd9018b5141bdb86872a8584b0c17d02d8725384ed5e690ac62f88b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-357/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-357/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-357/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-357/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-357/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "497fed7944e59bdb8471665cc761596efc3979a8fab6af306a30850e4065660f",
+    "tools.jsonl": "9cf8c3c8bbd9018b5141bdb86872a8584b0c17d02d8725384ed5e690ac62f88b",
+    "answer.json": "32c2716b1f4ac1ef59b2405d5d793f253b4bb28a5e0517b0dc1990dc1922c3f6",
+    "question.json": "c658383609673be0e315e7dad9efd77cb5d3da606f9635e56a81a0cfc802edf2",
+    "home/out/memories/memory_store.db": "b5e7b2e22bd7e26655c3399a2c4b9ab053541c3bbd12026037039a1c4d990c3d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

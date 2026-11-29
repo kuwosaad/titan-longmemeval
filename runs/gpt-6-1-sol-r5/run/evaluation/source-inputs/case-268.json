@@ -1,0 +1,58 @@
+{
+  "caseid": "case-268",
+  "question_id": "8077ef71",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I attend a networking event?",
+  "answer": "26 days ago, on March 9, 2022.",
+  "uncertainty": "The event date is inferred from 'today' in the conversation recorded March 9, 2022. March 9 to April 4 is 26 calendar days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "26 days. 27 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "By the way, I just got back from a networking event that ran from 6 PM to 8 PM today, and I'm feeling a bit drained.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9278
+  },
+  "answer_sha256": "05332454bf8d4ba6dfd501ae1f4bff14813def42179e6607dee5950d5dc238c8",
+  "tools_sha256": "79a1ce1fba114b04ef21c876fdfec1af50d9fb9d387bc1ee4b3e2485a28d34f2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-268/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-268/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-268/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-268/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-268/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "13904177d7c7d5ed53ba00240b7977caf6c86bcc75ca0ff717e1814d7d49cbfd",
+    "tools.jsonl": "79a1ce1fba114b04ef21c876fdfec1af50d9fb9d387bc1ee4b3e2485a28d34f2",
+    "answer.json": "05332454bf8d4ba6dfd501ae1f4bff14813def42179e6607dee5950d5dc238c8",
+    "question.json": "a53e1d24ee665525b7b4153fd9e64b3d7417a2d245070103f349cb3f757082bd",
+    "home/out/memories/memory_store.db": "70ee737a68169d9f45d4ca45077191881e2f4c0d1b023081898f5be2f958662b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-265",
+  "question_id": "gpt4_4ef30696",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I finished reading 'The Nightingale' and the day I started reading 'The Hitchhiker's Guide to the Galaxy'?",
+  "answer": "1 day passed: you finished 'The Nightingale' on January 15, 2022, and started 'The Hitchhiker's Guide to the Galaxy' on January 16, 2022.",
+  "uncertainty": "None material; both dates are grounded in the recorded dates of user statements saying 'today'.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "1 day. 2 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "I just finished reading 'The Nightingale' by Kristin Hannah today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I just started reading 'The Hitchhiker's Guide to the Galaxy' by Douglas Adams today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22469
+  },
+  "answer_sha256": "b8c317927531b21480e9bacb1f42cb055ae84153ecedffd6f6aeb329ef5380cd",
+  "tools_sha256": "ff4d4a0778804a7ce4e25c165316ccfde427d22b88ee732b1659428ebe9ac629",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-265/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-265/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-265/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-265/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-265/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8a32601c20e7a579a25bb4937674815cae6ae35fd778d36c9caf8a94152164d8",
+    "tools.jsonl": "ff4d4a0778804a7ce4e25c165316ccfde427d22b88ee732b1659428ebe9ac629",
+    "answer.json": "b8c317927531b21480e9bacb1f42cb055ae84153ecedffd6f6aeb329ef5380cd",
+    "question.json": "19ea1b30cee3833cb093a358dfd106cd54b8cd2a70870768825752dde6001ad6",
+    "home/out/memories/memory_store.db": "ce217fe12ddf6ec49e99178c8c73b1b18861b3d7eca8cf107ea0731f03f9cd40"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

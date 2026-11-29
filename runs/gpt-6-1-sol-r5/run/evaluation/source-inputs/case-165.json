@@ -1,0 +1,72 @@
+{
+  "caseid": "case-165",
+  "question_id": "a11281a2",
+  "question_type": "multi-session",
+  "question": "What was the approximate increase in Instagram followers I experienced in two weeks?",
+  "answer": "Approximately 100 followers, comparing 250 with around 350. This is an inferred increase; the source identifies 250 as the start-of-year count rather than explicitly the start of the two-week period.",
+  "uncertainty": "The arithmetic difference is about 100, but the precise increase during those two weeks is not established because the two-week starting count is unstated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "100",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0007",
+      "event_id": "e0037_0006",
+      "quote": "I started the year with 250 followers on Instagram, by the way.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "By the way, I've noticed that after two weeks of posting regularly, I had around 350 followers on Instagram.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0023",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 88937
+  },
+  "answer_sha256": "ce722b7401a7e4fd1521342de0ecd73f8531a596dfea335dd7ae001f56ee5b05",
+  "tools_sha256": "90e6308ef0a5afb79e6c561a58fcacec3e666504ec53884b077e46c10b5d7bbd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-165/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-165/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-165/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-165/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-165/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "956998f2ea5ba73d8b499aff13ee191addf4d755df2331833d87d825bc3051e8",
+    "tools.jsonl": "90e6308ef0a5afb79e6c561a58fcacec3e666504ec53884b077e46c10b5d7bbd",
+    "answer.json": "ce722b7401a7e4fd1521342de0ecd73f8531a596dfea335dd7ae001f56ee5b05",
+    "question.json": "26cd09631fb79c99b780a1aa62885957c8a1461ce60d814e8ab4fb5d0d3a0937",
+    "home/out/memories/memory_store.db": "24ff13d1ee6b68d6bfdb1c38ad97e1e9461d107b34cff6377f7848aee1f85aad"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

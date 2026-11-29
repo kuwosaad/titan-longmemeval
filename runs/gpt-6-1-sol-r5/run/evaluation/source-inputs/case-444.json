@@ -1,0 +1,58 @@
+{
+  "caseid": "case-444",
+  "question_id": "7161e7e2",
+  "question_type": "single-session-assistant",
+  "question": "I'm checking our previous chat about the shift rotation sheet for GM social media agents. Can you remind me what was the rotation for Admon on a Sunday?",
+  "answer": "Admon was assigned the Sunday day shift, 8 am–4 pm.",
+  "uncertainty": "None for the assignment shown in the previous chat's rotation sheet.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Admon was assigned to the 8 am - 4 pm (Day Shift) on Sundays.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0013",
+      "event_id": "e0011_0013",
+      "quote": "|  | 8 am - 4 pm (Day Shift) | 12 pm - 8 pm (Afternoon Shift) | 4 pm - 12 am (Evening Shift) | 12 am - 8 am (Night Shift) |\n| --- | --- | --- | --- | --- |\n| Sunday | Admon | Magdy | Ehab | Sara |",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0011"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12572
+  },
+  "answer_sha256": "943bf9ba269eb1a5f236ad89434183a106806839cffa289271700e56b7024654",
+  "tools_sha256": "d7c7088311174a080b2af4f4ff287b88c874fd228f077497c03548696530511f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-444/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-444/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-444/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-444/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-444/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "688356bc3dce724f58356b4832a6706ed31fee72766bcfbf7e3a74ff529840cb",
+    "tools.jsonl": "d7c7088311174a080b2af4f4ff287b88c874fd228f077497c03548696530511f",
+    "answer.json": "943bf9ba269eb1a5f236ad89434183a106806839cffa289271700e56b7024654",
+    "question.json": "d6c35f57f4b513d4c85051dcb6f7ed3dd5a998361847d07f83883a32a7630e08",
+    "home/out/memories/memory_store.db": "c66268bc333b3c30934df7d3e9042c084e582932c3a6129a8c2b00603f37b96f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

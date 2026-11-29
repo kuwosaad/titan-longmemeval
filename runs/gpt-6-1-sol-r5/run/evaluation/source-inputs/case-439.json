@@ -1,0 +1,69 @@
+{
+  "caseid": "case-439",
+  "question_id": "2133c1b5_abs",
+  "question_type": "knowledge-update",
+  "question": "How long have I been living in my current apartment in Shinjuku?",
+  "answer": "I can’t confirm a current apartment in Shinjuku. On October 15, you said you had been living in Harajuku for 3 months. A separate statement mentions moving to a new apartment in March, but does not identify its neighborhood, so the duration for a Shinjuku apartment is unknown.",
+  "uncertainty": "The sources name Harajuku rather than Shinjuku and give inconsistent residence timing. The March move cannot confidently be linked to the same apartment.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned living in Harajuku but not Shinjuku.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0002",
+      "quote": "By the way, I've been living in Harajuku for 3 months now, and I'm still discovering new hidden gems in the neighborhood.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I'm feeling a bit overwhelmed with stress and anxiety lately, and I think it's because of the recent move to my new apartment in March.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 49927
+  },
+  "answer_sha256": "3f46b7c625a30d490b0943103d8f9895caf1c815faada58de27bbf1e2f219244",
+  "tools_sha256": "f90101e7a4422f9a6745e8703cff4ae779efc92f3a9fce7279fff42407990008",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-439/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-439/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-439/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-439/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-439/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "395aec4ca596c6265e096772421f3e3b59ee3ddb84301eec260cd583b6983b4f",
+    "tools.jsonl": "f90101e7a4422f9a6745e8703cff4ae779efc92f3a9fce7279fff42407990008",
+    "answer.json": "3f46b7c625a30d490b0943103d8f9895caf1c815faada58de27bbf1e2f219244",
+    "question.json": "45e26ba69014be515a5bb70240a57b3ff2584ad56ebf93e8117b12462a5bcf2c",
+    "home/out/memories/memory_store.db": "4a6e74488073170a8d1f608d9157cf8316a10b8723bf4f230a82b068a2dad801"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

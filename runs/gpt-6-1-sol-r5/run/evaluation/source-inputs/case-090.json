@@ -1,0 +1,86 @@
+{
+  "caseid": "case-090",
+  "question_id": "80ec1f4f",
+  "question_type": "multi-session",
+  "question": "How many different museums or galleries did I visit in the month of February?",
+  "answer": "2 different museums or galleries: the Natural History Museum on February 8 and The Art Cube on February 15.",
+  "uncertainty": "The count covers distinct February visits supported by the available conversations. The Modern Art Museum visit was in January and is excluded. The year is inferred from the March 3, 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I took my niece to the Natural History Museum on 2/8 and she loved the dinosaur exhibit!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm looking for some art inspiration. Can you recommend any contemporary artists similar to James Parker, whose work I recently saw when I visited The Art Cube on 2/15?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I recently got back into art after attending a guided workshop at the Modern Art Museum in January.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0032",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0027",
+    "conversation0032",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 95907
+  },
+  "answer_sha256": "9fe7424e73f890a593aed61daa66e32bde927718644bde96096ade9c1a3427bc",
+  "tools_sha256": "689dae155615c0f55638e5cb0096e365198009ee4fff9817658478eebcc62121",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-090/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-090/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-090/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-090/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-090/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1725f2d920180a5c08c89b6450c214015e001c2b60baa82938141d28e141cfeb",
+    "tools.jsonl": "689dae155615c0f55638e5cb0096e365198009ee4fff9817658478eebcc62121",
+    "answer.json": "9fe7424e73f890a593aed61daa66e32bde927718644bde96096ade9c1a3427bc",
+    "question.json": "47326b1114011ef01a4e913662a50e4620f04532153ed11344114340d033da04",
+    "home/out/memories/memory_store.db": "4ba0c5bafbb0331d4ddb4a4c1e30925b40ca2d79dc6a991b6686d74b08c8c990"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

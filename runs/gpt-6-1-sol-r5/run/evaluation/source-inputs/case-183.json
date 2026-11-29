@@ -1,0 +1,72 @@
+{
+  "caseid": "case-183",
+  "question_id": "ef66a6e5",
+  "question_type": "multi-session",
+  "question": "How many sports have I played competitively in the past?",
+  "answer": "Two sports: tennis competitively in high school and swimming competitively in college.",
+  "uncertainty": "Low. Soccer was mentioned as a recent activity, but was not described as competitive.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "two",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I'm actually thinking of incorporating some strength training into my routine as well. Can you recommend some exercises that would be beneficial for my tennis game, considering I used to play tennis competitively in high school?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "I'm looking to find a local pool that offers lap swimming hours. I used to swim competitively in college, and I'm looking to get back into it as a way to stay active and relieve stress.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0026",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0026",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 43551
+  },
+  "answer_sha256": "ac525e787505781700413d2762d53b155ab57ce41be96eac92bb13fe264a3311",
+  "tools_sha256": "4c24dd89046a3d759a0890f434ef4d0d090ae051ad5ee191ee048a976d947b9a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-183/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-183/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-183/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-183/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-183/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8cae221ef88a76afb90399122f4326f1bd989e009b6fa5ec553ea63d40651746",
+    "tools.jsonl": "4c24dd89046a3d759a0890f434ef4d0d090ae051ad5ee191ee048a976d947b9a",
+    "answer.json": "ac525e787505781700413d2762d53b155ab57ce41be96eac92bb13fe264a3311",
+    "question.json": "e661b534753269578a715d1d7634a7db2bccd2cf0e0abb7bfa07727dce9f832b",
+    "home/out/memories/memory_store.db": "fcf47ec08b55a83b106e7a1d47bb1d2e8fb459322bb0e4bc72c3c358a49fb927"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

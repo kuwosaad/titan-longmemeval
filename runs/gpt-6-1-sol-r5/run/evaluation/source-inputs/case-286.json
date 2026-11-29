@@ -1,0 +1,59 @@
+{
+  "caseid": "case-286",
+  "question_id": "2ebe6c92",
+  "question_type": "temporal-reasoning",
+  "question": "Which book did I finish a week ago?",
+  "answer": "You finished \"The Nightingale\" by Kristin Hannah on January 31, 2023, a week before February 7.",
+  "uncertainty": "None material; the source is dated January 31, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "'The Nightingale' by Kristin Hannah",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I'm looking for some book recommendations. I just finished a historical fiction novel, \"The Nightingale\" by Kristin Hannah, today and I'm in the mood for something similar. Do you have any suggestions?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12691
+  },
+  "answer_sha256": "f245e28421ef678f3921a6535a4e844e8af65fd60473718c1c12535be29e4741",
+  "tools_sha256": "81865fa1fdc61bc5036685bf5f998b52dffd338780a404f96bfcd786997bcfb8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-286/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-286/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-286/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-286/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-286/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "52da82efac26bfeeca75a876b8860b9ae65c2abb5215f801a34cabb744862060",
+    "tools.jsonl": "81865fa1fdc61bc5036685bf5f998b52dffd338780a404f96bfcd786997bcfb8",
+    "answer.json": "f245e28421ef678f3921a6535a4e844e8af65fd60473718c1c12535be29e4741",
+    "question.json": "10504e0c1fb868abb1d57af4d89e280b104a63c4c288d100e4abfcf23d9be541",
+    "home/out/memories/memory_store.db": "c922499bc878c8f9cd82249974d872a50dafaf8672db9467cd030bf4ec716a0a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

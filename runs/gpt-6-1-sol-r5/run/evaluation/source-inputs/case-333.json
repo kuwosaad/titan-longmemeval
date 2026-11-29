@@ -1,0 +1,72 @@
+{
+  "caseid": "case-333",
+  "question_id": "dcfa8644",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed since I bought my Adidas running shoes when I realized one of the shoelaces on my old Converse sneakers had broken?",
+  "answer": "14 days passed, from January 10 to January 24.",
+  "uncertainty": "The year is unstated; both January dates are interpreted as belonging to the same year.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "14 days. 15 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "By the way, I recently got a new pair of Adidas running shoes on January 10th, and I want to make sure I take good care of them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "By the way, speaking of shoes, I realized that one of the shoelaces on my old Converse sneakers had broken on January 24th, so I had to replace it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0015",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0015",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15283
+  },
+  "answer_sha256": "8901c53f205ce01010e75f71af747dbf7b0ad21fc454d15a6841356888028635",
+  "tools_sha256": "e0cafdb9d76eb1040279163b7693995639ec6278811b13b3ed5483fa48503876",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-333/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-333/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-333/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-333/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-333/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3b576aa87863595d88350e722f5a79861efd8dc265dd283be37491662ded8d55",
+    "tools.jsonl": "e0cafdb9d76eb1040279163b7693995639ec6278811b13b3ed5483fa48503876",
+    "answer.json": "8901c53f205ce01010e75f71af747dbf7b0ad21fc454d15a6841356888028635",
+    "question.json": "415fb5cf2443c2ed1f497e6d39835d40c273ac2db72a0fbb43489459409e44f3",
+    "home/out/memories/memory_store.db": "1a6ba7a26f3851e8145ec2090157b613864a428fcd5847ed889080c82a01a048"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

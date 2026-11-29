@@ -1,0 +1,70 @@
+{
+  "caseid": "case-008",
+  "question_id": "58ef2f1c",
+  "question_type": "single-session-user",
+  "question": "When did I volunteer at the local animal shelter's fundraising dinner?",
+  "answer": "You volunteered at the “Love is in the Air” fundraising dinner on Valentine’s Day, February 14, 2023.",
+  "uncertainty": "Valentine’s Day and February are explicit user statements. The year 2023 is inferred from the April 2, 2023 reference date; the opened passages do not explicitly identify the local animal shelter.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "February 14th",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0049:scene:e0049_0009",
+      "event_id": "e0049_0008",
+      "quote": "I've had a great experience with similar events in the past, like the \"Love is in the Air\" fundraising dinner I volunteered at back on Valentine's Day.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0049:scene:e0049_0003",
+      "event_id": "e0049_0002",
+      "quote": "I'm open to attending different types of events, but I did really enjoy the \"Love is in the Air\" fundraising dinner I volunteered at back in February - it was a great way to meet new people.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0049"
+  ],
+  "gold_original_sessions": [
+    "conversation0049"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 33435
+  },
+  "answer_sha256": "f0ad5aa6aba8328162fb75cc83f1c45e04303a2a6723fb0a6e0510112d421f44",
+  "tools_sha256": "fff572c13493794b4844814a040451c84393217eccae96aaab5f2dcdc3e3b897",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-008/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-008/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-008/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-008/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-008/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "288251cbbefcc84a28b55c92fd3fe3836c61682089e7c48b413b9f0e2eb0cd5d",
+    "tools.jsonl": "fff572c13493794b4844814a040451c84393217eccae96aaab5f2dcdc3e3b897",
+    "answer.json": "f0ad5aa6aba8328162fb75cc83f1c45e04303a2a6723fb0a6e0510112d421f44",
+    "question.json": "e8e7f83c2a94ffbd268a81e4d9c390a7ba0fc0cad6dd57a168e9a12e7c2d50b0",
+    "home/out/memories/memory_store.db": "899747c406ef49692422f40441e0b168dd78b46ebbee3b384d3a95837c214210"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

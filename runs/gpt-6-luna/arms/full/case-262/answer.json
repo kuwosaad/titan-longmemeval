@@ -1,0 +1,22 @@
+{
+  "answer": "Likely earliest to latest: Spring Sprint Triathlon (June 2) → volleyball league game (likely June 8) → company charity soccer tournament (June 17).",
+  "citations": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "exact_quote": "I just completed the Spring Sprint Triathlon today, which included a 20K bike ride"
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0005",
+      "event_id": "e0020_0004",
+      "exact_quote": "I was thinking of exploring the waterfront path on Thursday evening, after my volleyball league game."
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "exact_quote": "I participate in the company's annual charity soccer tournament today"
+    }
+  ],
+  "uncertainty": "The volleyball game is mentioned as part of a future Thursday plan in a scene recorded June 2; June 8 is inferred as the next Thursday. The source does not give its exact date or confirm afterward that the game took place.",
+  "tool_failure_status": "Two scene calls with a null event argument returned “Invalid argument: event”; I retried with valid event IDs and opened the relevant source passages. No unresolved tool failure."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-423",
+  "question_id": "a2f3aa27",
+  "question_type": "knowledge-update",
+  "question": "How many followers do I have on Instagram now?",
+  "answer": "Your latest estimate was close to 1,300 Instagram followers. The last exact count you reported was 1,250, earlier on May 25, 2023.",
+  "uncertainty": "The latest figure is an unchecked estimate from May 25; an exact count as of June 15, 2023 is not established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 1300,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 28678
+  },
+  "answer_sha256": "df90252ec387d12edcf196c6e48768a6ceec705abc8087d34c1c2e8c1848ed19",
+  "tools_sha256": "ac79875e28b05c1101749c786237c3ca5889d83cfeb44a5fc21e68cbffda81b8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-423/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-423/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-423/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-423/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-423/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6583d7f9800bb1c011f7b96b2beb6d355c208a5a4df09dce28d252f670b392f5",
+    "tools.jsonl": "ac79875e28b05c1101749c786237c3ca5889d83cfeb44a5fc21e68cbffda81b8",
+    "answer.json": "df90252ec387d12edcf196c6e48768a6ceec705abc8087d34c1c2e8c1848ed19",
+    "question.json": "fa38db1a77b1eed30d6a2c080ea10258d586688476573153da11a2b70c6115bc",
+    "home/out/memories/memory_store.db": "a3f9b6ffd91bbc72368f29386107763cfe756bcb5e8959786486541514e619d9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

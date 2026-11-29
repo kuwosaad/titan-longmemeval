@@ -1,0 +1,58 @@
+{
+  "caseid": "case-033",
+  "question_id": "caf9ead2",
+  "question_type": "single-session-user",
+  "question": "How long did it take to move to the new apartment?",
+  "answer": "It took around 5 hours to move everything into the new apartment with help from friends.",
+  "uncertainty": "The duration was stated approximately: around 5 hours.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "quote": "By the way, it took me and my friends around 5 hours to move everything into the new apartment, but it was worth it to be closer to work and save on commute time.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9016
+  },
+  "answer_sha256": "2a79bd1f9206f180e14d5fc1fa82a19045e8998882239e77baf677f9da299de0",
+  "tools_sha256": "e4fafcc9ec25c385403d1a3831c1497492364f4c4c76090018d37bc24ac61bf5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-033/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-033/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-033/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-033/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-033/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "96aef479c0ef15a19de37fc22e69ec3392ac6ef456a4f2b3c2b0da60391b6d52",
+    "tools.jsonl": "e4fafcc9ec25c385403d1a3831c1497492364f4c4c76090018d37bc24ac61bf5",
+    "answer.json": "2a79bd1f9206f180e14d5fc1fa82a19045e8998882239e77baf677f9da299de0",
+    "question.json": "ad6bd3fb9b5eb98df0c22afc37b66be0190f71247a3f1a07519bf6a5f288d9b6",
+    "home/out/memories/memory_store.db": "23371757fb677c5d00c86c101a02224ceba24cc5c6b5a1974c6c3b7d3211e8a8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-418",
+  "question_id": "cc5ded98",
+  "question_type": "knowledge-update",
+  "question": "How much time do I dedicate to coding exercises each day?",
+  "answer": "About two hours each day.",
+  "uncertainty": "The latest explicit statement found is from May 29, 2023; it supersedes the earlier one-hour daily routine.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "about two hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0007",
+      "event_id": "e0014_0006",
+      "quote": "I've been dedicating about two hours each day to coding exercises, and I'm excited to see progress in my skills over the next few weeks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0014"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 29229
+  },
+  "answer_sha256": "207a8091ff17fde42ec8ddec463a2f05614d69cee1759b3fb1d104e628d80028",
+  "tools_sha256": "36df911d8c433295eeaf5a109b8eced815d010e84a62e54a5eff7f58662b7f0b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-418/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-418/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-418/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-418/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-418/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f8f8a96e4cb588cea1ee8f9867f816e81533c507c8f033e29ce4799071c26b4f",
+    "tools.jsonl": "36df911d8c433295eeaf5a109b8eced815d010e84a62e54a5eff7f58662b7f0b",
+    "answer.json": "207a8091ff17fde42ec8ddec463a2f05614d69cee1759b3fb1d104e628d80028",
+    "question.json": "ebd33e311d81128b7d73770060b1bd0690150903956483cdcff04757d79744c5",
+    "home/out/memories/memory_store.db": "0a93b257a1d2a800f8e17e3d1871973298fc4c3d0d0b4eeb316b9e3ac53c6a7f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

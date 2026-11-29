@@ -1,0 +1,97 @@
+{
+  "caseid": "case-071",
+  "question_id": "6d550036",
+  "question_type": "multi-session",
+  "question": "How many projects have I led or am currently leading?",
+  "answer": "You appear to have led or be leading three projects: the Marketing Research class market-analysis project, the high-priority work project completed two months early, and the new product-feature launch planned for June. Leadership is explicit for the class project and current engineering team; your leadership of the completed high-priority project is inferred from context.",
+  "uncertainty": "Three is the contextual count, not a fully explicit leadership total. Two projects have direct leadership evidence; the high-priority project's completion is explicit, but its leadership role is not stated outright. The record does not establish a complete lifetime total.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "By the way, I've had some experience with data analysis from my Marketing Research class project, where I led the data analysis team and we did a comprehensive market analysis for a new product launch.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0003",
+      "event_id": "e0035_0002",
+      "quote": "We've been doing pretty well lately, delivering features ahead of schedule, like that high-priority project I completed two months ahead of time, which led to a significant increase in company revenue.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I'm planning to launch a new product feature in June and I need to create a project timeline.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "By the way, I've been pretty busy lately, especially since I was promoted to a senior software engineer position three months ago and have been leading a team of five engineers.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0016",
+    "conversation0024",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 4
+  },
+  "usage": {
+    "search": 6,
+    "scene": 2,
+    "recent": 0,
+    "chars": 124366
+  },
+  "answer_sha256": "f6f1574c3a6121fcd38c17cfb31b89afec258082f377e83d3bc3a78e274082fc",
+  "tools_sha256": "6a9b351f46ab1cf647d9fdffb076239caed13d1b395cad45b45ac8fd931ae462",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-071/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-071/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-071/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-071/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-071/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d7a3517ea8b5d8b9a7c79276d0ffccbaef7fccb39327b1639a2b4917a86a85c5",
+    "tools.jsonl": "6a9b351f46ab1cf647d9fdffb076239caed13d1b395cad45b45ac8fd931ae462",
+    "answer.json": "f6f1574c3a6121fcd38c17cfb31b89afec258082f377e83d3bc3a78e274082fc",
+    "question.json": "f9cc2da56b2009aaf6d2d62481964a2b03c6ad9658b4c826bbb9c3c190e83aa6",
+    "home/out/memories/memory_store.db": "bdd8c3ff8f6f2860a903128229a5f79af7ff8f05f901c449414207a2a5a01490"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

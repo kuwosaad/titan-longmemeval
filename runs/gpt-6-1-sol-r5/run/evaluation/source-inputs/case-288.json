@@ -1,0 +1,58 @@
+{
+  "caseid": "case-288",
+  "question_id": "71017277",
+  "question_type": "temporal-reasoning",
+  "question": "I received a piece of jewelry last Saturday from whom?",
+  "answer": "Your aunt gave you a crystal chandelier on Saturday, March 4, 2023. I could not verify receiving a piece of jewelry.",
+  "uncertainty": "The date and giver match a gift received last Saturday, but the source explicitly identifies a chandelier, not jewelry. The giver of a jewelry gift remains unverified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "my aunt",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "By the way, I also got a stunning crystal chandelier from my aunt today, which used to belong to my great-grandmother - it's got intricate etchings and sparkling droplets that catch the light.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 0,
+    "chars": 89861
+  },
+  "answer_sha256": "326f4a7f67d060d3f9f284eb46ecad67738d466f70192692362930d5d4ffa6f3",
+  "tools_sha256": "101abea9b6ceab8d6e25061794365069506e398313fc83d07ae9e2c97ef12c16",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-288/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-288/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-288/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-288/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-288/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3d3d17644224b864a5640b0eed3c027ce7170e07bd584de239bd07e5551814d8",
+    "tools.jsonl": "101abea9b6ceab8d6e25061794365069506e398313fc83d07ae9e2c97ef12c16",
+    "answer.json": "326f4a7f67d060d3f9f284eb46ecad67738d466f70192692362930d5d4ffa6f3",
+    "question.json": "009fe98d920590ad135a0c7bdb8ce14ab2a6255e315d0b7d1494338e4ac6d079",
+    "home/out/memories/memory_store.db": "407a8861b7fe172def5ad20bb0a10a3a6e90b979a3882b314a56ce10eb0c8322"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

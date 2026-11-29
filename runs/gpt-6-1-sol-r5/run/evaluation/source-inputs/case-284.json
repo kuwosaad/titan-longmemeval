@@ -1,0 +1,86 @@
+{
+  "caseid": "case-284",
+  "question_id": "gpt4_7ca326fa",
+  "question_type": "temporal-reasoning",
+  "question": "Who graduated first, second and third among Emma, Rachel and Alex?",
+  "answer": "First: Emma (May 27, 2022). Second: Rachel (June 21, 2022). Third: Alex (approximately July 1, 2022).",
+  "uncertainty": "Dates are inferred from the source conversation dates (May 28, June 22, and July 15, 2022). Alex's exact date is approximate; the ordering is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Emma graduated first, followed by Rachel and then Alex.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "My niece Emma just graduated yesterady",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I just got back from my friend Rachel's master's degree graduation ceremony yesterday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0052:scene:e0052_0001",
+      "event_id": "e0052_0000",
+      "quote": "my cousin Alex, who graduated with a degree in engineering from college about two weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014",
+    "conversation0020",
+    "conversation0052"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0020",
+    "conversation0052"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 1,
+    "scene": 3,
+    "recent": 0,
+    "chars": 17442
+  },
+  "answer_sha256": "945b197f5a9f7522eacb1d54288435fde0921c0a39bfe6fda3e974dddcd97ed8",
+  "tools_sha256": "c7f7c1d346c749a2926a4d71fddfbfa1ccbb6049e293a596ab9be72ec92e9dfd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-284/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-284/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-284/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-284/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-284/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "01abc7c56cd7c67c1ccac8568362efd8d750f43889de23762cfedc16c49bb5b5",
+    "tools.jsonl": "c7f7c1d346c749a2926a4d71fddfbfa1ccbb6049e293a596ab9be72ec92e9dfd",
+    "answer.json": "945b197f5a9f7522eacb1d54288435fde0921c0a39bfe6fda3e974dddcd97ed8",
+    "question.json": "8bf9fda240363440011634bdbedf85f215bed46f47fec143538417ba1331957e",
+    "home/out/memories/memory_store.db": "c1c28490b8c3dadb365d59f0f8d36f6a4be0afcfda73d0f3fb16bb47dc2a8af1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

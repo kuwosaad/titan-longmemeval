@@ -1,0 +1,110 @@
+{
+  "caseid": "case-106",
+  "question_id": "9d25d4e0",
+  "question_type": "multi-session",
+  "question": "How many pieces of jewelry did I acquire in the last two months?",
+  "answer": "Three jewelry acquisitions are confirmed in the last two months: a pair of emerald earrings bought at a flea market in May, a silver necklace with a small pendant acquired April 15, and an engagement ring acquired around late April. This counts the earrings as one pair/item.",
+  "uncertainty": "Three is the confirmed count, counting a pair of earrings as one item; counting each earring separately gives four physical pieces. The diamond earrings from grandma and great-grandmother's locket have no stated acquisition dates, so they cannot reliably be included in this two-month window.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "By the way, I just got a new pair of earrings last weekend at a flea market - a stunning pair of emerald earrings that I'm absolutely loving!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, I just got a new silver necklace with a small pendant on the 15th of last month, and I want to make sure I take good care of it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "Oh, and by the way, I got my engagement ring a month ago, and I still need to get it resized - it's still a bit too loose.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "They're a special pair with little diamonds that my grandma gave me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0003",
+      "event_id": "e0014_0002",
+      "quote": "I'll also need to research local antique appraisers to get my great-grandmother's locket evaluated.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0030",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0030",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 7,
+    "scene": 8,
+    "recent": 0,
+    "chars": 178865
+  },
+  "answer_sha256": "c2b921ad6ce2dfaeb95a0f36de6365c43bee2979d7c536bd7891435129972e15",
+  "tools_sha256": "6cb7de6eb89649e4d0c2ed1f9abc2b8d214ac5ee1d21e16f557f054a3528d1f3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-106/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-106/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-106/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-106/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-106/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d93a2d84d83502c1604b22631348ae23835bff6564ad5f97f14a76fe44dc846e",
+    "tools.jsonl": "6cb7de6eb89649e4d0c2ed1f9abc2b8d214ac5ee1d21e16f557f054a3528d1f3",
+    "answer.json": "c2b921ad6ce2dfaeb95a0f36de6365c43bee2979d7c536bd7891435129972e15",
+    "question.json": "56a3f2caddfd74c8fc0a7b56498fb328d6cc618c4a57c5984b2358629186ddd0",
+    "home/out/memories/memory_store.db": "4d24b64711c5977d0b4ff3996c7787b2482edfe0e08dcead200aad25f4414c5b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

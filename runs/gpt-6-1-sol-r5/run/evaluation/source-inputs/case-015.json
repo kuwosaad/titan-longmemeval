@@ -1,0 +1,58 @@
+{
+  "caseid": "case-015",
+  "question_id": "94f70d80",
+  "question_type": "single-session-user",
+  "question": "How long did it take me to assemble the IKEA bookshelf?",
+  "answer": "It took you 4 hours to assemble the IKEA bookshelf.",
+  "uncertainty": "None; you explicitly stated the duration.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "quote": "Also, by the way, I just assembled an IKEA bookshelf recently and it took me 4 hours, which wasn't too bad.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10935
+  },
+  "answer_sha256": "5fbd7846ff67f851913dca0c5e3155a7b457c65801dda79e3ed552336f6f5433",
+  "tools_sha256": "6d7a6f206f98615b6ed58128aacf641313e25011754fe72aece1c7228a97947e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-015/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-015/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-015/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-015/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-015/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "99f51b9ff00a67d5ae7850bfe9eabf8fff4e2f3e429d47b4007601b840067a2f",
+    "tools.jsonl": "6d7a6f206f98615b6ed58128aacf641313e25011754fe72aece1c7228a97947e",
+    "answer.json": "5fbd7846ff67f851913dca0c5e3155a7b457c65801dda79e3ed552336f6f5433",
+    "question.json": "c220b4b0c02390375b6fd5e39891f65226550a8fe46e116aed2ce49f2bdf7cd8",
+    "home/out/memories/memory_store.db": "730bfd64a7daadaf94b16d2b9c998f2b696d9382545176c32fee55413cacdaf3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

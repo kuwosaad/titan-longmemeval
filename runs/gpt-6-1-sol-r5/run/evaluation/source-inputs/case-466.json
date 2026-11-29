@@ -1,0 +1,58 @@
+{
+  "caseid": "case-466",
+  "question_id": "2bf43736",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous chat and I wanted to clarify something about the prayer of beginners in Tanqueray's Spiritual Life treatise. Can you remind me which chapter of the second part discusses vocal prayer and meditation?",
+  "answer": "In our previous chat, it was identified as Chapter 4 of Book 1 in the second part, titled “Vocal Prayer and Meditation.”",
+  "uncertainty": "This confirms what the previous chat stated; the treatise itself was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Chapter 4 of Book 1, titled 'Vocal Prayer and Meditation'.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0008",
+      "event_id": "e0040_0008",
+      "quote": "The chapter in the second part of Adolphe Tanqueray's Spiritual Life treatise where he talks about the prayer of beginners is Chapter 4 of Book 1, titled \"Vocal Prayer and Meditation.\"",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11109
+  },
+  "answer_sha256": "2f7bfd7137402ce8105d0aa783c2dcfe8436147b8082bdf2ec6e1917a1fe51c0",
+  "tools_sha256": "db0fd66b9f3ca7deb3d61a34f9d97e202f1755fde7cf29bde9891e0e8005db3a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-466/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-466/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-466/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-466/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-466/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "53b156c6acea3acafcd28f927c862428268d90ad987bad910d3eb56889802fb6",
+    "tools.jsonl": "db0fd66b9f3ca7deb3d61a34f9d97e202f1755fde7cf29bde9891e0e8005db3a",
+    "answer.json": "2f7bfd7137402ce8105d0aa783c2dcfe8436147b8082bdf2ec6e1917a1fe51c0",
+    "question.json": "40d900845191ca41ab3a43c8c24a2a8e74317c7337626932dc2a7e8aa43d7636",
+    "home/out/memories/memory_store.db": "9cd089c818c32a24c04bab8418e028b1d8802752d9cf82b82fa86388843314d3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

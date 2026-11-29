@@ -1,0 +1,106 @@
+{
+  "caseid": "case-154",
+  "question_id": "fca70973",
+  "question_type": "single-session-preference",
+  "question": "I am planning another theme park weekend; do you have any suggestions?",
+  "answer": "I’d center your next weekend on Halloween events, especially Universal Studios Hollywood’s Halloween Horror Nights. You previously showed particular interest in its VIP dining and behind-the-scenes options, so those are worth checking first. For a second day, consider Knott’s Scary Farm, Disneyland’s Halloween Time, or Six Flags Magic Mountain’s Fright Fest. That matches your interest in thrill rides, unusual food, nighttime entertainment, and Halloween-themed experiences. Verify official dates, menus, and available packages before booking; the earlier conversation’s detailed package claims were not independently confirmed.",
+  "uncertainty": "Preferences and prior visits are grounded in the user's own statements as of August 15, 2023. Event recommendations are drawn from the prior discussion; exact dates, food offerings, VIP pricing, tour availability, and booking details remain unverified. The opened conversation shows interest and booking questions, not a completed reservation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer theme park suggestions that cater to their interest in both thrill rides and special events, utilizing their previous experiences at Disneyland, Knott's Berry Farm, Six Flags Magic Mountain, and Universal Studios Hollywood as a reference point. They would also appreciate recommendations that highlight unique food experiences and nighttime shows. The user might not prefer suggestions that focus solely on one aspect of theme parks, such as only thrill rides or only family-friendly attractions, and may not be interested in parks that lack special events or unique dining options.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I'm looking for some recommendations on upcoming theme park events. I recently visited multiple theme parks including Disneyland, Knott's Berry Farm, Six Flags Magic Mountain, and Universal Studios Hollywood. Anything exciting happening soon, like thrill rides, unique food experiences, or nighttime shows?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "I'm particularly interested in the Halloween-themed events. What are some must-try food items during these events?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0011",
+      "event_id": "e0044_0010",
+      "quote": "I'm interested in the Universal Studios Hollywood VIP Experience's Gourmet Buffet and Behind-the-Scenes Tour. Can I book this package online or do I need to call in to reserve it?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0001",
+      "quote": "**Knott's Scary Farm**: This popular Halloween event runs through the fall and features haunted mazes, scare zones, and live entertainment.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0001",
+      "quote": "**Fright Fest**: Six Flags Magic Mountain’s annual Halloween event includes haunted mazes, scare zones, and themed rides from late September to early November.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 38559
+  },
+  "answer_sha256": "617fe0c9f3e46b55e573adc701464177887a302e9c163246aa5fca8a3595ac44",
+  "tools_sha256": "62789c5c59770682c7f257c72f7c3c3e0b28fdf93fc18ac82c5cd662225869c8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-154/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-154/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-154/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-154/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-154/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5c0022214291028a82cb2bee768078159f5527b7e519b7f535c17a63cfe2b7b6",
+    "tools.jsonl": "62789c5c59770682c7f257c72f7c3c3e0b28fdf93fc18ac82c5cd662225869c8",
+    "answer.json": "617fe0c9f3e46b55e573adc701464177887a302e9c163246aa5fca8a3595ac44",
+    "question.json": "dbe1580bea125e885aabfc380503968cfe4c2eff62ba2147a2ed656259ad19ee",
+    "home/out/memories/memory_store.db": "a43beccae6e9e75b07aaf6e4c5bb1721b01623ad03b833e93eb401ddb4207eaa"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

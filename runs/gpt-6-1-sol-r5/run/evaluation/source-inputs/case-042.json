@@ -1,0 +1,58 @@
+{
+  "caseid": "case-042",
+  "question_id": "bc8a6e93",
+  "question_type": "single-session-user",
+  "question": "What did I bake for my niece's birthday party?",
+  "answer": "You baked a lemon blueberry cake for your niece's birthday party.",
+  "uncertainty": "None; directly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a lemon blueberry cake",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "quote": "I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10715
+  },
+  "answer_sha256": "5f0eae2e6a417916f0da25d7f7663a495afb9b3b83c8a7c12be040c81bf41d03",
+  "tools_sha256": "7c062f50203b9ba235ef5ff4997e7ff80bbd536e607bc7cc8fd7abe0a92f46dd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-042/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-042/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-042/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-042/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-042/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bf312350541231ab6e9efd9c7b40543347db810e7a76df8e713fe7b389aabd9b",
+    "tools.jsonl": "7c062f50203b9ba235ef5ff4997e7ff80bbd536e607bc7cc8fd7abe0a92f46dd",
+    "answer.json": "5f0eae2e6a417916f0da25d7f7663a495afb9b3b83c8a7c12be040c81bf41d03",
+    "question.json": "09abfb01c5dc0e50a20debfe41a3c432594701a137bd4097c801ffe4df335c31",
+    "home/out/memories/memory_store.db": "2d8c9002d0c6fd2b84d0afc3ea2a926e524c7b220219a057a3d4592701e14b49"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

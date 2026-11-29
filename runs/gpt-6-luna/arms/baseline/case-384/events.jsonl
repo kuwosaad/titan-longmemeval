@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37f-86fa-7833-ba8e-d67d28ce1149"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a29c9868fb0-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a321ffc8e87-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a3cad4f8f8e-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a4aec408fbc-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a64fb758f9b-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"A Canon EF 70-200mm f/2.8L IS III USM telephoto zoom lens.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-05-19: You said you were using your “Canon EF 70-200mm f/2.8L IS III USM lens.”\",\n    \"2023-08-30: You referred to your “new 70-200mm zoom lens” and said you were getting great shots with it.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":129579,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":512,"reasoning_output_tokens":383}}

@@ -1,0 +1,82 @@
+{
+  "caseid": "case-499",
+  "question_id": "778164c6",
+  "question_type": "single-session-assistant",
+  "question": "I was looking back at our previous conversation about Caribbean dishes and I was wondering, what was the name of that Jamaican dish you recommended I try with snapper that has fruit in it?",
+  "answer": "The Jamaican dish with fruit was Ackee and Saltfish, made with ackee fruit and salted cod rather than snapper. If you meant the snapper dish with fruit, that was Grilled Snapper with Mango Salsa. The Jamaican snapper dish I recommended trying first was Escovitch Fish, which had a pickled vegetable topping.",
+  "uncertainty": "The question combines details from three dishes; no single recommendation in the conversation matches Jamaican, snapper, and fruit together.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Grilled Snapper with Mango Salsa",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0011",
+      "event_id": "e0047_0011",
+      "quote": "1. Ackee and Saltfish - Jamaica's national dish, made with the fruit of the ackee tree and salted codfish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0003",
+      "event_id": "e0047_0003",
+      "quote": "4. Grilled Snapper with Mango Salsa - a popular dish in many Caribbean countries where grilled snapper is topped with a fruity and spicy salsa.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0005",
+      "quote": "however, escovitch fish is a classic and popular jamaican dish that many people love, so it might be a good one to try first.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 14704
+  },
+  "answer_sha256": "3311f241aaeec28aa50589a38452775bceada8c72262ed200a2c41b469ef970d",
+  "tools_sha256": "2f48f646d8c3f68a8764a32c5274158090536e25ce7d945bc0f760c7ca875c9b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-499/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-499/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-499/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-499/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-499/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "62d3f6628192b4bb18f2cd0cba0a6a319e340473f460ec76f8d5997986f20b4a",
+    "tools.jsonl": "2f48f646d8c3f68a8764a32c5274158090536e25ce7d945bc0f760c7ca875c9b",
+    "answer.json": "3311f241aaeec28aa50589a38452775bceada8c72262ed200a2c41b469ef970d",
+    "question.json": "e5e6b8deb6b441c5eca559393ea9ee9b8e471e8f1688f43043ff295252f74893",
+    "home/out/memories/memory_store.db": "1d1571325e7496eb9585673bc91ff44360c0dc2b72d4258d62bfadbb563da335"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

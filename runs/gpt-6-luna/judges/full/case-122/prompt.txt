@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. 
+
+Question: How many music albums or EPs have I purchased or downloaded?
+
+Correct Answer: 3
+
+Model Response: {"count": 2, "as_of": "2023-05-30 21:58", "items": ["Happier Than Ever — downloaded on Spotify", "Midnight Sky — purchased as an EP at a festival"]}
+
+Uncertainty: The repeated mention of Midnight Sky refers to the same EP, so it is counted once. A Tame Impala vinyl is mentioned, but the memory does not say it was purchased or downloaded; it is not included in the count.
+
+Is the model response correct? Answer yes or no only.

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-495",
+  "question_id": "c7cf7dfd",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous conversation about traditional Indian embroidery and tailoring techniques. Can you remind me of the name of that online store based in India that sells traditional Indian fabrics, threads, and embellishments?",
+  "answer": "The store was Nostalgia.",
+  "uncertainty": "The name is confirmed from the prior conversation; the store's current existence and offerings were not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Nostalgia",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0007",
+      "event_id": "e0046_0007",
+      "quote": "Nostalgia - Nostalgia is an online store based in India that offers an expansive collection of traditional Indian fabrics, threads, and embellishments.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9293
+  },
+  "answer_sha256": "d36f2bf19bdb2bddb018a661c680ae97efdb7d878f8b351b91e1076ae57b2214",
+  "tools_sha256": "01e0a7e8dd2b27cea1142bcdab16a51c5b140b83362a88670fce08984df850a9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-495/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-495/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-495/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-495/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-495/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "634893bbeab227ab0c4e077e0f6f52e1259b5af47a71a930df66586497e2ce2a",
+    "tools.jsonl": "01e0a7e8dd2b27cea1142bcdab16a51c5b140b83362a88670fce08984df850a9",
+    "answer.json": "d36f2bf19bdb2bddb018a661c680ae97efdb7d878f8b351b91e1076ae57b2214",
+    "question.json": "881e2ff00584156c56e845a366a3ec0578b1fc084717bf87d86e234f5b96e467",
+    "home/out/memories/memory_store.db": "dc25405d803d292b4b792c59b77f07190f235bf43637db0e11f09060593af2a5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

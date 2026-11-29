@@ -1,0 +1,58 @@
+{
+  "caseid": "case-456",
+  "question_id": "cc539528",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about front-end and back-end development. Can you remind me of the specific back-end programming languages you recommended I learn?",
+  "answer": "I recommended learning Ruby, Python, or PHP for back-end development.",
+  "uncertainty": "None; the original recommendation explicitly lists these three languages.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I recommended learning Ruby, Python, or PHP as a back-end programming language.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0007",
+      "event_id": "e0034_0007",
+      "quote": "Once you've got a good grasp of front-end development, start learning a back-end programming language, such as Ruby, Python, or PHP.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 19009
+  },
+  "answer_sha256": "3d387494bbd3556b35c74cead67615b2585cdf22a4ca5754e5029ac412237b6f",
+  "tools_sha256": "b129116c251a6f5b31e60d771b2485f26a1763a626990c3ecae7f4642299f6f7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-456/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-456/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-456/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-456/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-456/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c180b3aa1e5fc1e75e7beb7560cb6c422e8f01cd0ac62b5a57c971f5441d03da",
+    "tools.jsonl": "b129116c251a6f5b31e60d771b2485f26a1763a626990c3ecae7f4642299f6f7",
+    "answer.json": "3d387494bbd3556b35c74cead67615b2585cdf22a4ca5754e5029ac412237b6f",
+    "question.json": "e350984b644a20c6ee188858988daa0f037ae42a55204d800bc482c65402282e",
+    "home/out/memories/memory_store.db": "cf76552f6a9e4b0be8c3c7a6f92ff22f3b4f5854031d5292695f932e2c96aa63"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

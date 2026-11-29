@@ -1,0 +1,128 @@
+{
+  "baseline": {
+    "answers": 500,
+    "grades": 500,
+    "correct": 461,
+    "reader_failures": 2,
+    "judge_failures": 0,
+    "accuracy": 0.922,
+    "mean_seconds": 19.540107806717984,
+    "median_seconds": 16.06962027050031,
+    "tokens": {
+      "input_tokens": 66622925,
+      "cached_input_tokens": 7970944,
+      "output_tokens": 267036,
+      "reasoning_output_tokens": 202724
+    },
+    "by_type": {
+      "knowledge-update": {
+        "answered": 78,
+        "correct": 73
+      },
+      "multi-session": {
+        "answered": 133,
+        "correct": 113
+      },
+      "single-session-assistant": {
+        "answered": 56,
+        "correct": 56
+      },
+      "single-session-preference": {
+        "answered": 30,
+        "correct": 24
+      },
+      "single-session-user": {
+        "answered": 70,
+        "correct": 69
+      },
+      "temporal-reasoning": {
+        "answered": 133,
+        "correct": 126
+      }
+    }
+  },
+  "no_scene": {
+    "answers": 500,
+    "grades": 500,
+    "correct": 446,
+    "reader_failures": 3,
+    "judge_failures": 0,
+    "accuracy": 0.892,
+    "mean_seconds": 92.21255696500596,
+    "median_seconds": 84.15982291699993,
+    "tokens": {
+      "input_tokens": 95040469,
+      "cached_input_tokens": 76063616,
+      "output_tokens": 2043414,
+      "reasoning_output_tokens": 1530267
+    },
+    "by_type": {
+      "knowledge-update": {
+        "answered": 78,
+        "correct": 75
+      },
+      "multi-session": {
+        "answered": 133,
+        "correct": 111
+      },
+      "single-session-assistant": {
+        "answered": 56,
+        "correct": 52
+      },
+      "single-session-preference": {
+        "answered": 30,
+        "correct": 23
+      },
+      "single-session-user": {
+        "answered": 70,
+        "correct": 67
+      },
+      "temporal-reasoning": {
+        "answered": 133,
+        "correct": 118
+      }
+    }
+  },
+  "full": {
+    "answers": 500,
+    "grades": 500,
+    "correct": 465,
+    "reader_failures": 0,
+    "judge_failures": 0,
+    "accuracy": 0.93,
+    "mean_seconds": 86.04623313469001,
+    "median_seconds": 77.14033547900044,
+    "tokens": {
+      "input_tokens": 104045148,
+      "cached_input_tokens": 84589696,
+      "output_tokens": 1852439,
+      "reasoning_output_tokens": 1364505
+    },
+    "by_type": {
+      "knowledge-update": {
+        "answered": 78,
+        "correct": 77
+      },
+      "multi-session": {
+        "answered": 133,
+        "correct": 114
+      },
+      "single-session-assistant": {
+        "answered": 56,
+        "correct": 56
+      },
+      "single-session-preference": {
+        "answered": 30,
+        "correct": 26
+      },
+      "single-session-user": {
+        "answered": 70,
+        "correct": 70
+      },
+      "temporal-reasoning": {
+        "answered": 133,
+        "correct": 122
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Who became a parent first, Rachel or Alex?
+
+Correct Answer: Alex
+
+Model Response: Likely Alex, if both dates refer to 2023: Alex adopted in January, before Rachel’s twins were born on February 12.
+
+Uncertainty: The sources omit the years. Rachel’s birth-date passage was captured at 18:54 UTC, after the 17:52 reference time, so the same-year ordering is an inference from the available evidence.
+
+Is the model response correct? Answer yes or no only.

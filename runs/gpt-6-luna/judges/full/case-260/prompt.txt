@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the sports events I watched in January?
+
+Correct Answer: First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.
+
+Model Response: Best-supported order in the January notes: Lakers vs. Chicago Bulls (NBA); the College Football National Championship, Georgia over Alabama 33–18; then Kansas City Chiefs vs. Buffalo Bills (NFL Divisional Round). The last two are ordered by when you reported watching them.
+
+Uncertainty: The Lakers game is reported on Jan. 5. The championship is described as watched “yesterday” in a Jan. 15 exchange, and Chiefs–Bills as watched “last weekend” in a Jan. 22 exchange. Those relative dates do not establish exact event dates or conclusively settle the event-time order of the latter two; their order above follows the report chronology.
+
+Is the model response correct? Answer yes or no only.

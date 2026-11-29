@@ -1,0 +1,58 @@
+{
+  "caseid": "case-276",
+  "question_id": "gpt4_af6db32f",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I watch the Super Bowl?",
+  "answer": "You watched the Super Bowl 17 days ago, on February 12, 2023.",
+  "uncertainty": "Uses the scene's recorded date, February 12, 2023, to resolve 'today'; March 1 is 17 calendar days later.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "17 days ago. 18 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I'm trying to plan a fantasy football draft party and I was thinking of serving some food that's similar to what I had at my friend's house today when we watched the Super Bowl - you know, pizza and wings.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10776
+  },
+  "answer_sha256": "e2c4c7d4abb2ac42766916f380ed6f380a37dfe0b7ab1aae17692dbccc50e07e",
+  "tools_sha256": "9496ba034af078ff8463fba1279549c5d828b457efc4395278a5a406bda5d79e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-276/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-276/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-276/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-276/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-276/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0767de29cd92585c02d6d763858cb8d8b03d950c5137e0c2e382b2d2799dd01b",
+    "tools.jsonl": "9496ba034af078ff8463fba1279549c5d828b457efc4395278a5a406bda5d79e",
+    "answer.json": "e2c4c7d4abb2ac42766916f380ed6f380a37dfe0b7ab1aae17692dbccc50e07e",
+    "question.json": "dc21d59a0925e269866c4dec0739af57c8dfb69c8ccb191b4b9020d7563ab6d6",
+    "home/out/memories/memory_store.db": "3254635ac7f8392039024c49c3310d9e10482cde3fbb9393df778e5ee8ef6b79"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-371",
+  "question_id": "d7c942c3",
+  "question_type": "knowledge-update",
+  "question": "Is my mom using the same grocery list method as me?",
+  "answer": "Yes. By April 30, 2023, your mom was using the same grocery list app as you, allowing you to share lists and track what you need. She previously used a paper list.",
+  "uncertainty": "The latest relevant statement found is from April 30, before the May 14 reference date; no later change was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "quote": "By the way, I was just thinking, my mom is actually using the same grocery list app as me now, so we can easily share lists and keep track of what we need.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0009",
+      "event_id": "e0001_0008",
+      "quote": "I've been trying to get my mom to use it too, but she's still stuck on her old paper list.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 19496
+  },
+  "answer_sha256": "d81244a5e725aabd27c6538a715bdd8cf9b0e508dc67bf0e34217d48570340ea",
+  "tools_sha256": "45a9ad8d831f23e2349b2635adba7857888f1058d0a2efafeec5c9658954141a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-371/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-371/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-371/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-371/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-371/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c8b371c9363c8ca36e63b35b09ce2236d240150321b4ffbb0fbaa9f1b4373f2c",
+    "tools.jsonl": "45a9ad8d831f23e2349b2635adba7857888f1058d0a2efafeec5c9658954141a",
+    "answer.json": "d81244a5e725aabd27c6538a715bdd8cf9b0e508dc67bf0e34217d48570340ea",
+    "question.json": "7a937bd47032b0017d03f32c37b72981fd6538e02e0c954d6ae2178adc023f6b",
+    "home/out/memories/memory_store.db": "e174936c339dd03db744b385b12617d7bc06ff6087eec44e0359e5b7184bb9e4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

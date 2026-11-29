@@ -1,0 +1,58 @@
+{
+  "caseid": "case-469",
+  "question_id": "3249768e",
+  "question_type": "single-session-assistant",
+  "question": "I'm looking back at our previous conversation about building a cocktail bar. You recommended five bottles to make the widest variety of gin-based cocktails. Can you remind me what the fifth bottle was?",
+  "answer": "The fifth bottle was Absinthe.",
+  "uncertainty": "None; the original recommendation explicitly lists Absinthe fifth.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Absinthe",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0003",
+      "event_id": "e0014_0003",
+      "quote": "5. Absinthe: Absinthe is a strong and herbal liqueur that is used in classic cocktails like the Sazerac and Corpse Reviver #2. It adds a complex and anise-flavored element to drinks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014"
+  ],
+  "gold_original_sessions": [
+    "conversation0014"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8470
+  },
+  "answer_sha256": "be1d335a2f2a124b302b0b8aaf5336b75da5ab0f259db29928ff851040b4201d",
+  "tools_sha256": "9b11b2a9e3d1d8d5e45f5e24c076f5be55c76b72f1378e28f367623a142fcf11",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-469/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-469/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-469/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-469/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-469/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e4cd1b1d57fba83af418dfbd9fa5e79022aad6b0655c2482f306f5e4a538775e",
+    "tools.jsonl": "9b11b2a9e3d1d8d5e45f5e24c076f5be55c76b72f1378e28f367623a142fcf11",
+    "answer.json": "be1d335a2f2a124b302b0b8aaf5336b75da5ab0f259db29928ff851040b4201d",
+    "question.json": "04571b239ef4470f7fa6d15e0ce0bbb8d955c0a794db85135775b2800c81f432",
+    "home/out/memories/memory_store.db": "232a9092095e16533f3d0947bf1fbcb51307ef3db2c76eb878b0c4e05e8d4590"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

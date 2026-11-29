@@ -1,0 +1,58 @@
+{
+  "caseid": "case-448",
+  "question_id": "4c36ccef",
+  "question_type": "single-session-assistant",
+  "question": "Can you remind me of the name of the romantic Italian restaurant in Rome you recommended for dinner?",
+  "answer": "The restaurant was Roscioli in Rome.",
+  "uncertainty": "None; the original recommendation explicitly names Roscioli.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Roscioli",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0003",
+      "quote": "For a romantic dinner, I would recommend Roscioli.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 14444
+  },
+  "answer_sha256": "b11fd220e8e945fb8d75b5288e8cbc3cf128e9ddc554cfc9ff96ff760c73074e",
+  "tools_sha256": "7ff01a22613f43df5b3893cda7daefa7fb28a806387ef0ad4bf38e239e4f73ae",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-448/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-448/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-448/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-448/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-448/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c0524f8f8b06fd5fbd0ad89cafe572af7ed2dd14e3bb6ab11fecc04f2fa3f543",
+    "tools.jsonl": "7ff01a22613f43df5b3893cda7daefa7fb28a806387ef0ad4bf38e239e4f73ae",
+    "answer.json": "b11fd220e8e945fb8d75b5288e8cbc3cf128e9ddc554cfc9ff96ff760c73074e",
+    "question.json": "7c15215a65309451bfd269ca6aaf94b6f2b19fb50ee32fb58edfa401ad69d26d",
+    "home/out/memories/memory_store.db": "a6f126e474d5f1f66750fb630701df4bdad44652fbe6e5888acee192898c6acf"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

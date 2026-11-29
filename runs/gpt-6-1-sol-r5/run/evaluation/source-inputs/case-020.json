@@ -1,0 +1,58 @@
+{
+  "caseid": "case-020",
+  "question_id": "c8c3f81d",
+  "question_type": "single-session-user",
+  "question": "What brand are my favorite running shoes?",
+  "answer": "Nike.",
+  "uncertainty": "None; explicitly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Nike",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0007",
+      "event_id": "e0046_0006",
+      "quote": "Nike has been my favourite brand so far for running shoes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10620
+  },
+  "answer_sha256": "2168632fe72b1b8f02c52f9b41925f0e7226930aef1c331331964682dec230bf",
+  "tools_sha256": "90608b3a461ed9fed7d3e77d7ff14efa002fc23ab2c545c16f2bce21b52de14b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-020/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-020/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-020/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-020/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-020/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a3a39d3f8642008993eeddb4eae5422e24e409fc95d419ce342306a70c592907",
+    "tools.jsonl": "90608b3a461ed9fed7d3e77d7ff14efa002fc23ab2c545c16f2bce21b52de14b",
+    "answer.json": "2168632fe72b1b8f02c52f9b41925f0e7226930aef1c331331964682dec230bf",
+    "question.json": "ed44ef878753ae95f9a7b8a02051ccf4dfa53465b7cb803a38c647b2bc41ce43",
+    "home/out/memories/memory_store.db": "6849eeb034db32657436dbffe5b36e2bfad5364625ba089bda2694fbeabd3835"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

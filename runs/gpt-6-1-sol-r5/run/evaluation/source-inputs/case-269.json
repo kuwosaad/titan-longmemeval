@@ -1,0 +1,114 @@
+{
+  "caseid": "case-269",
+  "question_id": "gpt4_f420262c",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of airlines I flew with from earliest to latest before today?",
+  "answer": "Best-supported order of completed flights: JetBlue (San Francisco–Boston, reported November 17, 2022) → Delta (Boston–Atlanta round trip, January 15, 2023) → United Airlines (Boston–Chicago, January 28) → American Airlines (New York–Los Angeles, February 10; LAX–JFK by February 14). Spirit was only planned.",
+  "uncertainty": "The records contain inconsistent American Airlines timing: the January 15 conversation refers to the February 10 flight as past, and January 28 also mentions that experience as recent. The stated order uses the explicit February 10 flight report; the exact order of first-ever airline use cannot be established conclusively. Delta is inferred from the SkyMiles context.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "JetBlue, Delta, United, American Airlines",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "By the way, I just got back from a red-eye flight on JetBlue from San Francisco to Boston and managed to sleep for almost the entire flight, which was a nice surprise.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I just earned 10,000 miles on my Delta SkyMiles card after taking a round-trip flight from Boston to Atlanta today, by the way.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "Also, I had a 1-hour delay on my United Airlines flight from Boston to Chicago today due to air traffic control issues, but that's a different story.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I'm planning a trip to Miami and I'm considering flying with American Airlines. What's their in-flight entertainment system like? By the way, I had a terrible experience with it on my flight from New York to Los Angeles today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "By the way, I'm still recovering from my American Airlines flight from LAX to JFK, which was delayed by 2 hours due to bad weather conditions.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0029",
+    "conversation0038",
+    "conversation0043",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0029",
+    "conversation0038",
+    "conversation0043",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 7,
+    "scene": 5,
+    "recent": 0,
+    "chars": 131384
+  },
+  "answer_sha256": "2a1158d96b42d9bb35438f95396aca53eee5fae2bb8d9b1af4207a8b564a3513",
+  "tools_sha256": "3ef4411f466f836b4757e33f84388c9c5815b32b53c19b904b1a4901562f304a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-269/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-269/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-269/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-269/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-269/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d76d811a00a4fd6e0829a06843f89f28fffcbcf70b36146789ae008d85b2f130",
+    "tools.jsonl": "3ef4411f466f836b4757e33f84388c9c5815b32b53c19b904b1a4901562f304a",
+    "answer.json": "2a1158d96b42d9bb35438f95396aca53eee5fae2bb8d9b1af4207a8b564a3513",
+    "question.json": "2f30d140875860f8ca3d8851d2ef9d67c0a477685cbb10ed17da11e32aeebf69",
+    "home/out/memories/memory_store.db": "6c7db1a6fe542861b923cb79fb536da9d0fa79775ea37c87b07120cf29d1ee55"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

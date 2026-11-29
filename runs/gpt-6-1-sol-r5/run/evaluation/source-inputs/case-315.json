@@ -1,0 +1,72 @@
+{
+  "caseid": "case-315",
+  "question_id": "bbf86515",
+  "question_type": "temporal-reasoning",
+  "question": "How many days before the 'Rack Fest' did I participate in the 'Turbocharged Tuesdays' event?",
+  "answer": "4 days before Rack Fest (Turbocharged Tuesdays on June 14; Rack Fest on June 18).",
+  "uncertainty": "Low; both month-and-day dates are explicitly user-stated, though neither statement specifies a year.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 days.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "By the way, I just participated in the \"Turbocharged Tuesdays\" auto racking event at the local racing track on June 14th, where I managed to achieve a personal best time of 12.8 seconds in the quarter-mile drag race.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "By the way, just got back from the \"Rack Fest\" in nearby city on June 18th, and it was an amazing event!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0028",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 23880
+  },
+  "answer_sha256": "522e1769e00da8bbc83b2cd5ee59707d49d7e4a3490555fe7e0e7e3639bb4b8e",
+  "tools_sha256": "4ebd97d49677b0b0dcf6375921ac12ede302ec70d3ecfed876e2671cb7fa53a8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-315/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-315/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-315/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-315/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-315/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5b9e5bc510d4e9d2e4d79b8eb624889fa3a7cb4eb71fe5ce847dd367bdbfb26b",
+    "tools.jsonl": "4ebd97d49677b0b0dcf6375921ac12ede302ec70d3ecfed876e2671cb7fa53a8",
+    "answer.json": "522e1769e00da8bbc83b2cd5ee59707d49d7e4a3490555fe7e0e7e3639bb4b8e",
+    "question.json": "17d69ad072913851d0a13206a2c6f86403680e2a1e662e9d72438e4146a326ba",
+    "home/out/memories/memory_store.db": "d713b3944bc01adf190cd044d4a494903ad459981a5a35146928874f827b13b2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

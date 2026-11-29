@@ -1,0 +1,138 @@
+{
+  "caseid": "case-109",
+  "question_id": "gpt4_194be4b3",
+  "question_type": "multi-session",
+  "question": "How many musical instruments do I currently own?",
+  "answer": "You currently own 4 musical instruments: a black Fender Stratocaster electric guitar, a Yamaha FG800 acoustic guitar, a Korg B1 digital piano, and a 5-piece Pearl Export drum set (counted as one instrument). The ukulele was still a possible purchase, and the violin belongs to your niece.",
+  "uncertainty": "The supported count as of May 30, 2023 is 4, assuming the drum set remained yours: the source shows sale preparation, with no completed sale found. No ukulele purchase was confirmed.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I currently own 4 musical instruments. I've had the Fender Stratocaster electric guitar for 5 years, the Yamaha FG800 acoustic guitar for 8 years, the 5-piece Pearl Export drum set for an unspecified amount of time, and the Korg B1 piano for 3 years.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "By the way, I've had my black Fender Stratocaster electric guitar for about 5 years now, and it's been my go-to instrument for playing blues and rock music.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0009",
+      "event_id": "e0009_0008",
+      "quote": "Do you have any recommendations for acoustic-specific pedals or pedalboards that might be a good fit for my Yamaha FG800?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I'm looking to find a piano technician to service my Korg B1, which I've had for about 3 years.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "I'm thinking of selling my old drum set, a 5-piece Pearl Export, which I haven't played in years.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0011",
+      "event_id": "e0006_0010",
+      "quote": "Now that I have some tips on writing a good description, I think I'll start crafting one for my drum set listing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "quote": "Another thing I've been thinking about is maybe getting a new ukulele.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "She just got a new student-level violin from a store in Pasadena about a month ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0006",
+    "conversation0008",
+    "conversation0009",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0006",
+    "conversation0008",
+    "conversation0009",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 4
+  },
+  "usage": {
+    "search": 5,
+    "scene": 8,
+    "recent": 0,
+    "chars": 127866
+  },
+  "answer_sha256": "41e2f0a3377d5c0b811fff76c9e59fb54446856ddc2e4e513b5f0ad6c1eebe78",
+  "tools_sha256": "4ded31572ed095fbe0edc3bdae9562dc2ffbc42599f8886d4da690e15ed0f147",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-109/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-109/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-109/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-109/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-109/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a75999dc62c192c69861eee6e9246a1288ef4e904de99749afd310ea25d4cf1a",
+    "tools.jsonl": "4ded31572ed095fbe0edc3bdae9562dc2ffbc42599f8886d4da690e15ed0f147",
+    "answer.json": "41e2f0a3377d5c0b811fff76c9e59fb54446856ddc2e4e513b5f0ad6c1eebe78",
+    "question.json": "c73b8b8d97788e9663a05e200164b862804beb3df58fd3ffc52ac5de817a53df",
+    "home/out/memories/memory_store.db": "5977caae13e377784b18b4d87e7375d9064a8470c4aa28b880a741c6fbd10a95"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

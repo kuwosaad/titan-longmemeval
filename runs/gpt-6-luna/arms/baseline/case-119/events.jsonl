@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e378-183f-7e03-b719-f20d6d83a010"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e4c786d0cf5-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e55cbad8985-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e62edb9b62a-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e729df154aa-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e8bac358f94-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"You earned $495 total from the reported market sales: $225 + (20 × $7.50) + $120.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-06-01T07:48:00+00:00 — Reported earning $225 from selling 15 jars of jam at the May 29 market.\",\n    \"2023-06-01T22:01:00+00:00 — Reported selling 20 potted herb plants for $7.50 each at the Summer Solstice Market ($150).\",\n    \"2023-06-01T23:14:00+00:00 — Reported earning $120 from selling 12 bunches of herbs at the May 15 farmers’ market.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":131507,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":545,"reasoning_output_tokens":359}}

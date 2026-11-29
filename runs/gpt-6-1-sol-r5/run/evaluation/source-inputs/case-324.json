@@ -1,0 +1,84 @@
+{
+  "caseid": "case-324",
+  "question_id": "gpt4_65aabe59",
+  "question_type": "temporal-reasoning",
+  "question": "Which device did I set up first, the smart thermostat or the mesh network system?",
+  "answer": "You set up the smart thermostat first—about a month earlier, compared with three weeks earlier for the mesh network system.",
+  "uncertainty": "The setup intervals are approximate. The thermostat statement was recorded later on the reference date, but describes a setup about a month before it.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Smart thermostat",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0036:scene:e0036_0005",
+      "event_id": "e0036_0004",
+      "quote": "since I set up my smart thermostat a month ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "Since I've recently upgraded my home Wi-Fi router 3 weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "Since I recently upgraded my home Wi-Fi router to a new mesh network system",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0036"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 37517
+  },
+  "answer_sha256": "830f2b4d06755921b7e4cf8a3fc83ffb1c857f4885887db62c9fb052f14556af",
+  "tools_sha256": "8af8edbf243e85817e2b8df2357242689bb9df1453389540ec95eee6435f4ff3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-324/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-324/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-324/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-324/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-324/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9d0bfc3674129a689793e5ae2580b1fd54333c63c3a06f245ef38f52a79b0abc",
+    "tools.jsonl": "8af8edbf243e85817e2b8df2357242689bb9df1453389540ec95eee6435f4ff3",
+    "answer.json": "830f2b4d06755921b7e4cf8a3fc83ffb1c857f4885887db62c9fb052f14556af",
+    "question.json": "1a93008d74d845f4fbf141d2b0885375fb0b80f788cde7710b288d46c3a7116a",
+    "home/out/memories/memory_store.db": "4c3ab7c7d5c79499a7fe804f8d41eab49258a742194cfa1bbb907db099d19aac"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

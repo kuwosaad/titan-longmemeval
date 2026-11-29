@@ -1,0 +1,72 @@
+{
+  "caseid": "case-342",
+  "question_id": "a3045048",
+  "question_type": "temporal-reasoning",
+  "question": "How many days before my best friend's birthday party did I order her gift?",
+  "answer": "7 days before the party: you ordered the gift on April 15, and the party was April 22.",
+  "uncertainty": "The party date was reported later on the reference date, at 14:45; both dates describe events in April.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I ordered it on the 15th of April for my best friend's birthday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0005",
+      "event_id": "e0024_0004",
+      "quote": "I had a great time celebrating my best friend's 30th birthday party recently, it was on the 22nd of April",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15291
+  },
+  "answer_sha256": "44a01ed3a929744bf55192091e0cbd042ea58bf74c48b5f65e2998b066417923",
+  "tools_sha256": "0399d75639a7bdea709bc17fb84c0155ea58901444dc90f4c6816ebb7ab611c9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-342/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-342/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-342/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-342/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-342/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "940f3069275a4ca8399aaead8cf32e1d93b26883708eb8669195e0361b94808a",
+    "tools.jsonl": "0399d75639a7bdea709bc17fb84c0155ea58901444dc90f4c6816ebb7ab611c9",
+    "answer.json": "44a01ed3a929744bf55192091e0cbd042ea58bf74c48b5f65e2998b066417923",
+    "question.json": "3f1d26566611049fa09b057172e2063988b1dab4c62e19127ee003d2fcbbbb1e",
+    "home/out/memories/memory_store.db": "676c4117330d5c8583e7e138cdafa50de79922b5ecbd820a913677821e0a645c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

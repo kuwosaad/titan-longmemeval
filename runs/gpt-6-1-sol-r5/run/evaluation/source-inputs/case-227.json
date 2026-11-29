@@ -1,0 +1,69 @@
+{
+  "caseid": "case-227",
+  "question_id": "2311e44b_abs",
+  "question_type": "multi-session",
+  "question": "How many pages do I have left to read in 'Sapiens'?",
+  "answer": "I can't determine how many pages you have left in 'Sapiens'. You mentioned reading 10–20 pages a week, but did not provide your current page or your edition's total page count.",
+  "uncertainty": "Remaining pages are unknown: both current progress and total page count are missing from the relevant source conversations.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention how many paged do you have left to read in 'Sapiens'.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0048:scene:e0048_0003",
+      "event_id": "e0048_0002",
+      "quote": "For example, I've been reading \"Sapiens\" at a pace of 10-20 pages a week.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "quote": "I've been enjoying \"Sapiens\" but it's really slow going.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0048"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0048"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 79927
+  },
+  "answer_sha256": "a3804c9bf6b1add1683417e34445a2a31bd81eb3cba4187b5e0a64bb37d9e6fb",
+  "tools_sha256": "8837d3c1c85e0c0b571e7d2441bf14d7003c9f1c6d77e7003b43d5551e465465",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-227/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-227/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-227/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-227/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-227/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d45ef41554135243eaba14d77ac513da89165ebef4301a2fe02d6a5ff805d4e9",
+    "tools.jsonl": "8837d3c1c85e0c0b571e7d2441bf14d7003c9f1c6d77e7003b43d5551e465465",
+    "answer.json": "a3804c9bf6b1add1683417e34445a2a31bd81eb3cba4187b5e0a64bb37d9e6fb",
+    "question.json": "01747d97f825fb098bf705a9bd4b9c5c180f70636048f5be2c1bc5fafe5b73f1",
+    "home/out/memories/memory_store.db": "0291ee202f7b61b1ea9b37c879e493eb52677fd1d529883cf78549104219e441"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

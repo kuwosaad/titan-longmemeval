@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days passed between the day I cancelled my FarmFresh subscription and the day I did my online grocery shopping from Instacart?
+
+Correct Answer: 54 days. 55 days (including the last day) is also acceptable.
+
+Model Response: 54 days by the recorded dates, January 5 to February 28, 2023. Since the January 5 message says the cancellation had already happened, the actual gap could be longer.
+
+Uncertainty: The January 5 timestamp dates the message mentioning the cancellation, but the exact cancellation day is not stated. The 54-day figure uses that timestamp as the cancellation-date proxy.
+
+Is the model response correct? Answer yes or no only.

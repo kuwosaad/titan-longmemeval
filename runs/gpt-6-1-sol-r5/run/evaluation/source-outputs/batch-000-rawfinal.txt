@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-000",
+    "status": "supported_success",
+    "reason": "Original conversation0051, event e0051_0004, explicitly states graduation with a degree in Business Administration. The investigator opened that event in conversation0051:scene:e0051_0005. The quote exactly matches both canonical saved and original text. No degree level is stated, consistent with the preserved uncertainty."
+  },
+  {
+    "caseid": "case-001",
+    "status": "supported_success",
+    "reason": "Conversation0007 event e0007_0008, dated May 22, explicitly states 45 minutes each way; 90 minutes round trip is correct arithmetic. The investigator also opened the May 27 work-from-home statement in conversation0031 event e0031_0006, which supplies no replacement commute duration or frequency. The answer preserves this limitation. Its commute quotation matches the original and canonical saved event and was actually opened."
+  },
+  {
+    "caseid": "case-002",
+    "status": "supported_conditional",
+    "reason": "Opened conversation0042 event e0042_0004 establishes redemption of a $5 coffee-creamer coupon but does not identify the store. Events e0042_0002 and e0042_0006 establish Target/Cartwheel use and frequent Target shopping. The intervening assistant discusses retailers 'like Target'; it does not establish this redemption's location. Target therefore depends on connecting the coupon to the surrounding Target discussion, exactly the uncertainty the reader retained. The reference supplies Target without that qualification. All three quotations match original and canonical saved events and were actually opened."
+  },
+  {
+    "caseid": "case-003",
+    "status": "supported_success",
+    "reason": "Conversation0029 event e0029_0002 establishes attendance at the local community theater; e0029_0004 explicitly identifies that play as The Glass Menagerie. Both were included in the investigator's scene opening with neighbors. The later mention of The Crucible concerns an audition, not the attended production. The supplied quotation matches the original and canonical saved cited event."
+  },
+  {
+    "caseid": "case-004",
+    "status": "supported_success",
+    "reason": "Conversation0013 event e0013_0002 explicitly identifies the user's self-created Spotify playlist as Summer Vibes. The investigator opened that specific event in conversation0013:scene:e0013_0003. The supplied quotation is an exact substring of both original and canonical saved text, and the answer preserves the stated name."
+  }
+]

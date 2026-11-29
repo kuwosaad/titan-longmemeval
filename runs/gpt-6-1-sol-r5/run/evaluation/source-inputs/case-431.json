@@ -1,0 +1,59 @@
+{
+  "caseid": "case-431",
+  "question_id": "42ec0761",
+  "question_type": "knowledge-update",
+  "question": "Do I have a spare screwdriver for opening up my laptop?",
+  "answer": "Yes. On August 15, you confirmed you had a spare screwdriver picked up when organizing your computer desk, so you were all set to open the laptop and clean its fans.",
+  "uncertainty": "This is your latest retrieved confirmation before August 31; its current location and screwdriver type were not specified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0007",
+      "event_id": "e0046_0006",
+      "quote": "I actually have a spare screwdriver that I picked up when I organized my computer desk a while back, so I'm all set there.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0044",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 36874
+  },
+  "answer_sha256": "9b4fba99550440d54b82351d2f819f2fc1726a970fc8be3728364e0271d29b62",
+  "tools_sha256": "3c449545acf666c55c7dace0a181130e18d46a3b948e459fb11a21c81251bfa7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-431/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-431/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-431/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-431/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-431/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "488eb4def57466f9ef2a3ec11b69c0651c40bb1cfac3b654d115d3de6251c4c1",
+    "tools.jsonl": "3c449545acf666c55c7dace0a181130e18d46a3b948e459fb11a21c81251bfa7",
+    "answer.json": "9b4fba99550440d54b82351d2f819f2fc1726a970fc8be3728364e0271d29b62",
+    "question.json": "e99948c349e0b1d0d9761b844e2b34be45a1e954ed6fb40c2f3c3093c81436f3",
+    "home/out/memories/memory_store.db": "4767dc4773a1bf59836c744ee40b3a47eb6cced01f89c2d8d67df42ebf05e568"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

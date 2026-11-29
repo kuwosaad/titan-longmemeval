@@ -1,0 +1,58 @@
+{
+  "caseid": "case-151",
+  "question_id": "75f70248",
+  "question_type": "single-session-preference",
+  "question": "I've been sneezing quite a bit lately. Do you think it might be my living room?",
+  "answer": "It could be. You mentioned wanting to keep your living room dust-free, especially because your cat sheds a lot. Dust and cat allergens are plausible triggers for sneezing, particularly if it gets worse in that room. Try damp-dusting, vacuuming upholstery and floors, and washing the cat’s bedding, then see whether your symptoms improve. This history doesn’t confirm an allergy or establish the living room as the cause.",
+  "uncertainty": "The cat and concern about living-room dust are directly supported by your earlier message. Their connection to the current sneezing is a possibility, not a confirmed diagnosis; no symptom pattern or allergy testing is established in the retrieved history.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that consider the potential impact of their cat, Luna, and her shedding on their sneezing, as well as the recent deep clean of the living room and its possible effect on stirring up dust. They might not prefer responses that fail to take into account these specific details previously mentioned, such as generic suggestions or unrelated factors.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0003",
+      "event_id": "e0025_0002",
+      "quote": "What are some simple ways to keep my living room dust-free, especially with a cat that sheds a lot?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 28498
+  },
+  "answer_sha256": "a3465d495381cd58e8aede0faa7a8d8ed5ce0603e0b9d581c689af8dc043a444",
+  "tools_sha256": "506d5a4bdbf4f72f57dcc76d08a4c2095cd975650381561a4f55197096c579ab",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-151/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-151/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-151/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-151/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-151/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "acbbff31bb19793532a5f52da2abcaf98777004a0cdf086ab7438096db94be37",
+    "tools.jsonl": "506d5a4bdbf4f72f57dcc76d08a4c2095cd975650381561a4f55197096c579ab",
+    "answer.json": "a3465d495381cd58e8aede0faa7a8d8ed5ce0603e0b9d581c689af8dc043a444",
+    "question.json": "a09b53b49d74c004b27fd7fa13c046432c1dd4159efb055dd14c526158a76d4b",
+    "home/out/memories/memory_store.db": "c19f4798fb85e5572bbdc77eb10ba788cd1b2699b996d8b71fc41c2e9afc22b3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

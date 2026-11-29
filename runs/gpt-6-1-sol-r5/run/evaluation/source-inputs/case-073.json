@@ -1,0 +1,98 @@
+{
+  "caseid": "case-073",
+  "question_id": "b5ef892d",
+  "question_type": "multi-session",
+  "question": "How many days did I spend on camping trips in the United States this year?",
+  "answer": "8 days: 5 days camping in Yellowstone in March and 3 days camping in Big Sur in early April 2023. The 7-day Utah road trip did not include camping, and the Colorado trip was still planned.",
+  "uncertainty": "No material uncertainty in the documented total; it reflects the completed camping trips found as of April 29, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "8 days.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I just got back from an amazing 5-day camping trip to Yellowstone National Park last month, and I'm still buzzing from the experience.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, I just got back from a 3-day solo camping trip to Big Sur in early April and my current boots did okay, but I think I need something better.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "we had a 7-day family road trip there in February. We did a lot of driving and hiking, but not camping for this time.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm planning a trip to the Rocky Mountains in Colorado and I was wondering if you could recommend some good hiking trails and camping spots in the area.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0034",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0034",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 42964
+  },
+  "answer_sha256": "1473d0bd274ef75979a63a4e7e38925e7ecc687ca78866fdcc1ad50ab5859aed",
+  "tools_sha256": "1ee2e601e655a8eb5c46f465771352b71ecd226273dae8bef5cdc2201302addf",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-073/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-073/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-073/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-073/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-073/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d0eed501d6e7818c4049d1d86a9a69b05d5c93e109e6576974c141c0cb496abc",
+    "tools.jsonl": "1ee2e601e655a8eb5c46f465771352b71ecd226273dae8bef5cdc2201302addf",
+    "answer.json": "1473d0bd274ef75979a63a4e7e38925e7ecc687ca78866fdcc1ad50ab5859aed",
+    "question.json": "7647b4effed48f40d9aae5fba32bdb9647cdbefef717e7ae274069234ce41901",
+    "home/out/memories/memory_store.db": "a191e759f98a0ea2e8bec1eeaf5cfe75065ff9984f64d31cc7f95dc24ecc8bbe"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

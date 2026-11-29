@@ -1,0 +1,106 @@
+{
+  "caseid": "case-148",
+  "question_id": "57f827a0",
+  "question_type": "single-session-preference",
+  "question": "I was thinking about rearranging the furniture in my bedroom this weekend. Any tips?",
+  "answer": "Measure the room and furniture, then sketch two layouts before moving anything. Place the bed first, keeping clear paths to the door and enough room to open drawers. Since you were planning a mid-century modern walnut dresser with a satin finish, brass accents, and simple knobs, leave a suitable spot for it without assuming it is already finished. Keep a bedside lamp and your book within reach for your 20–30 minutes of bedtime reading. You also mentioned weak bedroom Wi-Fi, so test your laptop and smart speaker in their proposed positions before settling on the layout. Empty heavy drawers and get help moving bulky pieces.",
+  "uncertainty": "The room dimensions and existing layout are unknown. The dresser's completion and whether the earlier Wi-Fi problem persists are unconfirmed; layout suggestions are general advice.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that take into account their existing plans to replace the bedroom dresser and their interest in mid-century modern style, suggesting furniture layouts that accommodate the new dresser and incorporate elements of this design aesthetic. They might not prefer general furniture arrangement tips or suggestions that do not consider their specific design preferences.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I'm looking for some mid-century modern design inspiration for a new bedroom dresser to replace my new one, do you have any recommendations for websites or designers I should check out?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0009",
+      "event_id": "e0034_0008",
+      "quote": "Thanks for the advice. I think I'll go with a satin finish for my walnut dresser.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0011",
+      "event_id": "e0034_0010",
+      "quote": "I think I'll go with brass accents and simple knobs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0007",
+      "event_id": "e0036_0006",
+      "quote": "It's been really helping me unwind before bed, and I've been reading it for 20-30 minutes before sleep.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "I've got a laptop and a smart speaker connected to the Wi-Fi in the bedroom, and they both experience slow speeds and occasional disconnections.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 63401
+  },
+  "answer_sha256": "55ce6e541e47af9b0dbf891308cd6fbdbbae22a327752edc3c47aaac27a20a72",
+  "tools_sha256": "f8bee4e1012e6b402d9706f66501a8f0c760ba64802addc76d92435dcdd8b827",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-148/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-148/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-148/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-148/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-148/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c4364263462af02901fe200e50041b92fa15e19405d2cf901bfe3a9a2ea1799f",
+    "tools.jsonl": "f8bee4e1012e6b402d9706f66501a8f0c760ba64802addc76d92435dcdd8b827",
+    "answer.json": "55ce6e541e47af9b0dbf891308cd6fbdbbae22a327752edc3c47aaac27a20a72",
+    "question.json": "84fe899363a8c5d37b9450acdcdad77decd96e486aeac236b24db5fe917b4138",
+    "home/out/memories/memory_store.db": "128da9a54bd81fef53abcd9628f56f2eaf16ac0de1941766d3d4bc378956f57b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

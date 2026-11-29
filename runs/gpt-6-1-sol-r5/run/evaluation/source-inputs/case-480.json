@@ -1,0 +1,58 @@
+{
+  "caseid": "case-480",
+  "question_id": "fca762bc",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about language learning apps. You mentioned a few options, and I was wondering if you could remind me of the one that uses mnemonics to help learners memorize words and phrases?",
+  "answer": "The app was Memrise, which I described as using mnemonics to help learners memorize words, phrases, and grammatical concepts.",
+  "uncertainty": "None; the prior recommendation explicitly identifies Memrise.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Memrise",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0005",
+      "quote": "Memrise - Memrise uses mnemonics to help learners memorize words, phrases, and grammatical concepts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7885
+  },
+  "answer_sha256": "37e731b0e3d9b0082691e6bcd1775b81b6b4195306005b84dfbc6c92a91670f8",
+  "tools_sha256": "321d2f77a197e134285b88c890cfd85302e45fd09922b6dd1650413acfcb6ac5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-480/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-480/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-480/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-480/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-480/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9706ab29c635a14938c4d9e29980e11e5fce445a6e68196c264493678eea7f26",
+    "tools.jsonl": "321d2f77a197e134285b88c890cfd85302e45fd09922b6dd1650413acfcb6ac5",
+    "answer.json": "37e731b0e3d9b0082691e6bcd1775b81b6b4195306005b84dfbc6c92a91670f8",
+    "question.json": "49c6db656a0a9c6abbc9125c05080ff689c9cf639a7bd41b8878b319bcefdcfe",
+    "home/out/memories/memory_store.db": "abb89a8c6c194f749c565e33fad6295882dd154904d2e1193ce04da90fe387ca"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

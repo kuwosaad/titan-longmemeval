@@ -1,0 +1,72 @@
+{
+  "caseid": "case-282",
+  "question_id": "gpt4_68e94287",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, my participation in the #PlankChallenge or my post about vegan chili recipe?",
+  "answer": "Your vegan chili recipe post happened first, on March 9, 2023. Your participation in #PlankChallenge followed on March 15, 2023.",
+  "uncertainty": "Dates are inferred from 'yesterday' in the March 10, 2023 conversation and 'today' in the March 15, 2023 conversation; the ordering is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I shared a recipe for vegan chili using #FoodieAdventures yesterday that got a lot of attention.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0021:scene:e0021_0001",
+      "event_id": "e0021_0000",
+      "quote": "By the way, I participated in a social media challenge called #PlankChallenge today, and it was a great way to stay motivated!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0021"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0021"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 24023
+  },
+  "answer_sha256": "4ed3c6014b6c9238192f313c1a5390f0750ccb4699af0041664e0f8a0c4dfcc7",
+  "tools_sha256": "eefb5b2e7b939ed176d1156e51cee266ae342ef76ce3fcdcdd4439d62e884fee",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-282/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-282/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-282/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-282/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-282/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0b464ee0a8e99edaac93bb6797d7e11af6a6114ddcbc392376bcb6dd6b878284",
+    "tools.jsonl": "eefb5b2e7b939ed176d1156e51cee266ae342ef76ce3fcdcdd4439d62e884fee",
+    "answer.json": "4ed3c6014b6c9238192f313c1a5390f0750ccb4699af0041664e0f8a0c4dfcc7",
+    "question.json": "cd6b4886e8d453cccc8eca64081d788f9dba649a84d24e969bf6ceaa3e7031d1",
+    "home/out/memories/memory_store.db": "1aa0cd5ed95ecbf62fda51f83822a8a0dba201806176d47e369cea30cec04fc9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

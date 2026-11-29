@@ -1,0 +1,58 @@
+{
+  "caseid": "case-452",
+  "question_id": "ceb54acb",
+  "question_type": "single-session-assistant",
+  "question": "In our previous chat, you suggested 'sexual compulsions' and a few other options for alternative terms for certain behaviors. Can you remind me what the other four options were?",
+  "answer": "The other four options were: sexual fixations, problematic sexual behaviors, sexual impulsivity, and compulsive sexuality.",
+  "uncertainty": "None; the original conversation lists all four alternatives immediately after the sexual compulsions suggestion.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I suggested 'sexual fixations', 'problematic sexual behaviors', 'sexual impulsivity', and 'compulsive sexuality'.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0003",
+      "quote": "1. Sexual fixations - This term implies a strong preoccupation with sexual thoughts or behaviors that may interfere with other areas of life.\n2. Problematic sexual behaviors - This phrase is straightforward and describes behaviors that cause problems or difficulties in an individual's life.\n3. Sexual impulsivity - This term emphasizes the impulsive or compulsive nature of certain sexual behaviors and the difficulties individuals may face in controlling them.\n4. Compulsive sexuality - This phrase emphasizes the compulsive nature of certain sexual behaviors and the difficulties individuals may face in breaking free from them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 3693
+  },
+  "answer_sha256": "242fa1c7cb3b73ed2ba8e49a9e698c8fd15ef7a2b0db1adc3c6836c2c908c6f7",
+  "tools_sha256": "5058f2027ced1aa4b45e27a569d2a1560e57a883f58059aaa59b022cddf17fbb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-452/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-452/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-452/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-452/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-452/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f9385dc1491a87b45e7b369c8942677a6d8a6b13d98097964a3d6f4bdeaac620",
+    "tools.jsonl": "5058f2027ced1aa4b45e27a569d2a1560e57a883f58059aaa59b022cddf17fbb",
+    "answer.json": "242fa1c7cb3b73ed2ba8e49a9e698c8fd15ef7a2b0db1adc3c6836c2c908c6f7",
+    "question.json": "7d332aca53e4f169f4f710f4abd99b33b70b7ba66fc71169dc819f17e121fb14",
+    "home/out/memories/memory_store.db": "822c2fee2750054b208f352a8252fb469cc0b41e5eec4e4ae900ed0562ca6efa"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

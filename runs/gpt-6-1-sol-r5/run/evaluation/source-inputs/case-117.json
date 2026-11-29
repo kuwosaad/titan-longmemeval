@@ -1,0 +1,72 @@
+{
+  "caseid": "case-117",
+  "question_id": "10d9b85a",
+  "question_type": "multi-session",
+  "question": "How many days did I spend attending workshops, lectures, and conferences in April?",
+  "answer": "3 days: April 10 for the sustainable development lecture, and April 17–18 for the machine learning workshop.",
+  "uncertainty": "Three distinct April days are explicitly supported. No additional conference attendance was found in the available evidence.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 days",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I recently attended a lecture on sustainable development at the public library on the 10th of April, and it got me interested in learning more.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0003",
+      "event_id": "e0039_0002",
+      "quote": "I actually learned about standardization and normalization in a 2-day workshop I attended on the 17th and 18th of April, but I'm still a bit unclear on when to use each.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0029",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 8,
+    "scene": 3,
+    "recent": 0,
+    "chars": 120167
+  },
+  "answer_sha256": "3b317a371b6246c4abbe9b18a6a7c4daa52b5a86fdf011c6fc1e8c5fd60975cc",
+  "tools_sha256": "58e94687a4fe6541fa7cc50f82fdbad383f9f74f7da743217c1deb2098c33c99",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-117/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-117/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-117/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-117/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-117/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3f9732c76f5fba2586963cef621bb2fb9ab39ace0ebca64fff29207d66e4f34c",
+    "tools.jsonl": "58e94687a4fe6541fa7cc50f82fdbad383f9f74f7da743217c1deb2098c33c99",
+    "answer.json": "3b317a371b6246c4abbe9b18a6a7c4daa52b5a86fdf011c6fc1e8c5fd60975cc",
+    "question.json": "bb57c0d893d5ca5fb5a12ec47c636289e716f8e0f51a5bd518750a68eafa805e",
+    "home/out/memories/memory_store.db": "e280520604b9fd409731668bc41b80043d4d4dcebeb4fbbf56437fa9d3674aec"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-168",
+  "question_id": "9aaed6a3",
+  "question_type": "multi-session",
+  "question": "How much cashback did I earn at SaveMart last Thursday?",
+  "answer": "You earned $0.75 cashback on the recorded $75 SaveMart purchase ($75 × 1%). That purchase was described as “last Thursday” on May 23, implying May 18; I could not establish a purchase on May 25, the Thursday preceding the question’s May 30 reference date.",
+  "uncertainty": "The cashback calculation is supported for the recorded purchase, but its relative date does not match the question’s reference date. No SaveMart result was found for May 24–30.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$0.75",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "I spent $75 on groceries at SaveMart last Thursday.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I have a membership there and can earn 1% cashback on all purchases.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0015"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0015"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20786
+  },
+  "answer_sha256": "0ffce5fb84471bdc78428e78094727745a2ae6432ac88d1a1b082020911f8dc1",
+  "tools_sha256": "f32b162e9d8f8bd821086ebcdb50649e55662613ea3876243812f6a2f3551106",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-168/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-168/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-168/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-168/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-168/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9e088332aba5f13cf6ae46fb8fed545153ce36f5342ab6e9c3aca5a3e292fe11",
+    "tools.jsonl": "f32b162e9d8f8bd821086ebcdb50649e55662613ea3876243812f6a2f3551106",
+    "answer.json": "0ffce5fb84471bdc78428e78094727745a2ae6432ac88d1a1b082020911f8dc1",
+    "question.json": "b8e43b10f121eabf21ab616261f090de88e64c1df93e742aa1e1ce56593dacfc",
+    "home/out/memories/memory_store.db": "ab77be32bb2b9bb607c2b01ab17f109999f0e669af4eeeefd4b5d1f1f9ae3bb5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

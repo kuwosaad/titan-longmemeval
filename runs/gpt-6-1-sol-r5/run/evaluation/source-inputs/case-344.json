@@ -1,0 +1,72 @@
+{
+  "caseid": "case-344",
+  "question_id": "gpt4_cd90e484",
+  "question_type": "temporal-reasoning",
+  "question": "How long did I use my new binoculars before I saw the American goldfinches returning to the area?",
+  "answer": "About two weeks: you got the binoculars three weeks earlier and saw the returning American goldfinches one week earlier.",
+  "uncertainty": "The two-week interval is inferred from the two relative dates reported on May 20; it assumes you began using the binoculars when you received them.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Two weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0033:scene:e0033_0005",
+      "event_id": "e0033_0004",
+      "quote": "Speaking of my new binoculars, I remember that I got them exactly three weeks ago, after months of waiting.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "By the way, I did manage to sneak in some birding time a week ago when I took a walk around my neighborhood after dinner. I saw a few common birds like robins and sparrows, but nothing too exciting. Except, I did notice that the American goldfinches seem to be returning to the area, which is always a nice sign of spring.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0033",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0033",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12108
+  },
+  "answer_sha256": "8ab61d3b8895e8ca4a1cb87120e36254516843894e5256f9b4ccb1ab049bfe42",
+  "tools_sha256": "6a799cb0415d7cecc107cbad9b9e72a1bff7b105a438eecae4cff37eaf54e02a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-344/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-344/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-344/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-344/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-344/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e35c840c4b0781d70e18aa8f41990b9782ea164b39e4d13c31a9f09632c14374",
+    "tools.jsonl": "6a799cb0415d7cecc107cbad9b9e72a1bff7b105a438eecae4cff37eaf54e02a",
+    "answer.json": "8ab61d3b8895e8ca4a1cb87120e36254516843894e5256f9b4ccb1ab049bfe42",
+    "question.json": "2e3dab9c7c36767c39b8ca7f9214ff13d0c24ccc96cb19e7308b727f54ba0ea9",
+    "home/out/memories/memory_store.db": "b9d38dcd03025fb0623107e2698d56ff627f09639ae1dd4dd7a585ba66bdd44f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

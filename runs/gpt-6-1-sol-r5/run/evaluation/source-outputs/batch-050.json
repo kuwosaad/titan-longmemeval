@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-250",
+    "status": "supported_success",
+    "reason": "Opened events e0025_0000, e0036_0000 and e0037_0000 explicitly place the Walmart Luvs coupon, Ibotta redemption and ShopRite signup 'today' on April 1, April 10 and April 15, 2023, respectively. Original history and canonical saved events confirm the complete ordering. All three quotations match their specific opened events and original pre-sanitizer text."
+  },
+  {
+    "caseid": "case-251",
+    "status": "supported_success",
+    "reason": "Opened start/finish events e0026_0000/e0028_0000 establish January 1–15 for The Nightingale; e0035_0006/e0038_0000 establish February 1–March 1 for Sapiens; e0040_0006/e0041_0000 establish March 6–20 for The Power. Original history confirms all six explicit 'today' statements. Calendar intervals are 14+28+14=56 days, or 8 weeks. All six quotations match canonical, original pre-sanitizer and specifically opened event text, including e0035_0006 opened through neighboring scenes."
+  },
+  {
+    "caseid": "case-252",
+    "status": "supported_conditional",
+    "reason": "Opened e0004_0006 reports an already-completed FarmFresh cancellation on January 5, 2023, without dating the cancellation itself; opened e0017_0000 explicitly dates the Instacart purchase to February 28. The 54-day calculation is correct between report dates, but answers the requested event interval only if cancellation occurred on January 5. The reader explicitly preserves this material condition. The reference's unconditional interval exceeds what the source establishes. Both quotations match canonical, original pre-sanitizer and specifically opened event text."
+  },
+  {
+    "caseid": "case-253",
+    "status": "supported_success",
+    "reason": "Opened e0009_0006 explicitly reports buying the racket 'today' on March 10, 2023; opened e0012_0000 explicitly reports receiving it 'today' on March 17. Original history confirms both dates, giving 7 days or 1 week. Both quotations match canonical, original pre-sanitizer and specifically opened event text."
+  },
+  {
+    "caseid": "case-254",
+    "status": "supported_success",
+    "reason": "Opened e0010_0000 explicitly identifies lunch with Emma 'today' on April 11, 2023. The investigator's reference date is April 20, giving 9 calendar days. Original history confirms this event; e0035_0004 mentions meeting an unnamed freelance writer the previous week but does not contradict the identified lunch. The reader appropriately limits its answer to the lunch rather than claiming a first-ever meeting. The quotation matches canonical, original pre-sanitizer and specifically opened event text."
+  }
+]

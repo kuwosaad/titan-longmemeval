@@ -1,0 +1,58 @@
+{
+  "caseid": "case-035",
+  "question_id": "60d45044",
+  "question_type": "single-session-user",
+  "question": "What type of rice is my favorite?",
+  "answer": "Japanese short-grain rice.",
+  "uncertainty": "None; the user explicitly identified it as their favorite.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Japanese short-grain rice",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0032:scene:e0032_0005",
+      "event_id": "e0032_0004",
+      "quote": "I was thinking of making some Japanese-style dishes with my favorite Japanese short-grain rice.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9826
+  },
+  "answer_sha256": "c9d1ec7251f45d562902aca80c131ca70ca5e2d1a3409d0679ed96500f65be41",
+  "tools_sha256": "f7d44fe9b59f6769702cb34fda64789ae34f9e893d1751540787d6935b4f6156",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-035/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-035/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-035/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-035/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-035/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "934a5fc3b65f5aaa75e15f81bcdf014f3529f08bdb327550d7eec7d4c76aa0a1",
+    "tools.jsonl": "f7d44fe9b59f6769702cb34fda64789ae34f9e893d1751540787d6935b4f6156",
+    "answer.json": "c9d1ec7251f45d562902aca80c131ca70ca5e2d1a3409d0679ed96500f65be41",
+    "question.json": "81fcf463ae5fa2fce031ae062923f4db646f9939084db486c818c84ee7fcdb64",
+    "home/out/memories/memory_store.db": "ea6ac104aadaac2ebe89b956ca7498deb3281ae7f9d9bd8961f6a81475f06460"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

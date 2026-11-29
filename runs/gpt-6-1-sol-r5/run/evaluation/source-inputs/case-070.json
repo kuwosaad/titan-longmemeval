@@ -1,0 +1,98 @@
+{
+  "caseid": "case-070",
+  "question_id": "0a995998",
+  "question_type": "multi-session",
+  "question": "How many items of clothing do I need to pick up or return from a store?",
+  "answer": "Two clearly outstanding clothing pickups: your navy blue blazer from the dry cleaner and one replacement pair of Zara boots. You also mentioned returning the original boots, but it is unclear whether that remains a separate pending return after the exchange; if it does, there are three items/pairs to handle.",
+  "uncertainty": "The blazer pickup was planned but never confirmed completed. The original Zara boots' return status is ambiguous: the user described both needing to return them and having already exchanged them. Count each pair as one item; the replacement pair's pending pickup is explicit in the later account.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "Also, by the way, I still need to pick up my dry cleaning for the navy blue blazer I wore to a meeting a few weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0011",
+      "event_id": "e0011_0010",
+      "quote": "I think I'll take a break and pick up my dry cleaning for the navy blue blazer I wore to a meeting a few weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "By the way, I just exchanged a pair of boots I got from Zara on 2/5, and I still need to pick up the new pair.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0007",
+      "event_id": "e0019_0006",
+      "quote": "I need to return some boots to Zara, actually. I got them on February 5th, but they were too small, so I exchanged them for a larger size. I just haven't had a chance to pick them up yet.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0019",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0019",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 118452
+  },
+  "answer_sha256": "d75d88d3d4643816eccc78279dc4182fab58e7c7e8a374826ebe6c3b44c3d632",
+  "tools_sha256": "ea6a829caf2d41b7bb62a96cb92398654f8cc9d2fc43242d276bc478119b5f4a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-070/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-070/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-070/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-070/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-070/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "255387d1311910dc4d8e32c364124e46f642cc9de8d043f2d15513856c720b70",
+    "tools.jsonl": "ea6a829caf2d41b7bb62a96cb92398654f8cc9d2fc43242d276bc478119b5f4a",
+    "answer.json": "d75d88d3d4643816eccc78279dc4182fab58e7c7e8a374826ebe6c3b44c3d632",
+    "question.json": "1b7364e74633197f5d5931f1df8222b1bf8e2d68030871fb091c8b8c1d4700f3",
+    "home/out/memories/memory_store.db": "6a91d8324747711a119dcc38c2c4307ade2ac9071f19548ee08ebc7a2a0ff151"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

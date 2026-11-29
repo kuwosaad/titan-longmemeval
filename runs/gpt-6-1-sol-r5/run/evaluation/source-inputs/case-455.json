@@ -1,0 +1,58 @@
+{
+  "caseid": "case-455",
+  "question_id": "fea54f57",
+  "question_type": "single-session-assistant",
+  "question": "I was thinking about our previous conversation about the Fifth Album, and I was wondering if you could remind me what song you said best exemplified the band's growth and development as artists?",
+  "answer": "I said “Evolution” best exemplified the band’s growth, pointing to its experimental electronic instrumentation, genre-bending style, and more introspective lyrics about personal growth and change.",
+  "uncertainty": "None about what was said in the previous conversation; this recalls that assessment rather than independently verifying it.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Evolution",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0001",
+      "quote": "Based on my analysis of the Fifth Album, the song \"Evolution\" seems to best exemplify the band's growth and development as artists.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10147
+  },
+  "answer_sha256": "8d35bd4bb9a153e95e86860c83d43766abb6e99516e63f1efed0179f7e5df556",
+  "tools_sha256": "4a3f257d2483a197881228e66b09d93e23f2fd542403000252a5d49053dba45b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-455/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-455/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-455/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-455/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-455/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0f8e81f87e665c0522be0f0f40d801ab19b509d55beca0a30fd4e13eaa81215e",
+    "tools.jsonl": "4a3f257d2483a197881228e66b09d93e23f2fd542403000252a5d49053dba45b",
+    "answer.json": "8d35bd4bb9a153e95e86860c83d43766abb6e99516e63f1efed0179f7e5df556",
+    "question.json": "71b8708ce065cfe2c3f2d0fa387bc8eb3bc0e77a6032a08cc9af340b9e50f055",
+    "home/out/memories/memory_store.db": "1041556e3efd5a471a20e0354694588620bdb43e914697a506297d718b5d8da3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

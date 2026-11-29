@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the three trips I took in the past three months, from earliest to latest?
+
+Correct Answer: I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.
+
+Model Response: Muir Woods with your family (March 10) → Big Sur and Monterey with friends (April 20) → Yosemite solo camping (May 15).
+
+Uncertainty: You also said on April 20 that you had recently returned from solo camping in Yosemite. The May 15 message corrected “just got back” to “started” that day, so it could describe a second Yosemite trip or reflect inconsistent history.
+
+Is the model response correct? Answer yes or no only.

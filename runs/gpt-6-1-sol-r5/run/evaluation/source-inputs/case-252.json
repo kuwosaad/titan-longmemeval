@@ -1,0 +1,72 @@
+{
+  "caseid": "case-252",
+  "question_id": "gpt4_1916e0ea",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I cancelled my FarmFresh subscription and the day I did my online grocery shopping from Instacart?",
+  "answer": "54 days, from January 5 to February 28, 2023, using the date you reported the FarmFresh cancellation.",
+  "uncertainty": "The cancellation was reported on January 5, but the user did not explicitly say it happened that day. The Instacart purchase was explicitly made on February 28. Thus 54 days is the interval between the report dates; the exact cancellation-to-purchase interval could be longer.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "54 days. 55 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0007",
+      "event_id": "e0004_0006",
+      "quote": "By the way, I'm glad I cancelled my monthly grocery delivery subscription from FarmFresh, which I wasn't using frequently enough, and saved $100 per month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "By the way, I just did an online grocery order from Instacart and had it delivered to my doorstep, and spent around $60 today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 25959
+  },
+  "answer_sha256": "e3bf285879a7bf8a406f5e44aefbf1895238f089ab191ef71186e01e329c5b36",
+  "tools_sha256": "73f95055efa9f1e2b5695c08fb8fe80830820ee7e48bafbf21868f10c361db57",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-252/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-252/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-252/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-252/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-252/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "db605563567f7b5cfa057ac30a7bc1ae2cc673aee68d056b575711c56262dea9",
+    "tools.jsonl": "73f95055efa9f1e2b5695c08fb8fe80830820ee7e48bafbf21868f10c361db57",
+    "answer.json": "e3bf285879a7bf8a406f5e44aefbf1895238f089ab191ef71186e01e329c5b36",
+    "question.json": "f1749a5a8cf77e269e35402424a79c7a3ca52be696bfefc510a2396f85be8c21",
+    "home/out/memories/memory_store.db": "e39ae61875d4d46cfa98b4ca0c113432da0aa6c020f630817a17c2f04d13f304"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

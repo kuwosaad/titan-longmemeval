@@ -1,0 +1,112 @@
+{
+  "caseid": "case-118",
+  "question_id": "e3038f8c",
+  "question_type": "multi-session",
+  "question": "How many rare items do I have in total?",
+  "answer": "Your explicitly stated collection counts total 99 rare items: 57 records + 25 coins + 12 figurines + 5 books. An exact current total as of May 30 cannot be confirmed because later sales were mentioned without a revised inventory count.",
+  "uncertainty": "99 is the sum of the stated collection sizes. The sold record's relationship to the previously counted 57 records is unspecified, so subtracting it would require an assumption. The antique vases mentioned belonged to a friend or grandmother and are not included.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 99,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "Do you have any suggestions on how to create a catalog system for my 57 rare records?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0005",
+      "event_id": "e0015_0004",
+      "quote": "I actually have 25 rare coins that I need to store safely, so I'll definitely consider those factors when choosing between a fireproof safe and a safety deposit box.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "Yeah, I have 12 rare figurines in my collection, and I'm always looking to improve my knowledge about them.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "By the way, I've been collecting rare books for a while now and have a small but valuable collection of 5 books.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0007",
+      "event_id": "e0025_0006",
+      "quote": "I snatched it up for a steal and later sold it to a record collector for a tidy profit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0009",
+    "conversation0010",
+    "conversation0015"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0009",
+    "conversation0010",
+    "conversation0015"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 4,
+    "scene": 5,
+    "recent": 0,
+    "chars": 103910
+  },
+  "answer_sha256": "5fa650b955472fe189fd2ad9d3f83a31e2d41226b9cd335bee99fb2bba36a00f",
+  "tools_sha256": "c9923c15a0303c161e97f93b485657dd0d94837e2570c6028ffcc850a441f771",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-118/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-118/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-118/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-118/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-118/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "46b2922f887ca88178212f4adf9ec3ae6466cbd01d5458d0ec463aba0cd4a31b",
+    "tools.jsonl": "c9923c15a0303c161e97f93b485657dd0d94837e2570c6028ffcc850a441f771",
+    "answer.json": "5fa650b955472fe189fd2ad9d3f83a31e2d41226b9cd335bee99fb2bba36a00f",
+    "question.json": "1e908b74ff3062e8a5a7f143b61b616d8c3de049e43d5e21444f3a04a4d7fc56",
+    "home/out/memories/memory_store.db": "a2f3dba6b4c638989a22151edbfa5c1276d142066f33ca5afbe18d66ae2c13be"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

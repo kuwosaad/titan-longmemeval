@@ -1,0 +1,72 @@
+{
+  "caseid": "case-180",
+  "question_id": "e25c3b8d",
+  "question_type": "multi-session",
+  "question": "How much did I save on the designer handbag at TK Maxx?",
+  "answer": "You saved $300: the handbag originally cost $500, and you paid $200 at TK Maxx.",
+  "uncertainty": "Low; the calculation links the recently purchased designer handbag with the later reference to that handbag at TK Maxx.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$300",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "By the way, I got a fantastic deal on the bag - it was originally $500!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0007",
+      "event_id": "e0019_0006",
+      "quote": "I've had luck finding great deals at TK Maxx before, like that designer handbag I got for $200.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20764
+  },
+  "answer_sha256": "2d1e5ff9e8974e3fd892f3a43bc09fd6d70abbb721ffd2169f9527eb8d00ca91",
+  "tools_sha256": "d618d337531941007b03d01e6b9c57fc905f5791f5e930335147a8af5e22d3d9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-180/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-180/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-180/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-180/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-180/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ad78fc98381f747944e284c31f06a541effedb8dbf7fb98b6a0e7992cdc144e5",
+    "tools.jsonl": "d618d337531941007b03d01e6b9c57fc905f5791f5e930335147a8af5e22d3d9",
+    "answer.json": "2d1e5ff9e8974e3fd892f3a43bc09fd6d70abbb721ffd2169f9527eb8d00ca91",
+    "question.json": "3306f31fbbd004c3d81cee00880092f74e96749c8d1cde1fd789c853a893b7ec",
+    "home/out/memories/memory_store.db": "6c56a63e508005fa273c317b0108b70e3d2052143358570a76025100af0e535f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

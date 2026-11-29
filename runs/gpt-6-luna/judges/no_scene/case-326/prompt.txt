@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How long did I take to finish 'The Seven Husbands of Evelyn Hugo' and 'The Nightingale' combined?
+
+Correct Answer: 5.5 weeks
+
+Model Response: Adding the stated durations gives 5.5 weeks (5 weeks and 3.5 days): 2.5 weeks for “The Seven Husbands of Evelyn Hugo” plus 3 weeks for “The Nightingale.” This is the sum of their individual durations; the sources don’t establish whether the reading periods overlapped.
+
+Uncertainty: Scene opening was not exposed, so this uses the original source passages returned by search. The passages are stamped 2023-05-24 08:41 UTC and 11:25 UTC; the reference is 08:08 with no timezone specified, and the passages do not date the actual completions. The sum is supported, but whether both facts were already established at the reference time is uncertain.
+
+Is the model response correct? Answer yes or no only.

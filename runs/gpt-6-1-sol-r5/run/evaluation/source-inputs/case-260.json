@@ -1,0 +1,86 @@
+{
+  "caseid": "case-260",
+  "question_id": "gpt4_45189cb4",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of the sports events I watched in January?",
+  "answer": "The apparent order was: 1) Lakers vs. Chicago Bulls NBA game at Staples Center with coworkers, January 5; 2) College Football National Championship, Georgia defeating Alabama 33–18, watched at home with family around January 14; 3) Chiefs defeating Bills in the NFL Divisional Round, watched at Mike’s place, described on January 22 as occurring 'last weekend.'",
+  "uncertainty": "The Lakers game is clearly first. The college game is dated from 'yesterday' in the January 15 conversation. The Chiefs game was reported later, but 'last weekend' on January 22 could refer to January 14–15, so its exact position relative to the college game is not conclusively established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0005",
+      "event_id": "e0001_0004",
+      "quote": "I'm thinking of having the scavenger hunt take place around the Staples Center in LA, since I just went to a NBA game there with my coworkers today and it was a lot of fun. We watched the Lakers take on the Chicago Bulls and had a blast.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0002",
+      "quote": "By the way, I'm still riding high from the College Football National Championship game I watched with my family at home yesterday, where Georgia took down Alabama 33-18.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "quote": "By the way, I'm still on a high from watching the Kansas City Chiefs defeat the Buffalo Bills in the Divisional Round of the NFL playoffs last weekend at my friend Mike's place.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0003",
+    "conversation0004"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0003",
+    "conversation0004"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 86488
+  },
+  "answer_sha256": "4a7ca5728bbef678ea6d9d72d83c4eea4360ad420740b8d5ef7cb0880147edfa",
+  "tools_sha256": "99cc489f1a731524afbe04e454be5ccf49bc8b073a46507abaae6e85fc04dd20",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-260/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-260/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-260/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-260/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-260/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b7923eda4c6d036a5b54036289252883a2c351fe6f0cc4dfe3e1b09c493067c0",
+    "tools.jsonl": "99cc489f1a731524afbe04e454be5ccf49bc8b073a46507abaae6e85fc04dd20",
+    "answer.json": "4a7ca5728bbef678ea6d9d72d83c4eea4360ad420740b8d5ef7cb0880147edfa",
+    "question.json": "619e3fa43fc9976a1948e24bfc6e11545fb29938dbeefe49bc331ed0000c9922",
+    "home/out/memories/memory_store.db": "2b657c76171edf950888b7bdbc3a6ed8533a75427e7d0b4d3d493458e3652346"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

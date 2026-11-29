@@ -1,0 +1,86 @@
+{
+  "caseid": "case-093",
+  "question_id": "d682f1a2",
+  "question_type": "multi-session",
+  "question": "How many different types of food delivery services have I used recently?",
+  "answer": "Three: Domino's Pizza, Uber Eats, and Fresh Fusion.",
+  "uncertainty": "Interpreting 'different types' as distinct named delivery services used recently; three are supported by the conversations.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I've been relying on food delivery services a lot lately - I had Domino's Pizza three times last week!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0003",
+      "event_id": "e0027_0002",
+      "quote": "I've been relying on Uber Eats for convenience, but I want to make some healthier choices.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I've been really busy lately and have been relying on food delivery services, like this new one I found called Fresh Fusion - they have some great pre-made meals.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008",
+    "conversation0027",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0027",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 40470
+  },
+  "answer_sha256": "493502f85bcb98226f5546f171d80134a48682931920f8ec309a635acb04d60f",
+  "tools_sha256": "2ff8970505a42cd0f41c99aeb0d58e1cad7d178eed6f4f8ceb14fa330ab91773",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-093/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-093/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-093/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-093/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-093/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "53a87cc55b9e378bd6f7efb390c8b2f8e39b1f68a4a04b61ce2f4c8df150f41f",
+    "tools.jsonl": "2ff8970505a42cd0f41c99aeb0d58e1cad7d178eed6f4f8ceb14fa330ab91773",
+    "answer.json": "493502f85bcb98226f5546f171d80134a48682931920f8ec309a635acb04d60f",
+    "question.json": "66b601cf4b8dde389eeda6057f93b373eb7fbc5acc4e50a46fa2236dfb2fe1ab",
+    "home/out/memories/memory_store.db": "b0cbe300723adba25dffe1fb4d852050975e48686d4566be2556529594f8f0c9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

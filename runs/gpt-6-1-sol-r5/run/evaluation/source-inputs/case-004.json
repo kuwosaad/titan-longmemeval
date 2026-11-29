@@ -1,0 +1,58 @@
+{
+  "caseid": "case-004",
+  "question_id": "1e043500",
+  "question_type": "single-session-user",
+  "question": "What is the name of the playlist I created on Spotify?",
+  "answer": "Summer Vibes",
+  "uncertainty": "None; the user explicitly named the playlist.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Summer Vibes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "quote": "I've been listening to this one playlist on Spotify that I created, called Summer Vibes",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8224
+  },
+  "answer_sha256": "398397ccf46d25cf57b2d07dbb15c652f75f62d31bf19246dc0023d5493e1573",
+  "tools_sha256": "9e9e012dc5058e3a9bd434e9a36615256a5fc9881d1da49deca01b90c536bd69",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-004/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-004/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-004/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-004/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-004/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d032d9c30471fb992f64764a902cbd41536c205ac67eecc8772fa71907f12561",
+    "tools.jsonl": "9e9e012dc5058e3a9bd434e9a36615256a5fc9881d1da49deca01b90c536bd69",
+    "answer.json": "398397ccf46d25cf57b2d07dbb15c652f75f62d31bf19246dc0023d5493e1573",
+    "question.json": "5735ab1456388b68297303a4c7add8db077b331dc5706f7a51d46982280bc959",
+    "home/out/memories/memory_store.db": "4216d0499e03d8ed4bb49782c0c08389358606640443f2aec43087e2fb123fcc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

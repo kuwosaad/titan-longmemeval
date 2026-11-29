@@ -1,0 +1,58 @@
+{
+  "caseid": "case-032",
+  "question_id": "25e5aa4f",
+  "question_type": "single-session-user",
+  "question": "Where did I complete my Bachelor's degree in Computer Science?",
+  "answer": "You completed your Bachelor's degree in Computer Science at UCLA (University of California, Los Angeles).",
+  "uncertainty": "None; directly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "University of California, Los Angeles (UCLA)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "quote": "I completed my undergrad in CS from UCLA, which has a great reputation in the industry.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9807
+  },
+  "answer_sha256": "12f0d2583caabe9cac6a8541348660f0b463f513f9ce7c6d91e13912293ff6fb",
+  "tools_sha256": "95cb238dfcb6226a6cdeb875ae7dd0180eeadcb33a393445162f670a94bc9c51",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-032/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-032/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-032/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-032/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-032/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "285c7db15e7a21530492b4b2f4908e6f3f2d2db95e6d1c3769749d9943a1e05f",
+    "tools.jsonl": "95cb238dfcb6226a6cdeb875ae7dd0180eeadcb33a393445162f670a94bc9c51",
+    "answer.json": "12f0d2583caabe9cac6a8541348660f0b463f513f9ce7c6d91e13912293ff6fb",
+    "question.json": "68fddfa69502eb1290d5b001a260aa2765bf694d713061b663333570b6a609ae",
+    "home/out/memories/memory_store.db": "8412f01c222b476faa7ab36cb1cf0f480ee85b553fd30d3e52df3fbb6d5a64af"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

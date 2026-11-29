@@ -1,0 +1,58 @@
+{
+  "caseid": "case-493",
+  "question_id": "c8f1aeed",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about fracking in the Marcellus Shale region. You mentioned that some states require fracking companies to monitor groundwater quality at nearby wells before drilling and for a certain period after drilling is complete. Can you remind me which state you mentioned as an example that has this requirement?",
+  "answer": "Pennsylvania.",
+  "uncertainty": "None about the state mentioned in the previous conversation; the underlying regulatory claim was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Pennsylvania",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0001",
+      "quote": "For example, Pennsylvania requires fracking companies to monitor groundwater quality at nearby wells before drilling and for a certain period after drilling is complete.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007"
+  ],
+  "gold_original_sessions": [
+    "conversation0007"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8493
+  },
+  "answer_sha256": "48a76aa9cd2f38a8aa0953f78a6e6bdd4b4a7addcd37cc6cd231f6b274a44b88",
+  "tools_sha256": "e7cfa1b0e8de55f620e45467a6f2c4fe488e09b69650b1e85a277761028beda8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-493/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-493/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-493/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-493/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-493/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "eb704ed8fe6eb01c26879f8b3f4ace55795dc3cbc37dfdeee6899499494b2937",
+    "tools.jsonl": "e7cfa1b0e8de55f620e45467a6f2c4fe488e09b69650b1e85a277761028beda8",
+    "answer.json": "48a76aa9cd2f38a8aa0953f78a6e6bdd4b4a7addcd37cc6cd231f6b274a44b88",
+    "question.json": "5a01b51bec0a94d32170906b274291b634e86e8929688c36f580aebc2adbeb13",
+    "home/out/memories/memory_store.db": "75be033080e30f27bf0ea4d41916e93e0d2974e6a33061e328d5461b695891ca"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Two completed doctor's appointments are supported by the available evidence.",
+  "citations": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "exact_quote": "I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th"
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "exact_quote": "I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis."
+    }
+  ],
+  "uncertainty": "The available source passages support visits on March 3 and March 20. Scene opening is not exposed, so I could not verify the surrounding conversations or prove the count is exhaustive. Planned appointments and the April 1 EMG were not counted as completed March doctor visits.",
+  "tool_failure_status": "The initial Python-runner attempt failed because tools.exec_command is not exposed. Case-bound instructions, search, and recent calls succeeded. Scene opening is not exposed; this is a capability gap, not a failed scene call."
+}

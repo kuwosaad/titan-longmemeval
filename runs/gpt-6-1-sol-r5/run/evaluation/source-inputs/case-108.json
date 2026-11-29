@@ -1,0 +1,86 @@
+{
+  "caseid": "case-108",
+  "question_id": "60472f9c",
+  "question_type": "multi-session",
+  "question": "How many projects have I been working on simultaneously, excluding my thesis?",
+  "answer": "Two projects, excluding your thesis: the Data Mining project and the Database Systems project.",
+  "uncertainty": "Low for the academic projects referenced alongside your thesis. The count interprets projects in that academic context.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0011",
+      "event_id": "e0024_0010",
+      "quote": "I've created separate boards for my thesis, Data Mining project, and Database Systems project.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I've been learning a lot about data analysis in my Data Mining course, which has a group project that's keeping me pretty busy.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "By the way, I've also been working on a group project for my Database Systems course, so I'm juggling multiple projects at the moment.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0029",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0029",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 54211
+  },
+  "answer_sha256": "4b61b93f2b8c50b34cda9a3facc24540e2a78acd989947b083443fef3b8ca9cd",
+  "tools_sha256": "4bfdd9a9e61c2a71e999cc24961106b5fe0e3e5ba8558c4a27306edb25d9fcc5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-108/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-108/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-108/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-108/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-108/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "80c101749713b222059e4d624141230e690f9367bbbf7788525753b3a7921891",
+    "tools.jsonl": "4bfdd9a9e61c2a71e999cc24961106b5fe0e3e5ba8558c4a27306edb25d9fcc5",
+    "answer.json": "4b61b93f2b8c50b34cda9a3facc24540e2a78acd989947b083443fef3b8ca9cd",
+    "question.json": "88534c7c7b68273bf51a4d103f7aeac8a4b84411b2d93f6d2dbfc2844ec6f4e5",
+    "home/out/memories/memory_store.db": "5b1b9d8a5d42e8dea92f0aeed6bcfc1e66816531b70180899a79b7c45857eda4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

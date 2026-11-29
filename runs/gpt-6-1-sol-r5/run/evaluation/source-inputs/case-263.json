@@ -1,0 +1,72 @@
+{
+  "caseid": "case-263",
+  "question_id": "370a8ff4",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks had passed since I recovered from the flu when I went on my 10th jog outdoors?",
+  "answer": "About 12 weeks had passed: 11 weeks and 4 days (81 days), from recovering on January 19, 2023, to your 10th outdoor jog on April 10, 2023.",
+  "uncertainty": "The dates come from the scenes' recorded timestamps; both user statements describe the event as happening 'today'.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 15,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I'm feeling much better now that I finally recovered from the flu today, and I was thinking about getting back into my exercise routine. Do you have any tips on how to ease into jogging again after a two-week break?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning my summer vacation and I was wondering if you could suggest some fun outdoor activities I can do at the beach besides swimming and beach volleyball? Oh, and by the way, I went on my 10th jog outdoors today, and it feels great to be back in shape after a harsh winter.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22218
+  },
+  "answer_sha256": "368e5d673b941cc9d8aa9f00b4c0b317c966f7979f46654055f26c756f74ebe0",
+  "tools_sha256": "313dd25bd1cf25035eef910778769c3850752ac5130e5a1888d1e6eef8435fff",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-263/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-263/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-263/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-263/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-263/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "90719e8e442e4446d2fcceb2fe15ad5bec566aa0e11a8f643c311008793a1de3",
+    "tools.jsonl": "313dd25bd1cf25035eef910778769c3850752ac5130e5a1888d1e6eef8435fff",
+    "answer.json": "368e5d673b941cc9d8aa9f00b4c0b317c966f7979f46654055f26c756f74ebe0",
+    "question.json": "7f53b2cb59d3ad00d64ef612f715c62a0d86b9ed9e87266f04aa3e10cd3ee635",
+    "home/out/memories/memory_store.db": "4d501bce6f6775a07b4d782d3eaab16734cdca67df29b815f8adea1d5ac2784e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

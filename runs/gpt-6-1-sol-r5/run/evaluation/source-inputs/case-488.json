@@ -1,0 +1,58 @@
+{
+  "caseid": "case-488",
+  "question_id": "561fabcd",
+  "question_type": "single-session-assistant",
+  "question": "I was thinking back to our previous conversation about the Radiation Amplified zombie, and I was wondering if you remembered what we finally decided to name it?",
+  "answer": "We settled on Fissionator.",
+  "uncertainty": "Low; the original conversation records your approval of the name and proceeds to develop the Fissionator concept.",
+  "tool_failure_status": "None.",
+  "gold_answer": "Fissionator.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0006",
+      "event_id": "e0046_0005",
+      "quote": "Fissionator is a REALLY cool one, especially if it's given a more clunky, mechanical-looking design.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 23037
+  },
+  "answer_sha256": "d1ba66b0cff01567b2a1180f96342f5ff8aa91a8584ff3ade521e4e211994d41",
+  "tools_sha256": "c1578aadb4b6cb1fd845601bf67ddaf7a1ad1101a4e79defa163cae9a270696a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-488/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-488/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-488/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-488/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-488/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8740fae759ddafbb582b6e81650218ef487f4dea5a277b551dcb6f29dc2cb403",
+    "tools.jsonl": "c1578aadb4b6cb1fd845601bf67ddaf7a1ad1101a4e79defa163cae9a270696a",
+    "answer.json": "d1ba66b0cff01567b2a1180f96342f5ff8aa91a8584ff3ade521e4e211994d41",
+    "question.json": "ce736943962e5d8a29ce2bf897d1c77b5ecfd14d57fccd0d4604911e22a16a27",
+    "home/out/memories/memory_store.db": "0609289ffacf87be8336cd161e6540b31abbd3a25712172e8b95d20917e23671"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

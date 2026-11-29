@@ -1,0 +1,58 @@
+{
+  "caseid": "case-027",
+  "question_id": "853b0a1d",
+  "question_type": "single-session-user",
+  "question": "How old was I when my grandma gave me the silver necklace?",
+  "answer": "You were 18 years old; your grandma gave you the silver necklace on your 18th birthday.",
+  "uncertainty": "None; directly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "18",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "quote": "the silver necklace my grandma gave me on my 18th birthday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7813
+  },
+  "answer_sha256": "2b1b702c808dcb42e63133d4811e168dcff8d12e70278c791e588f3872728e3a",
+  "tools_sha256": "7bc03aed8b2f03454f9e21f656d564d4c82daac98dede0c69d57204045f4038c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-027/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-027/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-027/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-027/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-027/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "868b8f479f5d75194436f642678188cfaf3d2034f814e093f56db7c6d5a7c14f",
+    "tools.jsonl": "7bc03aed8b2f03454f9e21f656d564d4c82daac98dede0c69d57204045f4038c",
+    "answer.json": "2b1b702c808dcb42e63133d4811e168dcff8d12e70278c791e588f3872728e3a",
+    "question.json": "286b082b7d446bda7eceb7d31ba77c26bd31d9f1acae80563993621ee965a7c3",
+    "home/out/memories/memory_store.db": "55d64104830c83131d359e7622ffb6832bfddaab8adf6ae8665119f7f33ae126"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

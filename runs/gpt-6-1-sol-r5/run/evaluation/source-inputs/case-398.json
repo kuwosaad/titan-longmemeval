@@ -1,0 +1,59 @@
+{
+  "caseid": "case-398",
+  "question_id": "db467c8c",
+  "question_type": "knowledge-update",
+  "question": "How long have my parents been staying with me in the US?",
+  "answer": "Your parents have been staying with you in the US for about nine months, as of October 22, 2023.",
+  "uncertainty": "You stated nine months on October 20, 2023; an exact arrival date was not given.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "nine months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "By the way, my parents have been a huge help in preparing all the paperwork, they've been staying with me for nine months now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12206
+  },
+  "answer_sha256": "0a969d745ccde9d2f9b4f37b24206a8c4ff3e08c7d0956aef8c19f94c3699c30",
+  "tools_sha256": "b88c60ddd3bbe87cbe8f13c3896a64666ae1bc2159818a63e75a8bd4cf5cdd41",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-398/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-398/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-398/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-398/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-398/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "57fae267f9a4d8fefe56a83ba3505753d7eb3d815d430983798b3d476eae95ca",
+    "tools.jsonl": "b88c60ddd3bbe87cbe8f13c3896a64666ae1bc2159818a63e75a8bd4cf5cdd41",
+    "answer.json": "0a969d745ccde9d2f9b4f37b24206a8c4ff3e08c7d0956aef8c19f94c3699c30",
+    "question.json": "da47b92df397fe5cd1de03d748bd67605b4575f0dd1939e28c83b9477c8e9685",
+    "home/out/memories/memory_store.db": "4d6a7453c920333308268b81566b41e4e442541f3818d432cc49ba64565cfe9b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

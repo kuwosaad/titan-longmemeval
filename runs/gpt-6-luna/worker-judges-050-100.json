@@ -1,0 +1,21 @@
+{
+  "phase": "judges",
+  "start": 50,
+  "end": 100,
+  "expected": 150,
+  "accounted": 150,
+  "errors": [
+    {
+      "case": 63,
+      "arm": "no_scene",
+      "error": "reader_invalid_reader_final"
+    },
+    {
+      "case": 95,
+      "arm": "no_scene",
+      "error": "reader_invalid_reader_final"
+    }
+  ],
+  "exceptions": [],
+  "stopped_dispatch": false
+}

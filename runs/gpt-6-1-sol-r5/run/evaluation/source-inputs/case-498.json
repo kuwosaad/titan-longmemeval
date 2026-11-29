@@ -1,0 +1,58 @@
+{
+  "caseid": "case-498",
+  "question_id": "65240037",
+  "question_type": "single-session-assistant",
+  "question": "I remember you told me to dilute tea tree oil with a carrier oil before applying it to my skin. Can you remind me what the recommended ratio is?",
+  "answer": "The ratio I previously told you was 1:10—one part tea tree oil to ten parts carrier oil, such as coconut, jojoba, or almond oil. That recalls the earlier advice; it is not a fresh verification of its medical suitability.",
+  "uncertainty": "The previous recommendation is clearly documented. Its current medical suitability was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The recommended ratio is 1:10, meaning one part tea tree oil to ten parts carrier oil.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0001",
+      "quote": "Mix a few drops of tea tree oil with a carrier oil such as coconut oil, jojoba oil or almond oil in a 1:10 ratio.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 14724
+  },
+  "answer_sha256": "7387b4726085be6d9e0411c5cf2240c6324e9fda9e5765578be0bbaf52bba94e",
+  "tools_sha256": "3c1a6fa0b0e6cd1399ce994a7b4358f9fa00408205e4ff6c0753f24f224c292b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-498/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-498/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-498/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-498/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-498/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "880d5fe7e8a6ccccca95b719d342793df99999fdedaf17bbef6e84975066a493",
+    "tools.jsonl": "3c1a6fa0b0e6cd1399ce994a7b4358f9fa00408205e4ff6c0753f24f224c292b",
+    "answer.json": "7387b4726085be6d9e0411c5cf2240c6324e9fda9e5765578be0bbaf52bba94e",
+    "question.json": "e68b8b095f34c5a23eceab2b2ad6c67922ead9081c6933038ea224e75736d884",
+    "home/out/memories/memory_store.db": "19f698dcb34262c49aa4473ae4ed7c88016c2fe9d70666df60435b139e66f984"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

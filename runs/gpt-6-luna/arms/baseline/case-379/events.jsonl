@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37c-7702-7cb0-87a3-2a0e2afdb402"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b525423c668fa7-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5254978f88fa6-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b525552fa6efe6-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52565ddb88f94-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5257eac1f8fbc-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"When you had just started the Senior Software Engineer role, you led 4 engineers. By October 24, 2023, you said you led 5 engineers.\",\"uncertainty\":null,\"citations\":[\"2023-05-11: You said, “I lead a team of 4 engineers in my new role as Senior Software Engineer.”\",\"2023-10-24: You said you “now lead a team of five engineers.”\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":131149,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":368,"reasoning_output_tokens":260}}

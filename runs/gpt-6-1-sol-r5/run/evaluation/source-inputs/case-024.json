@@ -1,0 +1,58 @@
+{
+  "caseid": "case-024",
+  "question_id": "21436231",
+  "question_type": "single-session-user",
+  "question": "How many largemouth bass did I catch on my fishing trip to Lake Michigan?",
+  "answer": "You caught 12 largemouth bass on your fishing trip to Lake Michigan.",
+  "uncertainty": "None; the count is explicitly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "12",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "Also, I caught 12 largemouth bass on my last trip there, so you might want to consider targeting those as well.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006"
+  ],
+  "gold_original_sessions": [
+    "conversation0006"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10211
+  },
+  "answer_sha256": "f882d2201f8d3c1d02bfc0a268d174c80687a7621bafe3aee21dc1bddb2341dc",
+  "tools_sha256": "9dd586a7c06130b386c946e0e2f9a8e63a24ab72fa80b27c548a472d7aeed399",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-024/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-024/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-024/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-024/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-024/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fa32c84e570cc985d234388d45f98cb9d2bde703d55da0f3d694b5ab7ea08b9f",
+    "tools.jsonl": "9dd586a7c06130b386c946e0e2f9a8e63a24ab72fa80b27c548a472d7aeed399",
+    "answer.json": "f882d2201f8d3c1d02bfc0a268d174c80687a7621bafe3aee21dc1bddb2341dc",
+    "question.json": "0feff10463d69b9a32247e0d322bd53754ddca7717caec61a549b3f4dbb37424",
+    "home/out/memories/memory_store.db": "be99b5aa6822feab546e779ab6921c2aae44462c2b6fa93158509a7e101b3a05"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

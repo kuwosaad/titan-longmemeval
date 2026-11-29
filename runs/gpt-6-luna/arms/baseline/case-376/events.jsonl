@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37a-94a7-7771-b854-2fa973ea7310"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522432ba18fb6-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5224b3f628f94-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52255c9678faa-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52264acca8fac-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5227c1f5f052e-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Initially, you kept your old sneakers under your bed for storage. By November 30, you described them as being in a shoe rack.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"date\": \"2023-08-11\",\n      \"quote\": \"I've been keeping them under my bed for storage\"\n    },\n    {\n      \"date\": \"2023-11-30\",\n      \"quote\": \"my old sneakers in a shoe rack\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130086,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":565,"reasoning_output_tokens":440}}

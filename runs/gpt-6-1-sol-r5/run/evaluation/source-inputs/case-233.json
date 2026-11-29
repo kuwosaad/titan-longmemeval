@@ -1,0 +1,72 @@
+{
+  "caseid": "case-233",
+  "question_id": "gpt4_59149c77",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between my visit to the Museum of Modern Art (MoMA) and the 'Ancient Civilizations' exhibit at the Metropolitan Museum of Art?",
+  "answer": "7 days passed, from the MoMA visit on January 8, 2023, to the Metropolitan Museum of Art exhibit on January 15, 2023.",
+  "uncertainty": "The visit dates are inferred from the scenes' recorded dates and the user's phrases 'just got back' and 'today'; the interval is seven calendar days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "quote": "I just got back from a guided tour at the Museum of Modern Art focused on 20th-century modern art movements, and it really sparked my interest.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0007",
+      "event_id": "e0027_0006",
+      "quote": "I've always been interested in ancient civilizations, which is why I attended the \"Ancient Civilizations\" exhibit at the Metropolitan Museum of Art today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 16044
+  },
+  "answer_sha256": "0b116889f3ca3173ee8b6ec3dc892579b875a3715f2290584f3697c648a64fb9",
+  "tools_sha256": "197c6acc7196a59a35c9eb747d3bf7b51c9cb32dda3be2bf6afda29203aede90",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-233/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-233/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-233/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-233/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-233/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "93b44c188a6a62dd341159bba1dd471f2ee7e54e7ef1089a00436b325f2bedc6",
+    "tools.jsonl": "197c6acc7196a59a35c9eb747d3bf7b51c9cb32dda3be2bf6afda29203aede90",
+    "answer.json": "0b116889f3ca3173ee8b6ec3dc892579b875a3715f2290584f3697c648a64fb9",
+    "question.json": "b4175796cb15d8489656f6430e30fec4d1d04a20e2ac7e1279d3bc3bf037fed3",
+    "home/out/memories/memory_store.db": "4c5d2bf53d48c7eb8f776129345dfd669870ce1ae661e4d6f93ea314c1b43a1a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

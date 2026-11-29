@@ -1,0 +1,59 @@
+{
+  "caseid": "case-295",
+  "question_id": "gpt4_4929293b",
+  "question_type": "temporal-reasoning",
+  "question": "What was the the life event of one of my relatives that I participated in a week ago?",
+  "answer": "You participated in your cousin’s wedding as a bridesmaid, walking down the aisle.",
+  "uncertainty": "The June 15 conversation confirms the event and your role. It describes the wedding as recent but does not establish its exact date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "my cousin's wedding",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0007",
+      "event_id": "e0045_0006",
+      "quote": "I recently walked down the aisle as a bridesmaid at my cousin's wedding, and it got me thinking about how I want to create a similar atmosphere at my own wedding.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30815
+  },
+  "answer_sha256": "52d36f1f45c71ae7603f661c258f2705ba563af90af980bf88e9d2589202e292",
+  "tools_sha256": "d254bd8613190d19cdab6a187fb7faa7de8619ccb2ec5d1d31d4531837eebc90",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-295/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-295/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-295/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-295/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-295/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f781b1d0f6110badc7a7ea7c3827d7cbfbd97292d2729b0dc677d781a8f2858a",
+    "tools.jsonl": "d254bd8613190d19cdab6a187fb7faa7de8619ccb2ec5d1d31d4531837eebc90",
+    "answer.json": "52d36f1f45c71ae7603f661c258f2705ba563af90af980bf88e9d2589202e292",
+    "question.json": "32c01e5532b65c09aac2d9057f8534b261d599bba5de58c55cd0987cb28d4280",
+    "home/out/memories/memory_store.db": "a38d802599f4d8f48352290c2f62275fbe74d9991a022ceecba001c4dc0544d2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

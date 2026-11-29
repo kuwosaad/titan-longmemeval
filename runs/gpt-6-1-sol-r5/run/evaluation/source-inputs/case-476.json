@@ -1,0 +1,58 @@
+{
+  "caseid": "case-476",
+  "question_id": "51b23612",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous conversation about political propaganda and humor, and I was wondering if you could remind me of that Soviet cartoon you mentioned that mocked Western culture?",
+  "answer": "The cartoon I mentioned was “Nu, pogodi!” In that earlier conversation, I described it as mocking Western culture and portraying the Soviet Union as superior.",
+  "uncertainty": "The conversation confirms the title I mentioned; the historical accuracy of my earlier characterization has not been independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Nu, pogodi!",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0001",
+      "quote": "One example is the popular Soviet cartoon, “Nu, pogodi!” which mocked Western culture and portrayed the Soviet Union as superior.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 4600
+  },
+  "answer_sha256": "24ab1af46d841ae73af80e1318a7007817a8d778032c97e461c280eea894b38d",
+  "tools_sha256": "372c6eb21ade25693dbafac9eb0201db04ce783fe8d0047490bc3f6c397cb0e4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-476/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-476/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-476/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-476/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-476/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5cecf691ad448b2b003bc60a302de2559857e4679fa224565e65a4611bb3f719",
+    "tools.jsonl": "372c6eb21ade25693dbafac9eb0201db04ce783fe8d0047490bc3f6c397cb0e4",
+    "answer.json": "24ab1af46d841ae73af80e1318a7007817a8d778032c97e461c280eea894b38d",
+    "question.json": "dd5cee8b97485128d44552cf792186562df7759d859539e4829e9c2f22e0b061",
+    "home/out/memories/memory_store.db": "895e1b77d7179ce23560b992fa983036e7a81ccf512a7de070f062d28a9642b7"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

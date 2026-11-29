@@ -1,0 +1,58 @@
+{
+  "caseid": "case-063",
+  "question_id": "a82c026e",
+  "question_type": "single-session-user",
+  "question": "What game did I finally beat last weekend?",
+  "answer": "Dark Souls 3—specifically, you finally beat the last boss in its DLC after weeks of trying.",
+  "uncertainty": "The game and achievement are explicit. The statement was recorded May 26, so its phrase 'last weekend' predates the May 30 reference date; it does not establish a May 27–28 completion.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Dark Souls 3 DLC",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "By the way, speaking of gaming, I finally beat that last boss in the Dark Souls 3 DLC last weekend, after weeks of trying.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 17518
+  },
+  "answer_sha256": "3e0dd89c44db1ddb7f0863b9b265b5a038b035b496775581e07fa9e77ef60f1a",
+  "tools_sha256": "31d831bbad608e568d17918bf77604064afe9571b729a7ed2d936c727f8d80b7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-063/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-063/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-063/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-063/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-063/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fe4b97620d6ec632141d4dbc67257d3dc77dfd214e2f69ae79588d7e6292cf7a",
+    "tools.jsonl": "31d831bbad608e568d17918bf77604064afe9571b729a7ed2d936c727f8d80b7",
+    "answer.json": "3e0dd89c44db1ddb7f0863b9b265b5a038b035b496775581e07fa9e77ef60f1a",
+    "question.json": "95631dcb8344fd3d07c7dcd87b3d329667714a664ffb10a17050566eded51788",
+    "home/out/memories/memory_store.db": "3b3e3098983ba36bd090b34e4a6057ee1773b8399d362293ea4c96721ffac095"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

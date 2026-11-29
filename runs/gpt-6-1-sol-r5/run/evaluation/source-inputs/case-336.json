@@ -1,0 +1,72 @@
+{
+  "caseid": "case-336",
+  "question_id": "cc6d1ec1",
+  "question_type": "temporal-reasoning",
+  "question": "How long had I been bird watching when I attended the bird watching workshop?",
+  "answer": "About two months. You said on May 21 that you had been bird watching for about three months, and that the workshop took place a month earlier.",
+  "uncertainty": "Approximate duration inferred by subtracting one month from about three months. The workshop statement was recorded later on the reference date, at 20:08, after the specified 19:31 reference time, but describes an event a month earlier.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Two months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "quote": "I've been getting into bird watching for about three months now",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "I recently attended a bird watching workshop at the local Audubon society a month ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0036",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13492
+  },
+  "answer_sha256": "df256afcdfe3d00e3d9784cacec42d03e5756d3e1dafebb7f199d01ac79cd718",
+  "tools_sha256": "55ec4000040e0244a8bd6014f3904237e5d2f9f44bca8542b43149495d544772",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-336/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-336/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-336/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-336/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-336/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d556187a87b8c31f000e9ef6c140888773d82877a4b9947b83b6abc81171e0d6",
+    "tools.jsonl": "55ec4000040e0244a8bd6014f3904237e5d2f9f44bca8542b43149495d544772",
+    "answer.json": "df256afcdfe3d00e3d9784cacec42d03e5756d3e1dafebb7f199d01ac79cd718",
+    "question.json": "cfe03862d2757f08cebb52373d3a9b022c3433666c9a75ae3061ef02b1b8ae9f",
+    "home/out/memories/memory_store.db": "bf993e17ad65915df32c70847ecaf19858f344e7f9e79610fef64b161d919e11"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

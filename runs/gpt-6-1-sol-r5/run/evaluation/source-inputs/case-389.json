@@ -1,0 +1,72 @@
+{
+  "caseid": "case-389",
+  "question_id": "6071bd76",
+  "question_type": "knowledge-update",
+  "question": "For the coffee-to-water ratio in my French press, did I switch to more water per tablespoon of coffee, or less?",
+  "answer": "Less water per tablespoon of coffee: you went from 6 ounces per tablespoon on February 11 to 5 ounces per tablespoon on June 30, making the coffee stronger.",
+  "uncertainty": "None material; both ratios are directly stated by you in dated source conversations.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You switched to less water (5 ounces) per tablespoon of coffee.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I've been experimenting with my French press and I've found that 1 tablespoon of coffee for every 6 ounces of water is the perfect ratio for me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I've got my French press ratio down to a science: 1 tablespoon of coffee for every 5 ounces of water.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12434
+  },
+  "answer_sha256": "67b1be7c73aaffe03e4d340b34716e1c2f22922696037f575de9c673f6ab8de7",
+  "tools_sha256": "d9ad4e32e63682310c71e6ad6ddb7468db192f43383299171edc49d3a88bc7ef",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-389/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-389/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-389/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-389/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-389/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c6bb03935f35f2155129f70b2d9285f572f6ed452abf35ecda74e4acca3c33b5",
+    "tools.jsonl": "d9ad4e32e63682310c71e6ad6ddb7468db192f43383299171edc49d3a88bc7ef",
+    "answer.json": "67b1be7c73aaffe03e4d340b34716e1c2f22922696037f575de9c673f6ab8de7",
+    "question.json": "d4442ca28f46102165a61aa29c9a5f85c87a205e8c2510bc568b934390121707",
+    "home/out/memories/memory_store.db": "2622e7a0c9fed217268318d6350d774c3a131fbec41e977fb2c9e80375677621"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

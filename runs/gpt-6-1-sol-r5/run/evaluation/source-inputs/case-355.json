@@ -1,0 +1,72 @@
+{
+  "caseid": "case-355",
+  "question_id": "gpt4_213fd887",
+  "question_type": "temporal-reasoning",
+  "question": "Which event did I participate in first, the volleyball league or the charity 5K run to raise money for a local children's hospital?",
+  "answer": "You participated in the volleyball league first: you joined about two months earlier, while the charity 5K for the local children's hospital was about one month earlier.",
+  "uncertainty": "The dates are approximate; both source statements were recorded on May 24, 2023, later than the question's reference time that day, and describe earlier completed participation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "volleyball league",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "quote": "I've been trying to improve my overall fitness lately, and I think it all started about 2 months ago when I joined a recreational volleyball league with some friends from work.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "By the way, I recently did a charity 5K run for a local children's hospital about a month ago, and it was a great experience.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 25589
+  },
+  "answer_sha256": "b0c8638d972153a724f94688505e79dadb5e064477855dbc1b83f50d6ffd837f",
+  "tools_sha256": "362ff781163e70419bac642f89e8a789fe58ffce9f26f61dfaf71c9de18ad71d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-355/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-355/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-355/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-355/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-355/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "88bd21182b797c626ff76c8e9144ba6f83f562d90811339f4695b6f8e23de768",
+    "tools.jsonl": "362ff781163e70419bac642f89e8a789fe58ffce9f26f61dfaf71c9de18ad71d",
+    "answer.json": "b0c8638d972153a724f94688505e79dadb5e064477855dbc1b83f50d6ffd837f",
+    "question.json": "8e6ee6edeb5b0920d6555565e93c264dadc29b1b7919dc60fa0e2c9f60ef8fc7",
+    "home/out/memories/memory_store.db": "3ae40e89bf6f582187131a064bd63f002c686990a1814f18008f2d2418a5032e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

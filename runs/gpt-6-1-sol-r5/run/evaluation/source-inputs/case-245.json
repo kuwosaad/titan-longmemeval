@@ -1,0 +1,84 @@
+{
+  "caseid": "case-245",
+  "question_id": "0db4c65d",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed since I finished reading 'The Seven Husbands of Evelyn Hugo' when I attended the book reading event at the local library, where the author of 'The Silent Patient' is discussing her latest thriller novel?",
+  "answer": "18 days had passed, from December 28, 2022, when you finished the book, to January 15, 2023, when you attended the library event.",
+  "uncertainty": "Dates are anchored by each conversation's recorded date and the user's statement 'today'. The first source contains the title typo 'EvelynAGO'; its author and surrounding conversation identify the intended book.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "18 days. 19 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I just finished a discussion on \"The Seven Husbands of EvelynAGO\" by Taylor Jenkins Reid in an online book club on Facebook",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0003",
+      "event_id": "e0029_0002",
+      "quote": "Since I just finished reading this Taylor Jenkins Reid book today, I'll definitely check some of these out later today.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I just attended a book reading event at the local library today, where the author of \"The Silent Patient\" was discussing her latest thriller novel.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0029",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 33393
+  },
+  "answer_sha256": "e26b4a706857246286595e0f4f928c9b1840427e8e2c27f9d9b6004644bd8cab",
+  "tools_sha256": "46f6a13d1b6448cc36f661c29d6a6d446a6a16cc718dc3bfc10628312dcb8067",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-245/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-245/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-245/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-245/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-245/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "10c45ae5b3abc081e698f3d50a5bff3227f2d72c5b9270d82a7920d36be6086e",
+    "tools.jsonl": "46f6a13d1b6448cc36f661c29d6a6d446a6a16cc718dc3bfc10628312dcb8067",
+    "answer.json": "e26b4a706857246286595e0f4f928c9b1840427e8e2c27f9d9b6004644bd8cab",
+    "question.json": "b0ecee3473769023879603cbc858fa7c5a186ceaae20212662627609dc264818",
+    "home/out/memories/memory_store.db": "80b9ea6aa3b67ac1bdec311f5a49e557f49d4410bb72aa65c996915b5b6c77a0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

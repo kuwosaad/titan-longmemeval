@@ -1,0 +1,72 @@
+{
+  "caseid": "case-318",
+  "question_id": "f0853d11",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed between the 'Walk for Hunger' event and the 'Coastal Cleanup' event?",
+  "answer": "14 days passed between the Walk for Hunger on February 21 and the Coastal Cleanup on March 7.",
+  "uncertainty": "The year is unstated in the source events; the calculation assumes 2023 based on the reference date and recent-event wording.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "14 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I just did the \"Walk for Hunger\" 5K walk on February 21st and had a great time",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I recently volunteered at the Coastal Cleanup event on March 7th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0022"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0022"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 16965
+  },
+  "answer_sha256": "92326af7ea99086468d72a9a6d884f97908bb9def0f5dcd244d653167bc74008",
+  "tools_sha256": "82e532f83f33c17bc5390eee8b251763edbc3b0d25d8dff872de2b322d631de8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-318/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-318/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-318/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-318/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-318/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "604012f588c02509a02b9b6351aca269e0c20f64f50dd7e65be1b796fc34de46",
+    "tools.jsonl": "82e532f83f33c17bc5390eee8b251763edbc3b0d25d8dff872de2b322d631de8",
+    "answer.json": "92326af7ea99086468d72a9a6d884f97908bb9def0f5dcd244d653167bc74008",
+    "question.json": "ed5c9d41d40a9bf82b620d4ec9fb25d6b2b68d67bf26dce7f584844b5e687ec7",
+    "home/out/memories/memory_store.db": "bfe6a896a401f0f151fcaa0dead0ae7da60ceea04ebceb5d8fce4658b602e77c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

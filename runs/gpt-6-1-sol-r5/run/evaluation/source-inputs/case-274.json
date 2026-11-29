@@ -1,0 +1,58 @@
+{
+  "caseid": "case-274",
+  "question_id": "5e1b23de",
+  "question_type": "temporal-reasoning",
+  "question": "How many months ago did I attend the photography workshop?",
+  "answer": "3 months ago, on November 1, 2023.",
+  "uncertainty": "Low; 'today' is anchored to the source timestamp of November 1, 2023, three calendar months before February 1, 2024.",
+  "tool_failure_status": "None.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0007",
+      "event_id": "e0014_0006",
+      "quote": "I went to a 3-day photography workshop in a nearby city today where I learned about different techniques and styles of photography.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014"
+  ],
+  "gold_original_sessions": [
+    "conversation0014"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12046
+  },
+  "answer_sha256": "45dd55bb044a2f70080501b6f38900c1f0609ef69c0df53e52b9a40bd112d17c",
+  "tools_sha256": "806c94f36cddaf87db6b1f39bb652ccc659cc1344cdbafa7850029a5d93cede9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-274/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-274/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-274/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-274/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-274/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "27837d83f872644d36dae6867a955eac77d08dc5a996172a2b8cd0c3ba03d7b6",
+    "tools.jsonl": "806c94f36cddaf87db6b1f39bb652ccc659cc1344cdbafa7850029a5d93cede9",
+    "answer.json": "45dd55bb044a2f70080501b6f38900c1f0609ef69c0df53e52b9a40bd112d17c",
+    "question.json": "811ba884055a21e3feb677ad5a22c410863b546ee3504580b5e4972a7a62ff65",
+    "home/out/memories/memory_store.db": "8a9690a2a36d12fbf3a5128dd0023752cad2ecfb68e2dbebe47d01c439bb3881"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

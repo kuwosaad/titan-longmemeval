@@ -1,0 +1,8 @@
+{"type":"thread.started","thread_id":"01a1e37b-04c0-7fd0-9dcd-09a75945a09a"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522f49c638fb6-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522ff49c08f8c-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b523096ac88fad-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5231779fa5471-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"answer\": \"I baked a lemon blueberry cake.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-26T23:59:00+00:00\",\n      \"evidence\": \"I recently made a lemon blueberry cake for my niece's birthday party.\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":128622,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":272,"reasoning_output_tokens":182}}

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-372",
+  "question_id": "71315a70",
+  "question_type": "knowledge-update",
+  "question": "How many hours have I spent on my abstract ocean sculpture?",
+  "answer": "You had spent approximately 10–12 hours on your abstract ocean sculpture, according to your latest report on June 17, 2023.",
+  "uncertainty": "The reported total is approximate; no later update was found before the June 18 reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10-12 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I've been spending a lot of time on my abstract ocean sculpture lately - I've already put in 10-12 hours, and it's still a work in progress.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0003",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 22221
+  },
+  "answer_sha256": "4847d043754da09bc0ba86af6372b189c808185d9e97a8b64f782d4615ce96c0",
+  "tools_sha256": "dbfc1e35ea6e7f9a41d0d35d0ac068f4a355bdae99a914e0d23f41a2bb5c45a2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-372/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-372/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-372/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-372/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-372/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e34782e85ff5b5169742f8d8238c85ff47b3313aa5c485fb69376c09dadd694c",
+    "tools.jsonl": "dbfc1e35ea6e7f9a41d0d35d0ac068f4a355bdae99a914e0d23f41a2bb5c45a2",
+    "answer.json": "4847d043754da09bc0ba86af6372b189c808185d9e97a8b64f782d4615ce96c0",
+    "question.json": "53c43f0768f72adca994a09858de1350e225052e0d2ae3e7b0622b7f823e6683",
+    "home/out/memories/memory_store.db": "ba5fc09c7df34f2d12d1de6291ac693aba6db57d5c0598ee0ddc04d2bdd9216c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

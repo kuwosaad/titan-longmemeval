@@ -1,0 +1,72 @@
+{
+  "caseid": "case-348",
+  "question_id": "b29f3365",
+  "question_type": "temporal-reasoning",
+  "question": "How long had I been taking guitar lessons when I bought the new guitar amp?",
+  "answer": "About four weeks. You had been taking weekly guitar lessons with Alex for six weeks, and bought the new amp two weeks earlier (6 − 2 = 4 weeks).",
+  "uncertainty": "The four weeks is inferred from the two reported durations; it specifically measures lessons with Alex.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Four weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "I've been taking weekly guitar lessons with a new instructor, Alex, for six weeks now",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0029:scene:e0029_0007",
+      "event_id": "e0029_0006",
+      "quote": "I recently bought a new guitar amp two weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 3,
+    "recent": 0,
+    "chars": 17207
+  },
+  "answer_sha256": "66d4713da6c4e3064adf30414755acb7aecdfea71282eb316523089c34112eaf",
+  "tools_sha256": "7968266cf163aa77002e69dfe1439367bd5eb8589a5254695d2ea92b66a0660d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-348/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-348/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-348/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-348/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-348/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c55914fba4c6f02ebda0dfbeedf39983333a5ddcb1216f3a987ec6cc165d036a",
+    "tools.jsonl": "7968266cf163aa77002e69dfe1439367bd5eb8589a5254695d2ea92b66a0660d",
+    "answer.json": "66d4713da6c4e3064adf30414755acb7aecdfea71282eb316523089c34112eaf",
+    "question.json": "4aa05fd5caaec4bd3138720f1a26959331526387e6f9c3f13e6bb86163e46241",
+    "home/out/memories/memory_store.db": "d08d23eeb12eb5350fc7c44785fe2ca78a6406c8a0a8cb6df9f8e9335d41764b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

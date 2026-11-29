@@ -1,0 +1,17 @@
+{
+  "answer": "5 babies: Jasper, Max, Charlotte, Ava, and Lily.",
+  "citations": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "exact_quote": "By the way, I just heard that my friend from college, David, had a baby boy named Jasper a few weeks ago"
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0009",
+      "event_id": "e0004_0008",
+      "exact_quote": "I think I'll add a few more birthdays to the calendar, including my cousin Rachel's son Max, who was born in March. I should also add my friends Mike and Emma's daughter Charlotte, who was born around the same time. And let me not forget my aunt's twins, Ava and Lily, who were born in April."
+    }
+  ],
+  "uncertainty": "Low. Jasper's birth date is only described as “a few weeks ago”; the other four are placed around March or in April. Charlotte is mentioned again in another scene, but that is the same baby, counted once.",
+  "tool_failure_status": "Case-bound Titan search, recent, and scene calls succeeded. An initial attempt to use an unavailable exec_command function returned a TypeError; no Titan tool call failed."
+}

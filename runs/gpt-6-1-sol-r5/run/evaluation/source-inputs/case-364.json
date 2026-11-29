@@ -1,0 +1,60 @@
+{
+  "caseid": "case-364",
+  "question_id": "gpt4_c27434e8_abs",
+  "question_type": "temporal-reasoning",
+  "question": "Which project did I start first, the Ferrari model or the Porsche 991 Turbo S model?",
+  "answer": "I can’t determine which you started first. You said the Ferrari 288 GTO model began about three weeks earlier, but I found no source establishing when you started the Porsche 991 Turbo S model.",
+  "uncertainty": "The Porsche start date is missing from the retrieved evidence, so the order cannot be established. The Ferrari statement was recorded later on the reference date and describes an earlier start.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention starting the Porsche 991 Turbo S model.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I'm working on a model of a 1980s-era Ferrari 288 GTO, started it about three weeks ago on a Sunday afternoon, and I'm looking for some tips on how to achieve a more realistic paint finish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 97692
+  },
+  "answer_sha256": "fa94adfdd34e6899fc38a56a69b2cc9408038e81af066c33abf8c7530ed76594",
+  "tools_sha256": "a0745e100e71dd1b34803f0511f4df36a3c143820c283d959c55d14089501c9d",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-364/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-364/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-364/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-364/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-364/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "40cfb11a979c3b06f802576173ffdfa79ab83dc141e40ccc890dc181d9190932",
+    "tools.jsonl": "a0745e100e71dd1b34803f0511f4df36a3c143820c283d959c55d14089501c9d",
+    "answer.json": "fa94adfdd34e6899fc38a56a69b2cc9408038e81af066c33abf8c7530ed76594",
+    "question.json": "af7060804f998646423d9f5811c86addf44c2d0cce000f8b02ce223517a42104",
+    "home/out/memories/memory_store.db": "ce4a63c0adba6d172d95c69cc96acc24a5639530aad6a10279e32126521fcf65"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

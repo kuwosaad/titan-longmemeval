@@ -1,0 +1,58 @@
+{
+  "caseid": "case-461",
+  "question_id": "8cf51dda",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous conversation about the grant aim page on molecular subtypes and endometrial cancer. Can you remind me what were the three objectives we outlined for the project?",
+  "answer": "The three objectives were: (1) identify molecular subtypes of endometrial cancer using genomic and transcriptomic approaches; (2) investigate their clinical and biological significance, including associations with patient outcomes and response to therapy; and (3) develop biomarkers for early detection and prognosis based on those subtypes.",
+  "uncertainty": "None material; all three objectives are explicitly listed in the original grant aim page.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The three objectives were: 1) to identify molecular subtypes of endometrial cancer, 2) to investigate their clinical and biological significance, and 3) to develop biomarkers for early detection and prognosis.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0001",
+      "quote": "1. To identify molecular subtypes of endometrial cancer using a combination of genomic and transcriptomic approaches.\n2. To investigate the clinical and biological significance of the identified molecular subtypes, including their association with patient outcomes and response to therapy.\n3. To develop biomarkers for the early detection and prognosis of endometrial cancer based on the identified molecular subtypes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 5588
+  },
+  "answer_sha256": "33ce70faa00ea6e4653d9b70c5085dd63d49b13318e7e74e8332d12510471d85",
+  "tools_sha256": "156ddb5cf42ea69d2561969a387605a444ed80dece393e0d282715e3e8cd83be",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-461/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-461/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-461/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-461/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-461/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f629f5efae9b043a56a250b289176aef371234655bddcc73704d1f43f6049ccd",
+    "tools.jsonl": "156ddb5cf42ea69d2561969a387605a444ed80dece393e0d282715e3e8cd83be",
+    "answer.json": "33ce70faa00ea6e4653d9b70c5085dd63d49b13318e7e74e8332d12510471d85",
+    "question.json": "8b5fdd7cdc43fb3ffd289fea7855d8937ddb29f497d749e381b3fbabe53dfb7d",
+    "home/out/memories/memory_store.db": "9932da1621babc16f814580536328192da9a5245c0038cce1e8f714073888274"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

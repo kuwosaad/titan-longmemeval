@@ -1,0 +1,59 @@
+{
+  "caseid": "case-433",
+  "question_id": "c6853660",
+  "question_type": "knowledge-update",
+  "question": "Did I mostly recently increase or decrease the limit on the number of cups of coffee in the morning?",
+  "answer": "You most recently increased your morning coffee limit to two cups.",
+  "uncertainty": "Low. This explicit May 26, 2023 statement is the latest relevant change found before the June 11 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "You increased the limit (from one cup to two cups)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "quote": "Speaking of my morning coffee, I have increased the limit to two cups",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 37572
+  },
+  "answer_sha256": "c3e97930ac99863753611dc76fe8034263de19191f0047d0ff13dbbbef9df999",
+  "tools_sha256": "44c134eb3754830e3720554dde8cff563fa63c5b3f9ec5b4e41fd6e85cb7d54c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-433/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-433/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-433/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-433/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-433/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f30ce5a7ae9bf0643cce36bac9f157b139411e77f85fa369acfc36d5d7abe42a",
+    "tools.jsonl": "44c134eb3754830e3720554dde8cff563fa63c5b3f9ec5b4e41fd6e85cb7d54c",
+    "answer.json": "c3e97930ac99863753611dc76fe8034263de19191f0047d0ff13dbbbef9df999",
+    "question.json": "cbfa3f617beb225347aaef7876c189eac033e14127548f237b9fada10cda1e7f",
+    "home/out/memories/memory_store.db": "3b2fac64cfce217182ab4455ec0b65b9701540c78797944f5ab65bc58ce1ea0e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

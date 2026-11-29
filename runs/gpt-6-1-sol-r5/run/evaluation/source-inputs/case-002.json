@@ -1,0 +1,82 @@
+{
+  "caseid": "case-002",
+  "question_id": "51a45a95",
+  "question_type": "single-session-user",
+  "question": "Where did I redeem a $5 coupon on coffee creamer?",
+  "answer": "At Target.",
+  "uncertainty": "Target is inferred from the surrounding conversation; the redemption statement itself does not explicitly name the store.",
+  "tool_failure_status": "none",
+  "gold_answer": "Target",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0005",
+      "event_id": "e0042_0004",
+      "quote": "I actually redeemed a $5 coupon on coffee creamer last Sunday, which was a nice surprise since I didn't know I had it in my email inbox.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0003",
+      "event_id": "e0042_0002",
+      "quote": "I've been using the Cartwheel app from Target and it's been really helpful for saving money on household items.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0007",
+      "event_id": "e0042_0006",
+      "quote": "I shop at Target pretty frequently, maybe every other week.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 16711
+  },
+  "answer_sha256": "e7fe79bf5076f85348d76a3e7db4847994e78e6887e2c4d6c63df5a83047b14d",
+  "tools_sha256": "62d289c258fc5e11358551dc696926691c0c71c3346f5fd7da2f110a86522da8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-002/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-002/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-002/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-002/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-002/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "53595d3e7ccbb2dbe8d183f1502a3767b4e04a0253bd86f607b935f80d3b5c20",
+    "tools.jsonl": "62d289c258fc5e11358551dc696926691c0c71c3346f5fd7da2f110a86522da8",
+    "answer.json": "e7fe79bf5076f85348d76a3e7db4847994e78e6887e2c4d6c63df5a83047b14d",
+    "question.json": "e714f634d66358992d00223bf1b0b5acaec5cbb0f2cd6158526aa645f125bff9",
+    "home/out/memories/memory_store.db": "b69310a4b244cc6826d212733cdb5d812d1e45e8ddd0d9012798592255403569"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

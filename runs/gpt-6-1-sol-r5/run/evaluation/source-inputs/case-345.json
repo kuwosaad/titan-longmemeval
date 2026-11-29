@@ -1,0 +1,72 @@
+{
+  "caseid": "case-345",
+  "question_id": "gpt4_88806d6e",
+  "question_type": "temporal-reasoning",
+  "question": "Who did I meet first, Mark and Sarah or Tom?",
+  "answer": "You met Tom first, at a charity event a few months ago. You met Mark and Sarah later, on a beach trip about a month ago.",
+  "uncertainty": "The relative order is clear from your descriptions; exact meeting dates were not given.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Tom",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I recall that a few months ago, I volunteered at a charity event and met a lot of like-minded people, including a guy named Tom who's involved with the organization.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I'm planning a trip to visit my friends Mark and Sarah, who I met on a beach trip about a month ago, and I was wondering if you could help me find some good restaurants in their hometown?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 22471
+  },
+  "answer_sha256": "ba6782f3883b10a5430dd97fa3b183f3edd2418ac0ba09587a79bf4909f02950",
+  "tools_sha256": "465e15b01615447cf9d754f596b17d4b4b662fb07ad7e8a5c8eab53cfc8a49ec",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-345/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-345/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-345/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-345/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-345/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "50ddc4a7ca87ef4215ffc49995b10898645f194eb1a96a83c62f1182f7bc50d4",
+    "tools.jsonl": "465e15b01615447cf9d754f596b17d4b4b662fb07ad7e8a5c8eab53cfc8a49ec",
+    "answer.json": "ba6782f3883b10a5430dd97fa3b183f3edd2418ac0ba09587a79bf4909f02950",
+    "question.json": "8a46da44af5fbefa190f979f3739b7db6e7d41ff1dae7cdf053098ee7a92029d",
+    "home/out/memories/memory_store.db": "b96038c9eb40cd54089aab239683bbb590339f0c5ac6e926a8d930b033ed9749"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

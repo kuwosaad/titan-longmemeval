@@ -1,0 +1,86 @@
+{
+  "caseid": "case-099",
+  "question_id": "gpt4_d12ceb0e",
+  "question_type": "multi-session",
+  "question": "What is the average age of me, my parents, and my grandparents?",
+  "answer": "The average age is 59.6 years: (32 + 55 + 58 + 75 + 78) ÷ 5 = 59.6.",
+  "uncertainty": "Calculated for the five people whose ages were stated: you, your mother, father, grandmother, and grandfather.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "59.6",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "By the way, I just turned 32 on February 12th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "my mom is 55 and my dad is 58",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "My grandma is 75 and my grandpa is 78",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0016",
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0016",
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 27349
+  },
+  "answer_sha256": "2f3447ada128a1d5498763eff716afbe992bd81db83b4406100914738b19f1aa",
+  "tools_sha256": "d9483b35dee70658e716a8acb6a47d8995560a0ce91273cc0d33d020f636fa91",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-099/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-099/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-099/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-099/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-099/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f01cc9b46265fa828774e004d72abddfcbda8197a751817f86c1be9dcbadc4e0",
+    "tools.jsonl": "d9483b35dee70658e716a8acb6a47d8995560a0ce91273cc0d33d020f636fa91",
+    "answer.json": "2f3447ada128a1d5498763eff716afbe992bd81db83b4406100914738b19f1aa",
+    "question.json": "8896e21565084ee3d018dc71e8787c167bda951f3fe86b14731391cc7d36f2a5",
+    "home/out/memories/memory_store.db": "230c4404df5f0ee485b665c9550ebe8db48740749dea4fce7e8d668d02072544"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

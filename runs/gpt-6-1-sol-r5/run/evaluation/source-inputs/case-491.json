@@ -1,0 +1,58 @@
+{
+  "caseid": "case-491",
+  "question_id": "28bcfaac",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous conversation about music theory. You mentioned some online resources for learning music theory. Can you remind me of the website you recommended for free lessons and exercises?",
+  "answer": "The website was MusicTheory.net, which I recommended for free music theory lessons and exercises covering rhythm, chords, and scales.",
+  "uncertainty": "None; the original recommendation directly identifies the website.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "MusicTheory.net",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0003:scene:e0003_0003",
+      "event_id": "e0003_0003",
+      "quote": "MusicTheory.net: This website offers free lessons and exercises on music theory, covering topics such as rhythm, chords, and scales.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0003"
+  ],
+  "gold_original_sessions": [
+    "conversation0003"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9452
+  },
+  "answer_sha256": "6b0a22d1e8af96f47dae53f4a6071d5abc7c6187d347e7c741177e5c5d288298",
+  "tools_sha256": "169ae3eac13e7df68206d0f42ba833145a812213432e28cbb4368f162170eda0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-491/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-491/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-491/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-491/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-491/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "27016c82b62b74fb3014f7cec7b330fff4d28d2e56dc90ed8de760e799c2452c",
+    "tools.jsonl": "169ae3eac13e7df68206d0f42ba833145a812213432e28cbb4368f162170eda0",
+    "answer.json": "6b0a22d1e8af96f47dae53f4a6071d5abc7c6187d347e7c741177e5c5d288298",
+    "question.json": "e1b6d131d2456eddf9e29fcbbb862c0a9443cc7f8f0e60f8c34117d53799a89b",
+    "home/out/memories/memory_store.db": "0d53625bb90a4cd7fd6524f05dcb5ab5369bce52294fa8a7893ecdcfaed80bbd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

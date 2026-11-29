@@ -1,0 +1,59 @@
+{
+  "caseid": "case-384",
+  "question_id": "41698283",
+  "question_type": "knowledge-update",
+  "question": "What type of camera lens did I purchase most recently?",
+  "answer": "A 70–200mm zoom lens.",
+  "uncertainty": "This is the latest new lens mentioned before September 21, 2023; the exact purchase date and brand were not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a 70-200mm zoom lens",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "By the way, I've been getting some great shots with my new 70-200mm zoom lens lately.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 25721
+  },
+  "answer_sha256": "89aed4adfe652dc6b061a7bb620efbf5bce5ded03c3a15d4cec1c73ee53c3862",
+  "tools_sha256": "94855f04f9d71cbbc6890f2d39818a2608d14b2bec9751526f586178089edfd5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-384/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-384/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-384/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-384/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-384/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "890e89a1de22bdd642613903f28a9c39ff548ae3711c735f227bc9351f3c9c43",
+    "tools.jsonl": "94855f04f9d71cbbc6890f2d39818a2608d14b2bec9751526f586178089edfd5",
+    "answer.json": "89aed4adfe652dc6b061a7bb620efbf5bce5ded03c3a15d4cec1c73ee53c3862",
+    "question.json": "227595c17e7e6a532f73a1a63cd858d2ec266b986c66527331e68643180c40b7",
+    "home/out/memories/memory_store.db": "cc0d1648c901c234da8ffb945500f35ff25126f7bd5660e20cb734cd6879c95b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

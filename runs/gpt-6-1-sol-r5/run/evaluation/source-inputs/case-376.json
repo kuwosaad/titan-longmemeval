@@ -1,0 +1,59 @@
+{
+  "caseid": "case-376",
+  "question_id": "07741c44",
+  "question_type": "knowledge-update",
+  "question": "Where do I initially keep my old sneakers?",
+  "answer": "You initially keep your old sneakers under your bed.",
+  "uncertainty": "None; the original user statement explicitly identifies the initial location.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "under my bed",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "I've been keeping them under my bed for storage, and they're starting to smell.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8721
+  },
+  "answer_sha256": "6301174aefbfa94f80fbc7052d4b265338f3a56d25a60e55fb6e78fd068805e2",
+  "tools_sha256": "78376752fcf77f6f3e6dc78f9c5a944f57bdf0bb1bab398fadf5b8362a0a63f2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-376/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-376/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-376/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-376/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-376/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "884b38d3a648359578d51c58b69d79d2a4b9e9a02b0f4587acb1200c93e87ea2",
+    "tools.jsonl": "78376752fcf77f6f3e6dc78f9c5a944f57bdf0bb1bab398fadf5b8362a0a63f2",
+    "answer.json": "6301174aefbfa94f80fbc7052d4b265338f3a56d25a60e55fb6e78fd068805e2",
+    "question.json": "29b4e6930c8b7f4d0c0739503378865fb6d5a9a54551bfee1742f528554bd66c",
+    "home/out/memories/memory_store.db": "386a911c6bb939c9ec2f7d5b65e09ad5786a4d2e34c0a91e1d342ff90df06ff6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-121",
+  "question_id": "c2ac3c61",
+  "question_type": "multi-session",
+  "question": "How many online courses have I completed in total?",
+  "answer": "5 online courses in total: 3 on Coursera and 2 on edX.",
+  "uncertainty": "The total sums the explicitly reported completions as of May 30, 2023; no additional completed courses were found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 5,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0011",
+      "event_id": "e0015_0010",
+      "quote": "I've completed three courses on Coursera, and I'm excited to dive deeper into CNNs for text classification.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "By the way, I've completed two courses on edX so far, which has been really helpful in my current role as a software engineer.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0015",
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0015",
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 57882
+  },
+  "answer_sha256": "c139c6dc18592183de4d1bb6f54557e1d430bfe8aeef7db1fdabe7607c43dcd0",
+  "tools_sha256": "07a86a29a141faad0d091943d3c78e6348450da3f969f2415f7ac970ed1b983b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-121/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-121/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-121/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-121/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-121/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c843f165292d63e5b0d0dc02d1fcd57716874b55dc07b4627eeda5ff29e80b61",
+    "tools.jsonl": "07a86a29a141faad0d091943d3c78e6348450da3f969f2415f7ac970ed1b983b",
+    "answer.json": "c139c6dc18592183de4d1bb6f54557e1d430bfe8aeef7db1fdabe7607c43dcd0",
+    "question.json": "58ce98a010979708aa9b3d1d15f1c620cc5f60575147b10e96f2b3a08f347fc6",
+    "home/out/memories/memory_store.db": "c0251fdc090121651c5a886354630b288961983451b2e53a9c940f9b14be59c6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

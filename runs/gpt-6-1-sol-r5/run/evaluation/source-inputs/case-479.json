@@ -1,0 +1,58 @@
+{
+  "caseid": "case-479",
+  "question_id": "352ab8bd",
+  "question_type": "single-session-assistant",
+  "question": "Can you remind me what was the average improvement in framerate when using the Hardware-Aware Modular Training (HAMT) agent in the 'To Adapt or Not to Adapt? Real-Time Adaptation for Semantic Segmentation' submission?",
+  "answer": "The HAMT agent improved framerate by approximately 20% on average.",
+  "uncertainty": "The figure is explicitly stated in the stored conversation; the original submission was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The average improvement in framerate was approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0000",
+      "event_id": "e0010_0000",
+      "quote": "with an average improvement in framerate of approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8989
+  },
+  "answer_sha256": "bc08b0a219a54b309048c210090021d7e40150101e31895cb4c0e43428c36ad8",
+  "tools_sha256": "93a0cd402390d34e58658966edab0c2c9693b828930b2cd973257d6100c17d87",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-479/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-479/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-479/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-479/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-479/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9c18164295c9cd99926b3d0f41c20713a83769fe9c7d84510953beb6b9d53aed",
+    "tools.jsonl": "93a0cd402390d34e58658966edab0c2c9693b828930b2cd973257d6100c17d87",
+    "answer.json": "bc08b0a219a54b309048c210090021d7e40150101e31895cb4c0e43428c36ad8",
+    "question.json": "88a72534eb563e429eb6eced5b25cbe7b7459f9fbd84c69bfd4b8b442c89b000",
+    "home/out/memories/memory_store.db": "295e46d376b39b166a245495ed1a30fc3ef9db9a4b52a91c8f91bd3b8bb94de9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

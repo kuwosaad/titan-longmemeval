@@ -1,0 +1,58 @@
+{
+  "caseid": "case-446",
+  "question_id": "89527b6b",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous conversation about the children's book on dinosaurs. Can you remind me what color was the scaly body of the Plesiosaur in the image?",
+  "answer": "The Plesiosaur had a blue scaly body.",
+  "uncertainty": "None; the original image description explicitly states the color.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Plesiosaur had a blue scaly body.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0001",
+      "quote": "The Plesiosaur has a blue scaly body, and its eyes are fixed on something in the distance.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 5058
+  },
+  "answer_sha256": "50458af72c07d867f9bdf7866c4df566ac4120fd9e45c72ff423539e54b5ca5b",
+  "tools_sha256": "382692ee1f6ab558f5cbd289f8d3e97453742b6bbb0ebf26f11e16cbf0548f48",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-446/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-446/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-446/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-446/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-446/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d2d9b0fef45e3f0560063ad010a7278db2249fd0602e0721967cc606de7a7724",
+    "tools.jsonl": "382692ee1f6ab558f5cbd289f8d3e97453742b6bbb0ebf26f11e16cbf0548f48",
+    "answer.json": "50458af72c07d867f9bdf7866c4df566ac4120fd9e45c72ff423539e54b5ca5b",
+    "question.json": "ea42fafc320b1b34702835452de80dc28f3b0946b432fb4490f28ea1a81412ce",
+    "home/out/memories/memory_store.db": "445bd3fce932c22eea43b180c21ad6f457d10bbc6bf6bf8ad5b0c7815b024234"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-447",
+  "question_id": "e9327a54",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning to revisit Orlando. I was wondering if you could remind me of that unique dessert shop with the giant milkshakes we talked about last time?",
+  "answer": "It was The Sugar Factory at Icon Park—the sweet shop we discussed that serves specialty drinks and giant milkshakes.",
+  "uncertainty": "The prior recommendation is directly confirmed in the conversation; current business details were not checked.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Sugar Factory at Icon Park.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0007",
+      "event_id": "e0010_0007",
+      "quote": "The Sugar Factory - A sweet shop located at Icon Park that offers an enormous menu of sweet treats, including specialty drinks and giant milkshakes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 4316
+  },
+  "answer_sha256": "c67363c38fc1a874c7d541e494b5755b86811d66cd9aa639c3000a5b06595be3",
+  "tools_sha256": "f86d50a63c80a8da736b5b0698f92ba21cc890261ecdf10557040f5d2735725d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-447/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-447/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-447/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-447/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-447/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6c833c0322387b629c77fab3bb1ba809e5c5f18821f00ca15ab89be8f4dc0b25",
+    "tools.jsonl": "f86d50a63c80a8da736b5b0698f92ba21cc890261ecdf10557040f5d2735725d",
+    "answer.json": "c67363c38fc1a874c7d541e494b5755b86811d66cd9aa639c3000a5b06595be3",
+    "question.json": "00fa42adc0c3b3a1f36e36e1c4d69b692db655307e21bf129f2ffe3f138e3c44",
+    "home/out/memories/memory_store.db": "c9d43587a5b4afe26ab72b33603aec42772619ddc1f13a43cb0f76d49682df08"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

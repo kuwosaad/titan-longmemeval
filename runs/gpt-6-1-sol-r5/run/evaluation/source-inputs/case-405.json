@@ -1,0 +1,72 @@
+{
+  "caseid": "case-405",
+  "question_id": "22d2cb42",
+  "question_type": "knowledge-update",
+  "question": "Where did I get my guitar serviced?",
+  "answer": "You got your guitar serviced at the music shop on Main St—likely Rhythm Central, the shop you had previously named.",
+  "uncertainty": "The completed servicing is explicitly linked to the music shop on Main St. Identifying it as Rhythm Central is an inference connecting that statement with the earlier named shop.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The music shop on Main St.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0005",
+      "event_id": "e0024_0004",
+      "quote": "And yeah, I remember the music shop on Main St where I got my guitar serviced, they're really good with guitar maintenance.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0011",
+      "event_id": "e0010_0010",
+      "quote": "I actually remember my friend mentioning a music shop on Main St called \"Rhythm Central\" that has a good reputation for guitar servicing.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0024"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0024"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 28336
+  },
+  "answer_sha256": "809b81f32202e1e8f6fdb4e98984af71e56300fa01345383f981820ce05104b6",
+  "tools_sha256": "040fd2b6a7e64ba7f90153f58ec6bb8e2b4fbd6bd09c9a720be8af1da3543522",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-405/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-405/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-405/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-405/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-405/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d7f7aed8c325c5cc8825449be0d9b3703589e74084ac4be3b6d2925008a0bc4a",
+    "tools.jsonl": "040fd2b6a7e64ba7f90153f58ec6bb8e2b4fbd6bd09c9a720be8af1da3543522",
+    "answer.json": "809b81f32202e1e8f6fdb4e98984af71e56300fa01345383f981820ce05104b6",
+    "question.json": "dec8a1ec10825682ae1ebf4c1da2a85d1d248ccda3d4dbc903193c5c55a6ef58",
+    "home/out/memories/memory_store.db": "5f4177728c94d0f5c14239d8853aa473de5f706302fece013260c85608979de5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

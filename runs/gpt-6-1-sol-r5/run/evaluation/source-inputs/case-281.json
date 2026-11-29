@@ -1,0 +1,58 @@
+{
+  "caseid": "case-281",
+  "question_id": "gpt4_b0863698",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I participate in the 5K charity run?",
+  "answer": "7 days ago, on March 19, 2023.",
+  "uncertainty": "Low. The source was recorded on March 19, 2023; seven calendar days before the March 26 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days ago. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I just got back into running and did a 5K charity run today, finishing in 27 minutes and 12 seconds, which was a great motivator.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 13031
+  },
+  "answer_sha256": "8c06ab7ad5c6847d38f90d3a2e617068f97ee641db4981b81d69b1db31b40c53",
+  "tools_sha256": "7d652ddb1f0a42b858c760ee1ca6d169a65839c96e716e54ff38d845ee7b17b7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-281/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-281/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-281/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-281/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-281/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6a621eea52c6cb5314700be261b0eb0b80b3c3193026dc3579746fd4963e02c7",
+    "tools.jsonl": "7d652ddb1f0a42b858c760ee1ca6d169a65839c96e716e54ff38d845ee7b17b7",
+    "answer.json": "8c06ab7ad5c6847d38f90d3a2e617068f97ee641db4981b81d69b1db31b40c53",
+    "question.json": "54577d3a9b4c47b6e9423ae44f684ff84d525bf35fac3fe3a0da3a7db984e563",
+    "home/out/memories/memory_store.db": "37a20b2a02279ded2babea038a0dc52bcf3c329b45d0695a605d22d8d4d635a4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

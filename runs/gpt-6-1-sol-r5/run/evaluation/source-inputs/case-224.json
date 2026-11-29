@@ -1,0 +1,84 @@
+{
+  "caseid": "case-224",
+  "question_id": "e56a43b9",
+  "question_type": "multi-session",
+  "question": "How much discount will I get on my next purchase at FreshMart?",
+  "answer": "You'll get a $5 discount on your next FreshMart purchase using your 500 points.",
+  "uncertainty": "The $5 amount is directly stated and matches 500 points divided by 100 points per dollar; it assumes those points remain available to redeem.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$5",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "Also, by the way, I just reached 500 points, the minimum points required for a discount at FreshMart.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "I have some points there and every 100 points translate to a $1 discount on my next purchase.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0005",
+      "event_id": "e0031_0004",
+      "quote": "500 points gets me a $5 discount on my next purchase.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 33233
+  },
+  "answer_sha256": "d5bbf968bd4babd0e47715397097b1a99bbadf15f7f516b6c171bc57a06a69fd",
+  "tools_sha256": "10efe99184f8fde7a6eb3bcdb3622652a06a04eb4c66693c3fb7b4b638c841b0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-224/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-224/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-224/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-224/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-224/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cbd30682c34d052ccbfe0235016ec84e2636a8b665411fc8322cb016082238f7",
+    "tools.jsonl": "10efe99184f8fde7a6eb3bcdb3622652a06a04eb4c66693c3fb7b4b638c841b0",
+    "answer.json": "d5bbf968bd4babd0e47715397097b1a99bbadf15f7f516b6c171bc57a06a69fd",
+    "question.json": "3b492422b2417cc234ee9e03376e2a0cdc700fcf9d5dca7d55d4f1385182f1c2",
+    "home/out/memories/memory_store.db": "7005bafa940ae96239c1a661a29c6ac761338a6a9d56233cc1035d570550f2dd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-64ce-7db2-bad9-2d74126dc3f6"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526bf7c3f8adc-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526c7bda23c33-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526d2fc74b62c-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526e3abb88fbf-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526fdc931b117-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"17 days total: a 7-day break in mid-January and a 10-day break in mid-February.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-03-14T15:01:00+00:00\",\n      \"quote\": \"I even took a week-long break from it in mid-January\"\n    },\n    {\n      \"timestamp\": \"2023-03-14T14:59:00+00:00\",\n      \"quote\": \"I actually just got back from a 10-day break in mid-February\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":128567,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":389,"reasoning_output_tokens":236}}

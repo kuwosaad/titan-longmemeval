@@ -1,0 +1,72 @@
+{
+  "caseid": "case-396",
+  "question_id": "2133c1b5",
+  "question_type": "knowledge-update",
+  "question": "How long have I been living in my current apartment in Harajuku?",
+  "answer": "About 3 months, according to your latest statement on October 15, 2023.",
+  "uncertainty": "The October 15 statement was recorded later that day, at 20:50, and refers to living in Harajuku rather than explicitly confirming the same apartment. An April 11 statement says the apartment tenancy was already one month old, which would imply roughly seven months by October if it was the same apartment. These accounts conflict; three months is the latest directly stated duration.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0003",
+      "event_id": "e0034_0002",
+      "quote": "By the way, I've been living in Harajuku for 3 months now, and I'm still discovering new hidden gems in the neighborhood.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0005",
+      "event_id": "e0023_0004",
+      "quote": "I'm still getting used to living in Tokyo, but I've been enjoying the independence of my new studio apartment in Harajuku - it's been a month now, and the commute to work is really convenient.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0023",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 27549
+  },
+  "answer_sha256": "50f07fb9e1b0af31db2eda49c482b2923860d122c38da6f2565f639b37af54b8",
+  "tools_sha256": "1bb391dcf0cdffa355bed27dbcc434f3da1922368cd2c9d7928f88291b40e47c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-396/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-396/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-396/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-396/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-396/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8f40da954b29d6f07e4d1bee38aed89ea949a07a212fa5ad5534ca937c32848c",
+    "tools.jsonl": "1bb391dcf0cdffa355bed27dbcc434f3da1922368cd2c9d7928f88291b40e47c",
+    "answer.json": "50f07fb9e1b0af31db2eda49c482b2923860d122c38da6f2565f639b37af54b8",
+    "question.json": "350e2e3bf1ac4fc3a2c2cf732f865e6f646ced164dfeced3aed00d8cd129f899",
+    "home/out/memories/memory_store.db": "9de3dcb1d9bdb500990dbd4a8f510adb1ef6d38af769389cb8e0fff0958b3322"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

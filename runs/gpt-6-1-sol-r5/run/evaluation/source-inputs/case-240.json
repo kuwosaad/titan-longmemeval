@@ -1,0 +1,72 @@
+{
+  "caseid": "case-240",
+  "question_id": "gpt4_4929293a",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, my cousin's wedding or Michael's engagement party?",
+  "answer": "Michael's engagement party happened first, on May 6, 2023. Your cousin's wedding followed on June 15, 2023.",
+  "uncertainty": "The dates are inferred from each source conversation's recorded date and the user's statement that the event happened 'today'. The ordering is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Michael's engagement party",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0000",
+      "quote": "By the way, I just came back from Michael's engagement party at a trendy rooftop bar today, and it got me thinking about my own wedding plans.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "By the way, I just walked down the aisle as a bridesmaid at my cousin's wedding today, and it got me thinking about my own big day.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0016",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12301
+  },
+  "answer_sha256": "71bac0b09213c8a3e20792990c0e12864a3e266741b8ee435e63a704b722a6da",
+  "tools_sha256": "be7d59939310a05b4848f39b707545424af4ee19b2671172d8295c7cfca1a7b6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-240/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-240/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-240/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-240/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-240/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e500306f8fe0db151567556f02befdf7cafb14a68dbe9812af258b1f5092dce1",
+    "tools.jsonl": "be7d59939310a05b4848f39b707545424af4ee19b2671172d8295c7cfca1a7b6",
+    "answer.json": "71bac0b09213c8a3e20792990c0e12864a3e266741b8ee435e63a704b722a6da",
+    "question.json": "5abe1c7475a6f75a44c20971f4f71afd95af43830329ab19b4851ed40cd79310",
+    "home/out/memories/memory_store.db": "8748ec4ea572b680acdfdc3bfd9c2c4b2ad57c22a557f790e8146c2755784fb6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

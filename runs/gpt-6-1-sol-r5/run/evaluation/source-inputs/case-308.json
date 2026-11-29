@@ -1,0 +1,72 @@
+{
+  "caseid": "case-308",
+  "question_id": "gpt4_76048e76",
+  "question_type": "temporal-reasoning",
+  "question": "Which vehicle did I take care of first in February, the bike or the car?",
+  "answer": "You took care of the bike first: you brought it in for repairs in mid-February, before washing your car on February 27.",
+  "uncertainty": "The bike repair's exact date is unspecified, but mid-February precedes February 27.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "bike",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "in mid-February, I had to take it in for repairs because the gears were acting up and I couldn't shift properly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I just washed my current Corolla on Monday, February 27th, after not doing so for over a month",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0020"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0020"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12064
+  },
+  "answer_sha256": "21ad616c747cf0a64d4e8a986554c68a2fab635654421a5c0d0a658fddd96134",
+  "tools_sha256": "1cfe6014c582d348f673accaf476eb27173a3e99afe8a1a7f16d8ac9320a2a81",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-308/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-308/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-308/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-308/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-308/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5e889e138d781964b4c9fbeb93323d328ec8c39743535eaab0e64170ccf67d3c",
+    "tools.jsonl": "1cfe6014c582d348f673accaf476eb27173a3e99afe8a1a7f16d8ac9320a2a81",
+    "answer.json": "21ad616c747cf0a64d4e8a986554c68a2fab635654421a5c0d0a658fddd96134",
+    "question.json": "bb0143da916a730606504008b3ade9bc9c0f4c612e352575f79248cb0cf750d3",
+    "home/out/memories/memory_store.db": "5f53c471f407a048f555f3b6e2482ffed75336e17b9698b9687af48892768ba3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

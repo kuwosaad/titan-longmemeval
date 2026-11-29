@@ -1,0 +1,58 @@
+{
+  "caseid": "case-060",
+  "question_id": "c14c00dd",
+  "question_type": "single-session-user",
+  "question": "What brand of shampoo do I currently use?",
+  "answer": "You use a lavender-scented shampoo purchased at Trader Joe's; the specific brand wasn't stated.",
+  "uncertainty": "Trader Joe's is identified as the purchase location, not explicitly as the shampoo brand. No later change was found.",
+  "tool_failure_status": "none",
+  "gold_answer": "Trader Joe's",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0005",
+      "event_id": "e0010_0004",
+      "quote": "I've been using a lavender scented shampoo that I picked up on a whim at Trader Joe's, and it's been doing wonders for my hair.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 44108
+  },
+  "answer_sha256": "9b910878afcab300601706d0bf14448fe784e9dc174ea6b832a126ab7631f9df",
+  "tools_sha256": "5c37936bd0b4e78e7b30ca32dba530cfe59c7cc84b4a0a993cd7d3843f88c358",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-060/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-060/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-060/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-060/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-060/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b674fa0eb09bade5fc57971bf6924dd37882f58d33531cdb259c706a3aa31b2b",
+    "tools.jsonl": "5c37936bd0b4e78e7b30ca32dba530cfe59c7cc84b4a0a993cd7d3843f88c358",
+    "answer.json": "9b910878afcab300601706d0bf14448fe784e9dc174ea6b832a126ab7631f9df",
+    "question.json": "421e968df726f81c3258be616e3e288c1d621fd0998ad761b10116a4bfc6bd9f",
+    "home/out/memories/memory_store.db": "9612e801451e6be6c99a3b76686a9d9fd3cdde45737b74776ef0bfc21fabeed8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

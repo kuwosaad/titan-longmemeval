@@ -1,0 +1,72 @@
+{
+  "caseid": "case-214",
+  "question_id": "a3332713",
+  "question_type": "multi-session",
+  "question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "answer": "You spent $200 total: $100 on your coworker's baby shower gift and $100 on your brother's graduation gift.",
+  "uncertainty": "Low; both amounts are directly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$200",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0007",
+      "event_id": "e0034_0006",
+      "quote": "I purchased her a set of adorable baby clothes and toys from Buy Buy Baby, totaling $100.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, I did get my brother a really nice graduation gift in May - a $100 gift card to his favorite electronics store.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 29953
+  },
+  "answer_sha256": "e897e1cb94ee786aee075c2741995e064dc41617b7239a7d9cdb7d4f48777b5e",
+  "tools_sha256": "0dc00bb0cec5af0fb73d93f1906291be30709846b6e29541aef519c9472c17f3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-214/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-214/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-214/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-214/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-214/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "00ec9e220d217214a7dd2fbc5e83a46193677383f4fd26d8d7e93126814fad3c",
+    "tools.jsonl": "0dc00bb0cec5af0fb73d93f1906291be30709846b6e29541aef519c9472c17f3",
+    "answer.json": "e897e1cb94ee786aee075c2741995e064dc41617b7239a7d9cdb7d4f48777b5e",
+    "question.json": "1d408726a5b7528ae8b255887104acf27952e8682e86121605fb152df9dc9c7f",
+    "home/out/memories/memory_store.db": "30540f2f5798b123d81a9d8aa28d15b517127b03481a05cda89b47a69a3fd1b4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

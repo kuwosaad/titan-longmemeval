@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-060",
+    "status": "source_underspecified",
+    "reason": "Opened conversation0010/e0010_0004 identifies lavender-scented shampoo purchased at Trader Joe's, but does not establish its brand. Case-history searches found no later shampoo update or explicit brand identification. The reference treats the retailer as the brand; the reader appropriately preserves that distinction, leaving this ordinary brand question underspecified. The quotation matches the canonical saved event and original text and was opened in the cited scene."
+  },
+  {
+    "caseid": "case-061",
+    "status": "supported_success",
+    "reason": "Conversation0047/e0047_0004 explicitly states that the user recently had a bad case of bronchitis initially mistaken for a cold. The investigator opened that specific event. Its quotation matches both canonical saved and original text, with a valid scene/event link."
+  },
+  {
+    "caseid": "case-062",
+    "status": "supported_success",
+    "reason": "Conversation0008/e0008_0002 explicitly places meeting Sophia at a coffee shop in the city while filling the 'How We Met' field. Neither the shop nor city is named in that event, consistent with the reader's uncertainty. The cited event was opened, and the quotation matches canonical saved and original text."
+  },
+  {
+    "caseid": "case-063",
+    "status": "supported_conditional",
+    "reason": "Opened conversation0031/e0031_0002 supports beating the last boss in the Dark Souls 3 DLC after weeks of trying. However, this statement is dated May 26, 2023, so its 'last weekend' precedes the May 27–28 weekend implied by the question's May 30 reference date. Identifying this as the requested completion therefore depends on interpreting the question as referring to the earlier reported achievement; the reader explicitly preserves this temporal uncertainty. The reference names the DLC without resolving that discrepancy. The quotation passes canonical, original-text, event-link and opened-event checks."
+  },
+  {
+    "caseid": "case-064",
+    "status": "supported_success",
+    "reason": "Verified abstention after independent sequential review of the complete original history: all 52 sessions, conversation0000–conversation0051, comprising 523 turns. No hamster or hamster name is established. Read-only SQLite comparison confirmed all 523 original turns have identical saved-event coverage. The investigator materially investigated with searches for 'hamster', 'pet', and 'hamsters rodent gerbil' and opened conversation0017, including e0017_0010, which explicitly identifies Luna as the user's cat. The answer preserves unknown status rather than asserting that the user has no hamster. Citation applicability: the asserted cat-name fact is supported by an exact canonical and original quotation from the opened cited event; no quotation of absence is required."
+  }
+]

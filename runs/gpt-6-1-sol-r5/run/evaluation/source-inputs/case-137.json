@@ -1,0 +1,82 @@
+{
+  "caseid": "case-137",
+  "question_id": "32260d93",
+  "question_type": "single-session-preference",
+  "question": "Can you recommend a show or movie for me to watch tonight?",
+  "answer": "My pick for tonight is Hasan Minhaj: Homecoming King. You asked for Netflix stand-up with strong storytelling like John Mulaney’s Kid Gorgeous, and you’re working on your own comedy craft; its personal anecdotes and narrative structure make it a good fit. If you’ve already seen it, try Mike Birbiglia: My Girlfriend’s Boyfriend.",
+  "uncertainty": "These are inferred fits from your stated interests, not confirmed favorites. I could not establish whether you have already watched them or their regional streaming availability tonight; the descriptions come from a previous assistant recommendation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer recommendations for stand-up comedy specials on Netflix, especially those that are known for their storytelling. They may not prefer recommendations for other genres or platforms.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "As an aspiring stand-up comedian, I'm looking for some advice on how to improve my craft. Can you recommend some stand-up comedy specials on Netflix with strong storytelling abilities like John Mulaney's 'Kid Gorgeous'?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0001",
+      "quote": "**Hasan Minhaj: Homecoming King** (2017) - Minhaj's special is a masterclass in storytelling, weaving together personal anecdotes, cultural commentary, and clever observations.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0001",
+      "quote": "**Mike Birbiglia: My Girlfriend's Boyfriend** (2013) - Birbiglia is a seasoned storyteller, and this special showcases his ability to craft engaging narratives that are both funny and poignant.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 1,
+    "recent": 1,
+    "chars": 53507
+  },
+  "answer_sha256": "a58503fc12a7f52d195a1b4092a1a4ae73ca38a296ac1740c0c87ffb5802ec93",
+  "tools_sha256": "65a04cf901e33b2d60c002addafdf013957638fa4e9cebbcbbbc91f15a87b118",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-137/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-137/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-137/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-137/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-137/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c9b2eed8180fae43309071183eed02f779b41ef85a40e11990b969ac9480cdab",
+    "tools.jsonl": "65a04cf901e33b2d60c002addafdf013957638fa4e9cebbcbbbc91f15a87b118",
+    "answer.json": "a58503fc12a7f52d195a1b4092a1a4ae73ca38a296ac1740c0c87ffb5802ec93",
+    "question.json": "a456f9647ab4dad31fc28dc6e5792da5ed6d8e4491f080986f3dd58975081b9b",
+    "home/out/memories/memory_store.db": "d3228527a6fb51bece2b8044f110deee7f543d3ce0270740f8b088c7ffa5638e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

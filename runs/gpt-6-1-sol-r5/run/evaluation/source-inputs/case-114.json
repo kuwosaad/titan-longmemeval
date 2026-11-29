@@ -1,0 +1,100 @@
+{
+  "caseid": "case-114",
+  "question_id": "gpt4_e05b82a6",
+  "question_type": "multi-session",
+  "question": "How many times did I ride rollercoasters across all the events I attended from July to October?",
+  "answer": "You rode rollercoasters 10 times: 3 at SeaWorld in July (Mako, Kraken, and Manta), 3 on Space Mountain: Ghost Galaxy on September 24, 1 on Xcelerator on October 8, and 3 on Revenge of the Mummy on October 15.",
+  "uncertainty": "The total counts one ride on each of the three named July rollercoasters and one Xcelerator ride, as no repeat counts were stated for those visits. No additional August rides were found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10 times",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "I rode the Mako, Kraken, and Manta rollercoasters all in one night at SeaWorld San Diego in July.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I rode Space Mountain: Ghost Galaxy three times at Disneyland on September 24th during Mickey's Halloween Party",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I rode the Xcelerator rollercoaster at Knott's Berry Farm on October 8th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0004:scene:e0004_0011",
+      "event_id": "e0004_0010",
+      "quote": "I rode the Revenge of the Mummy rollercoaster three times in a row at Universal Studios Hollywood on October 15th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0020",
+    "conversation0037",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0020",
+    "conversation0037",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 5,
+    "scene": 5,
+    "recent": 0,
+    "chars": 78679
+  },
+  "answer_sha256": "73e5ebdf87752b272014c749109e3120527158455c81fdb00e613e673bdd9642",
+  "tools_sha256": "538e3dd2b1a3563b52b7946ace098301077e2be46d8c7a7031a1e5ed9dbd2680",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-114/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-114/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-114/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-114/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-114/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "751f251353a4a2b863247dd85bbf1cebbd40c60d391bef41a222cba0cb51df47",
+    "tools.jsonl": "538e3dd2b1a3563b52b7946ace098301077e2be46d8c7a7031a1e5ed9dbd2680",
+    "answer.json": "73e5ebdf87752b272014c749109e3120527158455c81fdb00e613e673bdd9642",
+    "question.json": "e32b30f316a9ab0171c9d0b8289956e9f00e128b0eb63811411c77b2d2564804",
+    "home/out/memories/memory_store.db": "8292173c44d7724eb41143a0983b9ae6a25b99152f1ef0fd15b45c38418e749d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-300",
+  "question_id": "4dfccbf8",
+  "question_type": "temporal-reasoning",
+  "question": "What did I do with Rachel on the Wednesday two months ago?",
+  "answer": "You started taking ukulele lessons with your friend Rachel on Wednesday, February 1, 2023, and said they had been really fun so far.",
+  "uncertainty": "The activity is explicit. February 1, 2023 is inferred from the source's recorded date and the word 'today'; that date was a Wednesday two months before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I started taking ukulele lessons with Rachel.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0005",
+      "event_id": "e0038_0004",
+      "quote": "I just started taking ukulele lessons with my friend Rachel today and it's been really fun so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0038",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 21218
+  },
+  "answer_sha256": "e9fafd9916e9ac0a8d08ad56d1d95b12b3fdfa5a5a714ba4e99c95f6e5b1a70d",
+  "tools_sha256": "582f479d1a0a5e7c42816e5f7cc1d9b9704fd069fb56453c74bf565a5467b3fc",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-300/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-300/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-300/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-300/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-300/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "67173a3e25592c6b0d8e68a63ce1e32c98b011b57bd3bbbc89f5f07ffaa38e6a",
+    "tools.jsonl": "582f479d1a0a5e7c42816e5f7cc1d9b9704fd069fb56453c74bf565a5467b3fc",
+    "answer.json": "e9fafd9916e9ac0a8d08ad56d1d95b12b3fdfa5a5a714ba4e99c95f6e5b1a70d",
+    "question.json": "c6e2f57283137bbdfbfd9142928efce26d6c8348b849606bd42aef8cf47a1832",
+    "home/out/memories/memory_store.db": "aeaa4c6360f500c1c62c56834980cdff2f3f547506a1d137686424f704ceec82"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

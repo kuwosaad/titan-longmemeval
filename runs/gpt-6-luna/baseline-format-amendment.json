@@ -1,0 +1,11 @@
+{
+  "scope": "baseline ingestion only; no generated prompt or R5 code/tool/parser changed",
+  "reason": "Baseline prompt asks citations(array) and provides histories without Titan scene IDs. The Titan parser rejects plain-text citation entries although they satisfy the control prompt. Accept the complete well-formed baseline JSON exactly as emitted.",
+  "parser_sha256": "c6a5657d77752a426cf78aea0f059d99b8aee863d8520c80fac919037bc1f51b",
+  "answer_and_uncertainty": "preserved byte-content as decoded from original JSON; no repair of malformed JSON",
+  "raw_finals": "unchanged",
+  "original_receipts": "preserved before derived eligibility correction",
+  "Titan_conditions": "unchanged frozen R5 parse_final applies to both",
+  "semantic_reader_retries": 0,
+  "semantic_judge_retries": 0
+}

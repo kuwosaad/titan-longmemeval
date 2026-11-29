@@ -1,0 +1,140 @@
+{
+  "caseid": "case-255",
+  "question_id": "gpt4_7abb270c",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of the six museums I visited from earliest to latest?",
+  "answer": "Best-supported order of first visits: Museum of Contemporary Art → Science Museum → Metropolitan Museum of Art → Museum of History → Modern Art Museum → Natural History Museum. The first two are somewhat uncertain: on January 15 you described the Contemporary Art visit as 'recently' and the Science Museum visit as 'today'. The remaining visits were reported as February 10, February 15, February 20, and March 4 respectively.",
+  "uncertainty": "The Contemporary Art visit was already described as recent on January 15, but a January 22 conversation says 'just came back' from the same lecture series. This could be a repeat visit or inconsistent timing; its exact date and strict ordering against the Science Museum cannot be established. The Met visit remains supported despite a subsequent correction that Tutankhamun's golden mask was not there. Modern Art Gallery was separately reported as visited February 17; its identity with Modern Art Museum is unconfirmed, though either date leaves its position unchanged.",
+  "tool_failure_status": "No tool failures. One broad search output was truncated; focused scene reads supplied the cited evidence.",
+  "gold_answer": "Science Museum, Museum of Contemporary Art, Metropolitan Museum of Art, Museum of History, Modern Art Museum, Natural History Museum",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0007",
+      "event_id": "e0006_0006",
+      "quote": "I actually attended a lectures series at the Museum of Contemporary Art recently, where Dr. Maria Rodriguez spoke about the role of feminist art in the 1970s.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0006:scene:e0006_0001",
+      "event_id": "e0006_0000",
+      "quote": "I visited the Science Museum's \"Space Exploration\" exhibition today with my colleague, David, and we spent a good two hours exploring the interactive exhibits and marveling at the actual moon rocks on display.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "By the way, I saw it in person today at the Metropolitan Museum of Art's \"Ancient Egyptian Artifacts\" exhibition - it was breathtaking!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I participated in a behind-the-scenes tour of the Museum of History's conservation lab today, where I saw the meticulous process of preserving historical artifacts and even tried my hand at basic conservation techniques.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I'm planning to visit the Modern Art Museum again soon and I was wondering if you could recommend any upcoming exhibitions or events that I shouldn't miss. By the way, I attended their guided tour of \"The Evolution of Abstract Expressionism\" today, led by Dr. Patel, which was fantastic - her insights into Pollock and Rothko's works were incredibly enlightening.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I took my niece to the Natural History Museum to see the \"Dinosaur Fossils\" exhibition today, and she loved the life-sized T-Rex replica.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0007",
+      "event_id": "e0009_0006",
+      "quote": "Speaking of feminist art, I just came back from a lecture series at the Museum of Contemporary Art, where Dr. Maria Rodriguez spoke about the role of feminist art in the 1970s, and I enjoyed networking with other art enthusiasts during the reception that followed.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0009",
+    "conversation0014",
+    "conversation0019",
+    "conversation0032",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0009",
+    "conversation0014",
+    "conversation0019",
+    "conversation0032",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 6,
+    "total": 6
+  },
+  "usage": {
+    "search": 4,
+    "scene": 10,
+    "recent": 0,
+    "chars": 129887
+  },
+  "answer_sha256": "db114d77f679c018aaaf6074155e64962eed7e6dbaf747a2c2758f491bd10d78",
+  "tools_sha256": "7be8db31d27061ff805dc5f01862c423df34a4bbd7e0d3e84e7a88577808c0b1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-255/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-255/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-255/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-255/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-255/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "edc81fc95d674afa68dbbbbda6ca6c773c74b8d8abd59962bb43853170ba2685",
+    "tools.jsonl": "7be8db31d27061ff805dc5f01862c423df34a4bbd7e0d3e84e7a88577808c0b1",
+    "answer.json": "db114d77f679c018aaaf6074155e64962eed7e6dbaf747a2c2758f491bd10d78",
+    "question.json": "99347674b9b1b51290fa1ba261179001db8ee698dad5603ba2e48afb9801d1fc",
+    "home/out/memories/memory_store.db": "2e6830f615506fb5fe89ecde5c3af7a0af1d1e4119797918e154517e09d560a2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

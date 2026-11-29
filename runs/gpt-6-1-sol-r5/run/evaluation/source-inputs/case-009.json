@@ -1,0 +1,58 @@
+{
+  "caseid": "case-009",
+  "question_id": "f8c5f88b",
+  "question_type": "single-session-user",
+  "question": "Where did I buy my new tennis racket from?",
+  "answer": "You bought your new tennis racket from a sports store downtown.",
+  "uncertainty": "The store's name was not specified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "the sports store downtown",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0005",
+      "event_id": "e0027_0004",
+      "quote": "I'm really happy with my new tennis racket, which I got from a sports store downtown.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9690
+  },
+  "answer_sha256": "d15874ce1be9926b0426a6001ccf4f65ff1e77df59e5339c70163e09b5d0fec6",
+  "tools_sha256": "3f5c80e989cb8d00a2fd358f2a2140180fa9ed4069ae63b67dffd11cd94dd542",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-009/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-009/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-009/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-009/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-009/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "301b4b98428754ab1634b8313116709fb6b2c8a61f6272c683086bcb2cf05ec9",
+    "tools.jsonl": "3f5c80e989cb8d00a2fd358f2a2140180fa9ed4069ae63b67dffd11cd94dd542",
+    "answer.json": "d15874ce1be9926b0426a6001ccf4f65ff1e77df59e5339c70163e09b5d0fec6",
+    "question.json": "e76fd25e8f936643a130d162f37aa36eb18356c916d6ce6d7e6c637330e8cf9a",
+    "home/out/memories/memory_store.db": "258f469da5be884b27cd65a9e3814e9407ab28b4f75055d880c8ceb0dbddd11d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

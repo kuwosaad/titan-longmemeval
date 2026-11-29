@@ -1,0 +1,72 @@
+{
+  "caseid": "case-332",
+  "question_id": "gpt4_2c50253f",
+  "question_type": "temporal-reasoning",
+  "question": "What time do I wake up on Tuesdays and Thursdays?",
+  "answer": "You wake up at 6:45 AM on Tuesdays and Thursdays—15 minutes before your usual 7:00 AM wake-up time—to meditate and practice yoga.",
+  "uncertainty": "6:45 AM is inferred by subtracting 15 minutes from the stated 7:00 AM routine; it was not explicitly stated as a clock time.",
+  "tool_failure_status": "none",
+  "gold_answer": "6:45 AM",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I've recently started waking up at 7:00 AM, which is a big improvement from my usual 8:30 AM wake-up call",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "On Tuesdays and Thursdays, I've also started waking up 15 minutes earlier to meditate and practice some yoga poses",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 26124
+  },
+  "answer_sha256": "857567dc6f24a2673547530ac5da53ec538fdb439fe38e16e3d481e9f36fd8fd",
+  "tools_sha256": "6f3e194036df99750a67408f3bb67b41f5cf909cc9ff9c51a8b6b196753f7f67",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-332/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-332/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-332/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-332/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-332/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "26a5942bda9f858d7439c96165b9fb2b36d8430a34e4be33a7a51a4e6e112b80",
+    "tools.jsonl": "6f3e194036df99750a67408f3bb67b41f5cf909cc9ff9c51a8b6b196753f7f67",
+    "answer.json": "857567dc6f24a2673547530ac5da53ec538fdb439fe38e16e3d481e9f36fd8fd",
+    "question.json": "cbda95f79c3b26023d4b3a5b63827eee47840a01f38fd10f2bbe85978f9b282e",
+    "home/out/memories/memory_store.db": "8f85fbdc3888501f89ff6f36648e5bc24c6bc83c09943d301b6921d015cb906a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

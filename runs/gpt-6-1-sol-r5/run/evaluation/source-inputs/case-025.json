@@ -1,0 +1,58 @@
+{
+  "caseid": "case-025",
+  "question_id": "95bcc1c8",
+  "question_type": "single-session-user",
+  "question": "How many amateur comedians did I watch perform at the open mic night?",
+  "answer": "10 amateur comedians.",
+  "uncertainty": "None; the user explicitly stated the count.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I recently went to an open mic night and saw 10 amateur comedians perform",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9285
+  },
+  "answer_sha256": "3a91bfff05ec619fc19ceb659fe42ab9d1bf21513b875b780ec24c79cf995102",
+  "tools_sha256": "d6390665cf3c10809c66e4d85b6533347a1bdf7d528211a91488644c3ee25fd6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-025/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-025/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-025/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-025/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-025/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4510371292cb689cce5bfe3a999f381c0ff22803c78a06a9158118bfec507a00",
+    "tools.jsonl": "d6390665cf3c10809c66e4d85b6533347a1bdf7d528211a91488644c3ee25fd6",
+    "answer.json": "3a91bfff05ec619fc19ceb659fe42ab9d1bf21513b875b780ec24c79cf995102",
+    "question.json": "e715bff348c8a4b72d2f35802226a911d51384d4acecefbed00b7917a3883806",
+    "home/out/memories/memory_store.db": "1f79d3ebfaf5c7ee26371991fb6da02c435f5119a6d65519a7c0b5a5e37ffe02"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

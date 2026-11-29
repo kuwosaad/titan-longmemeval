@@ -1,0 +1,72 @@
+{
+  "caseid": "case-429",
+  "question_id": "dad224aa",
+  "question_type": "knowledge-update",
+  "question": "What time do I wake up on Saturday mornings?",
+  "answer": "Your latest stated Saturday wake-up preference is 7:30 a.m., with coffee before jogging. Earlier, you reported waking around 8:30 a.m., so your actual wake-up time has varied.",
+  "uncertainty": "7:30 a.m. is the latest stated preference (May 27), rather than confirmation of an invariant routine. Earlier reports included varying Saturday wake-up times; no later update was found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7:30 am",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0003",
+      "event_id": "e0047_0002",
+      "quote": "Also, what time do you think I should aim to start my jog, considering I like to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "quote": "I've been waking up around 8:30 am on Saturdays, which gives me enough time to fit in a 30-minute jog before showering and getting ready for the day.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 45247
+  },
+  "answer_sha256": "8c70d9981e20b8b4e848ee82b9ac4db0b483ed0fb9d7da89c20f2d0120b54d6a",
+  "tools_sha256": "7f474bdc87253514fd558b26961d1547c0cfaa3e95a2d48cfa86b2b07c0bbcdf",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-429/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-429/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-429/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-429/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-429/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4901ef18252e65b5e9d8102217f5ce9ba8b3cbbb29b7f20a739c3c145c44a144",
+    "tools.jsonl": "7f474bdc87253514fd558b26961d1547c0cfaa3e95a2d48cfa86b2b07c0bbcdf",
+    "answer.json": "8c70d9981e20b8b4e848ee82b9ac4db0b483ed0fb9d7da89c20f2d0120b54d6a",
+    "question.json": "82d8b7f4b914293368c57d81e340675e58f24fbfc689aa87fcddcfe600c14225",
+    "home/out/memories/memory_store.db": "cfb8417a37684a2a22545501a2f6fee0acf954642b14e5734d69827b102106f7"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

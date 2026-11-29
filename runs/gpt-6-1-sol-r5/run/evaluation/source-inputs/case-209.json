@@ -1,0 +1,72 @@
+{
+  "caseid": "case-209",
+  "question_id": "099778bb",
+  "question_type": "multi-session",
+  "question": "What percentage of leadership positions do women hold in the my company?",
+  "answer": "Women hold 20% of leadership positions in your company: 20 ÷ 100 × 100 = 20%.",
+  "uncertainty": "Calculated from the user-reported counts, assuming the 20 positions reported on May 21 remained unchanged when the total of 100 was reported on May 30.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "20%",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "quote": "I recently attended a workshop on gender equality and was impressed to learn that women occupy 20 of the leadership positions in our company.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "quote": "By the way, I was thinking about our leadership team and I realized that we have a total of 100 leadership positions across the company.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 34807
+  },
+  "answer_sha256": "77fde93cfec679da998c7dce61f7f5774911aacf988a264eb27952ae7e023c82",
+  "tools_sha256": "c56690fe6c99b621d7b854a3e808c55a8a22154b3b9accc1d6aa8e72a91422cb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-209/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-209/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-209/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-209/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-209/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "57b3905ad4576cf5028ae8c0c55446f3674c8ee371468c6ae45560a75dd09791",
+    "tools.jsonl": "c56690fe6c99b621d7b854a3e808c55a8a22154b3b9accc1d6aa8e72a91422cb",
+    "answer.json": "77fde93cfec679da998c7dce61f7f5774911aacf988a264eb27952ae7e023c82",
+    "question.json": "d775d39a382ac7aff67643b58184e59e0ea7628209a8f039a104edbd868d61e1",
+    "home/out/memories/memory_store.db": "ce7c0c5985774a9307291ec6f879f6bf6cd31d840ba133871a855469348a9c14"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

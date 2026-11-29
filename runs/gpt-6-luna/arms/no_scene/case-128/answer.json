@@ -1,0 +1,12 @@
+{
+  "answer": "The available record lists 16 fish in a 20-gallon tank: 10 neon tetras, 5 golden honey gouramis, and 1 pleco. It does not confirm that this is your 30-gallon tank.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "exact_quote": "I'm thinking of adding some live plants to my new 20-gallon tank, which currently has 10 neon tetras, 5 golden honey gouramis, and a small pleco catfish. Can you recommend some easy-to-care-for plants that would thrive in a community tank like mine?"
+    }
+  ],
+  "uncertainty": "The source describes a 20-gallon tank, while the question specifies 30 gallons. Without a scene-opening tool, I could not verify whether there is a separate 30-gallon tank or a later update.",
+  "tool_failure_status": "Case-bound search and recent tools succeeded. Scene opening was not exposed. An initial attempt to use an unexposed exec_command helper failed; it was not needed for the available MCP investigation."
+}

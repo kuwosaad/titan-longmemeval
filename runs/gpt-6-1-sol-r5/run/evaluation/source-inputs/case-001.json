@@ -1,0 +1,58 @@
+{
+  "caseid": "case-001",
+  "question_id": "118b2229",
+  "question_type": "single-session-user",
+  "question": "How long is my daily commute to work?",
+  "answer": "Your commute takes 45 minutes each way—90 minutes round trip.",
+  "uncertainty": "The duration is directly stated on May 22. A later work-from-home mention does not explicitly change that duration or establish how often you commute.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "45 minutes each way",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0009",
+      "event_id": "e0007_0008",
+      "quote": "I've been listening to audiobooks during my daily commute, which takes 45 minutes each way.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007"
+  ],
+  "gold_original_sessions": [
+    "conversation0007"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 27727
+  },
+  "answer_sha256": "e479ed1683e2433869b5e001c6f28681f66408a47f3c54b0399b05d4f29e9f16",
+  "tools_sha256": "109e00340ba2542a4907cdc75bbf4ca77d8ce92b6ad9a22c6a39b0f30f0594bf",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-001/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-001/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-001/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-001/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-001/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5f7ffc7ff857828d26b5fe5a558715eb660c80e56715b74af426766f41bb1d98",
+    "tools.jsonl": "109e00340ba2542a4907cdc75bbf4ca77d8ce92b6ad9a22c6a39b0f30f0594bf",
+    "answer.json": "e479ed1683e2433869b5e001c6f28681f66408a47f3c54b0399b05d4f29e9f16",
+    "question.json": "386c4e034b743bb6e6955ee3f24122778bc6f2ac34bd2cff080b38f41c2af6f8",
+    "home/out/memories/memory_store.db": "de0ad2484b2ff817885a9a7cbd0cc464967ea30bf0d019d0c176cde05cd68cd7"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

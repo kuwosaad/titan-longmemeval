@@ -1,0 +1,29 @@
+{
+  "caseid": "case-076",
+  "agent_id": "/root/r5_dispatch_0/r5_reader_076",
+  "requested_model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "fork_turns": "none",
+  "bootstrap": "Run `python3 titan-repair-round5/harness/newtool.py --root titan-repair-round5 --case 76 instructions` using functions.exec and tools.exec_command. Follow the returned instructions; access data only through this case wrapper.",
+  "infrastructure_failure": false,
+  "failure_reason": null,
+  "raw_final_present": true,
+  "sha256": {
+    "dispatch-claim.json": "7d68ad9f53867df80cf2ae422ab89cf8047307968be1e887a72a84a70cd3a286",
+    "dispatch-agent.json": "d7be17455cb018a0fa3e548f6d3773cbbc51dd9947d765a54e1348eed0c3c553",
+    "delivery-pending.json": "ce69df05f67c6667eb616305d6a96444fd4af9893384348fd0ba339b55084642",
+    "rawfinal.txt": "0c070ee3695c9d921ef38fb7c6658403a25e8a94b18432f7f595b7da3a5b6546",
+    "answer.json": "8e1c3b3cb8e8038717c260e7401ec72aa552429f26517e6ab8c2635bf7d6ccd6",
+    "tools.jsonl": "1138e7c5307b75b9e2d5401b02f50f1194e8ce095547cdcff781004f3c212edb",
+    "instructions-delivery.json": "600c94a7f0c5208770504843a2941b616dde9554ea33f295e12f8dbfe6a4dd94",
+    "agent-config.json": "b9cfc23118acf927e7a3f1193d6005dab9e2ed3ed10ca2ba16fc3cf90fd7b80e",
+    "prompt.txt": "425c3d5d8f43e6fe8d3d2029ce5418e143a537cb1339055a5762228ab4f167cb",
+    "question.json": "b72a16def73492c984c4979317dbc43530a813db78b36cc92eb6c7f75d3ac1db"
+  },
+  "frozen_skill_sha256": "c23c79d0ed4ef1025750cba08a0fbb42dc596280c38856aebee8fc5aa62ed8bc",
+  "newtool_sha256": "5efe4b0b30f255aeb05654d2ce9487b552bbd04d0090cd6eaed996b68c9c3fea",
+  "reader_sha256": "57895840f950c683292d1eb1b7f30281b8a30e7ec551ebb6780764e1d63e891b",
+  "run_preflight_sha256": "5558c9f518b9fecb1a41866c274407ee3989b9c3d0b950258177809314f182d9",
+  "final_delivery": "collaboration FINAL_ANSWER payload verbatim",
+  "provider_execution_settings_independently_exposed": false
+}

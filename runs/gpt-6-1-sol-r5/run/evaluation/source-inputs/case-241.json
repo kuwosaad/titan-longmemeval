@@ -1,0 +1,58 @@
+{
+  "caseid": "case-241",
+  "question_id": "gpt4_b5700ca9",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I attend the Maundy Thursday service at the Episcopal Church?",
+  "answer": "4 days ago, on April 6, 2023.",
+  "uncertainty": "None material; the source was recorded April 6, 2023, and the reference date is April 10, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4 days.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0007",
+      "event_id": "e0023_0006",
+      "quote": "By the way, I'm glad I got to attend the Maundy Thursday service at the Episcopal Church today, it was a beautiful and moving experience.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10776
+  },
+  "answer_sha256": "035bbc27bf1c8a047ed9fc1141a23a3f7cb34e6b84ea398356a85851be7c40b7",
+  "tools_sha256": "1853799bb54c916146c8b748ddbdac8bef1fe36b3f37e5b6dcc9952c5991ea92",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-241/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-241/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-241/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-241/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-241/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "edc6da3aaf4852c0b98a51d8c4b63e5ebdf8de2296c92cecb600d04c8cbf1ef2",
+    "tools.jsonl": "1853799bb54c916146c8b748ddbdac8bef1fe36b3f37e5b6dcc9952c5991ea92",
+    "answer.json": "035bbc27bf1c8a047ed9fc1141a23a3f7cb34e6b84ea398356a85851be7c40b7",
+    "question.json": "050ee952720a30072bb70ad84dfdd9eab8947ef8f41ffcc673757204c2096582",
+    "home/out/memories/memory_store.db": "22add22ac507e47d8619847a13cddf253770b0ac8ace1e9dae2cc754b2e7ac2e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

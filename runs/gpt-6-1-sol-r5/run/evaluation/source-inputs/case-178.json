@@ -1,0 +1,72 @@
+{
+  "caseid": "case-178",
+  "question_id": "60036106",
+  "question_type": "multi-session",
+  "question": "What was the total number of people reached by my Facebook ad campaign and Instagram influencer collaboration?",
+  "answer": "Approximately 12,000 people combined: around 2,000 from the Facebook ad campaign plus the influencer's 10,000 followers.",
+  "uncertainty": "12,000 is the sum of reported Facebook reach and the influencer's follower count; actual Instagram views and audience overlap were not provided, so unique people reached cannot be established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "12,000",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0011",
+      "event_id": "e0039_0010",
+      "quote": "I'm planning to target people who have shown interest in similar products to mine, just like I did in my previous Facebook ad campaign, which reached around 2,000 people and resulted in 50 clicks to my website.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm trying to improve my Instagram engagement. Can you suggest some popular hashtags in my niche that I can use? By the way, I recently collaborated with an influencer who promoted my product to her 10,000 followers, and it was a great success.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0038",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 24361
+  },
+  "answer_sha256": "298f2d24a294d16235048668e28fa23fba88085d8a17d0f8c58a2938847ccdb2",
+  "tools_sha256": "735caf701ac83036d5e74de13e7a0767929a7cdbac200f7f655c7e0da4f7fcbe",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-178/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-178/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-178/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-178/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-178/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "88e0c809c5896ce83f48dd07179d3bf98c059b35bed092369067f79f67e45562",
+    "tools.jsonl": "735caf701ac83036d5e74de13e7a0767929a7cdbac200f7f655c7e0da4f7fcbe",
+    "answer.json": "298f2d24a294d16235048668e28fa23fba88085d8a17d0f8c58a2938847ccdb2",
+    "question.json": "eb002f8d8d76826f9caf668a1ef0497418721d39c694a41ddfe271a8f7c45e30",
+    "home/out/memories/memory_store.db": "fa317eb60f9796e6eb77ec0576e169477bb15c5d490d471422ece8ccd796a22b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

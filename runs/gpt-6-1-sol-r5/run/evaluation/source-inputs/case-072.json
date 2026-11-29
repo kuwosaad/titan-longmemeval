@@ -1,0 +1,100 @@
+{
+  "caseid": "case-072",
+  "question_id": "gpt4_59c863d7",
+  "question_type": "multi-session",
+  "question": "How many model kits have I worked on or bought?",
+  "answer": "You have mentioned 5 distinct model kits you worked on or bought: a Revell F-15 Eagle, a 1/72 B-29 bomber, a 1/24 '69 Camaro, a 1/16 German Tiger I tank, and a Tamiya 1/48 Spitfire Mk.V.",
+  "uncertainty": "Five individually identified kits are supported before the reference time. Generic references to 'model tanks' do not establish any additional distinct kits.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I have worked on or bought five model kits. The scales of the models are: Revell F-15 Eagle (scale not mentioned), Tamiya 1/48 scale Spitfire Mk.V, 1/16 scale German Tiger I tank, 1/72 scale B-29 bomber, and 1/24 scale '69 Camaro.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I'm looking for some tips on photo-etching for my new 1/72 scale B-29 bomber model kit. I've never tried it before, but I've seen some amazing results online. By the way, I just got this kit and a 1/24 scale '69 Camaro at a model show last weekend.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I'm looking for some tips on weathering techniques for my model kits. I've been getting back into model building and I recently finished a simple Revell F-15 Eagle kit that I picked up on a whim during a trip to the hobby store in late April.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I also started working on a diorama featuring a 1/16 scale German Tiger I tank, and I'm trying to get the terrain to look as realistic as possible.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I recently finished a Tamiya 1/48 scale Spitfire Mk.V and had to learn some new techniques, but I'm still not entirely happy with the results.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0032",
+    "conversation0040",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0032",
+    "conversation0040",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 4,
+    "scene": 7,
+    "recent": 0,
+    "chars": 185673
+  },
+  "answer_sha256": "522053219241ccf40a413d61a7e418ec5ea494dff6bf1982c81e2888d5e1ea26",
+  "tools_sha256": "ce73fa89abf2d9ee8bee76c6e261e89d6e4e6d7a337dc55f41a9445201475d05",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-072/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-072/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-072/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-072/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-072/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d9e89257b80a879f149923ed397bc108fc6978fdddefcb195a39b8e83864ae76",
+    "tools.jsonl": "ce73fa89abf2d9ee8bee76c6e261e89d6e4e6d7a337dc55f41a9445201475d05",
+    "answer.json": "522053219241ccf40a413d61a7e418ec5ea494dff6bf1982c81e2888d5e1ea26",
+    "question.json": "0657beb0ba58ac74223082c2092fbfce0325f9b2167510b89de299908bd922da",
+    "home/out/memories/memory_store.db": "c3fbdbaa474a64fcddb7ecfafd05785bdeffd35d76be4a238131c56da0a94cb1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

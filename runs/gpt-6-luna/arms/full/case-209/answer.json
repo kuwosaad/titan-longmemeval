@@ -1,0 +1,17 @@
+{
+  "answer": "At the exact 2023-05-30 22:26 reference time, the percentage is undetermined from the available evidence. The figures imply 20% (20 of 100), but the 100-position total was recorded at 17:22 UTC, or 22:52 in Asia/Kolkata—after the reference time.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "exact_quote": "I recently attended a workshop on gender equality and was impressed to learn that women occupy 20 of the leadership positions in our company."
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0000",
+      "exact_quote": "By the way, I was thinking about our leadership team and I realized that we have a total of 100 leadership positions across the company."
+    }
+  ],
+  "uncertainty": "The reference time has no stated timezone. If it is UTC, the 100-position count predates it and the answer is 20%; if it is Asia/Kolkata local time, that count postdates it.",
+  "tool_failure_status": "none"
+}

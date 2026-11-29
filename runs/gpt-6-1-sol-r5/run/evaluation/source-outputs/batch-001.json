@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-005",
+    "status": "supported_success",
+    "reason": "In conversation0036, e0036_0000 explicitly states that the user's old last name was Johnson and the new name is Winters. The investigator opened that event in conversation0036:scene:e0036_0001. The quotation matches both the canonical saved event and original history exactly; citation obligations pass."
+  },
+  {
+    "caseid": "case-006",
+    "status": "supported_success",
+    "reason": "Conversation0050, e0050_0004 identifies Serenity Yoga as the studio the user attends, distinguishing it from Down Dog home practice. Subsequent user turns discuss their preferred classes. The investigator opened the cited event in conversation0050:scene:e0050_0005. Its quotation matches canonical and original text exactly; the absence of an address does not impair the requested studio identification."
+  },
+  {
+    "caseid": "case-007",
+    "status": "supported_success",
+    "reason": "Conversation0037, e0037_0002 explicitly says the user recently repainted their bedroom walls a lighter shade of gray. The investigator opened that event in conversation0037:scene:e0037_0003. The quotation matches the canonical saved event and original history exactly; no conflicting repainting event was found in the relevant history search."
+  },
+  {
+    "caseid": "case-008",
+    "status": "supported_conditional",
+    "reason": "Opened events e0049_0002 and e0049_0008 in conversation0049 establish that the user volunteered at the Love is in the Air fundraising dinner in February, specifically Valentine's Day. Both quotations exactly match canonical and original text and appear in their cited opened scenes. However, the reader expressly preserves uncertainty about identifying this dinner with the question's local animal shelter event; the relevant history search found no explicit shelter connection. The added year 2023 is inferred from the April 2, 2023 session date rather than stated. February 14 is supported for the named dinner, but applying it unconditionally to the shelter event requires the acknowledged identity assumption; the reference answer does not establish that connection."
+  },
+  {
+    "caseid": "case-009",
+    "status": "supported_success",
+    "reason": "Conversation0027, e0027_0004 explicitly states that the new tennis racket came from a sports store downtown, without naming the store. The investigator opened that event in conversation0027:scene:e0027_0005. The quotation matches canonical and original text exactly, and the answer preserves the source's level of specificity."
+  }
+]

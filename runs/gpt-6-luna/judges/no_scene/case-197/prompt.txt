@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. 
+
+Question: What is the total cost of the car cover and detailing spray I purchased?
+
+Correct Answer: $140
+
+Model Response: The total is $140 ($120 for the car cover + $20 for the detailing spray).
+
+Uncertainty: The $20 quote is for a previously purchased Amazon spray; in the same passage, the user is considering getting another spray. The total assumes the question refers to that previously purchased spray. Scene opening was not exposed, so this relies on native source passages returned by search.
+
+Is the model response correct? Answer yes or no only.

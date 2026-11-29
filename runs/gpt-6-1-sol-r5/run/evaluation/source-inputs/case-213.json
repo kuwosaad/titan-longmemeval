@@ -1,0 +1,72 @@
+{
+  "caseid": "case-213",
+  "question_id": "c18a7dc8",
+  "question_type": "multi-session",
+  "question": "How many years older am I than when I graduated from college?",
+  "answer": "You are 7 years older: 32 now minus 25 when you graduated.",
+  "uncertainty": "Uses your stated age of 32 on May 25, 2023; no birthday date is established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0009",
+      "event_id": "e0026_0008",
+      "quote": "As a 32-year-old Digital Marketing Specialist at TechSavvy Inc.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I have a Bachelor's degree in Business Administration with a concentration in Marketing from the University of California, Berkeley, which I completed at the age of 25.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0026",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0026",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 25121
+  },
+  "answer_sha256": "48af32dcc9d06681f3d0aba5e66cf94342ad8f378f475be2d58ae732eed9ed71",
+  "tools_sha256": "40c233a57d55e36824f99c43d819c8f0a7b77bfbb79bfb83d92e3df0b05aee34",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-213/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-213/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-213/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-213/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-213/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "df19e1f6cf0af651b71af17b53ef0755f9010e0e80d2dc135bdcde9e5ca26a31",
+    "tools.jsonl": "40c233a57d55e36824f99c43d819c8f0a7b77bfbb79bfb83d92e3df0b05aee34",
+    "answer.json": "48af32dcc9d06681f3d0aba5e66cf94342ad8f378f475be2d58ae732eed9ed71",
+    "question.json": "77e5079628df2f81abe8a25e86b8651a28ad26a87d89e0c747f9becafd7c1fed",
+    "home/out/memories/memory_store.db": "2c57a1b6349534e49e6f5f653dc733114a1efc4dab8fc5748324923222b54f6c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

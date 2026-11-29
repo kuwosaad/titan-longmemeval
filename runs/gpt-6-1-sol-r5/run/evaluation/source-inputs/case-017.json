@@ -1,0 +1,58 @@
+{
+  "caseid": "case-017",
+  "question_id": "ad7109d1",
+  "question_type": "single-session-user",
+  "question": "What speed is my new internet plan?",
+  "answer": "Your new internet plan is 500 Mbps.",
+  "uncertainty": "None; the speed is explicitly stated in your original message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "500 Mbps",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "quote": "I upgraded to 500 Mbps about three weeks ago, and it's made a huge difference.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12376
+  },
+  "answer_sha256": "298413fba19b7fb47591b705f94312f55a561ced31557edf7118ec838dea290b",
+  "tools_sha256": "67578844fa211e3830415453a057d8cb71dba0e906ac201d42500ce4b9375d7b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-017/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-017/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-017/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-017/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-017/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2ea662eecf501ff677dc3802be0caafe2cd76ddd211bfe7bcf63d149402958c6",
+    "tools.jsonl": "67578844fa211e3830415453a057d8cb71dba0e906ac201d42500ce4b9375d7b",
+    "answer.json": "298413fba19b7fb47591b705f94312f55a561ced31557edf7118ec838dea290b",
+    "question.json": "ecefca4f81a906c82217f9d5106fc2d778415c3450050260f87e5bd8db37b17e",
+    "home/out/memories/memory_store.db": "d65b82b16ce9c0e1cc8468284b7493d55b11608e5ff1763a29ad0a0423157d0d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

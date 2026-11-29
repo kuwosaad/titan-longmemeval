@@ -1,0 +1,72 @@
+{
+  "caseid": "case-105",
+  "question_id": "60bf93ed",
+  "question_type": "multi-session",
+  "question": "How many days did it take for my laptop backpack to arrive after I bought it?",
+  "answer": "It took 5 days: you bought the laptop backpack on January 15 and it arrived on January 20.",
+  "uncertainty": "None material; both dates were explicitly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5 days. 6 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "I bought it from Amazon on 1/15.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "It arrived on 1/20 and has been a lifesaver for carrying my work laptop back and forth.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0018"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0018"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13078
+  },
+  "answer_sha256": "57699aa9cd3d8ab7d516d157f31e4e02be54782e4e3a5eb9b410daf4005c82eb",
+  "tools_sha256": "3a337b0d371d310bca8c1c73763d782ba1270bdb70a92dfe5528d5f5c6cfb66d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-105/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-105/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-105/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-105/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-105/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3c7265b48506b1c1f5a74e7080a8b1c99f776237c1b4f553bb5566d9fe1ac11f",
+    "tools.jsonl": "3a337b0d371d310bca8c1c73763d782ba1270bdb70a92dfe5528d5f5c6cfb66d",
+    "answer.json": "57699aa9cd3d8ab7d516d157f31e4e02be54782e4e3a5eb9b410daf4005c82eb",
+    "question.json": "0e5f0721590180fb233e5cce6d61dc2c626e99d97a2912d810d55ce3bd328288",
+    "home/out/memories/memory_store.db": "9c5747cd207c91c7ebdd992426d37c791b0dfe6d1ca29624578f78b60799e4e3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

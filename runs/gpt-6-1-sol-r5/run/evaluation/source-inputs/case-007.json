@@ -1,0 +1,58 @@
+{
+  "caseid": "case-007",
+  "question_id": "6f9b354f",
+  "question_type": "single-session-user",
+  "question": "What color did I repaint my bedroom walls?",
+  "answer": "A lighter shade of gray.",
+  "uncertainty": "None; directly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a lighter shade of gray",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0003",
+      "event_id": "e0037_0002",
+      "quote": "I've been doing some redecorating and recently repainted my bedroom walls a lighter shade of gray",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10274
+  },
+  "answer_sha256": "b207fd8c9c4ae81a7bb7571398fe0a6a219a5d6fde1a6040e3509a7fe6edcf10",
+  "tools_sha256": "f0f347eb113eb54318f17a3d1dc105f9fbaa653b61e0ebff9c73bc64c25ca4b5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-007/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-007/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-007/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-007/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-007/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8a626940161b3f84d05ad0451410a4a0940d2580d741c4ef8e726c493b0fa26d",
+    "tools.jsonl": "f0f347eb113eb54318f17a3d1dc105f9fbaa653b61e0ebff9c73bc64c25ca4b5",
+    "answer.json": "b207fd8c9c4ae81a7bb7571398fe0a6a219a5d6fde1a6040e3509a7fe6edcf10",
+    "question.json": "140c32be709b884cf56d8322b7d5623ae6896ce9451fb11c2c2cd3d4b31ccc02",
+    "home/out/memories/memory_store.db": "d4d037197a3a817ad103a5b0b4f4ba3b782d3e8bbf4554fa810145716ca0df1a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-279",
+  "question_id": "gpt4_a2d1d1f6",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I harvest my first batch of fresh herbs from the herb garden kit?",
+  "answer": "3 days ago, on April 15, 2023.",
+  "uncertainty": "None material; calculated by calendar date from the April 15 source timestamp to the April 18 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3 days ago. 4 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I just harvested my first batch of fresh herbs from the herb garden kit today and I want to use them up!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10891
+  },
+  "answer_sha256": "79722eac506ccbc4267bb48bb410b88d2fc35dae16f2150d1ad99f8ccf3df3a4",
+  "tools_sha256": "253af9372fa333d4359d462f213041d01f6fe56cbc50e619c47980194b5e5d8a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-279/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-279/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-279/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-279/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-279/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "340a6d9e999ba0a98662c5e7927c39c66585eb9eabfca5368bd8013a596129f0",
+    "tools.jsonl": "253af9372fa333d4359d462f213041d01f6fe56cbc50e619c47980194b5e5d8a",
+    "answer.json": "79722eac506ccbc4267bb48bb410b88d2fc35dae16f2150d1ad99f8ccf3df3a4",
+    "question.json": "d75caee5c0f04d5db4bb61835536896a30f4c09c391b72949a6c610f4c8c09d9",
+    "home/out/memories/memory_store.db": "1fea47110a3a511f5b1832de42b81838c704dc68449bc9621088d40154974303"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

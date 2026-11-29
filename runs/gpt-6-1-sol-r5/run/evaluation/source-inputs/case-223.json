@@ -1,0 +1,72 @@
+{
+  "caseid": "case-223",
+  "question_id": "87f22b4a",
+  "question_type": "multi-session",
+  "question": "How much have I made from selling eggs this month?",
+  "answer": "You've made $120 in egg-sale revenue this month, based on 40 dozen eggs sold × $3 per dozen.",
+  "uncertainty": "The quantity was reported May 22; $120 assumes all 40 dozen sold at the stated $3 rate. Additional sales after that report are not established. This is revenue before expenses.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$120",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "I've had a great month for egg production - I've sold a total of 40 dozen eggs so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been selling the eggs to my neighbor for $3 a dozen.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 31281
+  },
+  "answer_sha256": "64161d106e9db702fdf58abef1b0b365ea505824f33786ac02c6120dd3d568a5",
+  "tools_sha256": "aaee780f7cb1885993b8cc8726c614495e0cfed6207957bc7acc51b2b85e8ddb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-223/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-223/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-223/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-223/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-223/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5fd7f3435f5eb274f5b3c2c1808108fe2027c32b76bd0ab93dccd1e3d0cf0072",
+    "tools.jsonl": "aaee780f7cb1885993b8cc8726c614495e0cfed6207957bc7acc51b2b85e8ddb",
+    "answer.json": "64161d106e9db702fdf58abef1b0b365ea505824f33786ac02c6120dd3d568a5",
+    "question.json": "66e05c5385b8fe414325e856e181032163557429271bb3e8225aa380884934e7",
+    "home/out/memories/memory_store.db": "762139e46c8ebba25966b5da92b62be918512943aea60a16463d01be421773c5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

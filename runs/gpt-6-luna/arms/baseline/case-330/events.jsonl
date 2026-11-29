@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37a-05a1-7cd2-8399-56a430cc2022"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5215b19fa8fb9-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5216298b98f94-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5216c4e08fc4c-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5217b9fea8fa4-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521951b358f9b-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"About two weeks.\",\n  \"uncertainty\": \"This is approximate: you said you joined three weeks earlier and attended the meetup last week.\",\n  \"citations\": [\n    \"2023-05-28T21:28:00+00:00 — “I recently joined a Facebook group called ‘Book Lovers Unite’ three weeks ago.”\",\n    \"2023-05-28T03:59:00+00:00 — “I attended a meetup organized by Book Lovers Unite last week.”\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130421,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":967,"reasoning_output_tokens":839}}

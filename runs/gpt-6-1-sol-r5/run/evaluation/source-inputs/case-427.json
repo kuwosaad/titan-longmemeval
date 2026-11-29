@@ -1,0 +1,72 @@
+{
+  "caseid": "case-427",
+  "question_id": "9bbe84a2",
+  "question_type": "knowledge-update",
+  "question": "What was my previous goal for my Apex Legends level before I updated my goal?",
+  "answer": "Your previous goal was to reach level 100 in Apex Legends before the end of the year. You later updated it to level 150.",
+  "uncertainty": "None material; both goals are directly stated in user source events.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "level 100",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I've been playing a lot of Apex lately and I'm determined to reach level 100 before the end of the year.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0005",
+      "event_id": "e0014_0004",
+      "quote": "But, I'm still aiming to hit level 150 eventually, it's just not the main focus this weekend.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0014"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0014"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15846
+  },
+  "answer_sha256": "e68495053952d6938f6488ca98539533acedc5be3c7e4d9ff669d813582d7fe1",
+  "tools_sha256": "e4b3bd77f255b438efb43e20c61b99169b991ee694744847d350ff68afe01f90",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-427/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-427/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-427/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-427/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-427/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e1518ddcda7eb50a1678e66254b2d8cbd317b285cc9c3737d94163beb7927f59",
+    "tools.jsonl": "e4b3bd77f255b438efb43e20c61b99169b991ee694744847d350ff68afe01f90",
+    "answer.json": "e68495053952d6938f6488ca98539533acedc5be3c7e4d9ff669d813582d7fe1",
+    "question.json": "7409551b3c633614326178e69d2181b8a863d8cb01b1dfd2081d35a5051a2382",
+    "home/out/memories/memory_store.db": "ed48013656f0597994594b1039dd8b9cb1a0e4b483473ab04987626cc3a28368"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

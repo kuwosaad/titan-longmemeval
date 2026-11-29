@@ -1,0 +1,60 @@
+{
+  "caseid": "case-385",
+  "question_id": "2698e78f",
+  "question_type": "knowledge-update",
+  "question": "How often do I see my therapist, Dr. Smith?",
+  "answer": "You see Dr. Smith once a week, according to your latest statement on November 3, 2023.",
+  "uncertainty": "An earlier April statement said every two weeks; the newer November statement supersedes it.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "every week",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0005",
+      "event_id": "e0038_0004",
+      "quote": "I see Dr. Smith every week, and she's been helping me work on this stuff.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 31538
+  },
+  "answer_sha256": "8a2d10038e8349877466c4b92b54e44351c864f71a2b7f39d7f9ae464ae38efb",
+  "tools_sha256": "65b705ce9378643bfc52f520fd76c4145c523c4a75c7c19e2509e820f936fc93",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-385/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-385/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-385/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-385/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-385/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "886677bae3b8f62c41ea683273e42d292555a1877f104c4fd9b465c70bd940af",
+    "tools.jsonl": "65b705ce9378643bfc52f520fd76c4145c523c4a75c7c19e2509e820f936fc93",
+    "answer.json": "8a2d10038e8349877466c4b92b54e44351c864f71a2b7f39d7f9ae464ae38efb",
+    "question.json": "5c50a3c36a4ac22f7b42e64006f313480d00c3fb0cd696c8270337fd8570018a",
+    "home/out/memories/memory_store.db": "d88baf146647070718a234847b6cfaca26df171ee43d22efd6498b4cf5cd7af6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

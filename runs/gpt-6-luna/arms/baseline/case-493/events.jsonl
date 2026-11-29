@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-47a9-7521-8501-236c508b8217"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5269e48418faa-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526a6af1e8fa7-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526b15b808fb2-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526c1edbb97f7-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b526dc4e03bf12-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Pennsylvania.\",\n  \"uncertainty\": null,\n  \"citations\": [\"2023-05-21T03:02:00+00:00: The assistant named Pennsylvania as the example and described groundwater monitoring at nearby wells before drilling and for a period after drilling is complete.\"],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":128302,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":249,"reasoning_output_tokens":168}}

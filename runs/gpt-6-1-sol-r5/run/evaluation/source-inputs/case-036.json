@@ -1,0 +1,58 @@
+{
+  "caseid": "case-036",
+  "question_id": "3f1e9474",
+  "question_type": "single-session-user",
+  "question": "Who did I have a conversation with about destiny?",
+  "answer": "You had the conversation with your friend Sarah.",
+  "uncertainty": "None material; Sarah is directly named in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Sarah",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "By the way, I was just talking to my friend Sarah recently and she was saying how everything happens for a reason, which got me thinking about my own beliefs on destiny.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0011"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 14067
+  },
+  "answer_sha256": "8cb3ded90af27fbf7a5d10c3b6b37571d7e6d1869b597a44acf785abb37f74c5",
+  "tools_sha256": "6694f8793b511126d09d20e11f7c42864f087cf5665d64bba4c713191bd93f45",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-036/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-036/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-036/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-036/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-036/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d2f56babaaefaa368b2f79cc29df100ad60c6cf345c18a7c51fe241bf6579611",
+    "tools.jsonl": "6694f8793b511126d09d20e11f7c42864f087cf5665d64bba4c713191bd93f45",
+    "answer.json": "8cb3ded90af27fbf7a5d10c3b6b37571d7e6d1869b597a44acf785abb37f74c5",
+    "question.json": "e938275079e0aabb3682c768923df29eace5fb56bd869d774dc23ddd6159d6fe",
+    "home/out/memories/memory_store.db": "5094f42cbadeab19bc5b38ac81fe0bd972b11aad4ff7b61cee448d55ac7aeca5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

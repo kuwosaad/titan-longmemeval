@@ -1,0 +1,72 @@
+{
+  "caseid": "case-420",
+  "question_id": "69fee5aa",
+  "question_type": "knowledge-update",
+  "question": "How many pre-1920 American coins do I have in my collection?",
+  "answer": "38 pre-1920 American coins: the 37 counted on May 27, plus the 1915-S Barber quarter added on May 29.",
+  "uncertainty": "38 is inferred from the stated total and subsequent addition; no further relevant updates were found before the June 9 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "38",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0009",
+      "event_id": "e0012_0008",
+      "quote": "By the way, I was thinking of organizing my pre-1920 American coins by denomination and mint mark. I have a total of 37 coins in that collection, and I think it would be cool to see them all displayed together.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I just added a new coin to my collection of pre-1920 American coins - a 1915-S Barber quarter.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0012",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 53917
+  },
+  "answer_sha256": "7b83bd82b6c94ea1f3d3386f59b7b67264b1065539b96115c19d134446ad1be5",
+  "tools_sha256": "47d87637c164c6cf6571e569ae824b9a10a5d6706b5f1921443d1c95fc4cc42a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-420/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-420/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-420/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-420/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-420/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e6e0da855931baa640fb15d548c7d7fc881a8e9294e1b64373cae098b67cfa0c",
+    "tools.jsonl": "47d87637c164c6cf6571e569ae824b9a10a5d6706b5f1921443d1c95fc4cc42a",
+    "answer.json": "7b83bd82b6c94ea1f3d3386f59b7b67264b1065539b96115c19d134446ad1be5",
+    "question.json": "f80996ff306f4f3d0fc9758efdc959b8849d8a2496277489e712b68498b21bd9",
+    "home/out/memories/memory_store.db": "c8b7f1b959eb3458fa724557cd3bc7dad5baf5faa790863558d3a2e641fe9484"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

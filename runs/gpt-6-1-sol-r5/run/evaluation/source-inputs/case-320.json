@@ -1,0 +1,72 @@
+{
+  "caseid": "case-320",
+  "question_id": "gpt4_70e84552",
+  "question_type": "temporal-reasoning",
+  "question": "Which task did I complete first, fixing the fence or trimming the goats' hooves?",
+  "answer": "You fixed the fence first, about one week before trimming the goats' hooves: the fence was fixed three weeks ago, and the hoof trimming was completed two weeks ago.",
+  "uncertainty": "Low. Both reports were recorded on May 25, 2023. The fence report was recorded after the reference time that day, but explicitly describes a task completed three weeks earlier. Exact completion dates are approximate.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Fixing the fence",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I just fixed that broken fence on the east side of my property three weeks ago, where my goats like to graze, and it's been a huge relief to have them safe and secure.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I've been doing a great job of keeping up with the goat's hoove trimming, I did it two weeks ago and it was a success, no mess at all!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15889
+  },
+  "answer_sha256": "8d9cc929fb3a777c6bec073db3436ca3cb0a9ff3e28f1075b5dc93dd35cab57c",
+  "tools_sha256": "b4c3928ed830f0699e9deaea1ca6e53187d2f57e631d69b25445c3748a479492",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-320/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-320/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-320/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-320/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-320/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c0d171591c3759cae6254774ea1d4872875b825349d442ab5d636b09b8a4f1c5",
+    "tools.jsonl": "b4c3928ed830f0699e9deaea1ca6e53187d2f57e631d69b25445c3748a479492",
+    "answer.json": "8d9cc929fb3a777c6bec073db3436ca3cb0a9ff3e28f1075b5dc93dd35cab57c",
+    "question.json": "dc157fe3af3f350f96199dfdde14edd7c0b2c9ac28c0716947c38ad169501c50",
+    "home/out/memories/memory_store.db": "6078da2612fc549237ab7c2d9a8ceaf9dfdbc93b3133c3643886b3cc01d9b032"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

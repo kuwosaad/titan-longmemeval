@@ -1,0 +1,58 @@
+{
+  "caseid": "case-463",
+  "question_id": "8464fc84",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning to visit the Vatican again and I was wondering if you could remind me of the name of that famous deli near the Vatican that serves the best cured meats and cheeses?",
+  "answer": "The deli was Roscioli.",
+  "uncertainty": "The name is confirmed by the earlier recommendation; its location and quality were not independently verified.",
+  "tool_failure_status": "none",
+  "gold_answer": "Roscioli",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0005",
+      "event_id": "e0026_0005",
+      "quote": "There's also Roscioli, a famous deli that serves the best cured meats, cheeses, and traditional Roman cuisine.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0026"
+  ],
+  "gold_original_sessions": [
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7078
+  },
+  "answer_sha256": "f3f498e27b3917515d2c960c2b462f6fff22dff4a50ab56a893a41c6f6a53abe",
+  "tools_sha256": "08edb42704e5e0415727d29f9f251f62b6bf86f82514ade623488f9996a0e35c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-463/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-463/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-463/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-463/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-463/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1b03d00741c9bb8cafa411074f650db9889b0674efef973985f7955f7a81ffaa",
+    "tools.jsonl": "08edb42704e5e0415727d29f9f251f62b6bf86f82514ade623488f9996a0e35c",
+    "answer.json": "f3f498e27b3917515d2c960c2b462f6fff22dff4a50ab56a893a41c6f6a53abe",
+    "question.json": "1b25231b33efd618b6695078296cc4c005c43b37346f6c37643b4b25c3a9327d",
+    "home/out/memories/memory_store.db": "779bbc0be95ee981b4068b528d1c72ffed73617e58b45f057d83d1c97b1dd8dc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

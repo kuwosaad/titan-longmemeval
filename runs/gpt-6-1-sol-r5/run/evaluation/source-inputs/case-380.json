@@ -1,0 +1,59 @@
+{
+  "caseid": "case-380",
+  "question_id": "4d6b87c8",
+  "question_type": "knowledge-update",
+  "question": "How many titles are currently on my to-watch list?",
+  "answer": "25 titles, based on your latest explicit count.",
+  "uncertainty": "The count was explicitly reported on May 22, 2023; no later explicit count was found before the June 3 reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "25",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0011",
+      "event_id": "e0047_0010",
+      "quote": "I've got 25 titles on it right now, and it's getting a bit hard to keep track of.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0017",
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 47731
+  },
+  "answer_sha256": "8169c5ffdcd0aea0f7350e4255893492b99d764126aeb5a84e8f5231e8acfa93",
+  "tools_sha256": "dd8dd702a7446a0f21425a7dc644438fb076fe1d060446ffc9b7957fa0711a3b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-380/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-380/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-380/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-380/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-380/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "43a7cbe9f2082b2ac78862340a4779bf8c7c7f8e0498853c1d4dd3429803ac36",
+    "tools.jsonl": "dd8dd702a7446a0f21425a7dc644438fb076fe1d060446ffc9b7957fa0711a3b",
+    "answer.json": "8169c5ffdcd0aea0f7350e4255893492b99d764126aeb5a84e8f5231e8acfa93",
+    "question.json": "7749d4c1acde466a6a78f2db72984057c0cf1df92d33c204efe956002616868c",
+    "home/out/memories/memory_store.db": "f9e7c01f733dc0c0882eae8b67d69aa33a3591d196e329ce6941c1ceb71cd856"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

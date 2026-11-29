@@ -1,0 +1,59 @@
+{
+  "caseid": "case-299",
+  "question_id": "eac54add",
+  "question_type": "temporal-reasoning",
+  "question": "What was the significant buisiness milestone I mentioned four weeks ago?",
+  "answer": "You signed a contract with your first freelance client, which you mentioned on March 1, 2023—about four weeks before March 28.",
+  "uncertainty": "Low. The source is dated March 1, 27 days before the reference date, fitting approximately four weeks ago.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I signed a contract with my first client.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 27293
+  },
+  "answer_sha256": "2b4a88b5e94ec84857c4e04fb8b32a6a12168fbc5bc5ffe17730ac80310b6d1c",
+  "tools_sha256": "dc8371997fc60d5671e65c3153f7cf2b46145ec4f52554be69347128a5b21adf",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-299/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-299/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-299/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-299/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-299/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "25ba5daca7e80d1bc734fcfbd35e8170655c79d5c2a20a6dffc8c7b41b322608",
+    "tools.jsonl": "dc8371997fc60d5671e65c3153f7cf2b46145ec4f52554be69347128a5b21adf",
+    "answer.json": "2b4a88b5e94ec84857c4e04fb8b32a6a12168fbc5bc5ffe17730ac80310b6d1c",
+    "question.json": "e032a797c9009c97a2dca0a9280dcdeb80e4a3f6523f0c4decc08198e0408d4c",
+    "home/out/memories/memory_store.db": "8003a6a1bf978c6b280c165375ae985f118860e9111cdbe4083c01c54fca3390"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

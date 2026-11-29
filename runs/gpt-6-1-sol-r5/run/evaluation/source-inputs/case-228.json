@@ -1,0 +1,60 @@
+{
+  "caseid": "case-228",
+  "question_id": "6456829e_abs",
+  "question_type": "multi-session",
+  "question": "How many plants did I initially plant for tomatoes and chili peppers?",
+  "answer": "You initially planted 5 tomato plants. The initial number of chili pepper plants is unknown from the available evidence.",
+  "uncertainty": "The tomato count is directly confirmed. Searches for chili peppers, chilli, pepper planting, and related garden conversations did not establish a chili pepper plant count; no combined total can be verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned planting 5 plants for tomatoes but you did not mention chili peppers.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0011",
+      "event_id": "e0014_0010",
+      "quote": "I planted 5 tomato plants initially, and they've been producing like crazy.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 92961
+  },
+  "answer_sha256": "8d6d02c8206f6df1e70ce21c8ef26e77f5d6be3b39575914c487b0859a9070b2",
+  "tools_sha256": "3d093aae8b06b3693d168a0f669d7f2c42bf821ee88a9132f2306d8761129289",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-228/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-228/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-228/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-228/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-228/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cc1db202d2b359bf960d5f08ef7bac09f9ebc713c0deaa9aea2ef8cf0e89cec4",
+    "tools.jsonl": "3d093aae8b06b3693d168a0f669d7f2c42bf821ee88a9132f2306d8761129289",
+    "answer.json": "8d6d02c8206f6df1e70ce21c8ef26e77f5d6be3b39575914c487b0859a9070b2",
+    "question.json": "3f73bc1daf4129ca3f7b876127212d5d40f1d1485bb270bb987b5bbed30437e6",
+    "home/out/memories/memory_store.db": "48bbbb3c7b89e04dbb0c5bd92718d2b886dde2c0a9009c5953ded1feabccb570"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

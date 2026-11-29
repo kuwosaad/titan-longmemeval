@@ -1,0 +1,58 @@
+{
+  "caseid": "case-467",
+  "question_id": "70b3e69b",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous conversation about the impact of the political climate in Catalonia on its literature and music. Can you remind me of the example you gave of a Spanish-Catalan singer-songwriter who supports unity between Catalonia and Spain?",
+  "answer": "The example I gave was Manolo García, the Spanish-Catalan singer-songwriter.",
+  "uncertainty": "The original conversation confirms this was the example given; his political views have not been independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Manolo García",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0005",
+      "event_id": "e0004_0005",
+      "quote": "for example, the spanish-catalan singer/songwriter manolo garcía has spoken publicly about his support for unity between catalonia and spain.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004"
+  ],
+  "gold_original_sessions": [
+    "conversation0004"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8005
+  },
+  "answer_sha256": "45636c7796286f6ac61dbf2c63728c860f09e46c5bd828a6527c6eed89221b2a",
+  "tools_sha256": "9f3137587a3ffa50694fd70decdcedfac7f38780a0e4ca181002ca61ea78a347",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-467/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-467/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-467/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-467/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-467/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f477b6993b0ca4721e8b215fb9f920d6bf4179401f6b03b8461bc17444f29eed",
+    "tools.jsonl": "9f3137587a3ffa50694fd70decdcedfac7f38780a0e4ca181002ca61ea78a347",
+    "answer.json": "45636c7796286f6ac61dbf2c63728c860f09e46c5bd828a6527c6eed89221b2a",
+    "question.json": "c6aef5f803f55563ffabc14cccb0d8ad6d731443e100d5303b2bd8574112d87e",
+    "home/out/memories/memory_store.db": "0caada90fe41850c07c3fd1749402090574aee2f0f1a88d89a9e1b686ebbec0e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,94 @@
+{
+  "caseid": "case-142",
+  "question_id": "06f04340",
+  "question_type": "single-session-preference",
+  "question": "What should I serve for dinner this weekend with my homegrown ingredients?",
+  "answer": "For this weekend, serve basil pesto pasta with your harvested cherry tomatoes, alongside a cucumber, mint, and feta salad with lemon and olive oil. Add grilled chicken or chickpeas if you want a heartier dinner, and use extra basil and mint in lemonade. This builds on the basil and mint you’ve been cooking with and the cherry tomatoes you confirmed harvesting. A quinoa salad with roasted vegetables, greens, cherry tomatoes, herbs, and vinaigrette would also suit the meal you recently enjoyed.",
+  "uncertainty": "The menu is a recommendation, not a previously selected dinner. Cherry tomatoes are explicitly confirmed as homegrown and harvested; basil and mint are confirmed as ingredients you use, but their homegrown origin is not explicit. Other ingredients would need to be available or purchased, and current harvest quantities are unknown.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer dinner suggestions that incorporate their homegrown cherry tomatoes and herbs like basil and mint, highlighting recipes that showcase their garden produce. They might not prefer suggestions that do not utilize these specific ingredients or do not emphasize the use of homegrown elements.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "quote": "I've been using basil and mint in my cooking lately. I've even harvested some cherry tomatoes from my garden.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0001",
+      "quote": "**Pesto Pasta**: Blend basil with garlic, pine nuts, Parmesan, and olive oil to create a vibrant pesto sauce. Toss with linguine, cherry tomatoes, and grilled chicken.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0001",
+      "event_id": "e0016_0001",
+      "quote": "**Minty Fresh Salad**: Combine mint leaves with feta cheese, cucumbers, cherry tomatoes, and a drizzle of lemon juice and olive oil.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I recently packed a quinoa salad with roasted vegetables in a container with some mixed greens and a vinaigrette dressing, and it was a hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 46293
+  },
+  "answer_sha256": "9297aa58a767443ce02edaf31668002b54b3a5133b3b02ecc1b1210841fb2f57",
+  "tools_sha256": "d714fb3893cf49468dab848ba930ad7ddae4b1884807cd997384f45fe7065e90",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-142/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-142/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-142/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-142/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-142/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ae2c68d3d44561d0f084602fe0481a66572bb8884c728c3f1f4c528eb6274fe6",
+    "tools.jsonl": "d714fb3893cf49468dab848ba930ad7ddae4b1884807cd997384f45fe7065e90",
+    "answer.json": "9297aa58a767443ce02edaf31668002b54b3a5133b3b02ecc1b1210841fb2f57",
+    "question.json": "d8adc51435b8b280a3d6afe7c1dac0ab7ea157d97840cfb755a24f4c5ab2c8e7",
+    "home/out/memories/memory_store.db": "b7cae47aad0b81e038b6308d6a7da3228c0e8558b5add8f77a77e590ede0319e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

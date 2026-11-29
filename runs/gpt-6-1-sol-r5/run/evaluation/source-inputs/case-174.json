@@ -1,0 +1,72 @@
+{
+  "caseid": "case-174",
+  "question_id": "f35224e0",
+  "question_type": "multi-session",
+  "question": "What is the total number of episodes I've listened to from 'How I Built This' and 'My Favorite Murder'?",
+  "answer": "Approximately 27 episodes total: around 15 of 'How I Built This' plus 12 of 'My Favorite Murder'.",
+  "uncertainty": "The total is approximate because 'How I Built This' was reported as around 15 episodes. The My Favorite Murder count assumes listening sequentially through episode 12. No later listening-progress update was found through the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "27",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0003",
+      "event_id": "e0045_0002",
+      "quote": "Are there any podcasts on this list that are more focused on the stories behind the companies, similar to \"How I Built This\"? I've finished around 15 episodes so far",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I just finished episode 12 of the \"My Favorite Murder\" podcast, and I try to listen to at least one episode a week.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0032",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0032",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 32183
+  },
+  "answer_sha256": "f30270f5f593d5a39f73649f3b8b0fe455ef8513ae56fbff74a7d2c1c893d584",
+  "tools_sha256": "1b3c3a2e4b91bfc38a7425af8f26ab05d2040d5e9781cc70a26eb783e4ab30c1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-174/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-174/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-174/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-174/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-174/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cb5bb7079908363d444925edfff24f41c2d90e10c781ddd69484d9ccd110e7e9",
+    "tools.jsonl": "1b3c3a2e4b91bfc38a7425af8f26ab05d2040d5e9781cc70a26eb783e4ab30c1",
+    "answer.json": "f30270f5f593d5a39f73649f3b8b0fe455ef8513ae56fbff74a7d2c1c893d584",
+    "question.json": "7fc3118cc7fb7185a514c3ebf4cf1e7c5af730233484fc936b9a0cfe2c2f29b1",
+    "home/out/memories/memory_store.db": "7ffe0d2501aefef1a54d90ee67947713d521460fd1db50dc2b4b5ee019421bd5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which airline did I fly with the most in March and April?
+
+Correct Answer: United Airlines
+
+Model Response: United Airlines, based on the documented flight segments: the March Chicago trip had two flights each way (four total).
+
+Uncertainty: The records also mention a March Southwest trip and an April American Airlines trip, but don't specify their return-flight segments or airlines. United leads among the explicitly described segments; a complete round-trip count could change the comparison.
+
+Is the model response correct? Answer yes or no only.

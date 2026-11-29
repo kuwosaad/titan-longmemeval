@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-190",
+    "status": "supported_success",
+    "reason": "Opened events e0022_0000 and e0045_0000 establish Lola's $50 vet consultation and $25 three-month flea/tick medication supply. The total is $75; original history repeats the $50 charge without correction. Both quotations match the canonical saved events, original history, and specifically opened events."
+  },
+  {
+    "caseid": "case-191",
+    "status": "supported_success",
+    "reason": "Opened e0034_0002 gives the initial $2,500 Sakura trip quote; opened e0001_0010 gives the corrected $2,800 total. The difference is $300. Although the initial quote is recalled in a later-dated session, its explicit 'initially' wording establishes the price sequence. The reader appropriately distinguishes the required increase from proof of actual payment. Both quotations match original, canonical saved, and opened events."
+  },
+  {
+    "caseid": "case-192",
+    "status": "supported_conditional",
+    "reason": "Opened e0020_0000 establishes three fajita meals but explicitly identifies only the final one as lunch; opened e0029_0002 establishes five lentil-soup lunches. Thus 3 + 5 = 8 meals is supported, but eight lunches depends on the reader's expressly retained assumption that all fajita meals were lunches. Relevant history supplies no clarification of the first two meals. The reference's eight-meal answer does not resolve this lunch-specific gap. Both quotations pass original, canonical saved, and opened-event checks."
+  },
+  {
+    "caseid": "case-193",
+    "status": "supported_conditional",
+    "reason": "Opened e0036_0000 records $60 spent on coworker mugs, while opened e0045_0000 records five holiday-season mugs. Dividing gives $12 on average if these describe the same purchase, as the reader explicitly qualifies. That identity is not firmly established: original e0036_0004 places the $60 expenditure within the preceding three months, while e0045_0000 describes a holiday-season gift. Individual mug prices are not stated. The reference's unconditional $12 exceeds this conditional support. Both supplied quotations match original, canonical saved, and specifically opened events."
+  },
+  {
+    "caseid": "case-194",
+    "status": "supported_success",
+    "reason": "Opened e0008_0000 identifies the thesis-poster presentation as occurring at the user's first research conference; opened e0012_0000 identifies Harvard University as the location of that first research conference. The shared distinctive event supports Harvard through the cross-session inference acknowledged by the reader. Both quotations match the original history, canonical saved events, and specifically opened events."
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-038",
+  "question_id": "577d4d32",
+  "question_type": "single-session-user",
+  "question": "What time do I stop checking work emails and messages?",
+  "answer": "You stop checking work emails and messages by 7 pm.",
+  "uncertainty": "None material; directly stated by the user on May 29, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 pm",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0005",
+      "event_id": "e0041_0004",
+      "quote": "I've been trying to establish a better evening routine, stopping work emails and messages by 7 pm to separate my work and personal life.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 13048
+  },
+  "answer_sha256": "2bff6c12cb546d870ecb545fd843862f4088dc864ad874491a47ebf39dfcd106",
+  "tools_sha256": "239c4f254d79fbed2b5d89afd1055d01a414a40e28c2cf3dfbba9b6f18e9ffb4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-038/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-038/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-038/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-038/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-038/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bdbeba3d366995bda065180a1cd3e69e6a8cea7f9f871ce6596edacbfe38defd",
+    "tools.jsonl": "239c4f254d79fbed2b5d89afd1055d01a414a40e28c2cf3dfbba9b6f18e9ffb4",
+    "answer.json": "2bff6c12cb546d870ecb545fd843862f4088dc864ad874491a47ebf39dfcd106",
+    "question.json": "b7fb32f7364487fff6677c0073cb2856e78a177a6414f9e0adc1cf798f445229",
+    "home/out/memories/memory_store.db": "7fb679a0e766329dd3eece2a5ba1ce0d2efadf7c6345e6cfe8085ae960ea76e1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

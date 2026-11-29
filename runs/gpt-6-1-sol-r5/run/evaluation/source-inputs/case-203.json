@@ -1,0 +1,72 @@
+{
+  "caseid": "case-203",
+  "question_id": "ba358f49",
+  "question_type": "multi-session",
+  "question": "How many years will I be when my friend Rachel gets married?",
+  "answer": "About 33 years old: you said you were 32, and Rachel is getting married next year (2023).",
+  "uncertainty": "33 is an estimate; the wedding date and your birthday were not established, so your exact age on the wedding day cannot be determined.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "33",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I'm 32, so I'm in my 30s.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "By the way, my friend Rachel's getting married next year, and it's got me thinking about my own life goals.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 48064
+  },
+  "answer_sha256": "723f8abd3f3839ccdc8792a8a2a0f178addb9e3144e739173f570e8322e1c812",
+  "tools_sha256": "e09abdb459038f1da7280d3417b23aa42c01e011e87ad35c633b59cf7f4e1f6d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-203/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-203/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-203/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-203/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-203/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "59b126a925568fe32541e27deab9acaa5d0eb320d787585fe4debcee26a17488",
+    "tools.jsonl": "e09abdb459038f1da7280d3417b23aa42c01e011e87ad35c633b59cf7f4e1f6d",
+    "answer.json": "723f8abd3f3839ccdc8792a8a2a0f178addb9e3144e739173f570e8322e1c812",
+    "question.json": "f9a43ae450300513b8fce7641ddf0b0d907d4f4cb73ffa32d7dac0a2c537c166",
+    "home/out/memories/memory_store.db": "87261a1b94039c002ce3efacde06bfbfcd1604b179a98c6c0ee4d64b08970ec4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-181",
+  "question_id": "4adc0475",
+  "question_type": "multi-session",
+  "question": "What is the total number of goals and assists I have in the recreational indoor soccer league?",
+  "answer": "Your latest exact reported totals are 3 goals and 2 assists, totaling 5 goal contributions.",
+  "uncertainty": "The exact goal count was reported May 26 and assists May 28. A May 28 reference to 'several goals' provides no revised numerical count; 5 is the combined total from the latest exact figures.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0003",
+      "event_id": "e0027_0002",
+      "quote": "I'm also playing in a recreational indoor soccer league, and I've scored 3 goals so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0007",
+      "event_id": "e0037_0006",
+      "quote": "By the way, I've been playing indoor soccer with my colleagues from work and I've had two assists in the league so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0027",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 58295
+  },
+  "answer_sha256": "aa9cf9fe073cfda727eb0c44f9a478ca19a9bd46aa78117056bfb0d2981facb7",
+  "tools_sha256": "e351283cb009c4d073e1d12dfc4f27ddee5949f7fa2e0e92bf400841df2608e5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-181/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-181/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-181/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-181/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-181/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b60329f60fdb4d82e9576a7e31c2bd6e82f104ecb69027a95a4f9fc36a6873ac",
+    "tools.jsonl": "e351283cb009c4d073e1d12dfc4f27ddee5949f7fa2e0e92bf400841df2608e5",
+    "answer.json": "aa9cf9fe073cfda727eb0c44f9a478ca19a9bd46aa78117056bfb0d2981facb7",
+    "question.json": "4832eecaf64e256ebde1399f5e7ca02ce28295d80299f2f430f40daa87a19df0",
+    "home/out/memories/memory_store.db": "da5dafd6e80575384a356309264ca4766d11140710fed6f4ffbd8c4d7156731c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

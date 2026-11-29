@@ -1,0 +1,59 @@
+{
+  "caseid": "case-402",
+  "question_id": "ed4ddc30",
+  "question_type": "knowledge-update",
+  "question": "How many dozen eggs do we currently have stocked up in our refrigerator?",
+  "answer": "20 dozen eggs.",
+  "uncertainty": "Latest explicit stock count was reported on March 15, 2023; no later update was found before the March 16 reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "20",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "we've got 20 dozen stocked up in the fridge right now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30275
+  },
+  "answer_sha256": "b4fdc05d49637d6934e4d1ce26e05964a1dc4abc3b1d334ddb730acf5156ebd0",
+  "tools_sha256": "85bf113b47f4ee19f69f927d7dce108b39a7be62745c4402a19ae564c00800b1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-402/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-402/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-402/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-402/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-402/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4b3bb002cd78ddd1b3222c33a96184a957c3a414d89a63f6e2bad46a13f6a861",
+    "tools.jsonl": "85bf113b47f4ee19f69f927d7dce108b39a7be62745c4402a19ae564c00800b1",
+    "answer.json": "b4fdc05d49637d6934e4d1ce26e05964a1dc4abc3b1d334ddb730acf5156ebd0",
+    "question.json": "c9fd09d36a1750ec7f3a1a5c82aa16d48ac01c8954fdd3862c27cef2d6c5fe09",
+    "home/out/memories/memory_store.db": "ada32d5cc1f680b5db7f7aa9b35af686b4e40185bf551c4b02e43b2593e9bb2a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

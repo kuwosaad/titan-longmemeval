@@ -1,0 +1,58 @@
+{
+  "caseid": "case-039",
+  "question_id": "ec81a493",
+  "question_type": "single-session-user",
+  "question": "How many copies of my favorite artist's debut album were released worldwide?",
+  "answer": "500 copies worldwide.",
+  "uncertainty": "The statement gives 500 copies, though its wording could refer to the signed poster rather than the album itself.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "500",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0007",
+      "event_id": "e0038_0006",
+      "quote": "I was thinking of displaying my signed poster from my favorite artist's debut album, which is a limited edition of only 500 copies worldwide, alongside the clock. Do you think that would work?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 25768
+  },
+  "answer_sha256": "6dbc2d92de3aa86b0378487d3e4368902375274704f68893064925d67823450d",
+  "tools_sha256": "8ec5a1ad7d27b697df41f873d25e06b2cda2ed8b65878783e3cfdf3295dc501e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-039/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-039/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-039/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-039/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-039/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f7885951adbf802d00dcfb62377f87da1112cf0584854a1886bc4abc51433fc1",
+    "tools.jsonl": "8ec5a1ad7d27b697df41f873d25e06b2cda2ed8b65878783e3cfdf3295dc501e",
+    "answer.json": "6dbc2d92de3aa86b0378487d3e4368902375274704f68893064925d67823450d",
+    "question.json": "71c57d94e3417c907dbf64a3bf5358b68194b1661ed8ee5c910feee91b783355",
+    "home/out/memories/memory_store.db": "0fc5e145e5b089bd2c062c201589f03369f9736ff442c051763140e8de6a6867"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

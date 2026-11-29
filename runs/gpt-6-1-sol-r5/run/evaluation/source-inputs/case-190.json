@@ -1,0 +1,72 @@
+{
+  "caseid": "case-190",
+  "question_id": "720133ac",
+  "question_type": "multi-session",
+  "question": "What is the total cost of Lola's vet visit and flea medication?",
+  "answer": "$75 total: $50 for Lola's vet visit plus $25 for a 3-month supply of flea and tick medication.",
+  "uncertainty": "None for the stated costs and their sum.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$75",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "By the way, I just took Lola to the vet last week and got a discounted consultation fee of $50 as a regular customer, which was nice.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "quote": "By the way, I also got her flea and tick prevention medication, it was $25 for a 3-month supply.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0022",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0022",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12528
+  },
+  "answer_sha256": "0903301ad1a5d0882bbfb73a1328e6fc20f9ad38074711799d4b4fd95b9a7a48",
+  "tools_sha256": "3f7f6bfedfa0f78a40033796622ee8f68a3569b3dc7f600287388f5fe9289bd6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-190/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-190/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-190/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-190/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-190/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4a816e7ee474eb9ab757a92a64667a56edc4b1fb3d503094a152fcc0b1222172",
+    "tools.jsonl": "3f7f6bfedfa0f78a40033796622ee8f68a3569b3dc7f600287388f5fe9289bd6",
+    "answer.json": "0903301ad1a5d0882bbfb73a1328e6fc20f9ad38074711799d4b4fd95b9a7a48",
+    "question.json": "18554b1e539715e0f325212cdb7e8960520f889ebaeb121562a2552c97566be5",
+    "home/out/memories/memory_store.db": "30512e85cc55f2284b7c15b6c7d5717c3ee9309c1fda71bf58734a0907ab56c2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

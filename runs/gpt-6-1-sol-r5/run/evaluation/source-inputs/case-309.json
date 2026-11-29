@@ -1,0 +1,72 @@
+{
+  "caseid": "case-309",
+  "question_id": "gpt4_2312f94c",
+  "question_type": "temporal-reasoning",
+  "question": "Which device did I got first, the Samsung Galaxy S22 or the Dell XPS 13?",
+  "answer": "You got the Samsung Galaxy S22 first, on February 20. The Dell XPS 13 arrived on February 25, five days later, despite being pre-ordered on January 28.",
+  "uncertainty": "Low: interpreting 'got' as receiving the device, rather than placing its order.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Samsung Galaxy S22",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I recently got a new Samsung Galaxy S22 from the Best Buy store at the mall on February 20th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "I pre-ordered the laptop on January 28th, and it finally arrived on February 25th after a delay from the original expected arrival date of February 11th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12716
+  },
+  "answer_sha256": "6bb482177fc9f91ac34ec346bb83abb1405ac3d5ac2fe36dc54d4cf3a6d37342",
+  "tools_sha256": "0a4a74c8a70b67671e2f001eb0e500c981fa00e334e1afad0c86b2e2de076543",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-309/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-309/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-309/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-309/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-309/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "687819a4074b64e1495000e232503f11d0b7c7c6113228c6be05a786071a1d7c",
+    "tools.jsonl": "0a4a74c8a70b67671e2f001eb0e500c981fa00e334e1afad0c86b2e2de076543",
+    "answer.json": "6bb482177fc9f91ac34ec346bb83abb1405ac3d5ac2fe36dc54d4cf3a6d37342",
+    "question.json": "a9b5bccf58442aaebb5d2ffe74dd585d7cc3650ba9cb8aa2659ad5c3e9b08be3",
+    "home/out/memories/memory_store.db": "c87b07b26a2384775c0208aaad8031c9f9098714ce7840e224d75a4eba4199f4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

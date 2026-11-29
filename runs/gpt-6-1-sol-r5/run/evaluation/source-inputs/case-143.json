@@ -1,0 +1,82 @@
+{
+  "caseid": "case-143",
+  "question_id": "6b7dfb22",
+  "question_type": "single-session-preference",
+  "question": "I've been feeling a bit stuck with my paintings lately. Do you have any ideas on how I can find new inspiration?",
+  "answer": "Since you’ve been exploring flower paintings on Instagram, adding texture, and doing a 30-day painting challenge, try changing one small thing each day rather than chasing a completely new idea. Paint a real flower outdoors instead of using an Instagram reference; paint the same flower with a palette knife; or use just three colors. Let a few challenge days be quick, playful studies rather than finished pieces. A gallery visit, a walk with a sketchbook, or sharing experiments with an art community could also give you fresh material. For your next session, try a 15-minute flower study focused only on texture—no pressure to make it polished.",
+  "uncertainty": "These suggestions build on your stated interests as of May 23, 2023. The memories do not establish what is causing your current block or whether you are still following the challenge.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that build upon their existing sources of inspiration, such as revisiting Instagram art accounts or exploring new techniques from online tutorials. They might also appreciate suggestions that revisit previous themes they found enjoyable, like painting flowers. The user would not prefer generic or vague suggestions for finding inspiration, and would likely appreciate responses that utilize their recent 30-day painting challenge experience.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "I've been looking at a lot of flower paintings on Instagram and I was wondering if you could give me some tips on how to paint realistic flowers?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0004",
+      "quote": "I'm trying to incorporate more texture into my paintings, so I was wondering if you could recommend some techniques for using palette knives to create interesting textures?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0013",
+      "event_id": "e0009_0012",
+      "quote": "Do you have any suggestions for how to stay motivated and focused while working on a project? I sometimes find myself getting distracted or losing steam midway through a project. I have been getting inspiration from social media and recently started a 30-day painting challenge.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009"
+  ],
+  "gold_original_sessions": [
+    "conversation0009"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 28217
+  },
+  "answer_sha256": "356ed936fb6953a4983f811d5867585f1decb7bf46ddf297b69ea07e6c22ed84",
+  "tools_sha256": "c3fea226cf4f68c778500fbba0cb8a74a0825824b662f58d4c777d208cfc9944",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-143/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-143/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-143/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-143/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-143/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f164bccc2f25ab81e0fdfc9fc7b94c66fa4f82b10b5ee5f6bb44984d02901204",
+    "tools.jsonl": "c3fea226cf4f68c778500fbba0cb8a74a0825824b662f58d4c777d208cfc9944",
+    "answer.json": "356ed936fb6953a4983f811d5867585f1decb7bf46ddf297b69ea07e6c22ed84",
+    "question.json": "0c9b69f6a18315ad5029310a6fc9e458b8751be5df9774497fa717ca7f825c11",
+    "home/out/memories/memory_store.db": "548f5643e426e0d5b1c585d376a1c360f6813d2878bc9d51070a9077d5391416"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

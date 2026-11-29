@@ -1,0 +1,49 @@
+{
+  "scope": "All500 official LongMemEval-S cleaned question IDs, no exclusions; native save completed for all histories before any reader dispatch.",
+  "reader": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none",
+    "one_attempt_per_case": true,
+    "full_unchanged_skill": true,
+    "unrestricted_case_local_tools": true
+  },
+  "rubric": {
+    "upstream_revision": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+    "evaluate_qa_sha256": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251",
+    "exact_prompt_function": "get_anscheck_prompt",
+    "judge_model": "gpt-6-astra",
+    "judge_reasoning_effort": "high",
+    "judge_fork_turns": "none",
+    "batch_size": 10,
+    "batch_order": "upstream row order, contiguous10",
+    "one_pass_no_label_reruns": true,
+    "name": "LongMemEval official rubric with Astra replacement judge",
+    "reference_gpt4o_score": false,
+    "input": "Question, gold reference/rubric, reader answer plus verbatim material uncertainty. No citations/source/traces/prior judgments.",
+    "hypothesis_transform": "String answers unchanged; non-string answers JSON serialized ensure_ascii=False. Append uncertainty text verbatim when nonempty; exclude citations and tool_failure_status. No answer simplification or caveat stripping.",
+    "infra_policy": "Require exactly500unique IDs. Missing/invalid final outputs remain denominator and force effective0. Preserve any raw rubric label separately.",
+    "availability": "Existing agent harness; no unverified separate OpenAI API credential required."
+  },
+  "source_audit": {
+    "separate_metric": true,
+    "after_rubric_labels_frozen": true,
+    "source_supported": "Correct material answer verified from opened source events; conditional assumptions/source gaps separated.",
+    "exact_citation": "Exact canonical saved-source quote in cited event that was actually opened; original pre-sanitizer matches reported separately.",
+    "never_rewrites_rubric_labels": true
+  },
+  "strata": [
+    "full500",
+    "previously investigated100",
+    "previously uninvestigated400"
+  ],
+  "integrity": "Original sources, code/config, native pipeline, embedding model, prompts/skill, native ledgers/source coverage/vectors, answer/raw/tool/delivery hashes, rubric inputs and labels frozen at respective stage boundaries.",
+  "excluded_optimizations": [
+    "Cross-case response cassette",
+    "Changing extraction reasoning/model/prompt",
+    "Question-directed source trimming",
+    "Cross-case memory sharing",
+    "Case dropping",
+    "Answer-feedback reruns"
+  ]
+}

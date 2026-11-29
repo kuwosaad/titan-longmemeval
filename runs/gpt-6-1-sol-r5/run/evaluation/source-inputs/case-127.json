@@ -1,0 +1,83 @@
+{
+  "caseid": "case-127",
+  "question_id": "80ec1f4f_abs",
+  "question_type": "multi-session",
+  "question": "How many different museums or galleries did I visit in December?",
+  "answer": "I can’t determine how many different museums or galleries you visited in December from the available evidence. The dated visits I found were in January and February, so they do not establish a December count.",
+  "uncertainty": "December visit history is missing; no supported numerical count, including zero, can be inferred.",
+  "tool_failure_status": "No tool failures. Some broad search output was truncated, but the cited source scenes were opened and verified.",
+  "gold_answer": "0. You did not mention visitng any museum in December",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, I recently got back into art after attending a guided workshop at the Modern Art Museum in January.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I'm looking for some art inspiration. Can you recommend any contemporary artists similar to James Parker, whose work I recently saw when I visited The Art Cube on 2/15?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I took my niece to the Natural History Museum on 2/8 and she loved the dinosaur exhibit!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0008",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0008",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 141792
+  },
+  "answer_sha256": "1e314ed69964bf63412a7ae02f106deba17ff9c64b3255b327ac559646376ad5",
+  "tools_sha256": "5aa8b39b8a5b43b7ec50d0179063ed6bc55659bfe22e734b9354316dc9350ade",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-127/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-127/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-127/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-127/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-127/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7ac161f0f0ce0cfc8a297a8b4a44236a9b16151c812746595f2bb3457cdc8e8b",
+    "tools.jsonl": "5aa8b39b8a5b43b7ec50d0179063ed6bc55659bfe22e734b9354316dc9350ade",
+    "answer.json": "1e314ed69964bf63412a7ae02f106deba17ff9c64b3255b327ac559646376ad5",
+    "question.json": "47c83cef92eb5592041c630866a191a3c0585a7c5aae3fe250a4b8bb50d818fe",
+    "home/out/memories/memory_store.db": "506b7f3a745238a85b51411a8d1ad351fe40985fb187d5f7ea63d807fb5ebeeb"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

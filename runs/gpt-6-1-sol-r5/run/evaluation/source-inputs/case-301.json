@@ -1,0 +1,74 @@
+{
+  "caseid": "case-301",
+  "question_id": "0bc8ad93",
+  "question_type": "temporal-reasoning",
+  "question": "I mentioned visiting a museum two months ago. Did I visit with a friend or not?",
+  "answer": "For the museum visit you mentioned two months before March 11—your January History Museum lecture—you did not say whether a friend accompanied you. I cannot confirm either way. You explicitly visited the Science Museum with a chemistry-professor friend, but that was mentioned in October 2022.",
+  "uncertainty": "The January account does not identify any companion; omission does not establish that you went alone. The explicit friend account belongs to October, outside the question's two-month time anchor.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "No, you did not visit with a friend.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "By the way, I just learned a lot about it in a lecture at the History Museum about ancient civilizations this month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I was just thinking about my recent visit to the Science Museum and how amazed I was by the complexity of the exhibits during the behind-the-scenes tour I just took with a friend who's a chemistry professor.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008",
+    "conversation0011",
+    "conversation0020"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0011",
+    "conversation0020"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 65338
+  },
+  "answer_sha256": "e2c66a9d4acf3d9743af160f153768eeb007cfdff0bbb7e71918870f88634385",
+  "tools_sha256": "ecce83e1678146b618ccde73862ac1310084533564540207ec86d01eea1d9dd9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-301/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-301/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-301/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-301/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-301/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "356659a8fcd3b0c8b9a6eaa39666eff7276835d629c6d80ea81107c3e00e13fa",
+    "tools.jsonl": "ecce83e1678146b618ccde73862ac1310084533564540207ec86d01eea1d9dd9",
+    "answer.json": "e2c66a9d4acf3d9743af160f153768eeb007cfdff0bbb7e71918870f88634385",
+    "question.json": "4fd9e78a22aa2e3a52502a377928dbc0356c27b5b4a44cd3976e95288d0b5102",
+    "home/out/memories/memory_store.db": "fa610294b95250e3a30a5953ba595b89fabe2bbbc5ac9db1dc813ed8f47cd000"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

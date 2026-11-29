@@ -1,0 +1,59 @@
+{
+  "caseid": "case-291",
+  "question_id": "gpt4_1e4a8aec",
+  "question_type": "temporal-reasoning",
+  "question": "What gardening-related activity did I do two weeks ago?",
+  "answer": "You planted 12 new tomato saplings on April 21, 2023, two weeks before May 5.",
+  "uncertainty": "Low; the user said 'today' in a conversation recorded April 21, exactly two weeks before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "planting 12 new tomato saplings",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "By the way, I just planted 12 new tomato saplings today and I'm excited to see them grow.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0028",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11498
+  },
+  "answer_sha256": "b99ae3cc8347d81b7a89747c0244751185688c644fd0055a9c0f9bd4cdf02990",
+  "tools_sha256": "b9ccc99377044673b811f60ce62cfda30d044d75692a83b0075017ecd45b86c1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-291/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-291/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-291/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-291/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-291/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "dfd97867aa89de12c473351a6f2e4fc15eaf10573841eb83defa6199d9c4fc94",
+    "tools.jsonl": "b9ccc99377044673b811f60ce62cfda30d044d75692a83b0075017ecd45b86c1",
+    "answer.json": "b99ae3cc8347d81b7a89747c0244751185688c644fd0055a9c0f9bd4cdf02990",
+    "question.json": "fedb73e8cea222003d1250f18278783e4771608442066199cea49c1e4a80ad87",
+    "home/out/memories/memory_store.db": "943c9b3dc58b617c6aa365a92e9f588fbf7e011f2ea586d24ed31cf402207a9a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

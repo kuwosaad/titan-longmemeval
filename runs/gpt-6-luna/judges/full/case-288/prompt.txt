@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: I received a piece of jewelry last Saturday from whom?
+
+Correct Answer: my aunt
+
+Model Response: An aunt. The March 4 source says she gave you a crystal chandelier; it doesn’t identify a piece of jewelry, so the answer depends on that being the gift you meant.
+
+Uncertainty: The giver is clearly identified as your aunt, but the source describes a chandelier rather than jewelry.
+
+Is the model response correct? Answer yes or no only.

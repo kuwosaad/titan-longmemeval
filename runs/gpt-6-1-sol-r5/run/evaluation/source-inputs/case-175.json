@@ -1,0 +1,72 @@
+{
+  "caseid": "case-175",
+  "question_id": "6456829e",
+  "question_type": "multi-session",
+  "question": "How many plants did I initially plant for tomatoes and cucumbers?",
+  "answer": "5 tomato plants and 3 cucumber plants, totaling 8 plants. The tomato count is explicitly described as the initial planting; the cucumber count is reported as the number growing in your garden.",
+  "uncertainty": "The cucumber source confirms 3 growing plants but does not explicitly label that count as the initial planting.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "8",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0011",
+      "event_id": "e0041_0010",
+      "quote": "I planted 5 tomato plants initially, and they've been producing like crazy.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "By the way, I've been growing my own cucumbers in my garden, and I've got 3 plants that are producing a lot of them!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0038",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 17977
+  },
+  "answer_sha256": "e523900fe324f75534e5273cb7ad5ad3d0929404ca83244372cc47962881693e",
+  "tools_sha256": "f2f498eb72bee0098e709ac27f7316a7c117e92117e6b65bf10035fd5be72c9f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-175/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-175/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-175/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-175/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-175/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2d95975950e1f9b222d5e50031a821f05bf6ccb5cd50ec8cbaac3dd05d50b0a6",
+    "tools.jsonl": "f2f498eb72bee0098e709ac27f7316a7c117e92117e6b65bf10035fd5be72c9f",
+    "answer.json": "e523900fe324f75534e5273cb7ad5ad3d0929404ca83244372cc47962881693e",
+    "question.json": "7194e79d7a4b79d685ad7d7007b6045b5a41b86c8a66795254d95f7b8743911e",
+    "home/out/memories/memory_store.db": "b06f40493c8573fb314be44e9b87b6ecb443e4d531186ffe5f9f3e9f4c63482f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

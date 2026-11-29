@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37d-a46b-7952-b9d4-10fb9c9dcb44"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b527252e2a8e92-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5272dbab4f556-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52738c9645993-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b527504b348f95-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52769ea49597b-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"3\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-07-21T09:29:00+00:00: The user said they attended cousin Emma’s preschool graduation about two months ago.\",\n    \"2023-07-21T13:23:00+00:00: The user said they attended colleague Alex’s graduation a few weeks ago.\",\n    \"2023-07-21T14:52:00+00:00: The user said they attended friend Rachel’s master’s graduation a couple of weeks ago.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":131417,"cached_input_tokens":8192,"cache_write_input_tokens":0,"output_tokens":430,"reasoning_output_tokens":288}}

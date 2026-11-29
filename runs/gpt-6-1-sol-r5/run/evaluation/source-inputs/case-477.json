@@ -1,0 +1,58 @@
+{
+  "caseid": "case-477",
+  "question_id": "3e321797",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about natural remedies for dark circles under the eyes. You mentioned applying tomato juice mixed with lemon juice, how long did you say I should leave it on for?",
+  "answer": "I said to leave it on for 10 minutes, then wash it off with cold water.",
+  "uncertainty": "None about the recalled duration; this reports the earlier advice.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10 minutes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0001",
+      "quote": "3. Tomato - Apply tomato juice mixed with lemon juice on your under-eye area and wash off after 10 minutes with cold water for lightening dark circles.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12819
+  },
+  "answer_sha256": "9fa6c00b00d5617bd29564e79de89c2630ce792465c1db87a30841b7bccc4bc9",
+  "tools_sha256": "68cffb47f333aaf937a42b57bc99957eebeb114db6470001f6e79d891e6b5c2d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-477/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-477/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-477/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-477/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-477/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "13c1ee9e6cd6271976a266f6b4df406f490800f4d0aba277c407d2ba7309e89e",
+    "tools.jsonl": "68cffb47f333aaf937a42b57bc99957eebeb114db6470001f6e79d891e6b5c2d",
+    "answer.json": "9fa6c00b00d5617bd29564e79de89c2630ce792465c1db87a30841b7bccc4bc9",
+    "question.json": "d47264ef15a69d328eaffbad05a3f569e668040ced2df21314a5f677124a7751",
+    "home/out/memories/memory_store.db": "601a579a0608bd84ac17d69995a917159eca2a5f9a1ea41a01ae883af6be767d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

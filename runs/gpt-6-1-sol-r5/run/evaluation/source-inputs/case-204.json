@@ -1,0 +1,72 @@
+{
+  "caseid": "case-204",
+  "question_id": "61f8c8f8",
+  "question_type": "multi-session",
+  "question": "How much faster did I finish the 5K run compared to my previous year's time?",
+  "answer": "You finished 10 minutes faster: 35 minutes compared with 45 minutes the previous year.",
+  "uncertainty": "None material; the difference is calculated from the two user-stated finish times.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10 minutes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "By the way, I just got back into running and recently finished a 5K in 35 minutes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "I've done a 5K run last year, but it took me 45 minutes to complete.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023",
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0023",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 17293
+  },
+  "answer_sha256": "623fff65d702cb42e20b1f05434b879b57f16d4dea1b85fb9efb1b5c59743330",
+  "tools_sha256": "7e5ac6af80f830ec6cf7bda57917ed89608a9740af0f06ac84c01dec6ee2a91b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-204/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-204/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-204/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-204/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-204/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8968bcec724ef15cfcc709e6d7ce80b4975ad29b12e4f2ef2f4c0b5fc0634304",
+    "tools.jsonl": "7e5ac6af80f830ec6cf7bda57917ed89608a9740af0f06ac84c01dec6ee2a91b",
+    "answer.json": "623fff65d702cb42e20b1f05434b879b57f16d4dea1b85fb9efb1b5c59743330",
+    "question.json": "3bb99afde0d59c4a7d6c02a69b5c37a9557bf66dfbcb31e38f7f35336fec8d81",
+    "home/out/memories/memory_store.db": "96b0bedfff8b6536f04f51a633797be5ef81fc7f0cea55eece6f36975f8d244a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

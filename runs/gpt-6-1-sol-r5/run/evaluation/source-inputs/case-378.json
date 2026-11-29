@@ -1,0 +1,59 @@
+{
+  "caseid": "case-378",
+  "question_id": "184da446",
+  "question_type": "knowledge-update",
+  "question": "How many pages of 'A Short History of Nearly Everything' have I read so far?",
+  "answer": "220 pages (the latest recorded progress was page 220 on May 29, 2023).",
+  "uncertainty": "No later reading-progress update was found before the June 17, 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "220",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "quote": "I've been reading \"A Short History of Nearly Everything\" and it's amazing how much we still don't know about the human body. I'm on page 220 now, and I just finished reading about the discovery of DNA structure.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30129
+  },
+  "answer_sha256": "5431a435a20d290d55296bfe76606d579248af29db048a360224bf0612f7b257",
+  "tools_sha256": "c99e97f3568ef7c05e0137716a49f640d32382c1d5b492c40a541ca393a334ad",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-378/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-378/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-378/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-378/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-378/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d5477fd870f55d7830a5ec2626cf0d3d91e65a8f86ca3cba91ba9a9a40494c42",
+    "tools.jsonl": "c99e97f3568ef7c05e0137716a49f640d32382c1d5b492c40a541ca393a334ad",
+    "answer.json": "5431a435a20d290d55296bfe76606d579248af29db048a360224bf0612f7b257",
+    "question.json": "a0671a066fb4db0e205f9e928f5db1698e0e1cbf6fad9e257e893fd2ea8b1997",
+    "home/out/memories/memory_store.db": "fd7462f4e1aa5f8196d5903c546be87e41dcde3ca6ce06084751901be22eece4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

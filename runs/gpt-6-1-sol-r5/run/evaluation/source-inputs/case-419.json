@@ -1,0 +1,59 @@
+{
+  "caseid": "case-419",
+  "question_id": "dfde3500",
+  "question_type": "knowledge-update",
+  "question": "What day of the week did I meet with my previous language exchange tutor Juan?",
+  "answer": "Wednesday evening.",
+  "uncertainty": "None material; the user explicitly recalled the weekday.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Wednesday",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "quote": "Now I remember! My language exchange class with Juan is on Wednesday evening.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 18469
+  },
+  "answer_sha256": "939552fa5dc5263c7b7a915907b99d37e44b494d9241c819009600168ea12c5c",
+  "tools_sha256": "b01b24c7ddb9807e63cbe493e3f48acac01b51f96d24c151f04aa87dbb72d3fc",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-419/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-419/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-419/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-419/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-419/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3e82bf98d19c6747f4fcf778ae2bf821fda8692078f76e120fa9c08a733c39b3",
+    "tools.jsonl": "b01b24c7ddb9807e63cbe493e3f48acac01b51f96d24c151f04aa87dbb72d3fc",
+    "answer.json": "939552fa5dc5263c7b7a915907b99d37e44b494d9241c819009600168ea12c5c",
+    "question.json": "57b2399aab658a37c975bb04523c3aa5cefa0ef85ead1f3a65eca35498f88a39",
+    "home/out/memories/memory_store.db": "57ba966423f179b67d84e3ec424632782960526309c329e57e686eb6a76def80"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

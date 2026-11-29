@@ -1,0 +1,58 @@
+{
+  "caseid": "case-003",
+  "question_id": "58bf7951",
+  "question_type": "single-session-user",
+  "question": "What play did I attend at the local community theater?",
+  "answer": "The Glass Menagerie.",
+  "uncertainty": "None; the user explicitly identified the play.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Glass Menagerie",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "quote": "The play I attended was actually a production of The Glass Menagerie, have you heard of it?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 19380
+  },
+  "answer_sha256": "4a0cd2c9d1abc8c537b500c98dfe8b82f31dde38216bbf38a51c9a33a634365f",
+  "tools_sha256": "6a6f460630d73556cd099c34c4a69282dc6f61e35b24e46a128892437473ab1f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-003/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-003/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-003/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-003/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-003/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c032270aab64adc1d47fb11c939b692ee37dc7f5e7c7280c28c432ea0cf3bb8d",
+    "tools.jsonl": "6a6f460630d73556cd099c34c4a69282dc6f61e35b24e46a128892437473ab1f",
+    "answer.json": "4a0cd2c9d1abc8c537b500c98dfe8b82f31dde38216bbf38a51c9a33a634365f",
+    "question.json": "8c9cad38ca53d7f8f406e977a8d263a02f4eb93bcb2948bfcbc2057c7d13a40a",
+    "home/out/memories/memory_store.db": "5e754f3b747ef98a367d3e525851cbaaadb6b57be2802e96f496b0d2ef86e041"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

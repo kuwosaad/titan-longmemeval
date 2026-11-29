@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: Which device did I set up first, the smart thermostat or the mesh network system?
+
+Correct Answer: Smart thermostat
+
+Model Response: The smart thermostat came first. You said you set it up about a month before describing the mesh system as a recent upgrade.
+
+Uncertainty: The exact setup dates aren't stated; the order follows your descriptions of the thermostat as set up a month earlier and the mesh system as a recent upgrade.
+
+Is the model response correct? Answer yes or no only.

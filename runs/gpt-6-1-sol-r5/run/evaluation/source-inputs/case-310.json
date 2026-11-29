@@ -1,0 +1,72 @@
+{
+  "caseid": "case-310",
+  "question_id": "0bb5a684",
+  "question_type": "temporal-reasoning",
+  "question": "How many days before the team meeting I was preparing for did I attend the workshop on 'Effective Communication in the Workplace'?",
+  "answer": "7 days: the workshop was on January 10, and the team meeting was scheduled for January 17.",
+  "uncertainty": "The meeting date is stated in a conversation recorded later on January 13, after the question's reference time. The year is implicit; the interval between January 10 and January 17 is seven days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I recently attended a workshop on \"Effective Communication in the Workplace\" on January 10th, which was really helpful in improving my active listening and conflict resolution skills.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I remember making a note to myself to practice those skills in my upcoming team meeting on January 17th, and I'm looking for some tips on active listening and conflict resolution.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 51727
+  },
+  "answer_sha256": "41fb8071587f47957fd2550f42485ed99f5b990332aa81a8a94307f24e68669d",
+  "tools_sha256": "5acbe173da359d8ea6cdd062591b2811edb34394ea3af7f3a817ac2100643c9c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-310/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-310/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-310/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-310/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-310/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "882c72d3c0442f3828624f66b05694785fbf64b840126c77bd27bb1571b11665",
+    "tools.jsonl": "5acbe173da359d8ea6cdd062591b2811edb34394ea3af7f3a817ac2100643c9c",
+    "answer.json": "41fb8071587f47957fd2550f42485ed99f5b990332aa81a8a94307f24e68669d",
+    "question.json": "691e09af9a3fba68586ded46127a168f990459aca128c9df02e07aa9b413429f",
+    "home/out/memories/memory_store.db": "f7e8725d48322cdc190733b59bd905efd4d3287209fa78aa07e6a80e5d143a40"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

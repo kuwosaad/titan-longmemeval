@@ -1,0 +1,74 @@
+{
+  "caseid": "case-100",
+  "question_id": "00ca467f",
+  "question_type": "multi-session",
+  "question": "How many doctor's appointments did I go to in March?",
+  "answer": "You went to 2 documented doctor's appointments in March: Dr. Smith on March 3 for bronchitis, and Dr. Thompson on March 20 for your knee follow-up.",
+  "uncertainty": "Count covers documented completed doctor visits as of March 27. Planned appointments, the April 1 EMG, and physical therapy sessions are excluded.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 2,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "By the way, I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th, and it was a relief to hear that my knee is healing well.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0012",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0012",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 4,
+    "recent": 0,
+    "chars": 128845
+  },
+  "answer_sha256": "e5d05fe2f2e82c0d7a3d0f9f0b6c78495856975f53e03f282aaf2a500aedb68e",
+  "tools_sha256": "778d777b60276443da4e46a533cefed3443622a6ead7cdfd7ce74e94a247302b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-100/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-100/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-100/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-100/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-100/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "805a6f93bd65ba7f244794b6e710346e25bee3505701d931a6761af0e2b0696b",
+    "tools.jsonl": "778d777b60276443da4e46a533cefed3443622a6ead7cdfd7ce74e94a247302b",
+    "answer.json": "e5d05fe2f2e82c0d7a3d0f9f0b6c78495856975f53e03f282aaf2a500aedb68e",
+    "question.json": "bc19219a56fc23413c9137cefb278f04f3edad29475d9ec5e914b4c32b6b2fc9",
+    "home/out/memories/memory_store.db": "f45ad2b69ef48733ddb114527d901cb16142561a0770e562272fda1759bb56a6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

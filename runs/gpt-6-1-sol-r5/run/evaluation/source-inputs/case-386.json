@@ -1,0 +1,59 @@
+{
+  "caseid": "case-386",
+  "question_id": "b6019101",
+  "question_type": "knowledge-update",
+  "question": "How many MCU films did I watch in the last 3 months?",
+  "answer": "5 MCU films, according to your latest explicit count on May 29, 2023.",
+  "uncertainty": "The count describes the three months preceding May 29. No later MCU count was found to confirm the exact rolling window ending June 17.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "5",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0045:scene:e0045_0001",
+      "event_id": "e0045_0000",
+      "quote": "I've watched 12 films in the last 3 months, including 5 MCU films, which is a lot for me!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0041",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 24579
+  },
+  "answer_sha256": "65924a8a9f6e7d3a86d49d1b565c64a321c6c28407f77e7f0a703de7c9e912a7",
+  "tools_sha256": "40032c1a9f170e83c12d4aa401ed5a4bce18dc1b974b89853667588ab887830a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-386/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-386/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-386/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-386/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-386/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "422fae91abfff76bad135027b0f62d29b594c2ade9809d7aa8ba7f373fb49cd6",
+    "tools.jsonl": "40032c1a9f170e83c12d4aa401ed5a4bce18dc1b974b89853667588ab887830a",
+    "answer.json": "65924a8a9f6e7d3a86d49d1b565c64a321c6c28407f77e7f0a703de7c9e912a7",
+    "question.json": "d86c5f2d653107d7a5bb7277effc15fce4d95e7e7618eb41bbac6ecc87c8fcba",
+    "home/out/memories/memory_store.db": "d6a5da43df20eccc4059470e0ee18fe2c2f0d87ccb262f021d9da12ced9ab6b2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

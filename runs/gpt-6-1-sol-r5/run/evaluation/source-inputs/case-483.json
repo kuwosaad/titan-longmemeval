@@ -1,0 +1,58 @@
+{
+  "caseid": "case-483",
+  "question_id": "8b9d4367",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about private sector businesses in Chaudhary. Can you remind me of the company that employs over 40,000 people in the rug-manufacturing industry?",
+  "answer": "The company was Jaipur Rugs, described in our previous conversation as employing over 40,000 people in the rug-manufacturing industry.",
+  "uncertainty": "The name is confirmed by the prior conversation; the employment figure was an assistant-stated claim and has not been independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Jaipur Rugs",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0003",
+      "quote": "Jaipur Rugs: Jaipur Rugs is a private company that employs over 40,000 people in the rug-manufacturing industry.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 4379
+  },
+  "answer_sha256": "085d3ef3d520a5a6c662acf5356a4f2e36e29f747001444b6599c7093ee15010",
+  "tools_sha256": "c061e975c96bece0c42e949a2eb3e0b3d66b46a143570e865f542f184177e1e9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-483/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-483/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-483/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-483/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-483/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0d602c3d3721183dcbbd021666b9f607565412275def099e04fbcdbf3a2b651c",
+    "tools.jsonl": "c061e975c96bece0c42e949a2eb3e0b3d66b46a143570e865f542f184177e1e9",
+    "answer.json": "085d3ef3d520a5a6c662acf5356a4f2e36e29f747001444b6599c7093ee15010",
+    "question.json": "abd577eeaeedd1678f590bfbf2150742bfac662d9ec805ccb6289b061aee3413",
+    "home/out/memories/memory_store.db": "eb49db601a2ec5af8b6561a98c82962a8c276d2d7993a257637fad6e46e58138"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

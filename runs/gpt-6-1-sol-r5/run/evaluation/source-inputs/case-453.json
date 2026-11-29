@@ -1,0 +1,58 @@
+{
+  "caseid": "case-453",
+  "question_id": "f523d9fe",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to check back on our previous conversation about Netflix. I mentioned that I wanted to be able to access all seasons of old shows? Do you remember what show I used as an example, the one that only had the last season available?",
+  "answer": "You used Doc Martin as the example—the show where only the last season was available.",
+  "uncertainty": "None; directly confirmed in your original message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Doc Martin",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0015",
+      "event_id": "e0028_0014",
+      "quote": "I will give you an example, \"doc martin\" show went down after a while, and now we have access only to the last season.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8121
+  },
+  "answer_sha256": "2e4df7e5e6174b5e821e3dd8862370b75b575368b7b148cae92c4a4618659bdb",
+  "tools_sha256": "f3c08765dc8167b4bbd4244ea0db38dceef2252eee981b4e524b54d523c84725",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-453/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-453/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-453/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-453/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-453/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "26c1b6e3bb876db3ca2d94b51e6b43cc93d6c4099151b7133e9b26bd9fdccc0b",
+    "tools.jsonl": "f3c08765dc8167b4bbd4244ea0db38dceef2252eee981b4e524b54d523c84725",
+    "answer.json": "2e4df7e5e6174b5e821e3dd8862370b75b575368b7b148cae92c4a4618659bdb",
+    "question.json": "6c134a412d4494bc78d05895d77cd562dd291e27281aa480778e8d4fb6fe728a",
+    "home/out/memories/memory_store.db": "14135ab826ab2d5ad124f30f40569300dc38c20aabbeff983081a4c952ead228"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

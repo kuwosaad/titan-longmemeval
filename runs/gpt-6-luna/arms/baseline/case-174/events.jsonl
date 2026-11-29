@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-d559-7022-b956-c8dd30664c1c"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5210f8e0d54c2-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5211819cf8fb3-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52123684e8f9e-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521331b921b55-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5214e6bba8fbc-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"About 27 episodes total: around 15 of “How I Built This” and 12 of “My Favorite Murder.”\",\n  \"uncertainty\": \"The “How I Built This” count was given as “around 15,” so the total is approximate.\",\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-29T13:09:00+00:00\",\n      \"evidence\": \"“I've finished around 15 episodes so far” of “How I Built This.”\"\n    },\n    {\n      \"timestamp\": \"2023-05-26T13:02:00+00:00\",\n      \"evidence\": \"“I just finished episode 12” of “My Favorite Murder.”\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":131168,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":454,"reasoning_output_tokens":273}}

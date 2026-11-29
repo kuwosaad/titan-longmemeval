@@ -1,0 +1,72 @@
+{
+  "caseid": "case-313",
+  "question_id": "gpt4_385a5000",
+  "question_type": "temporal-reasoning",
+  "question": "Which seeds were started first, the tomatoes or the marigolds?",
+  "answer": "The tomatoes were started first, on February 20. The marigolds were started later, after their seeds arrived on March 3.",
+  "uncertainty": "The exact marigold sowing date is unstated; their March 3 arrival establishes that they were started later than the tomatoes.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Tomatoes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0001",
+      "event_id": "e0047_0000",
+      "quote": "I've been starting seeds indoors under grow lights in my basement since February 20th - tomatoes, peppers, and cucumbers are all doing well, about 2-3 inches tall now.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "I just started some marigold seeds that arrived on March 3rd, and they're already germinating",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010",
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0010",
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 11966
+  },
+  "answer_sha256": "9f17b8057c8a24e82ff3807554ff0227b1508d3266b173fb88906c1c8ebb2cbe",
+  "tools_sha256": "9887b492a45ec4ee5344e1dd0e8c59857e94483c73da55a31fff2975970b9cad",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-313/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-313/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-313/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-313/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-313/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "31fdcdfc09f3400a3f267998ab4e95bfad989d957d43ab89b3b439b4ec8dabf9",
+    "tools.jsonl": "9887b492a45ec4ee5344e1dd0e8c59857e94483c73da55a31fff2975970b9cad",
+    "answer.json": "9f17b8057c8a24e82ff3807554ff0227b1508d3266b173fb88906c1c8ebb2cbe",
+    "question.json": "dcbdd48e551bd2aeefa1103c64b623b2efd97e66266d974e603d681a44aa00e1",
+    "home/out/memories/memory_store.db": "e6d762a09bcd1bc01c5401f44a2bc552b5bc2ef742470545f5c910bfb44dfedd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

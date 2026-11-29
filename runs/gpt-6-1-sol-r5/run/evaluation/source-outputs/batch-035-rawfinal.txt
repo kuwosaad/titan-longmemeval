@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-175",
+    "status": "supported_conditional",
+    "reason": "Opened e0041_0010 explicitly establishes 5 initially planted tomatoes, while opened e0038_0000 establishes 3 currently producing cucumber plants. The arithmetic 5 + 3 = 8 is correct, but treating 8 as the initial planting total requires assuming the cucumber count did not change. The reader explicitly preserves this uncertainty; the reference's unconditional 8 exceeds what these statements establish. The additional gardening context in conversation0032 supplies no initial cucumber count. Both quotations match the original and canonical saved events and their actually opened cited scenes."
+  },
+  {
+    "caseid": "case-176",
+    "status": "supported_success",
+    "reason": "Opened conversation0019/e0019_0000 establishes the usual 40-hour week; later conversation0043/e0043_0002 explicitly adds 10 hours weekly during peak campaign seasons. Thus 40 + 10 = 50 hours. The earlier mention of occasional 45-hour weeks in e0019_0006 does not replace the usual baseline or contradict the later peak-season increase. Both quotations match original and canonical saved text in the specific cited events actually opened."
+  },
+  {
+    "caseid": "case-177",
+    "status": "supported_success",
+    "reason": "Opened conversation0024/e0024_0000 gives the department average as 29.5 years, and conversation0026/e0026_0000 gives the user's current age as 32, reiterated in e0026_0006. The requested difference is correctly calculated as 32 − 29.5 = 2.5 years. Both quotations match original and canonical saved text in their actually opened cited events."
+  },
+  {
+    "caseid": "case-178",
+    "status": "supported_conditional",
+    "reason": "Opened conversation0038/e0038_0000 and conversation0039/e0039_0010 establish approximately 2,000 people reached by the Facebook campaign. Opened e0039_0000 establishes promotion to an influencer's 10,000 followers, without measured Instagram views or audience overlap. Adding the reported figures yields approximately 12,000, but interpreting that as actual total people reached requires treating follower count as reach; unique reach additionally requires an overlap assumption. The reader explicitly retains these limitations, unlike the unconditional reference answer. Both cited quotations match original and canonical saved events and were actually opened."
+  },
+  {
+    "caseid": "case-179",
+    "status": "supported_success",
+    "reason": "Opened conversation0006/e0006_0004 confirms re-watching Avengers: Endgame, and conversation0034/e0034_0000 confirms re-watching Spider-Man: No Way Home, giving two distinct Marvel movies. The repeated Endgame statement in e0006_0010 adds no distinct title; e0006_0002's four recently watched Marvel movies does not establish four re-watches. Searching the remaining history for Marvel titles and re-watch language identified no additional qualifying user events. Both quotations match original and canonical saved text; e0006_0004 was actually opened through the neighboring scene e0006_0005, and e0034_0000 through its cited scene."
+  }
+]

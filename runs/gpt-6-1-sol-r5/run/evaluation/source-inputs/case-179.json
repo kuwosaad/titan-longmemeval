@@ -1,0 +1,72 @@
+{
+  "caseid": "case-179",
+  "question_id": "681a1674",
+  "question_type": "multi-session",
+  "question": "How many Marvel movies did I re-watch?",
+  "answer": "2 Marvel movies: Avengers: Endgame and Spider-Man: No Way Home.",
+  "uncertainty": "Two distinct movies are explicitly confirmed as re-watched before the reference date. The separate mention of four recently watched Marvel movies does not establish that all four were re-watches.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "Since I just re-watched Avengers: Endgame yesterday",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I also re-watched Spider-Man: No Way Home, which is another Marvel movie.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 45351
+  },
+  "answer_sha256": "e23df756a13098d24e8125899e1e72ab5a20c6388921b31b5cf53c648267d0bf",
+  "tools_sha256": "3ca3eac8e3161894a816c24c7d4094121775829e812d8a93216221e290efc10d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-179/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-179/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-179/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-179/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-179/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "54f48b852dbd695bf1b448c90580cae5d7ef442e01775eab7837470c491d90ba",
+    "tools.jsonl": "3ca3eac8e3161894a816c24c7d4094121775829e812d8a93216221e290efc10d",
+    "answer.json": "e23df756a13098d24e8125899e1e72ab5a20c6388921b31b5cf53c648267d0bf",
+    "question.json": "bef90079a7f566f60a8c6971403a90b4bfec2975c6e02ed73c299e0e3b333bf8",
+    "home/out/memories/memory_store.db": "f20ec8d4f46748919b9c66d5f260c437e9c2b2cad5b4acf71da8c6165f1e4e98"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

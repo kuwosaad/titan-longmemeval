@@ -1,0 +1,72 @@
+{
+  "caseid": "case-329",
+  "question_id": "gpt4_483dd43c",
+  "question_type": "temporal-reasoning",
+  "question": "Which show did I start watching first, 'The Crown' or 'Game of Thrones'?",
+  "answer": "Game of Thrones appears to have been first: you said you started it about a month earlier, while your recent third-season binge of The Crown lasted 14 days.",
+  "uncertainty": "The Crown passage dates the third-season binge, not clearly when you first began the whole series. Therefore Game of Thrones predates that binge, but the order in which you originally started both series is not established conclusively.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "'Game of Thrones'",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I've been meaning to check out \"Game of Thrones\" for a while, and I finally started it about a month ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "I just finished binge-watching the third season of \"The Crown\" on Netflix, and I'm looking for some new shows to watch. I started it on a Sunday afternoon and finished the entire season in just 14 days, watching at least 2-3 episodes every day.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 40154
+  },
+  "answer_sha256": "091385630c828cfdfedae407097b44d04fe2b564c53ecb4b5ff1c88457aeac1b",
+  "tools_sha256": "096592a2125ce40c3aba937e0f0a67549541e7b1ee5e06f6aaa2d1cdb6ae80fd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-329/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-329/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-329/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-329/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-329/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f09fa5a6142411d2a61f6abb99d006c070747f24b46b368aae6cb64ba66d0250",
+    "tools.jsonl": "096592a2125ce40c3aba937e0f0a67549541e7b1ee5e06f6aaa2d1cdb6ae80fd",
+    "answer.json": "091385630c828cfdfedae407097b44d04fe2b564c53ecb4b5ff1c88457aeac1b",
+    "question.json": "ae2024ad2acdad9c6c96deb5e7fd007f8c63263299fbe2fdd2531974810de8fd",
+    "home/out/memories/memory_store.db": "b7cccfe9a612c508b9f42301f1f7084ad574e073f0d10dc10473112ef98c84d1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

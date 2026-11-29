@@ -1,0 +1,58 @@
+{
+  "caseid": "case-018",
+  "question_id": "af8d2e46",
+  "question_type": "single-session-user",
+  "question": "How many shirts did I pack for my 5-day trip to Costa Rica?",
+  "answer": "You packed 7 shirts for your Costa Rica trip.",
+  "uncertainty": "The shirt count is explicit; the source does not confirm that the trip lasted 5 days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0007",
+      "event_id": "e0044_0006",
+      "quote": "Like, on my last trip to Costa Rica, I brought 7 shirts and 5 pairs of shorts, but I only ended up wearing 3 of the shirts and 2 of the shorts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 31223
+  },
+  "answer_sha256": "8f9bf243c837512070c82fb58b2031a7b29509acdc296ada79c9366dc7dc632b",
+  "tools_sha256": "5f2822093f857de10d4e0b9e7761f038667901b5494ef066067a7380f469c3ad",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-018/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-018/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-018/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-018/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-018/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "41eaaf25c734110fd8cbc4cf3750d2496e8eff32074c24109e0169d7dde4b365",
+    "tools.jsonl": "5f2822093f857de10d4e0b9e7761f038667901b5494ef066067a7380f469c3ad",
+    "answer.json": "8f9bf243c837512070c82fb58b2031a7b29509acdc296ada79c9366dc7dc632b",
+    "question.json": "6f5f9bd9855ea0e19417235c1b16b9e556667cc9a0a0cfcd1eed1e98225bc286",
+    "home/out/memories/memory_store.db": "f2f427dca0d5f43c32d49ee8b2f4de26c11573f72254eee26846d45d9a5e647f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

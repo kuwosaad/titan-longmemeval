@@ -1,0 +1,22 @@
+{
+  "answer": "Likely 3 distinct delivery options: Uber Eats, Domino’s Pizza, and Fresh Fusion’s pre-made meals.",
+  "citations": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "exact_quote": "By the way, my weekends have been all about Uber Eats lately, it's been a lifesaver."
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "exact_quote": "By the way, I've been relying on food delivery services a lot lately - I had Domino's Pizza three times last week!"
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "exact_quote": "By the way, I've been really busy lately and have been relying on food delivery services, like this new one I found called Fresh Fusion - they have some great pre-made meals."
+    }
+  ],
+  "uncertainty": "The Domino’s mention is in the context of relying on delivery, but does not explicitly say those pizzas were delivered. The count treats it as a distinct delivery option; the memories do not define whether “types” means named options or service categories.",
+  "tool_failure_status": "One attempted nested tools.exec_command call failed because that tool was not exposed. Case-bound MCP instructions, search, recent, and scene calls succeeded."
+}

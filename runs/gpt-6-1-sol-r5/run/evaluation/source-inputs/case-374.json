@@ -1,0 +1,72 @@
+{
+  "caseid": "case-374",
+  "question_id": "ce6d2d27",
+  "question_type": "knowledge-update",
+  "question": "What day of the week do I take a cocktail-making class?",
+  "answer": "Fridays, according to your most recent statement on June 30, 2023.",
+  "uncertainty": "An earlier June 16 statement mentioned Thursday; the later June 30 statement explicitly gives the recurring day as Fridays.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Friday",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "By the way, I have a cocktail-making class on Fridays, so maybe something I can experiment with then.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0005",
+      "event_id": "e0001_0004",
+      "quote": "And by the way, I have a cocktail-making class on Thursday, so I'm excited to try out some new recipes.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 30478
+  },
+  "answer_sha256": "85832fba4acd0325f3c55b88d07da9f065e96c40078f327dc3ea288720e826e1",
+  "tools_sha256": "039dc62bac995f6022e74331c883ca654ff924b253b2d5a318ca729f1d28384b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-374/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-374/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-374/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-374/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-374/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "644b5e7bfe02f015ed821e69802c8dcb28577146690f62b1de994522c0fb532d",
+    "tools.jsonl": "039dc62bac995f6022e74331c883ca654ff924b253b2d5a318ca729f1d28384b",
+    "answer.json": "85832fba4acd0325f3c55b88d07da9f065e96c40078f327dc3ea288720e826e1",
+    "question.json": "098fe9d68b7c415822707c466928f09f8e627fd706635485efe947ab75676465",
+    "home/out/memories/memory_store.db": "c123ad95a7029166e0acfc11f8112d47336bf094a1e82f1d9dede0273fee196d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

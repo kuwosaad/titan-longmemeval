@@ -1,0 +1,72 @@
+{
+  "caseid": "case-177",
+  "question_id": "3c1045c8",
+  "question_type": "multi-session",
+  "question": "How much older am I than the average age of employees in my department?",
+  "answer": "You are 2.5 years older than the average employee in your department (32 − 29.5 = 2.5).",
+  "uncertainty": "None material; calculated from your stated age and department average.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2.5 years",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "By the way, I'm currently 32 years old",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "Considering the average age of employees in my department is 29.5 years old",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0026"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12937
+  },
+  "answer_sha256": "efadb0af8e7a72882b7d53c73ffca45922f8bef0283fd2c68aec10b5cc592a2d",
+  "tools_sha256": "fb2488047844735258760618316cfbd71b57b5f87223683af5f61881d42feb8b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-177/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-177/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-177/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-177/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-177/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "474e43dac61d8664c697d2624013dd6bfd7747d71dfb3df99cd83bd5f29e5440",
+    "tools.jsonl": "fb2488047844735258760618316cfbd71b57b5f87223683af5f61881d42feb8b",
+    "answer.json": "efadb0af8e7a72882b7d53c73ffca45922f8bef0283fd2c68aec10b5cc592a2d",
+    "question.json": "8944ad61cb4a08397f98e4a35f9e9b09e082797fa1d350ec0d10ff15977ea5b7",
+    "home/out/memories/memory_store.db": "a3001062fec002fb17eff1dc1703d8f28b2dd2422e385a29944ce0d17499eb63"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

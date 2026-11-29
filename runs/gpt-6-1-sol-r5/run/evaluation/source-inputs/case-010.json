@@ -1,0 +1,58 @@
+{
+  "caseid": "case-010",
+  "question_id": "5d3d2817",
+  "question_type": "single-session-user",
+  "question": "What was my previous occupation?",
+  "answer": "Your previous occupation was a marketing specialist at a small startup.",
+  "uncertainty": "None material; explicitly stated by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Marketing specialist at a small startup",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0005",
+      "event_id": "e0026_0004",
+      "quote": "I've used Trello in my previous role as a marketing specialist at a small startup and I'm familiar with its features.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0026"
+  ],
+  "gold_original_sessions": [
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 20779
+  },
+  "answer_sha256": "b864e17d4886096350c99daa334a904d79febc2dde13507e707e63c65f7d1027",
+  "tools_sha256": "0433fdc0a87b6c89f0d044833253ca0d5d802599e44d65e192078cf7502e46ed",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-010/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-010/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-010/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-010/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-010/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2dc43e2ee2103730fdec4282b4da44270f426202a887188d734cc972f5827acb",
+    "tools.jsonl": "0433fdc0a87b6c89f0d044833253ca0d5d802599e44d65e192078cf7502e46ed",
+    "answer.json": "b864e17d4886096350c99daa334a904d79febc2dde13507e707e63c65f7d1027",
+    "question.json": "584390679e0945839c2ea6bfb93cdfcf059c0c3a2db8f3ac00537087e32aee01",
+    "home/out/memories/memory_store.db": "950e45bc543aec08f17eb3c45a2ad5e474539078c12d36237563592497bed54b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

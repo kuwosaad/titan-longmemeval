@@ -1,0 +1,58 @@
+{
+  "caseid": "case-040",
+  "question_id": "15745da0",
+  "question_type": "single-session-user",
+  "question": "How long have I been collecting vintage cameras?",
+  "answer": "About three months—you said on May 21, 2023 that you had been collecting vintage cameras for three months.",
+  "uncertainty": "The duration was approximate and stated nine days before the May 30 reference date; no exact starting date was given.",
+  "tool_failure_status": "none",
+  "gold_answer": "three months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0005",
+      "event_id": "e0006_0004",
+      "quote": "I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0006"
+  ],
+  "gold_original_sessions": [
+    "conversation0006"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11651
+  },
+  "answer_sha256": "2490d2f2e67f49c2933f546c42482f4dd51c2b37176d0cd87de2736820a22034",
+  "tools_sha256": "68f31276ea8b3ae5c1773ca10786897fd8ce9837054cb3d537fae09ca748e2e4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-040/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-040/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-040/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-040/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-040/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "05092737ba53d3c3048bdf4a7a2c9ddc29d193989cedc288e7188520fc4e2d6e",
+    "tools.jsonl": "68f31276ea8b3ae5c1773ca10786897fd8ce9837054cb3d537fae09ca748e2e4",
+    "answer.json": "2490d2f2e67f49c2933f546c42482f4dd51c2b37176d0cd87de2736820a22034",
+    "question.json": "c0b191a663252f9e0bf5fd9d6a00997c8a8d8f93ca5c9b0900add0b9c30573d1",
+    "home/out/memories/memory_store.db": "57e4691f41474e752af8387f5158d83e0f5df380076f5157d4635ecc481bc306"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

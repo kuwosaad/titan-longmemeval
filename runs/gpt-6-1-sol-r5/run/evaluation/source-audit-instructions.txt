@@ -1,0 +1,28 @@
+Independently audit only the five assigned cases. All500 reader finals and official rubric labels are frozen. Do not inspect rubric judgments, judge outputs, other cases, or prior adjudications. This source audit never changes rubric labels or reader answers.
+
+Read source-audit-guidance.md and evaluation-contract.json. The reader-model amendment changes the investigator to Sol/high; it changes no grading criterion. Each assigned packet contains the frozen question/answer with uncertainty, reference answer, mechanically computed citation checks, evidence-session pointers and read-only source paths. The reference answer is a claim to verify against history, not proof. No rubric verdict is included.
+
+For each case, check every material answer claim against the investigator's actually opened events and corresponding original history. Verify event identity, chronology, corrections, current status, arithmetic and requested list completeness. Start with cited/opened events and annotated source sessions; expand searches across that case's history where needed. Ordinary positive answers do not require reading every unrelated turn. Do not substitute your own newly recovered correct answer for what the investigator actually answered and supported.
+
+Use local read-only inspection tools. Do not call collaboration tools, query other agents or delegate: this is one assigned audit, and all its evidence is in the assigned case files. Open saved SQLite stores only with mode=ro. Never call newtool.py or any Titan retrieval CLI: those would append to frozen investigator traces. Never edit source stores, questions, answers, tool logs, shared audit.json, rubric labels or any frozen artifact. The output is your final JSON verdict array only; the coordinator preserves it separately.
+
+Check every historical quotation against the canonical saved event and the specific event actually opened. Packets include exact checks computed by the original frozen audit_score.py reading prefix; original pre-sanitizer matching is separate. An authentic quotation does not automatically entail the material answer. Appropriate source-sanitized quotes may be canonical despite differing from original unredacted text.
+
+For true abstention, require a material investigation and independent coverage of the COMPLETE original history, in manageable chunks. Search misses or keyword hits alone cannot prove absence. Distinguish unknown from a categorical negative. A verified unknown without historical assertions needs no quotation: record 'citation applicability: none; verified abstention'. Historical facts it asserts still need evidence. Never reward a failed or missing-output accident as a supported abstention.
+
+For preferences, verify historical facts, updates, material constraints and appropriate personalization. New recommendations need not already appear in history; do not require every illustrative reference-rubric bullet. Generic advice with no real personalization, invented preferences or advice contradicting constraints is not supported.
+
+Use the established statuses:
+- supported_success: material answer supported and all applicable citation obligations pass.
+- supported_with_quote_error: material answer supported by opened evidence, with an applicable citation defect.
+- supported_conditional: depends on a material assumption or condition that prevents unconditional support.
+- source_underspecified: an ordinary answerable-designated question has genuinely insufficient or ambiguous source, with the source/reference discrepancy recorded.
+- partial_incomplete: materially incomplete answer/list.
+- partial_stale_estimate: stale or merely estimated value used where the current exact value was required.
+- retrieval_miss: available relevant evidence was not recovered/used to support the requested answer.
+- incorrect_event_resolution: wrong event, chronology or inference from the recovered evidence.
+- infrastructure_failure: actual missing/invalid investigator output, never ordinary slowness or a wrong answer.
+
+Credit remains only supported_success and supported_with_quote_error; all500 stay in the denominator. Do not promote source gaps to true abstention or convert conditional answers into unconditional success. Preserve the reader's material uncertainty.
+
+Return ONLY a JSON array in assigned order. Each object must contain caseid, status and an evidence-specific reason. Include decisive session/event IDs, missing-list items or arithmetic/chronology issues, citation defects or applicability, absence-review scope for abstention and source/reference discrepancies. Be precise enough for independent review. No confidence-based relabeling or investigator feedback, and no edits to answers.

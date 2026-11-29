@@ -1,0 +1,62 @@
+{
+  "caseid": "case-316",
+  "question_id": "gpt4_5dcc0aab",
+  "question_type": "temporal-reasoning",
+  "question": "Which pair of shoes did I clean last month?",
+  "answer": "You cleaned your white Adidas sneakers last month (April 2023).",
+  "uncertainty": "Low; the user explicitly named the shoes and said last month.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "white Adidas sneakers",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0005",
+      "event_id": "e0025_0004",
+      "quote": "I remember I cleaned my white Adidas sneakers last month, which I'd been meaning to do for weeks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0007",
+    "conversation0018",
+    "conversation0025",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9588
+  },
+  "answer_sha256": "0894bbd39753857c3fb268939b96c9da30a13c24ee3d2f16937c2bdace052b41",
+  "tools_sha256": "29514dfa2af64ffa1bba5a2466d4f7e872325c208b026caaeae2f2904e525c8e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-316/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-316/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-316/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-316/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-316/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1b56c9a6aa38cac27b95f8cc6877071e37db9cc08fef64172fc0ddb207194086",
+    "tools.jsonl": "29514dfa2af64ffa1bba5a2466d4f7e872325c208b026caaeae2f2904e525c8e",
+    "answer.json": "0894bbd39753857c3fb268939b96c9da30a13c24ee3d2f16937c2bdace052b41",
+    "question.json": "f800c1cd6980f53094e03fdee89b066514c2164fb16b559bf96c3b57219cef0e",
+    "home/out/memories/memory_store.db": "02c4590d3ff1cb631daf284b8f90e2f83592680f2b304474206b57a3591dd6af"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-058",
+  "question_id": "faba32e5",
+  "question_type": "single-session-user",
+  "question": "How long did Alex marinate the BBQ ribs in special sauce?",
+  "answer": "Alex marinated the BBQ ribs in special sauce for 24 hours.",
+  "uncertainty": "None; the duration is explicitly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "24 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0003",
+      "event_id": "e0028_0002",
+      "quote": "I remember Alex telling me he marinated them in a special sauce for 24 hours before grilling them to perfection.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9222
+  },
+  "answer_sha256": "9bc48f930fff94fb6620241467b2b24bed36f84fc2ae831e6fa46ec62e71eb17",
+  "tools_sha256": "808c9006890a680b646a871932a3e4173fc52f2c7efc4dd03b3bdc5aa364626f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-058/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-058/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-058/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-058/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-058/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "68f78995f4a6ddeb8770458be0f5627d424bc39b9c3623558e7dc95788440a0e",
+    "tools.jsonl": "808c9006890a680b646a871932a3e4173fc52f2c7efc4dd03b3bdc5aa364626f",
+    "answer.json": "9bc48f930fff94fb6620241467b2b24bed36f84fc2ae831e6fa46ec62e71eb17",
+    "question.json": "185c2c2f5fe025149cd2fde8fd55426d2eed0c58255dc1cab03def35434d0865",
+    "home/out/memories/memory_store.db": "4faf08ceddcdd275ab9c4b7d02d4ed9aac12c0173b4290bf53ea09954ae59012"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

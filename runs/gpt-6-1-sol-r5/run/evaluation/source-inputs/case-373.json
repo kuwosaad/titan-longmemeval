@@ -1,0 +1,59 @@
+{
+  "caseid": "case-373",
+  "question_id": "89941a93",
+  "question_type": "knowledge-update",
+  "question": "How many bikes do I currently own?",
+  "answer": "You currently own four bikes: a road bike, mountain bike, commuter bike, and hybrid bike.",
+  "uncertainty": "The latest explicit count is from October 10, 2023; no later ownership change was found before the October 27 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0005",
+      "event_id": "e0029_0004",
+      "quote": "By the way, speaking of bikes, I just got a new one recently, so I'll actually have four bikes with me on this trip - my road bike, mountain bike, commuter bike, and a new hybrid bike I just purchased.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0006",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 45726
+  },
+  "answer_sha256": "96eb19a6b15870f6dea29c7a27fb198309b1a59417251c6f832bacf95736f317",
+  "tools_sha256": "7c42b4deea125cf33a4d9925ae39d6235be863cc7486fbcc2dc25e473847b120",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-373/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-373/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-373/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-373/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-373/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "599dd1a3ec4bd92b42a9e6a3fe7b0137b004bed273ea65242653d4195d6a5381",
+    "tools.jsonl": "7c42b4deea125cf33a4d9925ae39d6235be863cc7486fbcc2dc25e473847b120",
+    "answer.json": "96eb19a6b15870f6dea29c7a27fb198309b1a59417251c6f832bacf95736f317",
+    "question.json": "5d6b7660d1702fd740ef2807efbf16898b661c366e603e97b9b89635b5a2f512",
+    "home/out/memories/memory_store.db": "91c948494f8107f09947ca50c8c0844a62f10674830c40339feb2f3a7544c182"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

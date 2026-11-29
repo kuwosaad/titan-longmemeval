@@ -1,0 +1,72 @@
+{
+  "caseid": "case-191",
+  "question_id": "77eafa52",
+  "question_type": "multi-session",
+  "question": "How much more did I have to pay for the trip after the initial quote?",
+  "answer": "You had to pay $300 more: the corrected trip price was $2,800, compared with the initial $2,500 quote.",
+  "uncertainty": "The $300 difference is calculated from your stated prices; the evidence does not confirm whether that additional amount was actually paid.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$300",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0003",
+      "event_id": "e0034_0002",
+      "quote": "They initially quoted me $2,500 for the entire trip, but I'm still waiting for them to confirm my tickets.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0011",
+      "event_id": "e0001_0010",
+      "quote": "I remember that the corrected price for the entire trip was $2,800.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 34139
+  },
+  "answer_sha256": "8beb85f13aac518f7593401dbf33990ff56d6b7de1dcc95b4d32bc90c1ad9b10",
+  "tools_sha256": "c7425e2432cc9df81e62ef2ef8d972d69f5511cf76f1aeb8fda1eb80b0218448",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-191/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-191/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-191/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-191/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-191/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ce8f63a6399ff4d61f603a94b71105c432be70181a78a659969757e4adf451f7",
+    "tools.jsonl": "c7425e2432cc9df81e62ef2ef8d972d69f5511cf76f1aeb8fda1eb80b0218448",
+    "answer.json": "8beb85f13aac518f7593401dbf33990ff56d6b7de1dcc95b4d32bc90c1ad9b10",
+    "question.json": "a4e31857b55a46ad0d0bb7a50dfb940e6fd16cbac12b13cd67b3e536514b2b5d",
+    "home/out/memories/memory_store.db": "32049417dc26001a0a589c26ac69907051e91a8ef857f829625e260decfa7638"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

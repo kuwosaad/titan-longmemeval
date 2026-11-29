@@ -1,0 +1,101 @@
+{
+  "caseid": "case-102",
+  "question_id": "gpt4_31ff4165",
+  "question_type": "multi-session",
+  "question": "How many health-related devices do I use in a day?",
+  "answer": "You use four health-related devices in a day: a Fitbit Versa 3 smartwatch, Phonak BTE hearing aids, an Accu-Chek Aviva Nano blood glucose monitor, and a nebulizer machine.",
+  "uncertainty": "Counts the hearing aids as one device category/set. Daily hearing-aid use is inferred from reported ongoing reliance; the other three have explicit daily or continuous use evidence. Nebulizer use was twice daily, with a later plan that day to increase to three times daily; this does not change the device count.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "I've been wearing my Fitbit Versa 3 smartwatch non-stop since I got it three weeks ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0003",
+      "event_id": "e0014_0002",
+      "quote": "I have behind-the-ear (BTE) hearing aids from Phonak, and I'm currently using size 13 batteries.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I've been testing my blood sugar levels three times a day with my Accu-Chek Aviva Nano system",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "I've been doing inhalation treatments twice a day with my nebulizer machine",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0014",
+    "conversation0030",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0014",
+    "conversation0028",
+    "conversation0030",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 6
+  },
+  "usage": {
+    "search": 6,
+    "scene": 4,
+    "recent": 0,
+    "chars": 153169
+  },
+  "answer_sha256": "3c8a865aaf02ce913899ccdbf1a8ae12bfba8127df6604e4d2c807e3ba313118",
+  "tools_sha256": "c92dd7c35431d383fffb874e1450859bbbef358de286a43d612b5b247f699368",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-102/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-102/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-102/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-102/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-102/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0e285cc3560e1959185a6bca0c4678421360aa7444f1fac07fd2332cc2dac228",
+    "tools.jsonl": "c92dd7c35431d383fffb874e1450859bbbef358de286a43d612b5b247f699368",
+    "answer.json": "3c8a865aaf02ce913899ccdbf1a8ae12bfba8127df6604e4d2c807e3ba313118",
+    "question.json": "cc12feb17ea6acf67de9fa88039b0dd507405f15f4aedf18c93a8ef29ff771c8",
+    "home/out/memories/memory_store.db": "df931d043ea7a6719759f53fe695d5d33d6a7720e03c9170f2635aeaae1eb9bd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

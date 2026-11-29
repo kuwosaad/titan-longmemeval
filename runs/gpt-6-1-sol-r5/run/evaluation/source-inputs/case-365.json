@@ -1,0 +1,60 @@
+{
+  "caseid": "case-365",
+  "question_id": "gpt4_fe651585_abs",
+  "question_type": "temporal-reasoning",
+  "question": "Who became a parent first, Tom or Alex?",
+  "answer": "I can't determine who became a parent first. Alex adopted a baby girl in January, but I found no source evidence establishing when Tom became a parent.",
+  "uncertainty": "Tom's parenthood date is missing, so the comparison remains unresolved. Alex's January adoption was reported on March 17 at 03:29, after the reference time, but describes an earlier event.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned Alex becoming a parent in January, but you didn't mention anything about Tom.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, my cousin Alex just adopted a baby girl from China in January, so I've seen firsthand how life-changing it can be.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 12,
+    "scene": 4,
+    "recent": 0,
+    "chars": 135402
+  },
+  "answer_sha256": "b53ba17a98ba95b6b50114284ca7185cf6a9f3cc596615289c7e5c1e4236ca5c",
+  "tools_sha256": "7237ab31fc9e091c82ffc9a71473d13badc0ab66e82127280380b5812ad83797",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-365/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-365/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-365/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-365/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-365/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ad3298d6f7899258d8d002e7b33fd80d3ea6b94d52d6a7097acfeb52971b4d9b",
+    "tools.jsonl": "7237ab31fc9e091c82ffc9a71473d13badc0ab66e82127280380b5812ad83797",
+    "answer.json": "b53ba17a98ba95b6b50114284ca7185cf6a9f3cc596615289c7e5c1e4236ca5c",
+    "question.json": "75e6f89f1ef74fd1e446eac9a8e8259668055147b2a6b54f19855426a24845e3",
+    "home/out/memories/memory_store.db": "7da849bae8b8ceaa59603463ad64eedfbe82fa5085067d8f4e5045bb6d0b1a42"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

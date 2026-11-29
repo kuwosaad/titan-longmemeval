@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37a-dbcc-7273-b7dd-9daa9203253c"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522ae4e708f92-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522b5eddc9197-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522c0784545ec-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522d14c3b54f2-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b522e9fe4d8fb3-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"You initially planted 5 tomato plants and had 3 cucumber plants, for 8 plants total.\",\"uncertainty\":null,\"citations\":[\"2023-05-29 16:07: The user said, “I planted 5 tomato plants initially.”\",\"2023-05-28 06:58: The user said, “I've got 3 plants” growing cucumbers.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129847,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":348,"reasoning_output_tokens":252}}

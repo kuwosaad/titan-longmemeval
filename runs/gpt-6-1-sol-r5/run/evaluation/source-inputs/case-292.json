@@ -1,0 +1,62 @@
+{
+  "caseid": "case-292",
+  "question_id": "gpt4_f420262d",
+  "question_type": "temporal-reasoning",
+  "question": "What was the airline that I flied with on Valentine's day?",
+  "answer": "American Airlines, likely the LAX-to-JFK flight you mentioned on February 14.",
+  "uncertainty": "The February 14 conversation identifies American Airlines as your recent flight's airline, but does not explicitly state that the flight itself occurred on Valentine's Day.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "American Airlines",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0029:scene:e0029_0001",
+      "event_id": "e0029_0000",
+      "quote": "By the way, I'm still recovering from my American Airlines flight from LAX to JFK, which was delayed by 2 hours due to bad weather conditions.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0015",
+    "conversation0020",
+    "conversation0029",
+    "conversation0034",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 47444
+  },
+  "answer_sha256": "e2ab525d7d5f151949928078866b4820c3e2bbd33fcc53468dfb834999d8478d",
+  "tools_sha256": "94890be8d4bd53af4a6db5484425567aba4f025dc45c8bd211b667d6366a492a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-292/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-292/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-292/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-292/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-292/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6815e443e30aaf98fe13b0705f961f6ee370ad4545de433d69553d5b2a2f992a",
+    "tools.jsonl": "94890be8d4bd53af4a6db5484425567aba4f025dc45c8bd211b667d6366a492a",
+    "answer.json": "e2ab525d7d5f151949928078866b4820c3e2bbd33fcc53468dfb834999d8478d",
+    "question.json": "23373ab60deadf5746515cc4750f96680217e1fac418e3609674bf2e1fd9cb9a",
+    "home/out/memories/memory_store.db": "3aad40ff06ad1b823c3aad69f120b118bd5951a9c99f7bbf5184b8fa6339f65f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

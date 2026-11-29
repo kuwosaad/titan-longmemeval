@@ -1,0 +1,72 @@
+{
+  "caseid": "case-442",
+  "question_id": "89941a94",
+  "question_type": "knowledge-update",
+  "question": "Before I purchased the gravel bike, do I have other bikes in addition to my mountain bike and my commuter bike?",
+  "answer": "Yes. You also had a road bike and a hybrid bike. On May 25, 2023, you described your road bike alongside your mountain and commuter bikes; on May 28, you said you had just purchased a hybrid, bringing your collection to four.",
+  "uncertainty": "Ownership of the road and hybrid bikes is directly supported. I did not find a source establishing the gravel-bike purchase date, so its precise chronology relative to these statements remains unverified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes. (You have a road bike too.)",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0005",
+      "event_id": "e0030_0004",
+      "quote": "I'm actually thinking of doing a century ride soon, do you think my current road bike is ready for that distance, considering I've already done 2,000 miles on it? And by the way, I've been using it along with my other two bikes, a mountain bike and a commuter bike.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0005",
+      "event_id": "e0044_0004",
+      "quote": "By the way, speaking of bikes, I just got a new one recently, so I'll actually have four bikes with me on this trip - my road bike, mountain bike, commuter bike, and a new hybrid bike I just purchased.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 0,
+    "chars": 42529
+  },
+  "answer_sha256": "e31db775a0d4089e8d2589ee4ce2eff5d0391af0be223f5dd2f1d61a7bd57f5b",
+  "tools_sha256": "e98e3a3cb561bbe5ba392a044f99fb23022023f5f469149bf7463032598c3456",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-442/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-442/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-442/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-442/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-442/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e94ca2b3acae3c71db3f406fcbb5b07cb2790a6e503913f7f9c2804d72bc5871",
+    "tools.jsonl": "e98e3a3cb561bbe5ba392a044f99fb23022023f5f469149bf7463032598c3456",
+    "answer.json": "e31db775a0d4089e8d2589ee4ce2eff5d0391af0be223f5dd2f1d61a7bd57f5b",
+    "question.json": "cb39c31c3f1d64f812452a2b98d503b215764776bc5d24263f2b45a47a5a3522",
+    "home/out/memories/memory_store.db": "c1c158fdd2c7627302bbe969ffeecae6169fda0d138c57e06fa0e17c8177d31a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

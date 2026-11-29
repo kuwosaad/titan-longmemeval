@@ -1,0 +1,86 @@
+{
+  "caseid": "case-094",
+  "question_id": "7024f17c",
+  "question_type": "multi-session",
+  "question": "How many hours of jogging and yoga did I do last week?",
+  "answer": "I can't determine your actual jogging and yoga hours for last week (May 22–28). The recorded 30-minute jog was reported May 20, outside that week. Your former yoga routine was 6 hours per week, but you said you had been slacking off and only planned to restart; completed sessions last week weren't confirmed.",
+  "uncertainty": "Actual completed sessions and durations for May 22–28 are unknown; former routines and intentions cannot establish the total. Last week is interpreted as the preceding calendar week.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "0.5 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "quote": "I went for a 30-minute jog around the neighborhood on Saturday, and I'd like to keep a record of that.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "By the way, I used to practice yoga three times a week, each time for 2 hours, but I've been slacking off for this month and I'm trying to get back into it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "By the way, I'm hoping to get back into yoga this week, maybe by starting with just one or two sessions a week.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0022",
+    "conversation0026"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0022",
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 130397
+  },
+  "answer_sha256": "d1edb93e8e7a9b2e4addb956174ca2439f3c9a6c6a053510da6eb9d5ebe19cbb",
+  "tools_sha256": "3151f2013af36f7dba8ddea82cd029a8f6f943e6b87d5c0e00811a0d8b524f20",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-094/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-094/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-094/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-094/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-094/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "cc95988e7e5e6fcdd6c1d07a416d8ee4b4ea213b871d93af68e4291e464f40a1",
+    "tools.jsonl": "3151f2013af36f7dba8ddea82cd029a8f6f943e6b87d5c0e00811a0d8b524f20",
+    "answer.json": "d1edb93e8e7a9b2e4addb956174ca2439f3c9a6c6a053510da6eb9d5ebe19cbb",
+    "question.json": "96f667f2df21efc52ae5de96378cc1f4719a28797225e890c70563ba4268bb18",
+    "home/out/memories/memory_store.db": "5e0f3ae11cbdf60dea869ffb2ac2d6064540279114598da01d16af9e8502273a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

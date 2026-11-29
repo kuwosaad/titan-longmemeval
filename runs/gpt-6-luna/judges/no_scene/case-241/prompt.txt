@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days ago did I attend the Maundy Thursday service at the Episcopal Church?
+
+Correct Answer: 4 days.
+
+Model Response: 4 days ago
+
+Uncertainty: Low. The source passage is timestamped 2023-04-06, and says the service was attended “today”; the reference date is 2023-04-10. Scene opening was not exposed, so the source event could not be opened separately.
+
+Is the model response correct? Answer yes or no only.

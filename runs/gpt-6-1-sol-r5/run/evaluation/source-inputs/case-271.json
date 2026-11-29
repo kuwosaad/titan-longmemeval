@@ -1,0 +1,72 @@
+{
+  "caseid": "case-271",
+  "question_id": "gpt4_74aed68e",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I replaced my spark plugs and the day I participated in the Turbocharged Tuesdays auto racking event?",
+  "answer": "29 days passed between replacing the spark plugs on February 14, 2023, and participating in Turbocharged Tuesdays on March 15, 2023.",
+  "uncertainty": "Dates are anchored by the scenes' recorded dates and the user's statements that each event happened 'today'.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "29 days. 30 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "I replaced my spark plugs with new ones from NGK today, after noticing a slight misfire during my daily commute, and it made a huge difference.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "I completed 10 laps at the Speed Demon Racing Track with an average speed of 85mph during the Turbocharged Tuesdays event today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 3,
+    "recent": 0,
+    "chars": 18986
+  },
+  "answer_sha256": "06b6edcb5a7538fbb3d022baf7a33a8ee9d203b962f22de1a7803e522e96bb4a",
+  "tools_sha256": "c76ac4dbbc3a63630dfb0654a93942f033fda6338c3e41e716eb53502f05dd9c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-271/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-271/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-271/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-271/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-271/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "961f3a73cf3e4115a9eefd536c8543c04192ae23f9bb0fc8d09a8cb110d10b46",
+    "tools.jsonl": "c76ac4dbbc3a63630dfb0654a93942f033fda6338c3e41e716eb53502f05dd9c",
+    "answer.json": "06b6edcb5a7538fbb3d022baf7a33a8ee9d203b962f22de1a7803e522e96bb4a",
+    "question.json": "25be666d8747da63041c4d9c1588d5e3aa2bc2b30a2f6c7bd9b9261ef48fb40a",
+    "home/out/memories/memory_store.db": "a324b6c06e11b8312423c8629da083e9731a12861c28fa33d00746594d29d856"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

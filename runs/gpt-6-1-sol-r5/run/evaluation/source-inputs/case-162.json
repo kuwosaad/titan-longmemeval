@@ -1,0 +1,72 @@
+{
+  "caseid": "case-162",
+  "question_id": "d3ab962e",
+  "question_type": "multi-session",
+  "question": "What is the total distance of the hikes I did on two consecutive weekends?",
+  "answer": "8 miles total: a 5-mile hike at Red Rock Canyon two weekends ago plus a 3-mile loop at Valley of Fire State Park last weekend.",
+  "uncertainty": "None material; both distances and consecutive weekend references are stated directly by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "8 miles",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I just got back from an amazing 5-mile hike at Red Rock Canyon two weekends ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "just did a 3-mile loop trail at Valley of Fire State Park last weekend.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12237
+  },
+  "answer_sha256": "48716bef0ca88f77e68f3efda73a149744e1eea140acc8c116541a0565d4903e",
+  "tools_sha256": "d55248d8958a5530989e64c4ef5002a2f2a8228989d667aefe81db0f768d7301",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-162/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-162/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-162/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-162/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-162/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "71601942a3fb333f3958649b45a37d87cbdb4980576411802eafb38851a622f3",
+    "tools.jsonl": "d55248d8958a5530989e64c4ef5002a2f2a8228989d667aefe81db0f768d7301",
+    "answer.json": "48716bef0ca88f77e68f3efda73a149744e1eea140acc8c116541a0565d4903e",
+    "question.json": "d4f8408649983db9de700c4297a225564fc74bd83e8650ec85f78e0873f9ed41",
+    "home/out/memories/memory_store.db": "12509dd5045835394eaf47889de571a372a0fe3ece75f31190df38201a7a921d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

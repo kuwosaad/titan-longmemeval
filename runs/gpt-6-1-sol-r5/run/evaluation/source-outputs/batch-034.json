@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-170",
+    "status": "supported_conditional",
+    "reason": "Opened e0003_0000 (May 20) reports wearing two pairs on the last trip; opened e0037_0008 (May 29) reports packing five pairs on the last trip. The arithmetic 2/5 × 100 = 40% is correct, but the reader expressly conditions it on both reports referring to the same trip, whose destination and dates are unspecified. Preserve that event-identity condition. Both quotations match their canonical saved events and original history and were opened under the correct scene/event links."
+  },
+  {
+    "caseid": "case-171",
+    "status": "source_underspecified",
+    "reason": "Opened e0009_0000, dated May 22, establishes that the sentiment-analysis paper had been submitted to ACL and its work preceded the master's thesis. Opened e0047_0008 says ACL's submission date was February 1 while discussing the user's reviewer role; it does not date the user's own submission. Expanded searches of the case history found no personal submission date. The reference conflates the conference submission date with the author's submission date. This ordinary answerable-designated case has a source gap, not verified true abstention. Both quotations are exact in canonical and original events and were correctly opened."
+  },
+  {
+    "caseid": "case-172",
+    "status": "supported_success",
+    "reason": "Opened e0018_0002 reports paying $24 for the impulse bookstore purchase; opened e0033_0004 and e0033_0006 connect the matching previous-week bookstore sale to the favorite author's new release, originally $30. The surrounding anniversary-gift discussion and matching purchase description support the cross-session identity. ($30 − $24)/$30 × 100 = 20%. Both supplied quotations match canonical saved and original events and were opened with valid scene/event links."
+  },
+  {
+    "caseid": "case-173",
+    "status": "source_underspecified",
+    "reason": "Opened e0010_0000 explicitly gives 40% off the first HelloFresh order; opened e0030_0000 gives 20% off an UberEats order from last week, without identifying it as the first. The opened neighboring context, e0010_0004 and e0010_0006, describes repeated food-delivery use, and expanded case-history searches supply no first-UberEats-order discount. The 20-percentage-point comparison is valid for the reported orders, but the reference's unconditional yes requires an unsupported first-order identity. Preserve the reader's uncertainty; this is an ordinary source gap. Both quotations pass canonical, original, and opened-event checks."
+  },
+  {
+    "caseid": "case-174",
+    "status": "supported_conditional",
+    "reason": "Opened e0045_0002 reports around 15 completed How I Built This episodes; opened e0032_0000 reports finishing episode 12 of My Favorite Murder. Approximately 15 + 12 = 27 is arithmetically correct, but converting episode number 12 into twelve listened episodes requires the reader's explicit sequential-listening assumption. Expanded podcast-history inspection found no count clarification or later progress update. The reference's exact 27 is stronger than the approximate and conditional source supports. Both quotations match canonical and original events and were correctly opened."
+  }
+]

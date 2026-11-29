@@ -1,0 +1,114 @@
+{
+  "caseid": "case-085",
+  "question_id": "28dc39ac",
+  "question_type": "multi-session",
+  "question": "How many hours have I spent playing games in total?",
+  "answer": "Approximately 140 hours across the playtimes you reported: Assassin's Creed Odyssey 70 + Hyper Light Drifter 5 + Celeste 10 + The Last of Us Part II on hard 30 and normal 25.",
+  "uncertainty": "This totals reported playtime, rather than establishing an exhaustive lifetime total. It counts the differently dated hard and normal completions of The Last of Us Part II as separate playthroughs; neither statement explicitly corrects the other. Odyssey's 70 hours was approximate.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "140 hours",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0007",
+      "event_id": "e0001_0006",
+      "quote": "I spent around 70 hours playing Assassin's Creed Odyssey",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "Hyper Light Drifter, which took me 5 hours to finish",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "Celeste, which took me 10 hours to complete",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "The Last of Us Part II, which I completed on hard difficulty and it took me 30 hours to finish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm looking for some recommendations on games similar to The Last of Us Part II. By the way, I just finished it on normal difficulty and it took me 25 hours to complete.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0011",
+    "conversation0019",
+    "conversation0023",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0011",
+    "conversation0019",
+    "conversation0023",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 5,
+    "scene": 6,
+    "recent": 0,
+    "chars": 123661
+  },
+  "answer_sha256": "4bbf6ebdbfdbd8516ef03ddf362e217d1c7f6767dbcccba08205500e1b3925c5",
+  "tools_sha256": "06a4047642a32ff6ec7ed143f1b321bb3669901864d314e8306d17d0bedfeb64",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-085/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-085/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-085/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-085/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-085/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "76262daf49ebfb6912e39468cb7ac42db5b410326f42d4cd568e5f94566ea260",
+    "tools.jsonl": "06a4047642a32ff6ec7ed143f1b321bb3669901864d314e8306d17d0bedfeb64",
+    "answer.json": "4bbf6ebdbfdbd8516ef03ddf362e217d1c7f6767dbcccba08205500e1b3925c5",
+    "question.json": "c614fb250521df2d79d222f39854fe16c21e7c226671bd5736ef7caa39a46219",
+    "home/out/memories/memory_store.db": "f13a26706577f7045e23b8967d96bb417a509ae623ae0aae1bdbedd52782b816"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

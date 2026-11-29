@@ -1,0 +1,58 @@
+{
+  "caseid": "case-061",
+  "question_id": "36580ce8",
+  "question_type": "single-session-user",
+  "question": "What health issue did I initially think was just a cold?",
+  "answer": "A bad case of bronchitis.",
+  "uncertainty": "None; explicitly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "bronchitis",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0047:scene:e0047_0005",
+      "event_id": "e0047_0004",
+      "quote": "I actually recently had a bad case of bronchitis that I initially thought was just a cold, but it turned out to be a lot more serious.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11024
+  },
+  "answer_sha256": "9fb7b596141586c882b3e061cd0fd9a82d893a4cf02fd0bf1d764759f432f7d1",
+  "tools_sha256": "f224fd6405a2aae4cde1ca11335fe03a27e34d32980e72a9359e6ef0c28de48d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-061/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-061/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-061/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-061/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-061/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f1db289f236befc0042b560fdf4deb4ac6d8dc53915d7aba581fec8c30b47b34",
+    "tools.jsonl": "f224fd6405a2aae4cde1ca11335fe03a27e34d32980e72a9359e6ef0c28de48d",
+    "answer.json": "9fb7b596141586c882b3e061cd0fd9a82d893a4cf02fd0bf1d764759f432f7d1",
+    "question.json": "842dfe2efb9d05d596f06d3d072369f1027d26f2d246df2b1ea96a4eed3138f7",
+    "home/out/memories/memory_store.db": "9fd96e65adbef0a27c83df8f663fb22393137031f2a7a0fd8898a4784706c0c8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

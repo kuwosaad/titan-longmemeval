@@ -1,0 +1,72 @@
+{
+  "caseid": "case-350",
+  "question_id": "6613b389",
+  "question_type": "temporal-reasoning",
+  "question": "How many months before my anniversary did Rachel get engaged?",
+  "answer": "Rachel got engaged about 2 months before your anniversary—May 15 to July 22 (2 months and 7 days).",
+  "uncertainty": "Uses the explicit May 15 date; the accompanying phrase 'last month' is inconsistent with the July capture date.",
+  "tool_failure_status": "none",
+  "gold_answer": "2",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0001",
+      "event_id": "e0012_0000",
+      "quote": "my close friend Rachel got engaged last month on May 15th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0012:scene:e0012_0011",
+      "event_id": "e0012_0010",
+      "quote": "my own wedding anniversary which is coming up on July 22nd",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0012",
+    "conversation0026"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 14022
+  },
+  "answer_sha256": "a7c93d042fce6e3d185c8174896c96afd0d9974d58fafe6bb02e45244f291eb3",
+  "tools_sha256": "3b9cab532175f034da2875e5b3b41a13bc76d9c17e9e7a6220bafa6ea64e2b0a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-350/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-350/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-350/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-350/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-350/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "41b6dfcfa739379e02f762b61469843752b4cead2163e0afe94dc7c5d8a10a2b",
+    "tools.jsonl": "3b9cab532175f034da2875e5b3b41a13bc76d9c17e9e7a6220bafa6ea64e2b0a",
+    "answer.json": "a7c93d042fce6e3d185c8174896c96afd0d9974d58fafe6bb02e45244f291eb3",
+    "question.json": "09edb912c5e634bb8cf25c147536c0c63ea5010d0127aa616582252eb50e597b",
+    "home/out/memories/memory_store.db": "4eccbbe69e35996ec43548f2a94e258156c917950ea700276dacaf00f9496354"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

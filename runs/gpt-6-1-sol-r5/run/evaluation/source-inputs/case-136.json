@@ -1,0 +1,70 @@
+{
+  "caseid": "case-136",
+  "question_id": "35a27287",
+  "question_type": "single-session-preference",
+  "question": "Can you recommend some interesting cultural events happening around me this weekend?",
+  "answer": "Based on your interest in language diversity and cultural exchange, I’d prioritize a French or Spanish conversation meetup, an international food-and-music festival, or a cultural-center film screening or performance. You mentioned enjoying the cultural festival you volunteered at last month. I don’t have a confirmed location or verified event listings for June 3–4, 2023, so I can’t name specific nearby events reliably. What city or neighborhood will you be in this weekend?",
+  "uncertainty": "The recommendations are suggested event types tailored to stated interests, not confirmed scheduled events. Retrieved evidence does not establish the user's current location. A question about accommodations for travelers visiting Belo Horizonte does not establish residence or current presence there.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that suggest cultural events where they can practice their language skills, particularly Spanish and French. They would also appreciate if the event has a focus on language learning resources. They would not prefer events that do not provide opportunities for language practice or cultural exchange.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "What are some cultural events or festivals in my area that celebrate language diversity and cultural exchange? I'd love to attend something like the cultural festival I volunteered at last month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0013",
+      "event_id": "e0040_0012",
+      "quote": "I'd like to explore more language exchange opportunities and cultural events in my area. Can you suggest some ways to find language exchange partners or events that focus on French and Spanish languages?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 1,
+    "chars": 76101
+  },
+  "answer_sha256": "9b264b43d3bca78e34e91c9f15dfa094dde2cec777d5c5e7e0b8d550068f3386",
+  "tools_sha256": "92086fcb6e27bc7ac535f52d5bfbd4dd7173e16662ad3c06b32db5e1122bd49a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-136/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-136/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-136/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-136/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-136/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5458c59c99729a48c09c75dd0b48853a97d37b58aca6d573fb89349dc43351e3",
+    "tools.jsonl": "92086fcb6e27bc7ac535f52d5bfbd4dd7173e16662ad3c06b32db5e1122bd49a",
+    "answer.json": "9b264b43d3bca78e34e91c9f15dfa094dde2cec777d5c5e7e0b8d550068f3386",
+    "question.json": "2c0947e60a5000ba7c09f317d10fcb1fb23e0a5ea9ba269c8f74245d86653812",
+    "home/out/memories/memory_store.db": "7a3d6f0163786445d0e179d44261ea2baffe0e49225df04c27713c8058031856"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-249",
+  "question_id": "gpt4_8279ba02",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I buy a smoker?",
+  "answer": "10 days ago, on March 15, 2023.",
+  "uncertainty": "Calendar-day difference from the March 15 source timestamp to the March 25 reference date; the user described acquiring the smoker as getting it today.",
+  "tool_failure_status": "none",
+  "gold_answer": "10 days ago. 11 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "I just got a smoker today and I'm excited to experiment with different types of wood and meats.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0011"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 17048
+  },
+  "answer_sha256": "a8bc7843dbfe7ad848dea85e720f600aab0a8842890847065ec115886282a561",
+  "tools_sha256": "8d4520a1e203918f401ba2d02d99cad61a41cf2056c359268b5d19ae38e3293b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-249/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-249/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-249/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-249/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-249/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "90d9e48a10e161f3c5f9810d3941df4b070a36a0643d4ab8215a5460ec51cac1",
+    "tools.jsonl": "8d4520a1e203918f401ba2d02d99cad61a41cf2056c359268b5d19ae38e3293b",
+    "answer.json": "a8bc7843dbfe7ad848dea85e720f600aab0a8842890847065ec115886282a561",
+    "question.json": "21a87e6e534e4c21c55f869866a50b451cbca1e53b77cb22adedafb79d09ffe2",
+    "home/out/memories/memory_store.db": "f2c1d704f5f54ec8199db6d96f2cd8945a80243d2b172bcfde9c82c57d967770"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

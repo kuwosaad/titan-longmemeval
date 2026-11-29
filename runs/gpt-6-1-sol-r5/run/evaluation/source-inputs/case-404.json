@@ -1,0 +1,59 @@
+{
+  "caseid": "case-404",
+  "question_id": "b01defab",
+  "question_type": "knowledge-update",
+  "question": "Did I finish reading 'The Nightingale' by Kristin Hannah?",
+  "answer": "Yes. By March 30, 2023, you had finished reading The Nightingale by Kristin Hannah and described it as amazing.",
+  "uncertainty": "The exact completion date is unspecified; completion was confirmed before the April 12, 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Yes",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0001",
+      "event_id": "e0046_0000",
+      "quote": "I also recently finished \"The Nightingale\" by Kristin Hannah, which was amazing, by the way.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 13355
+  },
+  "answer_sha256": "b65a6abac3d60a07ad65d9fd1df5b99e2a1f11629921cbf4d75759d4a8457ea1",
+  "tools_sha256": "8724bcf3a24c5e9dd4a70411dc7729e284408411081d2c8a37e6f1c71c4d6647",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-404/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-404/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-404/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-404/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-404/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bf3bcbb08f8fff14139fdebf8d9fe47811deb3ff095bfcb84c2afdd16946957a",
+    "tools.jsonl": "8724bcf3a24c5e9dd4a70411dc7729e284408411081d2c8a37e6f1c71c4d6647",
+    "answer.json": "b65a6abac3d60a07ad65d9fd1df5b99e2a1f11629921cbf4d75759d4a8457ea1",
+    "question.json": "bf74de1945c639de1f13dd2606c0156836958c33615976afe901fcd2cc49d8f9",
+    "home/out/memories/memory_store.db": "6d82030c286e4a76bc9c04f33938c354263889372b9ede8fa5ebe2ef66f4af77"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

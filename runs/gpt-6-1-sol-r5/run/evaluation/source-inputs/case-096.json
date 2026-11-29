@@ -1,0 +1,100 @@
+{
+  "caseid": "case-096",
+  "question_id": "gpt4_2ba83207",
+  "question_type": "multi-session",
+  "question": "Which grocery store did I spend the most money at in the past month?",
+  "answer": "Thrive Market had the largest reported spending amount, around $150, compared with Walmart at $120, Trader Joe’s at $80 shared with your sister, and Publix at $60. However, the Thrive Market purchase was described on May 26 as occurring 'last month'; its exact date is unknown. If you mean strictly the month ending May 30, Walmart is the highest clearly dated purchase in that window.",
+  "uncertainty": "The records establish reported purchases, not a complete monthly transaction ledger. Thrive Market’s 'last month' timing does not establish inclusion in the rolling month before May 30. Publix’s $10 delivery fee may be additional to the $60; either interpretation leaves its amount below Walmart and Thrive Market.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Thrive Market",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "By the way, I've been trying to shop more sustainably, which is why I placed an online order with Thrive Market last month and spent around $150 on organic and sustainable products.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I just want to mention that I went grocery shopping last Saturday, exactly a week ago, and spent around $120 at Walmart, which is actually a bit higher than I expected, but I did get some good deals with a 10% off coupon on dairy products.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "By the way, speaking of grocery shopping, my sister and I went to Trader Joe's the week before last and spent around $80 between the two of us on some pre-packaged meals and snacks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0048:scene:e0048_0007",
+      "event_id": "e0048_0006",
+      "quote": "I ordered from Publix last week and spent around $60. The delivery fee was $10, but it was worth it since I was short on time.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030",
+    "conversation0032",
+    "conversation0044",
+    "conversation0048"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0032",
+    "conversation0044",
+    "conversation0048"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 4,
+    "scene": 4,
+    "recent": 0,
+    "chars": 111271
+  },
+  "answer_sha256": "c2cf88f9d2453a2685d9767bde666291619472bffa2bb26bd2fcdaeafd8bd551",
+  "tools_sha256": "fa22261e8a06dcb4db4c128eb99fb8a89e538a032f1ed5f57ca32b0a471f5f21",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-096/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-096/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-096/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-096/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-096/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d3b761d518c1372b1c220cb08c8e1dcd42d3d1092e9cafccf17eea43271dcd26",
+    "tools.jsonl": "fa22261e8a06dcb4db4c128eb99fb8a89e538a032f1ed5f57ca32b0a471f5f21",
+    "answer.json": "c2cf88f9d2453a2685d9767bde666291619472bffa2bb26bd2fcdaeafd8bd551",
+    "question.json": "c1cf2914e31171eed3b50dc6e4027198b6160e405dfab2e6310c866b2496d994",
+    "home/out/memories/memory_store.db": "008d2c802870adcd09822d3359b08440bd34960c3296587cb4e8cff2a60567b2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

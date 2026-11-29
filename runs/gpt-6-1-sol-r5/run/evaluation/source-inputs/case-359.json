@@ -1,0 +1,72 @@
+{
+  "caseid": "case-359",
+  "question_id": "8c18457d",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed between the day I bought a gift for my brother's graduation ceremony and the day I bought a birthday gift for my best friend?",
+  "answer": "7 days, from March 8 to March 15.",
+  "uncertainty": "Interprets 3/8 as March 8 and the stated dates as the gift purchase dates.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "7 days. 8 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I recently got a wireless headphone for my brother as a graduation gift on the 3/8, and it was a big hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0005",
+      "event_id": "e0009_0004",
+      "quote": "I recently got a silver necklace with a tiny pendant for my best friend's 30th birthday on the 15th of March, and it was a hit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 3
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20295
+  },
+  "answer_sha256": "9058ed5ed2ee74ec37f6ac1c1b101ac70f1eaa326d8deaf9a573edb553999a7b",
+  "tools_sha256": "c1648a4c612d13566e4a5acd7a597d5b7dc82e2c9d1cf1bb6f5d0c0d7641a1f9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-359/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-359/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-359/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-359/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-359/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9294a3af4eaa510c78467a9f627decc53889eafc112f07708ca76cbcbd7d98ce",
+    "tools.jsonl": "c1648a4c612d13566e4a5acd7a597d5b7dc82e2c9d1cf1bb6f5d0c0d7641a1f9",
+    "answer.json": "9058ed5ed2ee74ec37f6ac1c1b101ac70f1eaa326d8deaf9a573edb553999a7b",
+    "question.json": "697ed23b2fec807d5087c557df1bf99cd2d3140a856838706fa1ab9dae02710b",
+    "home/out/memories/memory_store.db": "f18e436eb301846557fe5f7a1dccaeda73220ee40b4a8f8d9c53566b5f1eba57"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

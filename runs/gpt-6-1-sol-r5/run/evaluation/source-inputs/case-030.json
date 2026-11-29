@@ -1,0 +1,58 @@
+{
+  "caseid": "case-030",
+  "question_id": "b86304ba",
+  "question_type": "single-session-user",
+  "question": "How much is the painting of a sunset worth in terms of the amount I paid for it?",
+  "answer": "The painting is worth triple what you paid for it (3× the purchase price), based on your statement about your flea market artwork.",
+  "uncertainty": "The source explicitly establishes the flea market artwork's relative value, but does not describe it as a sunset painting. That identification remains inferred.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The painting is worth triple what I paid for it.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0007",
+      "event_id": "e0039_0006",
+      "quote": "That's really helpful. I was thinking about my flea market find, and I realized that it's actually worth triple what I paid for it, which is amazing!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 5,
+    "scene": 1,
+    "recent": 0,
+    "chars": 47518
+  },
+  "answer_sha256": "1f90c97e4bc8be74f8d0865674b8f695530a0c4586b2c945edc223c844f63ebb",
+  "tools_sha256": "8a0d80bf25b45cddc3d61b68edb16e887cd7b368c06bd9b7d07c7d5bd5f367a8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-030/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-030/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-030/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-030/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-030/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3d37990f909e832a6925b1a2fc4ef1e6ba6d0e561e943391c9ccd60e4e08c4e3",
+    "tools.jsonl": "8a0d80bf25b45cddc3d61b68edb16e887cd7b368c06bd9b7d07c7d5bd5f367a8",
+    "answer.json": "1f90c97e4bc8be74f8d0865674b8f695530a0c4586b2c945edc223c844f63ebb",
+    "question.json": "83ad041fdfe79a2b52ec24558c336f378a5151280b6cb4791e0f9525fdc37d18",
+    "home/out/memories/memory_store.db": "644f28297eb929e2d62892b0eb078505cbe2f060903d39f91823c4287dba5ca9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

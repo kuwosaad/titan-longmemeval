@@ -1,0 +1,22 @@
+{
+  "answer": "United Airlines, based on the stated flight segments: the March Chicago trip specifies two flights each way.",
+  "citations": [
+    {
+      "scene_id": "conversation0006:scene:e0006_0003",
+      "event_id": "e0006_0002",
+      "exact_quote": "In March, I took a business trip to Chicago with United Airlines, flying from my hometown to Chicago on the 10th and returning on the 12th, with two flights each way."
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "exact_quote": "I've had a good experience with them before, like when I took a direct flight from my hometown to Las Vegas for a conference in March, from the 15th to the 18th."
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "exact_quote": "We flew with American Airlines from our hometown to Honolulu, and then took a connecting flight to Maui."
+    }
+  ],
+  "uncertainty": "United has four explicitly stated March flight legs. The April American itinerary describes a connection to Maui, but not the return flights; the Southwest passage also does not specify its return. So United leads among the stated segments, though the complete trip totals are not established. Scene opening was unavailable, so this relies on search-returned source passages.",
+  "tool_failure_status": "No tool failure. Scene-opening was not exposed in this session."
+}

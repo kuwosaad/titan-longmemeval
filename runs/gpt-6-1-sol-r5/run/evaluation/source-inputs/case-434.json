@@ -1,0 +1,59 @@
+{
+  "caseid": "case-434",
+  "question_id": "26bdc477",
+  "question_type": "knowledge-update",
+  "question": "How many trips have I taken my Canon EOS 80D camera on?",
+  "answer": "Five trips.",
+  "uncertainty": "Explicitly stated on May 30, 2023; no later count update found before the June 6 reference date. The planned Zion trip is not counted as completed.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "five",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I've had my Canon EOS 80D with me on five trips now, and it's been a beast!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0021",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 22108
+  },
+  "answer_sha256": "f919a563500231ef22ab8c6a373d8d7a6c3e580e8b43da6b5e80d51275dc8917",
+  "tools_sha256": "db4c3e735bdedf0426d786b6976f555e861a47b9f13d82a4477d95265a43e601",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-434/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-434/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-434/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-434/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-434/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "904f40e4d426398f65d3c2cc046d42a456ead30b33deeba5452594a382a52066",
+    "tools.jsonl": "db4c3e735bdedf0426d786b6976f555e861a47b9f13d82a4477d95265a43e601",
+    "answer.json": "f919a563500231ef22ab8c6a373d8d7a6c3e580e8b43da6b5e80d51275dc8917",
+    "question.json": "7bfc117fedacf803535e81d47e38ae04a7f3dbae1075ec8524dd20807a996b5f",
+    "home/out/memories/memory_store.db": "f900b46af684388581f5a085e6f288c7a5c1f5f2d8d2ed4210b42a1f91a15437"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-171",
+  "question_id": "51c32626",
+  "question_type": "multi-session",
+  "question": "When did I submit my research paper on sentiment analysis?",
+  "answer": "Your exact submission date isn't stated. By May 22, 2023, you had already submitted the sentiment-analysis paper to ACL and described the work as preceding your master's thesis.",
+  "uncertainty": "February 1 refers to ACL's submission date in a discussion of your reviewer role; it does not establish when you personally submitted this paper. May 22 is the report date, not the submission date.",
+  "tool_failure_status": "none",
+  "gold_answer": "February 1st",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "my master's thesis was on NLP, and before that, I even worked on a research paper on sentiment analysis, which I submitted to ACL.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0047:scene:e0047_0009",
+      "event_id": "e0047_0008",
+      "quote": "I'm reviewing for ACL, and their submission date was February 1st.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0047"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0047"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 50746
+  },
+  "answer_sha256": "8b53c88439a250302cce06f64ae0228049f655ef0404721abeaf9fd219d59d61",
+  "tools_sha256": "ed571da497b532e86dd77bcdd681a8b61e67ba38d5e11e0d6362b9c069caffa4",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-171/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-171/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-171/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-171/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-171/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2f8f4c6532b4520d2d2e20c168d30838b3bc0b09420bc6735b92d81c9ef2074e",
+    "tools.jsonl": "ed571da497b532e86dd77bcdd681a8b61e67ba38d5e11e0d6362b9c069caffa4",
+    "answer.json": "8b53c88439a250302cce06f64ae0228049f655ef0404721abeaf9fd219d59d61",
+    "question.json": "fb101173dd91df6cf837013a411b96aac851e51fc04fada50437261e3210f414",
+    "home/out/memories/memory_store.db": "550ba7af19579c6f16c437dec6cda08dd29424a046b3d56c94399d648a4ff1c3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,69 @@
+{
+  "caseid": "case-230",
+  "question_id": "a96c20ee_abs",
+  "question_type": "multi-session",
+  "question": "At which university did I present a poster for my undergrad course research project?",
+  "answer": "Harvard University.",
+  "uncertainty": "The university is inferred by linking two references to the user's first research conference. The source calls the project thesis research, without explicitly identifying an undergrad course.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention presenting a poster for your undergrad course research project.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "By the way, I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I've been interested in this field for a while, and I actually just presented a poster on my thesis research on it at my first research conference over the summer.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 37920
+  },
+  "answer_sha256": "b2ac4572904f646038a7d9c9e2dd771b40fd701faef757d7264fb0dc2e5001a7",
+  "tools_sha256": "a397137f686343290c5728c786ad5a0184658ed683cbc51154c8772577e864e0",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-230/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-230/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-230/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-230/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-230/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "13c81e89e9af52007686ad71b615d6195276c68b8a2fd3ee14a4e74e66cc0b13",
+    "tools.jsonl": "a397137f686343290c5728c786ad5a0184658ed683cbc51154c8772577e864e0",
+    "answer.json": "b2ac4572904f646038a7d9c9e2dd771b40fd701faef757d7264fb0dc2e5001a7",
+    "question.json": "4f47554be1c959633b474843c8bc8dd5b9088892bc1d079ad215533d74178035",
+    "home/out/memories/memory_store.db": "6b0ab1c0be6725de839464766ee946d339a9e0dd31e6e218cfa9a985f3c9d086"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

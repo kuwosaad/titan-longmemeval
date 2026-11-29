@@ -1,0 +1,128 @@
+{
+  "caseid": "case-251",
+  "question_id": "gpt4_a1b77f9c",
+  "question_type": "temporal-reasoning",
+  "question": "How many weeks in total do I spent on reading 'The Nightingale' and listening to 'Sapiens: A Brief History of Humankind' and 'The Power'?",
+  "answer": "8 weeks in total: The Nightingale took 2 weeks (January 1–15, 2022), Sapiens took 4 weeks (February 1–March 1, 2022), and The Power took 2 weeks (March 6–20, 2022).",
+  "uncertainty": "Calculated from elapsed calendar dates of the source conversations; actual hours spent reading or listening were not recorded.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "I started reading 'The Nightingale' by Kristin Hannah today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I just finished reading \"The Nightingale\" by Kristin Hannah today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0007",
+      "event_id": "e0035_0006",
+      "quote": "I just started listening to 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I just finished listening to 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0007",
+      "event_id": "e0040_0006",
+      "quote": "I started listening to \"The Power\" by Naomi Alderman today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I just finished listening to 'The Power' by Naomi Alderman today",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0026",
+    "conversation0028",
+    "conversation0035",
+    "conversation0038",
+    "conversation0040",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0026",
+    "conversation0028",
+    "conversation0035",
+    "conversation0038",
+    "conversation0040",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 6
+  },
+  "usage": {
+    "search": 3,
+    "scene": 7,
+    "recent": 0,
+    "chars": 48235
+  },
+  "answer_sha256": "1ae67b73a04cf6dc9fe5f55ea01b30975678332b85f2618194e1b70135b53236",
+  "tools_sha256": "94f9c35cf9f6da4b954fb08b809deff62025ec4d796ee00a398697363e13c8bb",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-251/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-251/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-251/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-251/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-251/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b62949999c3010e33ede92d06db144080a743a7c0e6a3d0d1f11902bd541f6c0",
+    "tools.jsonl": "94f9c35cf9f6da4b954fb08b809deff62025ec4d796ee00a398697363e13c8bb",
+    "answer.json": "1ae67b73a04cf6dc9fe5f55ea01b30975678332b85f2618194e1b70135b53236",
+    "question.json": "0cd81a532e546788d390293ced4e9727aa8b3b929ba8752df6c9ab70379a8ca5",
+    "home/out/memories/memory_store.db": "edcb491a0039b0ef9ef6b0f229afd91f7a43115a3f782339f9724fc1f3becdd6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

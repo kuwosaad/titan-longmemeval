@@ -1,0 +1,86 @@
+{
+  "caseid": "case-349",
+  "question_id": "gpt4_2f56ae70",
+  "question_type": "temporal-reasoning",
+  "question": "Which streaming service did I start using most recently?",
+  "answer": "Disney+ — you used a free trial last month, more recently than Apple TV+ (a few months) and Netflix, Hulu, and Amazon Prime (six months).",
+  "uncertainty": "Disney+ is the most recent confirmed use inferred from these relative dates. HBO was only a proposed add-on, with no confirmed subscription. Source captures are later on the reference date; the cited use occurred before that date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Disney+",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I'm having trouble finding a specific documentary I saw on Disney+ during my free trial last month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I've also been using Apple TV+ for a few months now",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I've been using Netflix, Hulu, and Amazon Prime for the past 6 months",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0027",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0027",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 0,
+    "chars": 72731
+  },
+  "answer_sha256": "97e22015a123e16a6610e9d508cd4fd64ba536bea4349b84425bfc7f13702e89",
+  "tools_sha256": "7873ae541b287c7e036ed4f3bcc57eec07cea5cfde4edb6a05b9d54760788529",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-349/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-349/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-349/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-349/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-349/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e1770c9d95797d7f34da663f38a0fbbf3e7f0110700fdf58952617a331ef7f4c",
+    "tools.jsonl": "7873ae541b287c7e036ed4f3bcc57eec07cea5cfde4edb6a05b9d54760788529",
+    "answer.json": "97e22015a123e16a6610e9d508cd4fd64ba536bea4349b84425bfc7f13702e89",
+    "question.json": "6e7b515d3b528fc7efca369f6b943da7f4e14a2c1ffef4f51900c43f9e67e25a",
+    "home/out/memories/memory_store.db": "36f2714a37d839b55cba5dbf6c1e329069e8aba4fe46078aace96a15931aa1b6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

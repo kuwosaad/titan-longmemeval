@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-a855-7163-9507-8516bce9dacf"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520ca5da9dde2-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520d3fa1554ba-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520dedf168f9a-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b520edeb8c8f92-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52106ddc7595f-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Paris. You said you had gone there with your family the previous month.\",\"uncertainty\":null,\"citations\":[\"2023-05-28: “we just went there as a family last month” (about Paris).\",\"2023-05-26: You mentioned an earlier recent family trip to Hawaii.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":128733,"cached_input_tokens":8192,"cache_write_input_tokens":0,"output_tokens":434,"reasoning_output_tokens":354}}

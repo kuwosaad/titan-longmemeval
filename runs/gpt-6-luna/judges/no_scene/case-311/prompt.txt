@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days had passed between the Sunday mass at St. Mary's Church and the Ash Wednesday service at the cathedral?
+
+Correct Answer: 30 days. 31 days (including the last day) is also acceptable.
+
+Model Response: 395 days, assuming the Sunday mass was January 2, 2022, and the cathedral service was February 1, 2023.
+
+Uncertainty: The passages omit the years. The 395-day answer infers Jan 2, 2022, and Feb 1, 2023 from the stated weekdays and reference date. If both dates were intended in the same year, the month-and-day difference would be 30 days.
+
+Is the model response correct? Answer yes or no only.

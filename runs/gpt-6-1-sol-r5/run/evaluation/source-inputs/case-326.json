@@ -1,0 +1,73 @@
+{
+  "caseid": "case-326",
+  "question_id": "b9cfe692",
+  "question_type": "temporal-reasoning",
+  "question": "How long did I take to finish 'The Seven Husbands of Evelyn Hugo' and 'The Nightingale' combined?",
+  "answer": "About 5½ weeks combined: 2½ weeks for The Seven Husbands of Evelyn Hugo plus 3 weeks for The Nightingale.",
+  "uncertainty": "This adds the reported reading durations; it does not establish whether the reading periods overlapped. Both reports were recorded later on the reference date.",
+  "tool_failure_status": "None.",
+  "gold_answer": "5.5 weeks",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I just finished \"The Seven Husbands of Evelyn Hugo\", which took me two and a half weeks to finish.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "I recently finished \"The Nightingale\" by Kristin Hannah, which took me three weeks to finish",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0011",
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 23012
+  },
+  "answer_sha256": "c1e10afa38ad002c93b65e45effde928c1da4d232cea94e0ef2e9fbfda842bbb",
+  "tools_sha256": "6fd17b44ca1b9ddea94c4e9bd8db67ae91a7f1a4e5445ebdf3c267fb616fa7db",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-326/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-326/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-326/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-326/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-326/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6425fe092d3ce667849ee4e1698c4da3dfbf7ce3051da5315ab6c1513faf23ee",
+    "tools.jsonl": "6fd17b44ca1b9ddea94c4e9bd8db67ae91a7f1a4e5445ebdf3c267fb616fa7db",
+    "answer.json": "c1e10afa38ad002c93b65e45effde928c1da4d232cea94e0ef2e9fbfda842bbb",
+    "question.json": "8d61ca6b4363c198d4fc4d54a146c2394fb38334ad7e4708aebe71d72af40ee6",
+    "home/out/memories/memory_store.db": "3a3db78fbbe2a23b444cabc64ace5bc495621230283e0d4ca8b78324a950c83b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-037",
+  "question_id": "86b68151",
+  "question_type": "single-session-user",
+  "question": "Where did I buy my new bookshelf from?",
+  "answer": "You bought your new bookshelf from IKEA.",
+  "uncertainty": "None; the source explicitly identifies IKEA.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "IKEA",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0009",
+      "event_id": "e0035_0008",
+      "quote": "The new bookshelf is from IKEA, and I'm really happy with it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9050
+  },
+  "answer_sha256": "59d17969159e697e3b408fb420cdc052e1e918a6cb5a499d25b756ff108190cd",
+  "tools_sha256": "ed8851ec90aeb88bb6605920d3cef769af6033e687b86882aed4e0cd71d93b5a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-037/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-037/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-037/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-037/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-037/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e14ab47bb04a67b6d68e4df5245baf4d574123298e410a084da5f5c77884547f",
+    "tools.jsonl": "ed8851ec90aeb88bb6605920d3cef769af6033e687b86882aed4e0cd71d93b5a",
+    "answer.json": "59d17969159e697e3b408fb420cdc052e1e918a6cb5a499d25b756ff108190cd",
+    "question.json": "171b3d82a0c14ed6f0662cfbacd209ff8846b05fd2a6005106c60a67c65a746e",
+    "home/out/memories/memory_store.db": "74677fceda568880def24016c538e0f5009f53565ca8ab49d53146bc7633cd43"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

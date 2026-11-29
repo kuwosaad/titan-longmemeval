@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the artist that I started to listen to last Friday?
+
+Correct Answer: a bluegrass band that features a banjo player
+
+Model Response: The artist or band isn’t identified in the available evidence.
+
+Uncertainty: This March 31 passage matches last Friday, but it does not name the band. Scene opening is not exposed, so I could not verify beyond the search and recent evidence.
+
+Is the model response correct? Answer yes or no only.

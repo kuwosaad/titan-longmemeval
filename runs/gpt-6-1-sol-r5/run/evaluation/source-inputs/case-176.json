@@ -1,0 +1,72 @@
+{
+  "caseid": "case-176",
+  "question_id": "a4996e51",
+  "question_type": "multi-session",
+  "question": "How many hours do I work in a typical week during peak campaign seasons?",
+  "answer": "You typically work 50 hours per week during peak campaign seasons: your usual 40 hours plus 10 extra hours.",
+  "uncertainty": "The 50-hour total is calculated from your stated regular hours and peak-season increase.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "50",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "By the way, I usually work 40 hours a week, with some weeks being busier than others.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "During peak campaign seasons, I increase my work hours by 10 hours weekly to accommodate the additional workload.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15346
+  },
+  "answer_sha256": "b0433190295b0f6d7953b260f56e7a7a447ecdee4a6d835a0aa331965849b4e0",
+  "tools_sha256": "854f7c703b59c7c3cc29b1b239e903d2ab98f8e28cd4e2fd3a9938175fb3731d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-176/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-176/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-176/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-176/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-176/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "de92d5e086021b63a5eba022251b5fa6d38e2fcdc42fd781715c3c75a7fbc3ea",
+    "tools.jsonl": "854f7c703b59c7c3cc29b1b239e903d2ab98f8e28cd4e2fd3a9938175fb3731d",
+    "answer.json": "b0433190295b0f6d7953b260f56e7a7a447ecdee4a6d835a0aa331965849b4e0",
+    "question.json": "2e4fde61aa74ad57ec4be503013d075bbd8e713cca0381e666435236d065bf4a",
+    "home/out/memories/memory_store.db": "d3cd705723d71632dbbc12ca5fb8d5614e52ebccb80a97bf8758b7550fd38613"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

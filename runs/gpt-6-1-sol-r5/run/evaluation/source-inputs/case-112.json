@@ -1,0 +1,86 @@
+{
+  "caseid": "case-112",
+  "question_id": "5a7937c8",
+  "question_type": "multi-session",
+  "question": "How many days did I spend participating in faith-related activities in December?",
+  "answer": "You spent 3 days participating in faith-related activities in December: December 10 (church holiday food drive), December 17 (Bible study), and December 24 (Christmas Eve midnight mass).",
+  "uncertainty": "Counts three distinct reported dates, including church volunteering as faith-related. No additional completed December faith activities were found.",
+  "tool_failure_status": "No tool failures. One broad neighboring-scene output was truncated; the three cited source events were read in full separately.",
+  "gold_answer": "3 days.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I actually helped out at the church's annual holiday food drive on December 10th, sorting donations and packing boxes for families in need",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0033:scene:e0033_0001",
+      "event_id": "e0033_0000",
+      "quote": "I actually just did a Bible study on this same topic at my church a few weeks ago, on December 17th",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "I just got back from a lovely midnight mass on Christmas Eve at St. Mary's Church, which was on December 24th, with my family.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0022",
+    "conversation0033"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0022",
+    "conversation0033"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 6,
+    "recent": 0,
+    "chars": 101747
+  },
+  "answer_sha256": "16d61e33a1180f72a55a1ea6905cf30f4f04478d912fae7c50f82aca12e62f92",
+  "tools_sha256": "ce7c9224d6a5bc8d419d8f1e226850aaf22e3cb202002b609c1ec55dc14b774b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-112/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-112/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-112/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-112/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-112/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "46a266e7b523a1229f754d831bb931d34dad1bad9f08212c6d2f935c7fc59d25",
+    "tools.jsonl": "ce7c9224d6a5bc8d419d8f1e226850aaf22e3cb202002b609c1ec55dc14b774b",
+    "answer.json": "16d61e33a1180f72a55a1ea6905cf30f4f04478d912fae7c50f82aca12e62f92",
+    "question.json": "be0df90aab0916aeca5e6a98269579a94228d98dc997d286a60aac54f8be2f3f",
+    "home/out/memories/memory_store.db": "f20fdaf3cabfd14fb2d98fdcf57b8c76db1e341bd11b7362de2d8f2d4af8b23b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

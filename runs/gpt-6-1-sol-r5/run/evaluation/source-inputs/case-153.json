@@ -1,0 +1,94 @@
+{
+  "caseid": "case-153",
+  "question_id": "1da05512",
+  "question_type": "single-session-preference",
+  "question": "I'm trying to decide whether to buy a NAS device now or wait. What do you think?",
+  "answer": "I'd wait briefly to size the purchase properly, rather than buy immediately. You already back up to an external hard drive, so you have a temporary solution, while a NAS would address your storage shortage and make laptop and phone backups more convenient. First establish your required capacity, expected growth, and total budget including drives; verify encryption, access controls, and device compatibility before choosing. If your storage shortage is already disrupting everyday use, buying soon makes sense once those checks are complete. Otherwise, keep using the external drive while comparing options. Since you're also considering a pricey laptop replacement, weigh which purchase solves the more pressing problem.",
+  "uncertainty": "This is a conditional recommendation based on conversations recorded May 29, 2023. Your exact storage usage, urgency, budget, backup reliability, and growth needs are not established in the opened evidence. No current prices, sales, or model specifications were verified; there is no supported claim that waiting will yield a better deal.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that take into account their current home network storage capacity issues and recent reliance on external hard drives, highlighting the potential benefits of a NAS device in addressing these specific needs. They might not prefer responses that ignore their current storage challenges or fail to consider their recent tech upgrades and priorities. Preferred responses would utilize the user's previous mentions of storage capacity issues and tech investments to inform their decision.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I'm having some issues with my home network's storage capacity and was thinking of getting a NAS device. Can you recommend some good options for a beginner like me?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0005",
+      "event_id": "e0038_0004",
+      "quote": "I'm already backing up my files to an external hard drive, but I think a NAS would be more convenient and provide more storage. Would it be possible to use the NAS as a central backup location for all my devices, including my laptop and phone?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0009",
+      "event_id": "e0038_0008",
+      "quote": "I'm considering getting a NAS device for central backup and storage, but I'm concerned about the security of my data. Can you recommend any NAS devices that have strong security features, such as encryption and access control?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I'm thinking of buying a new laptop soon, my current one is about three years old and it's starting to slow down. I've been eyeing the new MacBook Air with the M1 chip, but it's a bit pricey.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 39150
+  },
+  "answer_sha256": "51e77b78767a867ce2a231590b4cc56f9d0227faf2ee3714684f2f5313f9721e",
+  "tools_sha256": "7c557d3de454880031b76d596e2c65b33992b1de0d81b9fd570f778b6b5b3760",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-153/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-153/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-153/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-153/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-153/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6f07fb606322ca714737d04ebe8e594c4bfcba0ea5c60348e777423380b78782",
+    "tools.jsonl": "7c557d3de454880031b76d596e2c65b33992b1de0d81b9fd570f778b6b5b3760",
+    "answer.json": "51e77b78767a867ce2a231590b4cc56f9d0227faf2ee3714684f2f5313f9721e",
+    "question.json": "e611c4fb17cc7fa4eb1f4bbe8ca405653424e84f1404fd9e820653ed7bfb4c01",
+    "home/out/memories/memory_store.db": "933933747326d38c5650ec06f461af35f18651b5e0cd3b7910a05526cd7eec58"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

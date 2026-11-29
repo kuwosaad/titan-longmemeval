@@ -1,0 +1,70 @@
+{
+  "caseid": "case-126",
+  "question_id": "88432d0a_abs",
+  "question_type": "multi-session",
+  "question": "How many times did I bake egg tarts in the past two weeks?",
+  "answer": "I can’t determine how many times you baked egg tarts in the past two weeks. The available conversations discuss planning a strawberry fruit tart, but provide no confirmed egg-tart baking events.",
+  "uncertainty": "The count is unknown; finding no confirmed egg-tart events does not establish that the count was zero.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention baking egg tarts.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0003",
+      "event_id": "e0002_0002",
+      "quote": "I like the idea of a fruit tart, but I'm not sure what type of fruit to use. What fruits are in season right now?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0002:scene:e0002_0005",
+      "event_id": "e0002_0004",
+      "quote": "I think I'll go with strawberries, they're my favorite.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0012",
+    "conversation0035",
+    "conversation0036"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 4,
+    "scene": 1,
+    "recent": 0,
+    "chars": 87933
+  },
+  "answer_sha256": "43354627b2116519655fce2df8b8a23ec3c5f1b7a2290a137c092a08ead8078e",
+  "tools_sha256": "b10d1770e41b4cd13c075bb9f6113f6ed7330a7d71723b942404eaec219f1eb6",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-126/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-126/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-126/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-126/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-126/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "bcb8298a304d1c628ba5822f09b492f9d6a20b5592066427720c450323cea754",
+    "tools.jsonl": "b10d1770e41b4cd13c075bb9f6113f6ed7330a7d71723b942404eaec219f1eb6",
+    "answer.json": "43354627b2116519655fce2df8b8a23ec3c5f1b7a2290a137c092a08ead8078e",
+    "question.json": "701a3cc43d843c93bd54d8153009f79f5c2076123efbbfe184db46f86c6163c1",
+    "home/out/memories/memory_store.db": "4b8a7eed01cacbf013ca6a984ae8dde21d89d57662ee6ac162815fa0c28dab51"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

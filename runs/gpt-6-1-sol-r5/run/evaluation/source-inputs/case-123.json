@@ -1,0 +1,86 @@
+{
+  "caseid": "case-123",
+  "question_id": "gpt4_372c3eed",
+  "question_type": "multi-session",
+  "question": "How many years in total did I spend in formal education from high school to the completion of my Bachelor's degree?",
+  "answer": "Approximately 10 years, from 2010 to 2020: 4 years at Arcadia High School, an inferred 2 years at PCC before earning your Associate's degree in May 2016, and 4 years completing your Bachelor's at UCLA.",
+  "uncertainty": "The 10-year total assumes continuous enrollment between high school and UCLA. PCC's start date and duration were not explicitly stated in the retrieved original conversations; the inferred two-year interval is 2014–2016.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10 years",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0003",
+      "event_id": "e0038_0002",
+      "quote": "I actually attended UCLA for undergrad after I attended Arcadia High School from 2010 to 2014",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "having earned an Associate's degree in Computer Science from Pasadena City College (PCC) in May 2016, before joining UCLA.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I graduated with a Bachelor's in Computer Science from UCLA in 2020, which took me four years to complete.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0025",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0025",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 4,
+    "recent": 0,
+    "chars": 52552
+  },
+  "answer_sha256": "e8fb49d0a3b538e0c83161db161802412896fc6f86ccd46920ad51aaac0862e7",
+  "tools_sha256": "79733405873a94266654a8b4ef8cb11a525876aa9fbdbd3fc0357bbb8ef1c85f",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-123/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-123/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-123/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-123/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-123/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "986db21abc1721c7897049dcd31c93bf9b88e4f17d70055a06e6ebacc854faf4",
+    "tools.jsonl": "79733405873a94266654a8b4ef8cb11a525876aa9fbdbd3fc0357bbb8ef1c85f",
+    "answer.json": "e8fb49d0a3b538e0c83161db161802412896fc6f86ccd46920ad51aaac0862e7",
+    "question.json": "0d5d5a8174df533684cda44ff43d89084414a4152b2b5990404afecd496df7d9",
+    "home/out/memories/memory_store.db": "a75e6dfd9cd2b467419c911f53959cc08c22cfa7b578a3f25bcf9c9e50279f1d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

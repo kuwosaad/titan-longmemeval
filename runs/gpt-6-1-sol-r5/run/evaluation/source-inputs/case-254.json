@@ -1,0 +1,58 @@
+{
+  "caseid": "case-254",
+  "question_id": "gpt4_468eb063",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I meet Emma?",
+  "answer": "You met Emma over lunch 9 days ago, on April 11, 2023.",
+  "uncertainty": "This establishes the lunch meeting on April 11, not necessarily your first-ever meeting with Emma.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "9 days ago. 10 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0010:scene:e0010_0001",
+      "event_id": "e0010_0000",
+      "quote": "By the way, I catch up with Emma, a freelance writer, over lunch today and she's now a potential collaborator for a project I'm working on.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0010"
+  ],
+  "gold_original_sessions": [
+    "conversation0010"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 37759
+  },
+  "answer_sha256": "7527eb09fd7d90d20891603896ae81576ec104627e4e8fecc2bae670ab91c954",
+  "tools_sha256": "01391d7a09634281130b19a841ebcb9403f248db2bc08569b2f06aaaacfccf9c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-254/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-254/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-254/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-254/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-254/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f013a5d2df2362f63b6649d5154887b6bff60f971187a8456f28a2ac3d41618c",
+    "tools.jsonl": "01391d7a09634281130b19a841ebcb9403f248db2bc08569b2f06aaaacfccf9c",
+    "answer.json": "7527eb09fd7d90d20891603896ae81576ec104627e4e8fecc2bae670ab91c954",
+    "question.json": "b5ca21ee238394492770d988869a772724a9a095f1d7b617c4ccd23f3ba04dfc",
+    "home/out/memories/memory_store.db": "be861dfaf0400739a4c3631bea235baebce3f59e5a374ea3008eeb78c13d274a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

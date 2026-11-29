@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e380-25c9-7182-9c9c-a08f1bf70b91"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52b2719a38fb3-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52b2eac5e54e0-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52b3929c6dfdc-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52b49ba6ac149-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52b659d248f8e-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"The recommended ratio was 1 part tea tree oil to 10 parts carrier oil (1:10).\",\"uncertainty\":null,\"citations\":[\"2023-05-23: The assistant recommended mixing tea tree oil with a carrier oil “in a 1:10 ratio” for skin application; the same ratio was repeated for face and scalp use.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129716,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":323,"reasoning_output_tokens":234}}

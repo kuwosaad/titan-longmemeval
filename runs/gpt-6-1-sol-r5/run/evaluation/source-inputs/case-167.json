@@ -1,0 +1,96 @@
+{
+  "caseid": "case-167",
+  "question_id": "85fa3a3f",
+  "question_type": "multi-session",
+  "question": "What is the total cost of the new food bowl, measuring cup, dental chews, and flea and tick collar I got for Max?",
+  "answer": "$50 total: food bowl $15 + measuring cup $5 + one pack of dental chews $10 + flea and tick collar $20.",
+  "uncertainty": "The total includes one pack of dental chews.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$50",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0000",
+      "quote": "I just got him a new stainless steel food bowl from Amazon for $15, and a measuring cup from the pet store down the street for $5",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0003",
+      "event_id": "e0007_0002",
+      "quote": "I started using a new one to help with his teeth, and the chews are $10 a pack.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0005",
+      "event_id": "e0007_0004",
+      "quote": "I buy the dental chews every month, one pack at a time.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0007",
+      "event_id": "e0007_0006",
+      "quote": "I also got a flea and tick collar for Max recently, which was $20",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15769
+  },
+  "answer_sha256": "717ea80d39cc5aa2bcc497ba49d606e2b12a7a8ff830df5b3fec3b21b6240d04",
+  "tools_sha256": "068e260f5986cac504ea9d84c260aba3805c5e69ddbf9b009433211d68c548bf",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-167/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-167/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-167/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-167/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-167/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "ff2ed13614e687721b38bb6869e27783072a73fc63b504cab243d1aa99ef38b8",
+    "tools.jsonl": "068e260f5986cac504ea9d84c260aba3805c5e69ddbf9b009433211d68c548bf",
+    "answer.json": "717ea80d39cc5aa2bcc497ba49d606e2b12a7a8ff830df5b3fec3b21b6240d04",
+    "question.json": "5c7c7fd0b28a11282e0bdb0af4243b18af290e4c58c00dc5c6aec43fa525045e",
+    "home/out/memories/memory_store.db": "2a73b1b5dcd3b7dc15e7b5e89c5c7b49a1276be21b7288ec9c79e7e1f74b654f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

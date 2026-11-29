@@ -1,0 +1,99 @@
+{
+  "caseid": "case-104",
+  "question_id": "2788b940",
+  "question_type": "multi-session",
+  "question": "How many fitness classes do I attend in a typical week?",
+  "answer": "You attend 5 fitness classes in a typical week: BodyPump on Monday, Zumba on Tuesday and Thursday, Hip Hop Abs on Saturday, and yoga on Sunday.",
+  "uncertainty": "Low; five is calculated from the stated recurring schedule, assuming one class per listed day.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 5,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "I need something to motivate me during my weightlifting classes, like BodyPump on Mondays at 6:30 PM.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "By the way, I usually take Zumba classes on Tuesdays and Thursdays at 7:00 PM, so something upbeat would be great.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0007",
+      "event_id": "e0043_0006",
+      "quote": "By the way, I attend Hip Hop Abs on Saturdays at 10:00 AM, which gets me pumped up for the day!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0003",
+      "event_id": "e0043_0002",
+      "quote": "I was thinking of also making a playlist for my yoga classes on Sundays.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0041",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0039",
+    "conversation0041",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 5
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 56870
+  },
+  "answer_sha256": "37e8e32cbccd505c7b3e65889393721806229db7c91597222d990b47fdbeb686",
+  "tools_sha256": "91bdd4a790f22ca411baf3676f66bcc42a2aaf3fbf8758866475f87cb8dca447",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-104/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-104/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-104/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-104/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-104/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "dcf2f620747c87e7fc2a06da7ede3b31974e857f70903c81f563e17f90d4e0ef",
+    "tools.jsonl": "91bdd4a790f22ca411baf3676f66bcc42a2aaf3fbf8758866475f87cb8dca447",
+    "answer.json": "37e8e32cbccd505c7b3e65889393721806229db7c91597222d990b47fdbeb686",
+    "question.json": "e34f33f14f72e5f022dd7fd56a19aed1bf3492d596916fc09ec72e63595ffec0",
+    "home/out/memories/memory_store.db": "186fd1f9c937e2c45bb16fa155e44f3ee93f32ea6d4f8bfdd65ff391a1aabe30"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

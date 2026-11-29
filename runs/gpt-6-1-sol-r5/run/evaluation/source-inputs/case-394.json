@@ -1,0 +1,59 @@
+{
+  "caseid": "case-394",
+  "question_id": "01493427",
+  "question_type": "knowledge-update",
+  "question": "How many new postcards have I added to my collection since I started collecting again?",
+  "answer": "You have added 25 new postcards since you started collecting again.",
+  "uncertainty": "The latest explicit total found was reported on November 30, 2023; no later update was found through the December 21 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "25",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0007",
+      "event_id": "e0027_0006",
+      "quote": "Speaking of which, I just realized I've added 25 new postcards to my collection since I started collecting again.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 40057
+  },
+  "answer_sha256": "8e40aa674141034606c7876c3762161591b5c875ce1b19838365afe0bb3edda0",
+  "tools_sha256": "12f4449b1baa400d3d1521c504e851f4d190e8b47eb381a06ad84c4550aaf7ed",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-394/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-394/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-394/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-394/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-394/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "85a591369a153cb34b0f6dfc6648f93d5df49b50e6b4832d8527ce0271c2a255",
+    "tools.jsonl": "12f4449b1baa400d3d1521c504e851f4d190e8b47eb381a06ad84c4550aaf7ed",
+    "answer.json": "8e40aa674141034606c7876c3762161591b5c875ce1b19838365afe0bb3edda0",
+    "question.json": "617d91474ec5d9a5996f10ab0bedbd252f9f48c1646d75db1ff97493b257d94a",
+    "home/out/memories/memory_store.db": "3db1661f44f3cbcf0ded6f4ac360fa4ac0cdaaa4fadd569692999fd92d4e747b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-293",
+  "question_id": "gpt4_59149c78",
+  "question_type": "temporal-reasoning",
+  "question": "I mentioned that I participated in an art-related event two weeks ago. Where was that event held at?",
+  "answer": "At a local farm stay—the crafting retreat you mentioned attending.",
+  "uncertainty": "The venue is explicit. Identifying this retreat as the intended art-related event is inferred; the mention was recorded January 15, 2023, roughly two weeks before the February 1 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Metropolitan Museum of Art.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0035:scene:e0035_0005",
+      "event_id": "e0035_0004",
+      "quote": "I just got back from a crafting retreat at a local farm stay, and being surrounded by all that natural beauty really sparked my creativity.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0029"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0029"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 7,
+    "scene": 3,
+    "recent": 0,
+    "chars": 140860
+  },
+  "answer_sha256": "9c452f50705e3694c023b8910cdc1bdfe6c4c80a08f2757b639766471a5c7d2b",
+  "tools_sha256": "b398394ce6b70521f385326fd3beee8da65f043192ff630343522cbbeee05220",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-293/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-293/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-293/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-293/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-293/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b28cea60971683a9220eaa53f4ac21a78e5be732d03c91566ffc0abcc62209fc",
+    "tools.jsonl": "b398394ce6b70521f385326fd3beee8da65f043192ff630343522cbbeee05220",
+    "answer.json": "9c452f50705e3694c023b8910cdc1bdfe6c4c80a08f2757b639766471a5c7d2b",
+    "question.json": "8d1362c86313b2fd4f9965fa5e9003418b75ed5ae76208df4b79898a5b7d6683",
+    "home/out/memories/memory_store.db": "58384583a5b906dc32d1aa2d0a8a0ff423b20ddb9355931fe9b3a49dd79d73c8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

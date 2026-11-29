@@ -1,0 +1,100 @@
+{
+  "caseid": "case-098",
+  "question_id": "2ce6a0f2",
+  "question_type": "multi-session",
+  "question": "How many different art-related events did I attend in the past month?",
+  "answer": "Four different art-related events in the past month: the Women in Art exhibition (February 10), volunteering at the Children's Museum's Art Afternoon (February 17), the History Museum guided tour (February 24), and The Evolution of Street Art lecture at the Art Gallery (March 3).",
+  "uncertainty": "The count includes volunteering and the history-and-art museum tour. An undated encounter with a street juggler was excluded because its occurrence within the past month cannot be established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 4,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0003",
+      "event_id": "e0038_0002",
+      "quote": "I was particularly drawn to the works of local artist, Rachel Lee, at the \"Women in Art\" exhibition which I attended on February 10th.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "By the way, I recently volunteered at the Children's Museum for their \"Art Afternoon\" event on February 17th, and it was amazing to see the kids create their own artwork inspired by famous paintings.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I recently went on a guided tour at the History Museum on February 24th, and it really sparked my interest in ancient history and art.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "I recently attended a lecture at the Art Gallery on 'The Evolution of Street Art' on March 3rd, and it got me thinking about the role of street art in urban communities.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008",
+    "conversation0024",
+    "conversation0038",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0008",
+    "conversation0024",
+    "conversation0038",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 4,
+    "total": 4
+  },
+  "usage": {
+    "search": 4,
+    "scene": 5,
+    "recent": 0,
+    "chars": 91553
+  },
+  "answer_sha256": "bc34bc25ab00942e7209b29f47db30bd560fced1c4854f36da2c18615e8124c1",
+  "tools_sha256": "197b2ad8a4f60ee9373ffda0ce10d093d065b8a6c0a1e6dc0a67da4b359992f9",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-098/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-098/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-098/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-098/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-098/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4b147e898fae18aaa3129e326fbb6dc1c6f5d9e48314b30fb66c01aa6e38714c",
+    "tools.jsonl": "197b2ad8a4f60ee9373ffda0ce10d093d065b8a6c0a1e6dc0a67da4b359992f9",
+    "answer.json": "bc34bc25ab00942e7209b29f47db30bd560fced1c4854f36da2c18615e8124c1",
+    "question.json": "68095184453167c1aaaa3f43b3f039e2f62f784cb865c5f2cea303e4fa97e936",
+    "home/out/memories/memory_store.db": "9f7be7243e65261e26ee16ae0d9ad7e2b21352a025d576664d55390e8bbc18ff"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

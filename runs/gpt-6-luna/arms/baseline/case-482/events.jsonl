@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e377-5140-7642-87ff-bfe4e861a39a"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d08e9c95649-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d114aeb4765-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d1dffa38fac-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d2bfee28fb2-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51d441e468f8e-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"The two companies mentioned were Patagonia and Southwest Airlines.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-26T07:42:00+00:00\",\n      \"quote\": \"Patagonia ... prioritizes the well-being of its employees.\"\n    },\n    {\n      \"timestamp\": \"2023-05-26T07:42:00+00:00\",\n      \"quote\": \"Southwest Airlines ... puts a strong emphasis on its employees.\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":130783,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":340,"reasoning_output_tokens":207}}

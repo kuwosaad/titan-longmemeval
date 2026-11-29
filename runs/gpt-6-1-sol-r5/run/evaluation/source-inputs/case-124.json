@@ -1,0 +1,86 @@
+{
+  "caseid": "case-124",
+  "question_id": "gpt4_2f91af09",
+  "question_type": "multi-session",
+  "question": "How many total pieces of writing have I completed since I started writing again three weeks ago, including short stories, poems, and pieces for the writing challenge?",
+  "answer": "23 pieces total: 5 short stories + 17 poems + 1 writing-challenge piece, “The Smell of Old Books.”",
+  "uncertainty": "The total combines the reported counts and assumes the challenge piece is additional to the five short stories. The sources do not explicitly give a consolidated total or confirm that no further poems were completed after May 21.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "23",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I've written five short stories so far",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "I've written 17 poems in the past two weeks",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0051:scene:e0051_0001",
+      "event_id": "e0051_0000",
+      "quote": "Last week's prompt was \"forgotten memories\", and I wrote a piece titled \"The Smell of Old Books\".",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007",
+    "conversation0039",
+    "conversation0051"
+  ],
+  "gold_original_sessions": [
+    "conversation0007",
+    "conversation0039",
+    "conversation0051"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 5,
+    "recent": 0,
+    "chars": 90798
+  },
+  "answer_sha256": "d295f51c0bd19508ddcea6bfa4155da712cb7763a980ce76465fbd3b22ebca95",
+  "tools_sha256": "29c9aa8de78b070085ae90ce10c6098116ce56156de9bda38189f88e943708e3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-124/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-124/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-124/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-124/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-124/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b208fcb98c9172d4de9df5b494b8cdb295a46b4961ab98e896779e5970e6dcbd",
+    "tools.jsonl": "29c9aa8de78b070085ae90ce10c6098116ce56156de9bda38189f88e943708e3",
+    "answer.json": "d295f51c0bd19508ddcea6bfa4155da712cb7763a980ce76465fbd3b22ebca95",
+    "question.json": "82f05e106a1f95430b67580848e5f73cc0cccf67bef2579d8fb44ceb569216b2",
+    "home/out/memories/memory_store.db": "aae9e4e3d28a68e6c1f7d78735d1ab259080f67a75ea3bb68372b0b048ae04c9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

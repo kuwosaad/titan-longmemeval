@@ -1,0 +1,58 @@
+{
+  "caseid": "case-043",
+  "question_id": "ccb36322",
+  "question_type": "single-session-user",
+  "question": "What is the name of the music streaming service have I been using lately?",
+  "answer": "Spotify",
+  "uncertainty": "Low; explicitly stated by the user on May 20, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Spotify",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0003",
+      "event_id": "e0004_0002",
+      "quote": "I've been listening to their songs a lot on Spotify lately.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004"
+  ],
+  "gold_original_sessions": [
+    "conversation0004"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10637
+  },
+  "answer_sha256": "cacd592d3880f5aaf25687f449d851b485f50845eafeb6c5891f0f67c085cd16",
+  "tools_sha256": "bca9d92612a6f2b9c7ff215998a2c21befea58a3589f9144b7cadb1fdf134cd5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-043/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-043/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-043/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-043/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-043/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "120aa8a5681aa0c874237a20c420cb6e90cc7800f79a40620b76bad23fba7bf5",
+    "tools.jsonl": "bca9d92612a6f2b9c7ff215998a2c21befea58a3589f9144b7cadb1fdf134cd5",
+    "answer.json": "cacd592d3880f5aaf25687f449d851b485f50845eafeb6c5891f0f67c085cd16",
+    "question.json": "2858beed3cd296530c5c0747e6cc33118aac47fef25fb2cab8e81643feba7cdc",
+    "home/out/memories/memory_store.db": "186a4beb677bdf8b65c76329be2ca438dd44f83378c002355cf7caaa59a26d0a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,106 @@
+{
+  "caseid": "case-160",
+  "question_id": "1c0ddc50",
+  "question_type": "single-session-preference",
+  "question": "Can you suggest some activities I can do during my commute to work?",
+  "answer": "For your roughly 40-minute commute, podcasts are a natural fit: continue How I Built This, which you found inspiring, or branch into the history and science topics you recently wanted to explore. Try a history audiobook, including Guns, Germs, and Steel, which caught your interest. Other options are an audio language lesson, a music playlist, or a few minutes thinking through your top priorities for the day. On bus days, you could also read or jot down ideas instead of checking email and social media. If you cycle, keep your attention on the road, avoid screen-based activities, and use audio only when it does not interfere with hearing traffic.",
+  "uncertainty": "The user had been taking the bus and was planning a bike commute; the retrieved conversations do not confirm that the switch occurred. Language lessons, music, planning, and note-taking are suggestions rather than established user habits.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer suggestions related to listening to new podcasts or audiobooks, especially the genre beyond true crime or self-improvement, such as history. They may not be interested in activities that require visual attention, such as reading or watching videos, as they are commuting. The user would not prefer general podcast topics such as true crime or self-improvement, as the user wants to explore other topics.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0004",
+      "quote": "I'm particularly interested in the history podcasts. Can you give me some recommendations on how to organize my listening schedule, considering my commute is about 40 minutes each way?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0003",
+      "event_id": "e0034_0002",
+      "quote": "I'm interested in the history and science ones. Can you recommend some episodes to start with?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0009",
+      "event_id": "e0013_0008",
+      "quote": "I've actually already started listening to podcasts during my bus ride, and it's been really great. I've been listening to \"How I Built This\" and it's really inspiring to hear the stories of entrepreneurs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0009",
+      "event_id": "e0034_0008",
+      "quote": "I'm interested in the book \"Guns, Germs, and Steel\" by Jared Diamond. Can you tell me more about it?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0013:scene:e0013_0007",
+      "event_id": "e0013_0006",
+      "quote": "I've noticed that I've been wasting a lot of time checking my email and social media during my commute. Do you have any suggestions on how I can stay productive and entertained during my bike ride?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 53875
+  },
+  "answer_sha256": "10eb5d4237317d05af162fe17f7580ee83c0f256d3d1a067a2ba657a5b5fb40b",
+  "tools_sha256": "91f099052a7d393fcfea21b806656e0e0dc867ec48b065981502dc92c6fcdf11",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-160/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-160/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-160/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-160/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-160/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8bc089b0cf95e8c8e1f917cba8f10671c35bfee642862096be110f71316cb66f",
+    "tools.jsonl": "91f099052a7d393fcfea21b806656e0e0dc867ec48b065981502dc92c6fcdf11",
+    "answer.json": "10eb5d4237317d05af162fe17f7580ee83c0f256d3d1a067a2ba657a5b5fb40b",
+    "question.json": "7e25b84662eb442ab4988a05a599e2ff32d3644a5a7a860f4ec41b324ebbc56e",
+    "home/out/memories/memory_store.db": "015a805560759febabbaa2ef3b5b765c2ddd42cd3f1533c447367fee90d56765"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

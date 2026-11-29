@@ -1,0 +1,84 @@
+{
+  "caseid": "case-219",
+  "question_id": "8cf4d046",
+  "question_type": "multi-session",
+  "question": "What is the average GPA of my undergraduate and graduate studies?",
+  "answer": "Your undergraduate GPA was 3.86/4.0 and your graduate GPA was 3.80/4.0. Their simple average is (3.86 + 3.80) / 2 = 3.83/4.0.",
+  "uncertainty": "This is the equally weighted average of the two reported GPAs; a credit-weighted combined GPA cannot be calculated without credit totals.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "3.83",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "As we discussed earlier, I graduated with a First-Class distinction in Computer Science from the University of Mumbai, with an overall percentage of 83%, equivalent to a GPA of 3.86 out of 4.0.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "By the way, I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign, where I maintained a GPA of 3.8 out of 4.0.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, my strong foundation in computer science from my undergraduate studies at the University of Mumbai, where I graduated with a First-Class distinction has helped me a lot in my data science journey so far.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0015",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0015",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 3,
+    "recent": 0,
+    "chars": 21192
+  },
+  "answer_sha256": "12e5bb0f5f7484bbad03fa550dcf3ca3d6cbab9c4d13215cbe1ca2a6c1ca892c",
+  "tools_sha256": "ede6b6a4a651d3d38d4f050e2667a3e4b6eb0873133eabceec4f361094b8d86e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-219/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-219/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-219/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-219/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-219/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b6a1f1c1dd1d0b89c12b14c291bc2c67f727b266784f420e3b9aa7188af860a7",
+    "tools.jsonl": "ede6b6a4a651d3d38d4f050e2667a3e4b6eb0873133eabceec4f361094b8d86e",
+    "answer.json": "12e5bb0f5f7484bbad03fa550dcf3ca3d6cbab9c4d13215cbe1ca2a6c1ca892c",
+    "question.json": "9cd695b07bc5a2cc83ed565ccc7a7aa131ab817dac2f3527114fefaadf9dd254",
+    "home/out/memories/memory_store.db": "be8d58095f3e37e40f72265c3c972a99430b615736390e523034ce4c4ddd2ff1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

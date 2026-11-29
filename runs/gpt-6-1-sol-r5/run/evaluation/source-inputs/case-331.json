@@ -1,0 +1,72 @@
+{
+  "caseid": "case-331",
+  "question_id": "c9f37c46",
+  "question_type": "temporal-reasoning",
+  "question": "How long had I been watching stand-up comedy specials regularly when I attended the open mic night at the local comedy club?",
+  "answer": "About two months. You said you started watching stand-up regularly about three months earlier, and attended the open mic the previous month.",
+  "uncertainty": "Approximate inference: three months minus one month is about two months; the exact start and attendance dates were not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0001",
+      "event_id": "e0004_0000",
+      "quote": "I think it started about 3 months ago when I watched that Netflix special by John Mulaney, and I've been watching stand-ups regularly ever since.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "Last month, I finally worked up the courage to attend an open mic night at a local comedy club",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004",
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 26583
+  },
+  "answer_sha256": "9dc42b0730a797854784907cd418b9e2bff54fe599dbc960d6ae54a2a0b933b0",
+  "tools_sha256": "e226f0f6b29998ffeb9a14b5e7c36f7aa243165020e220ebdb9047bc3b98be4e",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-331/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-331/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-331/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-331/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-331/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3d9cb97755ad6ddd525066003eebe89d054dd420b176847fabc58bb0072cd7d5",
+    "tools.jsonl": "e226f0f6b29998ffeb9a14b5e7c36f7aa243165020e220ebdb9047bc3b98be4e",
+    "answer.json": "9dc42b0730a797854784907cd418b9e2bff54fe599dbc960d6ae54a2a0b933b0",
+    "question.json": "17e18c4b05cd10181f33e0a7e52dfc7792631a0b0f175f1d68c0dc7451b7b190",
+    "home/out/memories/memory_store.db": "049c7cf14491fba80cb4a989063e3f3b636f25a0958184cbc06d79470a8d12d6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

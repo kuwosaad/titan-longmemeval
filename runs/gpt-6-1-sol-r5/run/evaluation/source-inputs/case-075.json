@@ -1,0 +1,74 @@
+{
+  "caseid": "case-075",
+  "question_id": "3a704032",
+  "question_type": "multi-session",
+  "question": "How many plants did I acquire in the last month?",
+  "answer": "Two plants are definitely documented within the past month: a peace lily and a succulent, bought around May 6. A third acquisition—a snake plant from your sister—was described on May 25 as received 'last month,' so three may be intended, but its inclusion in the April 30–May 30 window cannot be confirmed.",
+  "uncertainty": "The snake plant's exact acquisition date is unknown. Other plants are mentioned as owned, without acquisition dates, so an exhaustive total cannot be established.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": 3,
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I'm trying to figure out the best way to care for my peace lily, which I got from the nursery two weeks ago along with a succulent.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0016:scene:e0016_0005",
+      "event_id": "e0016_0004",
+      "quote": "I'm also wondering if I should repot my snake plant, which I got from my sister last month.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0013",
+    "conversation0016"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0013",
+    "conversation0016"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 5,
+    "recent": 0,
+    "chars": 105906
+  },
+  "answer_sha256": "0cb1670a32585d57c51bad0c82b90c015be87b67f44c626824d6e56dfb9bf1bf",
+  "tools_sha256": "c451451ec5e6b9e6ce83198683aeaf6bcac34a717619f42dd721c7ba0bebd877",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-075/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-075/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-075/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-075/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-075/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "d1d6afbcd022c243761f6da7994bc99bdb60a1e1fe4a5cebfb5392ba0965e6ab",
+    "tools.jsonl": "c451451ec5e6b9e6ce83198683aeaf6bcac34a717619f42dd721c7ba0bebd877",
+    "answer.json": "0cb1670a32585d57c51bad0c82b90c015be87b67f44c626824d6e56dfb9bf1bf",
+    "question.json": "b3de665ea0f4cab958d0b6ced0cb0f086b633d61debfde8f37f52cd532b02225",
+    "home/out/memories/memory_store.db": "89a7e87e671ef9acd93e6452d6b84f87a2a4025dcf5e8da31e1389f8e3e13df3"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

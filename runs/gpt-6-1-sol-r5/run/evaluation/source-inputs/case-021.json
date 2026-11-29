@@ -1,0 +1,58 @@
+{
+  "caseid": "case-021",
+  "question_id": "8ebdbe50",
+  "question_type": "single-session-user",
+  "question": "What certification did I complete last month?",
+  "answer": "You completed a Data Science certification last month (April 2023).",
+  "uncertainty": "The exact certification title and issuing organization were not specified.",
+  "tool_failure_status": "none",
+  "gold_answer": "Data Science",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "I need to add my latest certification in Data Science, which I completed last month, to my profile.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8900
+  },
+  "answer_sha256": "bc36cc9707968fa5c8d0c2dfbfdd74054e8f6f529dafa62cc7061203327b309e",
+  "tools_sha256": "33f9aa63e03796085f845681658c3ee20ecb02d4b4a442dc529e461647f0c105",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-021/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-021/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-021/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-021/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-021/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4d4c176495ed250921175234ad66e8fe201196676a9c002f87f4039ad5b174cd",
+    "tools.jsonl": "33f9aa63e03796085f845681658c3ee20ecb02d4b4a442dc529e461647f0c105",
+    "answer.json": "bc36cc9707968fa5c8d0c2dfbfdd74054e8f6f529dafa62cc7061203327b309e",
+    "question.json": "4b3f9e405b011febd10300064bcc53869c436f45ffdc4b23f598aaa971f0ea4c",
+    "home/out/memories/memory_store.db": "e3229e7fa5b6fe7b592ad48a11efd382699c3efd16bc39497703b1ea410fdae1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

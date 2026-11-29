@@ -1,0 +1,58 @@
+{
+  "caseid": "case-459",
+  "question_id": "488d3006",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning to go back to the Natural Park of Moncayo mountain in Aragón and I was wondering, what was the name of that hiking trail you recommended that takes you through the park's most stunning landscapes and offers panoramic views of the surrounding mountainside?",
+  "answer": "The trail I recommended was the GR-90.",
+  "uncertainty": "None about the name in the earlier recommendation; current trail details were not verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The GR-90 trail.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0005",
+      "event_id": "e0044_0005",
+      "quote": "One of the best hiking trails with breathtaking views in the Natural Park of the Moncayo mountain in Aragón is the GR-90. This trail takes you through the park's most stunning landscapes and offers panoramic views of the surrounding mountainside.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 10627
+  },
+  "answer_sha256": "e842b51f20b3efe41171295294232a73ff841bbd4519268728fa2ad32e0c39b6",
+  "tools_sha256": "89d507157bf782291911f6ef17b05f86178929b01a016c7fb1aefd799c8f858c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-459/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-459/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-459/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-459/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-459/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5175b7e2fd97e344b82492cab2da16bcfa739d186827aec375448f9380204841",
+    "tools.jsonl": "89d507157bf782291911f6ef17b05f86178929b01a016c7fb1aefd799c8f858c",
+    "answer.json": "e842b51f20b3efe41171295294232a73ff841bbd4519268728fa2ad32e0c39b6",
+    "question.json": "8396e3510380cd45f4a8bb276d9a2e6a1d109d0fd7c63a5e5d88dd181626fa66",
+    "home/out/memories/memory_store.db": "7377ec855a785a925ad854834f8a9d13c57a07de48aa2b6b462b1628d7aa19e8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

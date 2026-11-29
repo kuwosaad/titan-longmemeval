@@ -1,0 +1,58 @@
+{
+  "caseid": "case-468",
+  "question_id": "8752c811",
+  "question_type": "single-session-assistant",
+  "question": "I remember you provided a list of 100 prompt parameters that I can specify to influence your output. Can you remind me what was the 27th parameter on that list?",
+  "answer": "The 27th parameter was Sound effects (e.g., ambient, diegetic, non-diegetic, etc.).",
+  "uncertainty": "None; the original numbered list explicitly identifies item 27.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The 27th parameter was 'Sound effects (e.g., ambient, diegetic, non-diegetic, etc.)'.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0001",
+      "quote": "27. Sound effects (e.g., ambient, diegetic, non-diegetic, etc.)",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013"
+  ],
+  "gold_original_sessions": [
+    "conversation0013"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7778
+  },
+  "answer_sha256": "2b8436e09b7aaac22782a76216f832ac52e82b0d6c72fe3bb7944253c80ff63c",
+  "tools_sha256": "da9a20a0ae36821c17a0ecb78ddfe1fd1555ce5fa7f9613f830f90691647f3b1",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-468/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-468/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-468/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-468/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-468/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6c73faea17632da96de233923b1218f6ba00a3d6d292023cddd26705982b6c92",
+    "tools.jsonl": "da9a20a0ae36821c17a0ecb78ddfe1fd1555ce5fa7f9613f830f90691647f3b1",
+    "answer.json": "2b8436e09b7aaac22782a76216f832ac52e82b0d6c72fe3bb7944253c80ff63c",
+    "question.json": "7d7acaa13c3bb9093858794a2d5b614a851933890e5a109c222ef6aedc9bd409",
+    "home/out/memories/memory_store.db": "0a818cf778c3d508dfcb2a4c76b1e640f25cb84df30e023fcc5d88f4b20f19f1"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

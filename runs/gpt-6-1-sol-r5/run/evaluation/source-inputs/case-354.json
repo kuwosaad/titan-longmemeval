@@ -1,0 +1,72 @@
+{
+  "caseid": "case-354",
+  "question_id": "gpt4_2f584639",
+  "question_type": "temporal-reasoning",
+  "question": "Which gift did I buy first, the necklace for my sister or the photo album for my mom?",
+  "answer": "You bought your mom’s customized Shutterfly photo album first: you ordered it two weeks earlier, while you bought your sister’s Tiffany’s necklace last weekend.",
+  "uncertainty": "Exact purchase dates are unstated. The necklace timing was reported later on the same reference day, describing an already completed purchase.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "the photo album for my mom",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "I ordered a customized photo album from Shutterfly two weeks ago for my mom's anniversary, which turned out really well.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "By the way, I already got her a beautiful necklace from Tiffany's last weekend, which cost around $200, and I'm planning to give her a gift card to her favorite restaurant too.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0018"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0018"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 3,
+    "recent": 0,
+    "chars": 17104
+  },
+  "answer_sha256": "9d3676a9930ec4bb95be8469d14d5fe68f3a8a5c6264f78e6458492a10ba9961",
+  "tools_sha256": "fdcf0a0f1da782216e0fcf9ac2fb3fbc96f5adca44120daa62d705798478e13a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-354/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-354/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-354/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-354/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-354/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5caf3c394aa72a84910c83b9456c1ed42f0f81737988eb9cc09a7296791dcef1",
+    "tools.jsonl": "fdcf0a0f1da782216e0fcf9ac2fb3fbc96f5adca44120daa62d705798478e13a",
+    "answer.json": "9d3676a9930ec4bb95be8469d14d5fe68f3a8a5c6264f78e6458492a10ba9961",
+    "question.json": "d63a6b5fd571e3edce4696e384863290359655bca1bbb5c43d1960a588464381",
+    "home/out/memories/memory_store.db": "a9d7da8ed494d5eb22ff5bb924cc8899f95367e2b8b186e3d5df1d34caa81d1b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

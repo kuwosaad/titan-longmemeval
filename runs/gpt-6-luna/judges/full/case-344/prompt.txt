@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How long did I use my new binoculars before I saw the American goldfinches returning to the area?
+
+Correct Answer: Two weeks
+
+Model Response: About two weeks, inferred from getting the binoculars three weeks earlier and seeing the goldfinches on a walk one week earlier.
+
+Uncertainty: The two-week interval is calculated from those relative dates; the source does not explicitly say you used the new binoculars on that particular walk.
+
+Is the model response correct? Answer yes or no only.

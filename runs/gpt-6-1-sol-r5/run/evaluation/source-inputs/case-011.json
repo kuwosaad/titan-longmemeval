@@ -1,0 +1,58 @@
+{
+  "caseid": "case-011",
+  "question_id": "7527f7e2",
+  "question_type": "single-session-user",
+  "question": "How much did I spend on a designer handbag?",
+  "answer": "You spent $800 on a designer handbag.",
+  "uncertainty": "None; the amount is explicitly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$800",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0015:scene:e0015_0003",
+      "event_id": "e0015_0002",
+      "quote": "I remember buying a designer handbag for a pretty penny - $800, to be exact.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0015"
+  ],
+  "gold_original_sessions": [
+    "conversation0015"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11287
+  },
+  "answer_sha256": "7b00da77c28c8fbc9dd6b7d02fea1e1bd05a5b94256d8f8a517194e55739f02b",
+  "tools_sha256": "039dccb9f6c9ab056bfa3df9823ec111afc5809ae31cf4fbdcde0700fe8ed022",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-011/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-011/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-011/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-011/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-011/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "778ac2f1dea23778f3b88202a3c0158ae6e2a1846a20eb2da7662dcc9cbe41af",
+    "tools.jsonl": "039dccb9f6c9ab056bfa3df9823ec111afc5809ae31cf4fbdcde0700fe8ed022",
+    "answer.json": "7b00da77c28c8fbc9dd6b7d02fea1e1bd05a5b94256d8f8a517194e55739f02b",
+    "question.json": "ca3a33e7d560b0bfdcc535f505858279752fc7675d703d0ad958cb0131fa7bf0",
+    "home/out/memories/memory_store.db": "0c691a86613822d9154e0e74e8b56ea89953177f87339e7846c228e364c832c4"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

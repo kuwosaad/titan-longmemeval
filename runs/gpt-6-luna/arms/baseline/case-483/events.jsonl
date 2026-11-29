@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e377-d975-7560-9393-82b421d215b4"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51ddde9dc8f8f-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51de58c4a8fa1-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51def2ea38f9e-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51dfeab5974f6-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e181e7b8fad-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Jaipur Rugs\",\"uncertainty\":null,\"citations\":[\"2023-05-29T04:01:00+00:00 — The conversation identifies Jaipur Rugs as employing over 40,000 people in the rug-manufacturing industry.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129612,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":216,"reasoning_output_tokens":149}}

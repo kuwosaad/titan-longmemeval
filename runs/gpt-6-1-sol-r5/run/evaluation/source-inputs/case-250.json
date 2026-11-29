@@ -1,0 +1,86 @@
+{
+  "caseid": "case-250",
+  "question_id": "gpt4_18c2b244",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of the three events: 'I signed up for the rewards program at ShopRite', 'I used a Buy One Get One Free coupon on Luvs diapers at Walmart', and 'I redeemed $12 cashback for a $10 Amazon gift card from Ibotta'?",
+  "answer": "Earliest to latest: used the Buy One Get One Free coupon on Luvs diapers at Walmart (April 1, 2023) → redeemed $12 Ibotta cashback for a $10 Amazon gift card (April 10, 2023) → signed up for ShopRite’s rewards program (April 15, 2023).",
+  "uncertainty": "Low; dates follow scene timestamps and the user's explicit 'today' statements.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "By the way, I used a Buy One Get One Free coupon on Luvs diapers at Walmart today, which was a great deal!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "By the way, I just redeemed $12 cashback for a $10 Amazon gift card from Ibotta today, so I'm feeling pretty good about my savings so far!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "By the way, I signed up for their rewards program today, so I'm hoping to maximize my points and savings.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025",
+    "conversation0036",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0025",
+    "conversation0036",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 32077
+  },
+  "answer_sha256": "28788cca215e57e1c20a17384b504b96739670040e3f7d351da178e61d271cc4",
+  "tools_sha256": "fb8dec36f0aa956933b9a2e8ab3739ae6617d2c27ed89d84a05bedbcbc18a7e6",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-250/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-250/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-250/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-250/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-250/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c82ca34ded430439ff83966a0021fcbca8970e311cbee291130deeef09109baf",
+    "tools.jsonl": "fb8dec36f0aa956933b9a2e8ab3739ae6617d2c27ed89d84a05bedbcbc18a7e6",
+    "answer.json": "28788cca215e57e1c20a17384b504b96739670040e3f7d351da178e61d271cc4",
+    "question.json": "f7f9900ea1f8e000b1e5dac68c3151190acbdebc92d66bed17f03330107c32e4",
+    "home/out/memories/memory_store.db": "1e8b0fcf1e7612fdceed1bda9cbad2ad3307fa97e815e2e6452e649db764f5de"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

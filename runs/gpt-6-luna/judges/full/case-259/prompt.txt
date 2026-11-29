@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many weeks passed between the time I sold homemade baked goods at the Farmers' Market for the last time and the time I participated in the Spring Fling Market?
+
+Correct Answer: 3 weeks
+
+Model Response: Assuming the Feb 26 sale was the last Farmers’ Market sale before Spring Fling, 3 weeks and 1 day passed (22 days, about 3.14 weeks).
+
+Uncertainty: The passages imply Feb 26 for the Farmers’ Market sale and Mar 20 for Spring Fling, based on their recorded dates and “today”/“yesterday.” Case-local searches found this as the only explicit Farmers’ Market baked-goods sale before Spring Fling, but cannot rule out an unrecorded sale.
+
+Is the model response correct? Answer yes or no only.

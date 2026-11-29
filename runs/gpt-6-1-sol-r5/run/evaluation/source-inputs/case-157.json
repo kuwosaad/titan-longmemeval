@@ -1,0 +1,94 @@
+{
+  "caseid": "case-157",
+  "question_id": "b0479f84",
+  "question_type": "single-session-preference",
+  "question": "I've got some free time tonight, any documentary recommendations?",
+  "answer": "My pick tonight: Chasing Coral. You were curious about coral reefs and why they matter, so it fits your recent interests. If you’d prefer animal stories, try an episode of Dynasties; Blue Planet is another option for underwater wildlife. You’ve already finished Our Planet, Free Solo, and Tiger King, so I’d start with these.",
+  "uncertainty": "The recommendations reflect your interests expressed on May 28. No evidence confirms whether you have watched these recommendations since then, and streaming availability is unverified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer documentary recommendations that are similar in style and theme to 'Our Planet', 'Free Solo', and 'Tiger King', which they have previously enjoyed. They might not prefer recommendations of documentaries that are vastly different in tone or subject matter from these titles. The preferred response utilizes the user's previously mentioned viewing history to suggest documentaries that cater to their tastes.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I've been watching a lot of documentaries lately, especially on Netflix. Can you recommend some more documentary series similar to \"Our Planet\", \"Free Solo\", and \"Tiger King\", which I just finished?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0003",
+      "event_id": "e0038_0002",
+      "quote": "I'm interested in the nature and wildlife documentaries. Can you tell me more about \"Dynasties\" and \"Chasing Coral\"? What makes them unique compared to \"Our Planet\" and \"Planet Earth\"?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0005",
+      "event_id": "e0038_0004",
+      "quote": "I've seen some stunning footage of coral reefs before, but I've never really understood the importance of them. Can you tell me more about why coral reefs are so crucial to the ocean's ecosystem?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0001",
+      "quote": "2. **Blue Planet** (Netflix) - Explore the marine world with David Attenborough.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30199
+  },
+  "answer_sha256": "73461cba8c3da2b8557ec4ef3c9af7d523529a82a130765b8ea968079acaaa99",
+  "tools_sha256": "e7ec178e6eace4c5524e89e4ca2270804076d138808e1ff1e91442caf8eda916",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-157/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-157/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-157/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-157/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-157/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7025e99b656a2d84a9542d94a063599512242919f22d00ff4adbf52034fd8c76",
+    "tools.jsonl": "e7ec178e6eace4c5524e89e4ca2270804076d138808e1ff1e91442caf8eda916",
+    "answer.json": "73461cba8c3da2b8557ec4ef3c9af7d523529a82a130765b8ea968079acaaa99",
+    "question.json": "3922bc92fb5f4bc8fd8cb1b85271641786c55bc4a0d810687a4f394e57de4c15",
+    "home/out/memories/memory_store.db": "f21ab893ab264a75ff9b7672b8abfa00b1e7d708d9d14b7e7822e8a6e07e036e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

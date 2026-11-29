@@ -1,0 +1,72 @@
+{
+  "caseid": "case-222",
+  "question_id": "8e91e7d9",
+  "question_type": "multi-session",
+  "question": "What is the total number of siblings I have?",
+  "answer": "You have 4 siblings: 3 sisters and 1 brother.",
+  "uncertainty": "The total is inferred by adding the stated 3 sisters and a brother; no explicit total was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0003",
+      "event_id": "e0018_0002",
+      "quote": "I come from a family with 3 sisters, so I've always had a strong female presence in my life",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "Oh, and I should mention that I have a brother, which might be influencing my social circle dynamics.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0022"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0022"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 21725
+  },
+  "answer_sha256": "a621fac040d54f8bc40a37009c3f2a0316246940bede55619a412b695a85cb14",
+  "tools_sha256": "319800a9307c4e69772b4979245a9ee52d7281164e7d92ed46eb49a64e1222e0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-222/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-222/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-222/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-222/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-222/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3aa7ebc50f30fee7fdcd59b3fe83f38ea3c0acff6571c4b18a601c0fb2ae3e2e",
+    "tools.jsonl": "319800a9307c4e69772b4979245a9ee52d7281164e7d92ed46eb49a64e1222e0",
+    "answer.json": "a621fac040d54f8bc40a37009c3f2a0316246940bede55619a412b695a85cb14",
+    "question.json": "d4f6a056eafcc601fb81a0d0fdf4981239affe878a966c33d99487e3b191c4b5",
+    "home/out/memories/memory_store.db": "5bbd8f0a53fc29a2ab65baf52fe86603117d6e04680264e82a1601c41969f059"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

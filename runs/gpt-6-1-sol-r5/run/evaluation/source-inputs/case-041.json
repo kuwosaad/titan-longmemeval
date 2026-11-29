@@ -1,0 +1,58 @@
+{
+  "caseid": "case-041",
+  "question_id": "e01b8e2f",
+  "question_type": "single-session-user",
+  "question": "Where did I go on a week-long trip with my family?",
+  "answer": "You went to Hawaii for a week with your family.",
+  "uncertainty": "None about the destination; the user explicitly stated Hawaii.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Hawaii",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0003",
+      "event_id": "e0017_0002",
+      "quote": "I'm actually thinking of going back to Hawaii, I loved it so much when I went with my family for a week last month!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11861
+  },
+  "answer_sha256": "8f05cc35bd0c39825c0045a3d6b4bcffda105c4a9243cc6ef6d69776194e28d9",
+  "tools_sha256": "076739c2b56ed4850226bcc7d3df2318e605f174cf6a029e2726a83da9a02d70",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-041/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-041/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-041/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-041/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-041/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5b7e2cd14ba6ef817c4e79af3a10a2492e9bdef70aabdece164ef3570ee78e30",
+    "tools.jsonl": "076739c2b56ed4850226bcc7d3df2318e605f174cf6a029e2726a83da9a02d70",
+    "answer.json": "8f05cc35bd0c39825c0045a3d6b4bcffda105c4a9243cc6ef6d69776194e28d9",
+    "question.json": "ea592df796321ad8b12599eef845a5ed4e6ff1633291bedd61fd0031fc24af55",
+    "home/out/memories/memory_store.db": "958d9ed6459d4ac142529620adcd17ef30904527aec255f46682aa5ee67ea7e2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

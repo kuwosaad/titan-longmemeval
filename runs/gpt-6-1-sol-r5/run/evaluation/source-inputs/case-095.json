@@ -1,0 +1,86 @@
+{
+  "caseid": "case-095",
+  "question_id": "gpt4_5501fe77",
+  "question_type": "multi-session",
+  "question": "Which social media platform did I gain the most followers on over the past month?",
+  "answer": "TikTok had the largest reported follower gain: around 200 followers in the past three weeks, compared with Twitter's gain of 120 over the past month and Facebook remaining steady.",
+  "uncertainty": "TikTok is the strongest supported answer among quantified gains. Its reported interval is three weeks rather than a full month; no numerical Instagram follower gain was found.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "TikTok",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I've been seeing some growth on some of my platforms, like TikTok, where I've gained around 200 followers over the past three weeks, which is pretty cool!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0036:scene:e0036_0001",
+      "event_id": "e0036_0000",
+      "quote": "By the way, I just noticed that my Twitter follower count has jumped from 420 to 540 over the past month, which is really encouraging.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I've noticed that my Facebook follower count has remained steady at around 800, but my posts have been getting more shares and comments than usual.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0036",
+    "conversation0039",
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0036",
+    "conversation0039",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 70054
+  },
+  "answer_sha256": "5e886f955e2f5e290d921cbeb07c1655cec7773e3aa1a9067c1420fc11bb5a26",
+  "tools_sha256": "2e455be86c83f1e870a8cd02085958c3a3f8494357ef50b6ac04cd654cd18b11",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-095/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-095/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-095/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-095/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-095/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3c2406f403616c2375d8646629c2819377c2eed0cd10a53888908f50ed34b25c",
+    "tools.jsonl": "2e455be86c83f1e870a8cd02085958c3a3f8494357ef50b6ac04cd654cd18b11",
+    "answer.json": "5e886f955e2f5e290d921cbeb07c1655cec7773e3aa1a9067c1420fc11bb5a26",
+    "question.json": "b1e45a23c2606edab3b63893a7679fae49d4264e9d746a8be561f13289d097b6",
+    "home/out/memories/memory_store.db": "4822433208f674b954e32b249a4a3c487d308a98e7e9fae4953ba119daf24b8b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

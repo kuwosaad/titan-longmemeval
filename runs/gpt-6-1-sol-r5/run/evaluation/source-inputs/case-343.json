@@ -1,0 +1,72 @@
+{
+  "caseid": "case-343",
+  "question_id": "gpt4_d31cdae3",
+  "question_type": "temporal-reasoning",
+  "question": "Which trip did the narrator take first, the solo trip to Europe or the family road trip across the American Southwest?",
+  "answer": "The narrator took the family road trip across the American Southwest first, a few years ago; the solo trip to Europe was last summer.",
+  "uncertainty": "The exact dates are unspecified, but the narrator's relative dates establish the order.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The family road trip across the American Southwest",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0028:scene:e0028_0001",
+      "event_id": "e0028_0000",
+      "quote": "I've been to the Grand Canyon before with my family on a road trip across the American Southwest a few years ago",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0011",
+      "event_id": "e0020_0010",
+      "quote": "I was just thinking about my solo trip to Europe last summer, where I spent two weeks backpacking through Italy, Switzerland, and Germany.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0020",
+    "conversation0028"
+  ],
+  "gold_original_sessions": [
+    "conversation0020",
+    "conversation0028"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13923
+  },
+  "answer_sha256": "1f6a653e5d7cae5d19f2885102e2e65b8af932870dd0784339f6e05418021379",
+  "tools_sha256": "f8caf39b4a79f0c63eb85f7ae9826097dd2768c6b30b59128be19d93311f0c74",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-343/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-343/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-343/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-343/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-343/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f618a8ce96bf05a9e06ff6fac0f4c062e85731b0e93464aa7446f6b0194ee254",
+    "tools.jsonl": "f8caf39b4a79f0c63eb85f7ae9826097dd2768c6b30b59128be19d93311f0c74",
+    "answer.json": "1f6a653e5d7cae5d19f2885102e2e65b8af932870dd0784339f6e05418021379",
+    "question.json": "23239446f0724045d663f3087988778c467b640f5383ddf32a82e6d25102a935",
+    "home/out/memories/memory_store.db": "9d0595547d4544aca1cd42969310117e25b23bfa6447dcbb9c561dc7d07014ff"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

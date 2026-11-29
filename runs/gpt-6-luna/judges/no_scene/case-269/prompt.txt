@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of airlines I flew with from earliest to latest before today?
+
+Correct Answer: JetBlue, Delta, United, American Airlines
+
+Model Response: The order of explicitly documented completed flights is JetBlue → Delta → United Airlines → American Airlines. The JetBlue flight was described as just completed in the Nov. 17, 2022 entry; the other flights were reported as happening “today” in entries dated Jan. 15, Jan. 28, and Feb. 10, 2023, respectively.
+
+Uncertainty: The JetBlue flight's exact date is not stated. Spirit Airlines appears in plans for a March trip, but the available evidence does not confirm that trip was flown by the Mar. 2 reference date. Scene opening is not exposed, so this answer relies on search/recent results and their original source passages; a search miss cannot establish that no other flights occurred.
+
+Is the model response correct? Answer yes or no only.

@@ -1,0 +1,59 @@
+{
+  "caseid": "case-422",
+  "question_id": "cf22b7bf",
+  "question_type": "knowledge-update",
+  "question": "How much weight have I lost since I started going to the gym consistently?",
+  "answer": "You’ve lost 10 pounds since starting to go to the gym consistently about three months ago.",
+  "uncertainty": "This is your reported total as of June 21, 2023, two days before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10 pounds",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0053:scene:e0053_0003",
+      "event_id": "e0053_0002",
+      "quote": "I've lost 10 pounds since I started going consistently to the gym 3 months ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0053"
+  ],
+  "gold_original_sessions": [
+    "conversation0028",
+    "conversation0053"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11476
+  },
+  "answer_sha256": "a3264b97348bae9daab3fc173ccf663bcecc2b443c59e9069ec11b6c44295596",
+  "tools_sha256": "5298cd690f89fcdb915a11e073dbaeda23f825f96eb67d35b877c13b1d5a9206",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-422/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-422/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-422/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-422/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-422/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a8cde9fdd579d4d3cf45e55cc6a6324d486ed392db2d333cf8f8acbd5585b5be",
+    "tools.jsonl": "5298cd690f89fcdb915a11e073dbaeda23f825f96eb67d35b877c13b1d5a9206",
+    "answer.json": "a3264b97348bae9daab3fc173ccf663bcecc2b443c59e9069ec11b6c44295596",
+    "question.json": "fe6649a0f80aa0cf06d139f146b88cb924528bbd257f2f33b14f99d7d637f883",
+    "home/out/memories/memory_store.db": "65c599c9e5cc5b2c1abb707f80e46583e4afa1f9677a60202b4db93e09025f25"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

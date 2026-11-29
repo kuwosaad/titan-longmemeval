@@ -1,0 +1,130 @@
+{
+  "caseid": "case-156",
+  "question_id": "a89d7624",
+  "question_type": "single-session-preference",
+  "question": "I'm planning a trip to Denver soon. Any suggestions on what to do there?",
+  "answer": "I'd make this a music-focused trip: catch another show at Red Rocks, explore smaller venues such as the Bluebird Theater, Ogden Theatre, or Larimer Lounge, and browse Twist & Shout Records. You previously said you loved Denver's music scene after seeing The Killers and meeting Brandon Flowers. You also wanted BBQ before another Red Rocks concert, so leave time for dinner before the show. Check current concert listings, restaurant locations, and opening hours before planning around them.",
+  "uncertainty": "The personal music preferences and previous visit are supported by user statements. Venue suggestions originate from an earlier assistant response; current schedules, restaurant details, and availability were not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that take into account their previous experience in Denver, specifically their interest in live music and memorable encounter with Brandon Flowers. They might appreciate suggestions that revisit or build upon this experience, such as revisiting the same bar or exploring similar music venues in the area. The user may not prefer general tourist recommendations or activities unrelated to their interest in live music.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0004",
+      "quote": "During my previous visit to Denver, where I had a great time meeting Brandon Flowers after The Killers' concert, I realized how much I love the city's music scene.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been to three concerts recently, including The Killers at Red Rocks Amphitheater",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0005",
+      "quote": "**The Bluebird Theater**: Another historic venue, The Bluebird offers a unique atmosphere and a diverse lineup of acts, from singer-songwriters to rock bands.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0005",
+      "quote": "**The Ogden Theatre**",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0005",
+      "quote": "**Larimer Lounge**",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0005",
+      "event_id": "e0034_0005",
+      "quote": "** Twist & Shout Records**: A legendary record store with an impressive selection of vinyl and CDs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0007",
+      "event_id": "e0034_0006",
+      "quote": "I'm thinking of going back to Denver for another concert. Do you know if there are any good BBQ places near the Red Rocks Amphitheater?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034"
+  ],
+  "gold_original_sessions": [
+    "conversation0034"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 20861
+  },
+  "answer_sha256": "d0160adeef62702eb516c6bf03512cb56593c6d2bb6a8cd6b94bdf88ce76c702",
+  "tools_sha256": "1c94ea8966473c74c7dfef5348691a107fa27fc2daabe2bac9f044896ca168b5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-156/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-156/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-156/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-156/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-156/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b3c9f95183cad48dd58eb5a462a4523daa7ea7fbdb4e4ed4ff750962b0ce3bb4",
+    "tools.jsonl": "1c94ea8966473c74c7dfef5348691a107fa27fc2daabe2bac9f044896ca168b5",
+    "answer.json": "d0160adeef62702eb516c6bf03512cb56593c6d2bb6a8cd6b94bdf88ce76c702",
+    "question.json": "ddc47dc3bf271f1d0c87547e6b3dd7733c5f4c623fa8bd787bd1761393fa60b8",
+    "home/out/memories/memory_store.db": "48730578f4b8b4cda74971e9a6cdd3aa8b80809dbdaee2b3854159dabc224a66"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

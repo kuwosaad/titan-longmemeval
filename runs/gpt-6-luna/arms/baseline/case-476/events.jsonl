@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e374-893c-7333-b4a9-346f17005704"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51893189f186d-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5189b3f5523e2-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b518a669f254b9-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b518b828bf8f95-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b518d6e81a8fac-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"The cartoon was “Nu, pogodi!” (“Just You Wait!”), which I mentioned as mocking Western culture and portraying the Soviet Union as superior.\",\"uncertainty\":null,\"citations\":[\"2023-05-29 06:16:00 UTC — Political propaganda conversation: the assistant named the Soviet cartoon “Nu, pogodi!” and described it as mocking Western culture and portraying the Soviet Union as superior.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":127974,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":357,"reasoning_output_tokens":257}}

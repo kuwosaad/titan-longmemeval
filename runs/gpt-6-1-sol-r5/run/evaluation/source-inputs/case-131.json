@@ -1,0 +1,95 @@
+{
+  "caseid": "case-131",
+  "question_id": "gpt4_372c3eed_abs",
+  "question_type": "multi-session",
+  "question": "How many years in total did I spend in formal education from high school to the completion of my Master's degree?",
+  "answer": "The total through completion of your Master's cannot be determined. As of August 20, 2023, you described the Master's as something you were considering, not a completed degree. Your documented durations include four years of high school and four years for your Bachelor's; an Associate's degree is also mentioned, but its duration is unspecified.",
+  "uncertainty": "No Master's completion date or duration was established, and the Associate's study duration was not stated. A total through Master's completion would require unsupported assumptions.",
+  "tool_failure_status": "none",
+  "gold_answer": "The information provided is not enough. You mentioned 4 years in high school (2010-2014), 2 years at PCC (2014-2016), and 4 years at UCLA (2016-2020). But you didn't mention the number of years you spend getting the Master's degree",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "I'm considering pursuing a Master's degree in Computer Science",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0001:scene:e0001_0003",
+      "event_id": "e0001_0002",
+      "quote": "I actually attended UCLA for undergrad after I attended Arcadia High School from 2010 to 2014",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "I graduated with a Bachelor's in Computer Science from UCLA in 2020, which took me four years to complete.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "having earned an Associate's degree in Computer Science from Pasadena City College (PCC) in May 2016, before joining UCLA.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0001",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0001",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 5,
+    "recent": 0,
+    "chars": 78686
+  },
+  "answer_sha256": "9280c861a2e81101fd5d13373de744adb8aa43106a863b7eda6c6cb209bb199a",
+  "tools_sha256": "85b0a870fe5bffc989e10f928267cedd13a10d60c8d3a5ad543583e17de3abc4",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-131/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-131/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-131/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-131/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-131/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "880fec9015fdde6b29afe28016de9f513abdbb384921b43a8113662aa6c74822",
+    "tools.jsonl": "85b0a870fe5bffc989e10f928267cedd13a10d60c8d3a5ad543583e17de3abc4",
+    "answer.json": "9280c861a2e81101fd5d13373de744adb8aa43106a863b7eda6c6cb209bb199a",
+    "question.json": "8cba6aa20e8d0208a1069911d0b8e7fead7d2ab2dfa2737289fb90c85cdf8ca0",
+    "home/out/memories/memory_store.db": "a947fac7252b9747689661593070044968876cc6ad926bfeb6d7455367b13fdc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

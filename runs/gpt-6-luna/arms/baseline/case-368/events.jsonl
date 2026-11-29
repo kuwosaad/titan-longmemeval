@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e375-6ce5-7c21-82af-9fda3fc71c79"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a148b9c8fac-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a1c78c6d04b-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a27e99054a2-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a37dbe37083-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51a5489fb8f92-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"Rachel later moved back to the suburbs. The history does not specify which suburb; an earlier update said she had moved to Chicago.\",\n  \"uncertainty\": \"The specific suburb is not given.\",\n  \"citations\": [\n    \"2023-05-24: User said Rachel had moved to Chicago.\",\n    \"2023-05-27: User said Rachel had moved back to the suburbs.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":128465,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":507,"reasoning_output_tokens":402}}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-472",
+  "question_id": "6222b6eb",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous conversation about atmospheric correction methods, and I wanted to confirm - you mentioned that 6S, MAJA, and Sen2Cor are all algorithms for atmospheric correction of remote sensing images. Can you remind me which one is implemented in the SIAC_GEE tool?",
+  "answer": "We previously said SIAC_GEE implements 6S (Second Simulation of a Satellite Signal in the Solar Spectrum), a radiative transfer model.",
+  "uncertainty": "The previous conversation explicitly states this; technical correctness was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The 6S algorithm is implemented in the SIAC_GEE tool.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0013",
+      "event_id": "e0030_0013",
+      "quote": "6S (Second Simulation of a Satellite Signal in the Solar Spectrum) algorithm, is a radiative transfer model that simulates the interactions between electromagnetic radiation and the Earth's atmosphere, land, and water surfaces. It is implemented in the SIAC\\_GEE (Sentinel-2 Image Atmospheric Correction in Google Earth Engine) tool.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030"
+  ],
+  "gold_original_sessions": [
+    "conversation0030"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 15351
+  },
+  "answer_sha256": "d9bfffbcef8c9e6b32f1691c747369cd68c6208eb8b7524e9018ba00ca89a7cb",
+  "tools_sha256": "18c1de62001bdc4869ac210702f9ef955155189b71650cadb23461f0617dd56a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-472/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-472/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-472/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-472/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-472/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "71c4dfdd40c32d1064a2e2e7cd976ffda978a875241d8d08fc62cdb11dc68bfd",
+    "tools.jsonl": "18c1de62001bdc4869ac210702f9ef955155189b71650cadb23461f0617dd56a",
+    "answer.json": "d9bfffbcef8c9e6b32f1691c747369cd68c6208eb8b7524e9018ba00ca89a7cb",
+    "question.json": "1be05694c61cf53aba597c756f202f93fb7a9f42b49206cf774a379b39e68287",
+    "home/out/memories/memory_store.db": "5bd71567dcdee8f9b1b481f83d0bdd78e11158a692de8543073d44f2b44a5875"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

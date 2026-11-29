@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the concerts and musical events I attended in the past two months, starting from the earliest?
+
+Correct Answer: The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.
+
+Model Response: In the order suggested by the history: Billie Eilish at Wells Fargo Center in Philadelphia; the free outdoor concert series in the park; the music festival in Brooklyn; a jazz night at a local bar; and Queen with Adam Lambert at Prudential Center in Newark.
+
+Uncertainty: The Billie Eilish concert, outdoor concert series, and jazz night were described as happening that day (March 18, March 25, and April 8, respectively). The Brooklyn festival and Queen concert were reported as recent, but their exact attendance dates were not given, so their precise positions in the chronology are not certain.
+
+Is the model response correct? Answer yes or no only.

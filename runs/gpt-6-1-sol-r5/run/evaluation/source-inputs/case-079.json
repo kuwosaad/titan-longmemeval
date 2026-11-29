@@ -1,0 +1,72 @@
+{
+  "caseid": "case-079",
+  "question_id": "dd2973ad",
+  "question_type": "multi-session",
+  "question": "What time did I go to bed on the day before I had a doctor's appointment?",
+  "answer": "You went to bed at 2 AM.",
+  "uncertainty": "The bedtime is explicit. Linking it to the appointment is inferred from Wednesday preceding Thursday; the conversations were recorded in different weeks, so their relative-date references do not align exactly.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2 AM",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I'm feeling a bit sluggish today and I think it's because I didn't get to bed until 2 AM last Wednesday, which made Thursday morning a struggle.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "By the way, I had a doctor's appointment at 10 AM last Thursday, and that's when I got the results.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0022",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0022",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 45950
+  },
+  "answer_sha256": "d56c679161b7cde1196b4f25cf414373c8468d306812b7115fbd14c59173f92f",
+  "tools_sha256": "11498e0f8883da59713cc78dc72f3c7ee35ac6fe7370278a6c700b31a42ff19c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-079/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-079/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-079/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-079/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-079/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "35e335e2af7e5db0bd698a532dfb1c52198335ee67730620e11a4f050b016e7e",
+    "tools.jsonl": "11498e0f8883da59713cc78dc72f3c7ee35ac6fe7370278a6c700b31a42ff19c",
+    "answer.json": "d56c679161b7cde1196b4f25cf414373c8468d306812b7115fbd14c59173f92f",
+    "question.json": "0b1af0906c900debfb0b5916830c117c26ece3bfdec6c5da20f045cae977124f",
+    "home/out/memories/memory_store.db": "60ebbee70332a1fffdb4373ca2fe5e77c4d04e005d13f381b7817d064ebae4d8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37f-8101-7a72-bbcf-eb2c0b318175"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a254c64e2c9-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a2eaf0154a1-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a3a0e9159db-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a4a1ecf8f92-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52a629b7f8ae8-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"Veja\",\"uncertainty\":null,\"citations\":[{\"timestamp\":\"2023-05-29T22:01:00+00:00\",\"evidence\":\"The assistant described Veja as a French brand that uses “wild rubber sourced from the Amazon rainforest.”\"}],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":130086,"cached_input_tokens":8192,"cache_write_input_tokens":0,"output_tokens":228,"reasoning_output_tokens":158}}

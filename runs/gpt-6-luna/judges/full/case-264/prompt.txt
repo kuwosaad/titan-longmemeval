@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the concerts and musical events I attended in the past two months, starting from the earliest?
+
+Correct Answer: The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.
+
+Model Response: [{"order": 1, "event": "Billie Eilish at the Wells Fargo Center in Philadelphia, with your sister.", "timing": "March 18, 2023; the scene says it happened “today.”"}, {"order": 2, "event": "A free outdoor concert series in the park.", "timing": "March 25, 2023; the scene says it happened “today.”"}, {"order": 3, "event": "A Brooklyn music festival with friends, where you saw Glass Animals.", "timing": "Reported as just attended on April 1; the event date isn’t specified."}, {"order": 4, "event": "A jazz night at a local bar.", "timing": "April 8, 2023; the scene says it happened “today.”"}, {"order": 5, "event": "Queen with Adam Lambert at the Prudential Center in Newark, with your parents.", "timing": "Reported as just seen on April 15; the event date isn’t specified."}]
+
+Uncertainty: This is the likely order from the dated reports. The festival and Queen show have no exact event dates, so their placement relative to the March 25 concert and April 8 jazz night is inferred from when they were reported. The memories also mention having attended “a few concerts recently” without identifying them; this list covers the specifically identifiable events.
+
+Is the model response correct? Answer yes or no only.

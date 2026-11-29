@@ -1,0 +1,58 @@
+{
+  "caseid": "case-473",
+  "question_id": "e8a79c70",
+  "question_type": "single-session-assistant",
+  "question": "I was going through our previous conversation about making a classic French omelette, and I wanted to confirm - how many eggs did you say we need for the recipe?",
+  "answer": "2–3 eggs.",
+  "uncertainty": "None; the original recipe explicitly lists 2–3 eggs.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2-3 eggs",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0001",
+      "quote": "Ingredients:\n-2-3 eggs",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0007"
+  ],
+  "gold_original_sessions": [
+    "conversation0007"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9264
+  },
+  "answer_sha256": "74a64b69122593e222237a3060c9eac3009dd7f956f1beb99eb9ecb9f374f75d",
+  "tools_sha256": "4a9d7c536ffa6da404f3ae180b99d65f0c8b4aa5562ef4f072ffec816fecbfd2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-473/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-473/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-473/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-473/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-473/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "78d3e0d5d3df4d726f371ce5f06a1a6b65493448a3765e10abddcf5ba8c80294",
+    "tools.jsonl": "4a9d7c536ffa6da404f3ae180b99d65f0c8b4aa5562ef4f072ffec816fecbfd2",
+    "answer.json": "74a64b69122593e222237a3060c9eac3009dd7f956f1beb99eb9ecb9f374f75d",
+    "question.json": "f3686b7d49e7d6647bee775c1c701b7e3553077eac05d90c144d40b91ed0750b",
+    "home/out/memories/memory_store.db": "21aa354de60ee4baec703b66b6fc0afadae8076ed32e78e2f57dc67b7ba6066f"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

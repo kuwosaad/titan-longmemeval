@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: I mentioned cooking something for my friend a couple of days ago. What was it?
+
+Correct Answer: a chocolate cake
+
+Model Response: A chocolate cake for your friend’s birthday, made with a recipe that used espresso powder to intensify the chocolate flavor.
+
+Uncertainty: Strong match. The passage was returned directly by search; scene opening was not exposed, so I could not inspect surrounding events.
+
+Is the model response correct? Answer yes or no only.

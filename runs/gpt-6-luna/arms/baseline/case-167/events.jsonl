@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e375-2f9f-7ba1-b09b-f162f4506016"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519a168fd51de-DEL)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519abde4e8ae7-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519b65c882974-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519c60a8fde29-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519de9ace8f8f-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"$50 total: food bowl $15, measuring cup $5, one pack of dental chews $10, and flea and tick collar $20.\",\"uncertainty\":null,\"citations\":[\"2023-05-26T02:01:00+00:00 — User said the food bowl cost $15 and the measuring cup cost $5.\",\"2023-05-22T07:04:00+00:00 — User said dental chews cost $10 per pack and the flea and tick collar cost $20.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":130430,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":487,"reasoning_output_tokens":361}}

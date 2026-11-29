@@ -1,0 +1,58 @@
+{
+  "caseid": "case-014",
+  "question_id": "726462e0",
+  "question_type": "single-session-user",
+  "question": "What was the discount I got on my first purchase from the new clothing brand?",
+  "answer": "You got a 10% discount on your first purchase from the new clothing brand.",
+  "uncertainty": "None; directly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10%",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0011:scene:e0011_0003",
+      "event_id": "e0011_0002",
+      "quote": "By the way, speaking of first purchases, I remember getting a 10% discount on my first purchase from that new clothing brand last month, which was nice.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011"
+  ],
+  "gold_original_sessions": [
+    "conversation0011"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 13178
+  },
+  "answer_sha256": "40b3fffd94f92644db8ae1ebfc057762ed1bf159979c450f592dcfda0ae0e3e4",
+  "tools_sha256": "758dbc7fd930c798c7dbd02cd9058bb88142ffc78b9aa56346d2911bc80742ca",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-014/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-014/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-014/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-014/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-014/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "35e5fdf32310d51cc399da82e121b3f7113d82967b1802ac0b87a337ae420480",
+    "tools.jsonl": "758dbc7fd930c798c7dbd02cd9058bb88142ffc78b9aa56346d2911bc80742ca",
+    "answer.json": "40b3fffd94f92644db8ae1ebfc057762ed1bf159979c450f592dcfda0ae0e3e4",
+    "question.json": "5269ac61f289fe035536131d8aada415f7be630fd06e1e4e2947de1593fbe51f",
+    "home/out/memories/memory_store.db": "dadf211d731de45b5009ffe2a333da45813d96fb4d29846948e530505ffc95f5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

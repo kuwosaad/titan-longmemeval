@@ -1,0 +1,72 @@
+{
+  "caseid": "case-257",
+  "question_id": "gpt4_4fc4f797",
+  "question_type": "temporal-reasoning",
+  "question": "How many days passed between the day I received feedback about my car's suspension and the day I tested my new suspension setup?",
+  "answer": "38 days, if using March 17, 2023 (the day you reported the feedback) and April 24, 2023 (the planned suspension test). The exact interval between receiving feedback and actually completing the test is not established.",
+  "uncertainty": "The feedback was reported on March 17 but may have been received earlier. The April 23 statement establishes an intended test on April 24, not confirmed completion. A separate May 15 event was also mentioned.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "38 days. 39 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0021:scene:e0021_0011",
+      "event_id": "e0021_0010",
+      "quote": "I've been getting feedback from judges that my car's suspension was too soft, affecting my handling, especially in the fast corners.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0035:scene:e0035_0001",
+      "event_id": "e0035_0000",
+      "quote": "I'm preparing for an open track day at VIRginia International Raceway tomorrow, where I'll be testing my car's new suspension setup.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0021",
+    "conversation0035"
+  ],
+  "gold_original_sessions": [
+    "conversation0021",
+    "conversation0035"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 5,
+    "scene": 4,
+    "recent": 0,
+    "chars": 84222
+  },
+  "answer_sha256": "d140051254f5c23c9660d1cf18b57f5cccfb2723cc1aa45eff53e21919e4765a",
+  "tools_sha256": "d6040ea124bc79581c6b2129ad2dc0f9fe4349e992ba9dcfae2752134971c496",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-257/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-257/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-257/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-257/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-257/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8c9d12bf6978c772b46fed971ee1dd00d1bbb53db7478de6cf1ec8d4ca855365",
+    "tools.jsonl": "d6040ea124bc79581c6b2129ad2dc0f9fe4349e992ba9dcfae2752134971c496",
+    "answer.json": "d140051254f5c23c9660d1cf18b57f5cccfb2723cc1aa45eff53e21919e4765a",
+    "question.json": "860e7f76055408ba9702e451703454fe97723562316b7ccad306fa697ee3aab3",
+    "home/out/memories/memory_store.db": "0a0ef6c1860fb548870b2aa8d84d3b92b3f25422e0138fcd1dd1540897284c0c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

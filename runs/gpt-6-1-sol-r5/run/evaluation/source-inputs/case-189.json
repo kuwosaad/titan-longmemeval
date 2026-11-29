@@ -1,0 +1,72 @@
+{
+  "caseid": "case-189",
+  "question_id": "27016adc",
+  "question_type": "multi-session",
+  "question": "What percentage of the countryside property's price is the cost of the renovations I plan to do on my current house?",
+  "answer": "Approximately 10%: $20,000 ÷ $200,000 × 100 = 10%.",
+  "uncertainty": "The renovation cost is an estimate, and the countryside property's amount is its listed price.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10%",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0031:scene:e0031_0003",
+      "event_id": "e0031_0002",
+      "quote": "My renovations, which I estimate will cost around $20,000, include adding a deck and a patio.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0011:scene:e0011_0001",
+      "event_id": "e0011_0000",
+      "quote": "I'm looking at a 5-acre property. It's listed at $200,000, which seems like a good deal.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0011",
+    "conversation0031"
+  ],
+  "gold_original_sessions": [
+    "conversation0011",
+    "conversation0031"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 26880
+  },
+  "answer_sha256": "551a8e3cbc183ddc041d9b9de15667b63a6447384374a59481c823b322f67e66",
+  "tools_sha256": "ba1d57f3b5dad30494229fa7decfc05eda4c2754c35f5279e688b2fafaa6878a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-189/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-189/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-189/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-189/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-189/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8ec9be501be9f82671b7cb1f9e368ed4259b8b853ac97511e5213d60cf7cf289",
+    "tools.jsonl": "ba1d57f3b5dad30494229fa7decfc05eda4c2754c35f5279e688b2fafaa6878a",
+    "answer.json": "551a8e3cbc183ddc041d9b9de15667b63a6447384374a59481c823b322f67e66",
+    "question.json": "54040e567e14e50ea981fe5a54a86c02eceb7002ad45f76a92415e0f3a81e5da",
+    "home/out/memories/memory_store.db": "803cf55394ce166bf23e3205e691fbb81941dd1911a6a6219b5ded8664393adc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

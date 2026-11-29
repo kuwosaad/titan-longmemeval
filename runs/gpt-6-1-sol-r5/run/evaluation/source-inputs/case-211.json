@@ -1,0 +1,84 @@
+{
+  "caseid": "case-211",
+  "question_id": "d6062bb9",
+  "question_type": "multi-session",
+  "question": "What is the total number of views on my most popular videos on YouTube and TikTok?",
+  "answer": "1,998 total views: 542 on your YouTube social media analytics tutorial plus 1,456 on your TikTok video of Luna chasing a laser pointer.",
+  "uncertainty": "These are the recorded counts from May 22–23, 2023; no later count update was found before the reference date. The TikTok video is described as popular, but not explicitly as your most popular TikTok.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "1,998",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "my tutorial on social media analytics on YouTube has been doing well, with 542 views",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "my social media analytics tutorial on YouTube, which is my most popular video",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "my video of Luna chasing a laser pointer has been doing really well - it has 1,456 views.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0014",
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 64670
+  },
+  "answer_sha256": "a7695fc7803a6b94f5cb91a8639d0e8fea3f2b130406847143be0b6016bab654",
+  "tools_sha256": "daecfa1fe366a9edddffcbd0c9c36074d53eb4fbad723680411f7d3020852648",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-211/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-211/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-211/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-211/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-211/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "da500b334cfa6d707447a3dde086479b3ebcde8686a15006246e5113ad4bc632",
+    "tools.jsonl": "daecfa1fe366a9edddffcbd0c9c36074d53eb4fbad723680411f7d3020852648",
+    "answer.json": "a7695fc7803a6b94f5cb91a8639d0e8fea3f2b130406847143be0b6016bab654",
+    "question.json": "9a6e783f24cd4f4220bf7cff5bf718034a15f862dbbd8ec9e273fd0dd1b367ef",
+    "home/out/memories/memory_store.db": "53f48f4744c99a1ba5102703101a8c2bf4503995f7ee6303ad822605574636a6"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

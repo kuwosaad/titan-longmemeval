@@ -1,0 +1,58 @@
+{
+  "caseid": "case-152",
+  "question_id": "d6233ab6",
+  "question_type": "single-session-preference",
+  "question": "I've been feeling nostalgic lately. Do you think it would be a good idea to attend my high school reunion?",
+  "answer": "Yes—I’d lean toward going. You’ve described happy high school memories, especially the debate team and AP economics classes, so a reunion could be a meaningful chance to reconnect and revisit that part of your life. Check whether a few people you’d enjoy seeing are attending, and give yourself permission to stay only as long as you’re enjoying it.",
+  "uncertainty": "The recommendation is an inference from your positive memories. I don’t know the reunion’s logistics, who will attend, or whether you have concerns about particular classmates.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that draw upon their personal experiences and memories, specifically their positive high school experiences such as being part of the debate team and taking advanced placement courses. They would prefer suggestions that highlight the potential benefits of attending the reunion, such as reconnecting with old friends and revisiting favorite subjects like history and economics. The user might not prefer generic or vague responses that do not take into account their individual experiences and interests.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0012:scene:e0012_0003",
+      "event_id": "e0012_0002",
+      "quote": "I still remember the happy high school experiences such as being part of the debate team and taking advanced placement courses in economics.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0012"
+  ],
+  "gold_original_sessions": [
+    "conversation0012"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 31337
+  },
+  "answer_sha256": "2ab2922e89cd8f7f181fd18576c2bd001e41cc704f3fe3e20e1ba3b3f310e46f",
+  "tools_sha256": "e8bbf4b0e67d3eb5c9cd11ba63763bd9d9818a18f3001baf7d6dda05319417d5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-152/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-152/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-152/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-152/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-152/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b78f056eb8c4a782d77c9a01070b1d9b1d030d7569cede113413866081a72771",
+    "tools.jsonl": "e8bbf4b0e67d3eb5c9cd11ba63763bd9d9818a18f3001baf7d6dda05319417d5",
+    "answer.json": "2ab2922e89cd8f7f181fd18576c2bd001e41cc704f3fe3e20e1ba3b3f310e46f",
+    "question.json": "ab994ab2383036d1d3e14359f721440870a9e1ea086b03fb8d25bdcdf6b71363",
+    "home/out/memories/memory_store.db": "c3df153c35cab102bf7c682afffdf49e7cc27c174c597f9d2bc3e49989450fa9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

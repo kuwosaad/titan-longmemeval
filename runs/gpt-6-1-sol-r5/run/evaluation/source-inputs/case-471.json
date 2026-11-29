@@ -1,0 +1,58 @@
+{
+  "caseid": "case-471",
+  "question_id": "1568498a",
+  "question_type": "single-session-assistant",
+  "question": "I'm looking back at our previous chess game and I was wondering, what was the move you made after 27. Kg2 Bd5+?",
+  "answer": "I played 28. Kg3, moving my king to g3.",
+  "uncertainty": "None; the original reply directly records the move after 27. Kg2 Bd5+.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "28. Kg3",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0004:scene:e0004_0019",
+      "event_id": "e0004_0019",
+      "quote": "28. Kg3 would be my move.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0004"
+  ],
+  "gold_original_sessions": [
+    "conversation0004"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11247
+  },
+  "answer_sha256": "c4042656fdaa2c7c18066e077253b10235643df39c639f70305562f366ee7316",
+  "tools_sha256": "4523d835b5eb7529ababcbef3daa39e531343bc483251b2e3a5baf105e7445e3",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-471/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-471/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-471/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-471/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-471/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a12b352cb5ec0160ef0f5461b529591159e7b86874f2a3947a18d5d4a4407eb5",
+    "tools.jsonl": "4523d835b5eb7529ababcbef3daa39e531343bc483251b2e3a5baf105e7445e3",
+    "answer.json": "c4042656fdaa2c7c18066e077253b10235643df39c639f70305562f366ee7316",
+    "question.json": "99dda6a219c9f4ddfdc1a9146c5a4bc2a09344907ac2be83b27a9c0580b3102a",
+    "home/out/memories/memory_store.db": "b263e47c25922e5a596491bae99563ad11bd9066c94f353af7e3abc969a46cfe"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

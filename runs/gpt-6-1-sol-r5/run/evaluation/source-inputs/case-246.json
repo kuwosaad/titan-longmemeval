@@ -1,0 +1,72 @@
+{
+  "caseid": "case-246",
+  "question_id": "gpt4_1d80365e",
+  "question_type": "temporal-reasoning",
+  "question": "How many days did I spend on my solo camping trip to Yosemite National Park?",
+  "answer": "About 2 days, from May 15 to May 17, 2023 (3 calendar dates including departure and return).",
+  "uncertainty": "Duration inferred from the source dates, May 15 and May 17; exact departure and return times were not stated. Inclusive calendar-day counting yields 3 days.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "2 days. 3 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0000",
+      "quote": "By the way, I just started my solo camping trip to Yosemite National Park today and I'm really excited to explore the park.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0001",
+      "event_id": "e0032_0000",
+      "quote": "By the way, I just got back from an amazing solo camping trip to Yosemite National Park today, and I'm already itching to get back out into the mountains.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 20127
+  },
+  "answer_sha256": "96cd796c999da751417b527143ab3f735372478c2ff8979e8fa4a43be0617f32",
+  "tools_sha256": "f63b235c9e1ae68f941075cae65c9266407c24d4fdc63dcbc6ab533dc1ba3912",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-246/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-246/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-246/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-246/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-246/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7726c05d6f971ee133c479b119f4c52fd703295da784b061b9c11ab4ce2039df",
+    "tools.jsonl": "f63b235c9e1ae68f941075cae65c9266407c24d4fdc63dcbc6ab533dc1ba3912",
+    "answer.json": "96cd796c999da751417b527143ab3f735372478c2ff8979e8fa4a43be0617f32",
+    "question.json": "25b95d875fbed7def8120c1fce7e8f6b9bc8c7c3c6dd0299fdbf3e0bf34a2143",
+    "home/out/memories/memory_store.db": "73c9c7ba66ee5b2c934a2720709fe8adcadacef5470c1b81a80f318f09282716"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

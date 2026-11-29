@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e375-2f45-7860-a9c1-80b9cccb3539"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5199b7d318fbe-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519a2d8308f92-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519ac5fbd596b-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519bbcc0f8fb0-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b519d68fb58fa1-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"At the Grand Ballroom.\",\"uncertainty\":\"The conversation doesn’t specify the city or a more specific venue name.\",\"citations\":[\"2023-05-28: “I was just at my cousin's wedding at the Grand Ballroom last weekend.”\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129801,"cached_input_tokens":13440,"cache_write_input_tokens":0,"output_tokens":282,"reasoning_output_tokens":216}}

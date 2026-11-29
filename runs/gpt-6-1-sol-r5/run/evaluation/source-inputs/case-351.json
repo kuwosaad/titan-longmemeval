@@ -1,0 +1,72 @@
+{
+  "caseid": "case-351",
+  "question_id": "gpt4_78cf46a3",
+  "question_type": "temporal-reasoning",
+  "question": "Which event happened first, the narrator losing their phone charger or the narrator receiving their new phone case?",
+  "answer": "The narrator received their new phone case first, about a month earlier; they lost their charger about two weeks earlier.",
+  "uncertainty": "Exact dates are approximate, but the ordering is clear.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Receiving the new phone case",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "By the way, I just got my new phone case about a month ago, and it's been doing a great job protecting my phone.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0007",
+      "event_id": "e0044_0006",
+      "quote": "I'm actually planning to buy a new phone charger, since I lost my old one at the gym about two weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0034",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0034",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 18882
+  },
+  "answer_sha256": "67bb868e655c37e0935bea691f0eaa16cee48888fdf3999b1a45d1a1631a132a",
+  "tools_sha256": "3a55bb3a960962af23b1b09cdb4a8608305fc08a7fefee0fc8ed41accde5cd9b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-351/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-351/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-351/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-351/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-351/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "44bfe69a351dce9d5a4eedfeae9b5b1a0d0548aa1de26b1ffea8d3c274ce20dc",
+    "tools.jsonl": "3a55bb3a960962af23b1b09cdb4a8608305fc08a7fefee0fc8ed41accde5cd9b",
+    "answer.json": "67bb868e655c37e0935bea691f0eaa16cee48888fdf3999b1a45d1a1631a132a",
+    "question.json": "ad3b27f4eb7eb5849452a4cdca85964b7cd8220f16cc6ad2c3871cdebb665a18",
+    "home/out/memories/memory_store.db": "d490197f363d3e2b6c9715a2631678dd1616eb241f5150092eaf0b790d2af63e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

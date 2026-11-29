@@ -1,0 +1,72 @@
+{
+  "caseid": "case-212",
+  "question_id": "157a136e",
+  "question_type": "multi-session",
+  "question": "How many years older is my grandma than me?",
+  "answer": "Your grandma is about 43 years older than you: 75 − 32 = 43.",
+  "uncertainty": "Your age of 32 is implied by the personal travel discussion rather than explicitly stated as 'I am 32.' The difference uses ages in completed years.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "43",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0003",
+      "event_id": "e0037_0002",
+      "quote": "My grandma's 75th birthday celebration was a big deal for us",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "What are some must-see places in Europe that are worth visiting, especially for someone in their 30s? And, by the way, do you think 32 is considered young or old in the grand scheme of things?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0037",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 40316
+  },
+  "answer_sha256": "f7751799d70687183e48aa8a2d4ad495335addd40f99370997bc117ab414202a",
+  "tools_sha256": "3b9441cd09337197ae70b18069a70d99fb21a784dcd2dd98182ffc761b248ead",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-212/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-212/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-212/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-212/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-212/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6282deb5af81d965edbfefed5db66e4cb326ceb6a9aad95adc5fde63ad254649",
+    "tools.jsonl": "3b9441cd09337197ae70b18069a70d99fb21a784dcd2dd98182ffc761b248ead",
+    "answer.json": "f7751799d70687183e48aa8a2d4ad495335addd40f99370997bc117ab414202a",
+    "question.json": "31c8e29d8de90d1ecca389d34a0ec587f249bf032ba13e417bc6e56ad6e4cac7",
+    "home/out/memories/memory_store.db": "579e6dc03e56bdc902d611ce9863247dab0b333a8d351fd27a29daa50520721e"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

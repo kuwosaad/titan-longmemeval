@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e37e-4547-7313-a6ef-236fa8a775c1"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b528289e458fb3-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52830df5b8fbf-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5283c0b1b8f9e-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5284a4ec7ad7b-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52865ab3d8f9e-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"About 9 months as of the reference date.\",\"uncertainty\":null,\"citations\":[\"2023-09-02: You said you had been using your Fitbit Charge 3 for 9 months.\",\"2023-06-18: You had said you had been using it for 6 months, consistent with the later update.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":129926,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":369,"reasoning_output_tokens":285}}

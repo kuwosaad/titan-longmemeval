@@ -1,0 +1,72 @@
+{
+  "caseid": "case-184",
+  "question_id": "5025383b",
+  "question_type": "multi-session",
+  "question": "What are the two hobbies that led me to join online communities?",
+  "answer": "Photography and cooking.",
+  "uncertainty": "Low; both hobbies are supported by original user statements before the reference time.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "photography and cooking",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0041:scene:e0041_0005",
+      "event_id": "e0041_0004",
+      "quote": "By the way, I've been really enjoying editing my photos in Lightroom - the online communities I've joined have been super helpful in learning new techniques and getting feedback on my work.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0045:scene:e0045_0003",
+      "event_id": "e0045_0002",
+      "quote": "I've already joined a few online communities related to cooking, which led me to engage in discussions about recipe techniques and share my thoughts on food-related posts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0041",
+    "conversation0045"
+  ],
+  "gold_original_sessions": [
+    "conversation0041",
+    "conversation0045"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13402
+  },
+  "answer_sha256": "35f57fe4606f3d4a3bee7047d23969f701e8117b78e8329ba0efc08d7c7b20f9",
+  "tools_sha256": "07b52834b0417256eabb9724348c58774794a4926a2976e83cada039233877f0",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-184/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-184/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-184/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-184/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-184/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "94bd6e791f45abe30a1068424d209cccdbaaee2475e3abb1bb116787a4ab53e2",
+    "tools.jsonl": "07b52834b0417256eabb9724348c58774794a4926a2976e83cada039233877f0",
+    "answer.json": "35f57fe4606f3d4a3bee7047d23969f701e8117b78e8329ba0efc08d7c7b20f9",
+    "question.json": "bc8faa6edf364713094b79120dab218970cf9f0f2fcf25fd8ea1a4edbbc64152",
+    "home/out/memories/memory_store.db": "38300715f92172bfcd6c62229d02881d4848532b0699daed655a4b2bbff722fb"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

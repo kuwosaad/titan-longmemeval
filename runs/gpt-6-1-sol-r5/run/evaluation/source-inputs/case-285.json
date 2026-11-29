@@ -1,0 +1,58 @@
+{
+  "caseid": "case-285",
+  "question_id": "gpt4_7bc6cf22",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I read the March 15th issue of The New Yorker?",
+  "answer": "12 days ago, on March 20, 2023.",
+  "uncertainty": "Calendar-day difference from the scene's March 20, 2023 date to the April 1, 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "12 days ago. 13 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0001",
+      "event_id": "e0005_0000",
+      "quote": "I finally got around to reading the March 15th issue of The New Yorker today and there was a fascinating article on it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005"
+  ],
+  "gold_original_sessions": [
+    "conversation0005"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12556
+  },
+  "answer_sha256": "cfb0267b9dbd35c7d6392d8e377af98622f2dfec4c94fdf312e883596b4f5496",
+  "tools_sha256": "f53bde3bed92187ae9032cacbcdfee8733b27fa29b66ebc4b9a3cbe7218be0f5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-285/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-285/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-285/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-285/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-285/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b9a95406ca0e2de16011668aea7f248817c4c3d585256bd5410078ce641a0422",
+    "tools.jsonl": "f53bde3bed92187ae9032cacbcdfee8733b27fa29b66ebc4b9a3cbe7218be0f5",
+    "answer.json": "cfb0267b9dbd35c7d6392d8e377af98622f2dfec4c94fdf312e883596b4f5496",
+    "question.json": "186a911a7a2bf0428de1d57f167f29634827320d40be815d30119d9926ed06a3",
+    "home/out/memories/memory_store.db": "cb10a4563f423eef0ebc7670a7b05374981fe263e322f6592e143197db538661"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

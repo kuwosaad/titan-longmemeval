@@ -1,0 +1,72 @@
+{
+  "caseid": "case-277",
+  "question_id": "eac54adc",
+  "question_type": "temporal-reasoning",
+  "question": "How many days ago did I launch my website when I signed a contract with my first client?",
+  "answer": "You launched your website about 19 days before signing your first client contract: February 10 to March 1, 2023.",
+  "uncertainty": "The 19-day calculation uses the recorded conversation dates; 'just launched' does not establish an exact launch date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "19 days ago. 20 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0000",
+      "quote": "By the way, I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0000",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15180
+  },
+  "answer_sha256": "dd6d723c0c2778a2eb1c9122d28e9542441c5dd1535410bb6197e1c07c0b84b7",
+  "tools_sha256": "7f0e449eb654379f9145de11b75b4af68c9311fa7e42d02482f14ac5b0306920",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-277/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-277/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-277/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-277/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-277/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4aa5a42a53543ed470fc335e90cc9c17c6326790b1149f21635f29d97500c3a5",
+    "tools.jsonl": "7f0e449eb654379f9145de11b75b4af68c9311fa7e42d02482f14ac5b0306920",
+    "answer.json": "dd6d723c0c2778a2eb1c9122d28e9542441c5dd1535410bb6197e1c07c0b84b7",
+    "question.json": "4495a3fdbdfe615dff24f4cc20f01a539898814d5e11639df5bb7d36d7692e5a",
+    "home/out/memories/memory_store.db": "366642312c729e37644f8f819da456abd88df5685b314ee38002acfdf4274bc9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

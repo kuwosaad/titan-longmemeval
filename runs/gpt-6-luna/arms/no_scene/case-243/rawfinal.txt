@@ -1,0 +1,19 @@
+{
+  "answer": "24 days, from 2023-03-22 to 2023-04-15.",
+  "citations": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0001",
+      "event_id": "e0013_0001",
+      "exact_quote": "User started watering the herb garden every morning, beginning today, and plans to continue to encourage growth.",
+      "timestamp": "2023-03-22T11:41:00+00:00"
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0001",
+      "event_id": "e0030_0001",
+      "exact_quote": "User harvested their first batch of fresh herbs from an herb garden kit and plans to cook dishes using them.",
+      "timestamp": "2023-04-15T17:48:00+00:00"
+    }
+  ],
+  "uncertainty": "Scene opening is not exposed, so this relies on the search-returned memory text and timestamps rather than the original conversational events.",
+  "tool_failure_status": "The shell wrapper was unavailable; the exposed case-bound Titan MCP tools worked. No Titan MCP tool failures."
+}

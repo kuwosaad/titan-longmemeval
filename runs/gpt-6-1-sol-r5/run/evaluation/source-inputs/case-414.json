@@ -1,0 +1,72 @@
+{
+  "caseid": "case-414",
+  "question_id": "50635ada",
+  "question_type": "knowledge-update",
+  "question": "What was my previous frequent flyer status on United Airlines before I got the current status?",
+  "answer": "Your previous status was apparently Premier Silver, before you reached Premier Gold in May 2023. Strictly, your earlier statement confirmed eligibility for Silver rather than activation.",
+  "uncertainty": "Premier Silver is the supported previous tier, but its actual activation was not explicitly confirmed.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Premier Silver",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "I actually just hit 20,000 miles on United Airlines, which means I'm finally eligible for Premier Silver status.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0042:scene:e0042_0003",
+      "event_id": "e0042_0002",
+      "quote": "Oh, and I do have a United Airlines MileagePlus account - I just reached Premier Gold status.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 27727
+  },
+  "answer_sha256": "4ae52347606c26d7e7e20b32cd2280f20f03f2d3068e86b45258c5fff47e262d",
+  "tools_sha256": "03c0c442602103aa6556d871853a1cd35601fcecf69fba114e0d23ff177fb593",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-414/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-414/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-414/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-414/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-414/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e78645487aa3a1c4ab003e809a847e3f72f75966de6372e39e7eec4ae49af810",
+    "tools.jsonl": "03c0c442602103aa6556d871853a1cd35601fcecf69fba114e0d23ff177fb593",
+    "answer.json": "4ae52347606c26d7e7e20b32cd2280f20f03f2d3068e86b45258c5fff47e262d",
+    "question.json": "d2dede1b742e080b4bc7a1e9afa710a0d93daf658e21ea6e998b27c416c9862e",
+    "home/out/memories/memory_store.db": "aeac293d7866ba27171179418a0b625c3d0d0d8550482d0d2867d28e98c4ad5d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

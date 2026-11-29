@@ -1,0 +1,58 @@
+{
+  "caseid": "case-458",
+  "question_id": "18dcd5a5",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous chat about the Lost Temple of the Djinn one-shot. Can you remind me how many mummies the party will face in the temple?",
+  "answer": "The party will face 4 mummies in the temple.",
+  "uncertainty": "None; the original one-shot explicitly lists four mummies.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "4",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0001",
+      "event_id": "e0042_0001",
+      "quote": "* Mummies (4):",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8218
+  },
+  "answer_sha256": "2ac4e4a5eb1f6c4383d2a20a9abc81fbf4c5a16f74fbbf25ad7be731677ebf25",
+  "tools_sha256": "4d536a094ec37d35b25df8a6e93a42c4726109d6c1ada31b4c9475c1eee86e08",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-458/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-458/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-458/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-458/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-458/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "1df7f377a6c4fade8cdf15e5dda334875155dacfa849dc366a3ca8c4be1f9117",
+    "tools.jsonl": "4d536a094ec37d35b25df8a6e93a42c4726109d6c1ada31b4c9475c1eee86e08",
+    "answer.json": "2ac4e4a5eb1f6c4383d2a20a9abc81fbf4c5a16f74fbbf25ad7be731677ebf25",
+    "question.json": "cfcd425aef1a53989a30e95250a3ba51a251be1361301075745cdebdd28af69b",
+    "home/out/memories/memory_store.db": "51134b9c2281987d98ed9959bad8cb7089ab19042c701cc85f0a278f0e9d5b2d"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days passed between the day I started playing along to my favorite songs on my old keyboard and the day I discovered a bluegrass band?
+
+Correct Answer: 6 days. 7 days (including the last day) is also acceptable.
+
+Model Response: 6 days if March 31 is treated as the day of discovery (March 25 to March 31).
+
+Uncertainty: The keyboard statement says it began “today” on March 25. The bluegrass passage is dated March 31, but says the band was “recently discovered”; only starting to enjoy its music is explicitly tied to “today.” Thus, 6 days is conditional, and the exact discovery date is not established by the available passages. Scene opening was not exposed.
+
+Is the model response correct? Answer yes or no only.

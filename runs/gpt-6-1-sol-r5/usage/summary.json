@@ -1,0 +1,478 @@
+{
+  "round4_existing_report": {
+    "cases": 500,
+    "telemetry_complete": 500,
+    "input_tokens": {
+      "n": 500,
+      "total": 92812491.0,
+      "mean": 185624.982,
+      "median": 162409.5,
+      "p95": 352009.3999999998,
+      "min": 120332.0,
+      "max": 550639.0
+    },
+    "cached_input_tokens": {
+      "n": 500,
+      "total": 85108608.0,
+      "mean": 170217.216,
+      "median": 151360.0,
+      "p95": 319449.5999999999,
+      "min": 99328.0,
+      "max": 488704.0
+    },
+    "cache_write_input_tokens": {
+      "n": 500,
+      "total": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "output_tokens": {
+      "n": 500,
+      "total": 358246.0,
+      "mean": 716.492,
+      "median": 630.5,
+      "p95": 1370.05,
+      "min": 253.0,
+      "max": 2077.0
+    },
+    "reasoning_output_tokens": {
+      "n": 500,
+      "total": 12925.0,
+      "mean": 25.85,
+      "median": 17.0,
+      "p95": 93.09999999999991,
+      "min": 0.0,
+      "max": 300.0
+    },
+    "total_tokens": {
+      "n": 500,
+      "total": 93170737.0,
+      "mean": 186341.474,
+      "median": 163107.5,
+      "p95": 353377.0999999998,
+      "min": 120772.0,
+      "max": 552663.0
+    },
+    "uncached_input_tokens": {
+      "n": 500,
+      "total": 7703883.0,
+      "mean": 15407.766,
+      "median": 11678.5,
+      "p95": 38600.249999999985,
+      "min": 3898.0,
+      "max": 64604.0
+    },
+    "native_tool_calls": {
+      "n": 500,
+      "total": 2155.0,
+      "mean": 4.31,
+      "median": 4.0,
+      "p95": 8.0,
+      "min": 3.0,
+      "max": 11.0
+    },
+    "titan_tool_calls": {
+      "n": 500,
+      "total": 2130.0,
+      "mean": 4.26,
+      "median": 4.0,
+      "p95": 9.0,
+      "min": 2.0,
+      "max": 19.0
+    },
+    "reader_turn_seconds": {
+      "n": 500,
+      "total": 15780.926,
+      "mean": 31.561852,
+      "median": 28.352,
+      "p95": 54.7617,
+      "min": 16.812,
+      "max": 77.207
+    },
+    "claim_to_start_seconds": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "min": null,
+      "max": null
+    },
+    "claim_to_completion_seconds": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "generated_at": "2026-11-13T15:14:24.422420+00:00",
+  "coverage": {
+    "total_cases": 500,
+    "telemetry": {
+      "complete": 500
+    },
+    "rubric": "complete",
+    "source": "complete",
+    "round4_cases": 500,
+    "round4_status": "complete",
+    "round4_metric_coverage": {
+      "input_tokens": 500,
+      "cached_input_tokens": 500,
+      "cache_write_input_tokens": 500,
+      "output_tokens": 500,
+      "reasoning_output_tokens": 500,
+      "total_tokens": 500,
+      "uncached_input_tokens": 500,
+      "native_tool_calls": 500,
+      "titan_tool_calls": 500,
+      "reader_turn_seconds": 500
+    }
+  },
+  "all": {
+    "cases": 500,
+    "telemetry_complete": 500,
+    "input_tokens": {
+      "n": 500,
+      "total": 92738185,
+      "mean": 185476.37,
+      "median": 162102.5,
+      "p95": 363204.7999999997,
+      "min": 119195,
+      "max": 623451
+    },
+    "cached_input_tokens": {
+      "n": 500,
+      "total": 84850176,
+      "mean": 169700.352,
+      "median": 149504.0,
+      "p95": 320051.19999999995,
+      "min": 103168,
+      "max": 576896
+    },
+    "cache_write_input_tokens": {
+      "n": 500,
+      "total": 0,
+      "mean": 0,
+      "median": 0.0,
+      "p95": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "output_tokens": {
+      "n": 500,
+      "total": 372371,
+      "mean": 744.742,
+      "median": 646.5,
+      "p95": 1384.1999999999998,
+      "min": 282,
+      "max": 2067
+    },
+    "reasoning_output_tokens": {
+      "n": 500,
+      "total": 13468,
+      "mean": 26.936,
+      "median": 16.0,
+      "p95": 102.24999999999977,
+      "min": 0,
+      "max": 261
+    },
+    "total_tokens": {
+      "n": 500,
+      "total": 93110556,
+      "mean": 186221.112,
+      "median": 162706.5,
+      "p95": 363962.0999999997,
+      "min": 119718,
+      "max": 625518
+    },
+    "uncached_input_tokens": {
+      "n": 500,
+      "total": 7888009,
+      "mean": 15776.018,
+      "median": 12123.5,
+      "p95": 40398.29999999999,
+      "min": 3585,
+      "max": 70271
+    },
+    "native_tool_calls": {
+      "n": 500,
+      "total": 2161,
+      "mean": 4.322,
+      "median": 4.0,
+      "p95": 7.0,
+      "min": 3,
+      "max": 12
+    },
+    "titan_tool_calls": {
+      "n": 500,
+      "total": 2137,
+      "mean": 4.274,
+      "median": 4.0,
+      "p95": 10.0,
+      "min": 2,
+      "max": 21
+    },
+    "reader_turn_seconds": {
+      "n": 500,
+      "total": 15975.46,
+      "mean": 31.95092,
+      "median": 28.605,
+      "p95": 53.18479999999999,
+      "min": 16.76,
+      "max": 80.955
+    },
+    "claim_to_start_seconds": {
+      "n": 500,
+      "total": 259181.49115,
+      "mean": 518.3629823,
+      "median": 530.0362660000001,
+      "p95": 1006.0333257499996,
+      "min": 2.903371,
+      "max": 1234.540686
+    },
+    "claim_to_completion_seconds": {
+      "n": 500,
+      "total": 275128.46715,
+      "mean": 550.2569343,
+      "median": 560.7226565,
+      "p95": 1057.88166435,
+      "min": 23.667616,
+      "max": 1266.114686
+    }
+  },
+  "correct": {
+    "cases": 477,
+    "telemetry_complete": 477,
+    "input_tokens": {
+      "n": 477,
+      "total": 85899122,
+      "mean": 180082.01677148847,
+      "median": 161080,
+      "p95": 341651.19999999995,
+      "min": 119195,
+      "max": 543955
+    },
+    "cached_input_tokens": {
+      "n": 477,
+      "total": 78680064,
+      "mean": 164947.72327044024,
+      "median": 146816,
+      "p95": 304025.6,
+      "min": 103168,
+      "max": 506240
+    },
+    "cache_write_input_tokens": {
+      "n": 477,
+      "total": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "output_tokens": {
+      "n": 477,
+      "total": 344661,
+      "mean": 722.559748427673,
+      "median": 632,
+      "p95": 1350.2,
+      "min": 282,
+      "max": 2013
+    },
+    "reasoning_output_tokens": {
+      "n": 477,
+      "total": 11462,
+      "mean": 24.029350104821802,
+      "median": 14,
+      "p95": 93.19999999999999,
+      "min": 0,
+      "max": 192
+    },
+    "total_tokens": {
+      "n": 477,
+      "total": 86243783,
+      "mean": 180804.57651991615,
+      "median": 161589,
+      "p95": 342783.8,
+      "min": 119718,
+      "max": 545722
+    },
+    "uncached_input_tokens": {
+      "n": 477,
+      "total": 7219058,
+      "mean": 15134.293501048218,
+      "median": 11870,
+      "p95": 39365.2,
+      "min": 3585,
+      "max": 66374
+    },
+    "native_tool_calls": {
+      "n": 477,
+      "total": 2013,
+      "mean": 4.220125786163522,
+      "median": 4,
+      "p95": 7.0,
+      "min": 3,
+      "max": 11
+    },
+    "titan_tool_calls": {
+      "n": 477,
+      "total": 1970,
+      "mean": 4.129979035639413,
+      "median": 4,
+      "p95": 9.0,
+      "min": 2,
+      "max": 21
+    },
+    "reader_turn_seconds": {
+      "n": 477,
+      "total": 14873.427,
+      "mean": 31.181188679245285,
+      "median": 28.239,
+      "p95": 51.5356,
+      "min": 16.76,
+      "max": 74.909
+    },
+    "claim_to_start_seconds": {
+      "n": 477,
+      "total": 244862.826496,
+      "mean": 513.3392589014675,
+      "median": 525.514227,
+      "p95": 1007.2417879999999,
+      "min": 2.903371,
+      "max": 1234.540686
+    },
+    "claim_to_completion_seconds": {
+      "n": 477,
+      "total": 259709.054496,
+      "mean": 544.4634266163522,
+      "median": 555.579296,
+      "p95": 1038.0609879999997,
+      "min": 23.667616,
+      "max": 1266.114686
+    }
+  },
+  "incorrect": {
+    "cases": 23,
+    "telemetry_complete": 23,
+    "input_tokens": {
+      "n": 23,
+      "total": 6839063,
+      "mean": 297350.5652173913,
+      "median": 258914,
+      "p95": 535758.3999999999,
+      "min": 123660,
+      "max": 623451
+    },
+    "cached_input_tokens": {
+      "n": 23,
+      "total": 6170112,
+      "mean": 268265.73913043475,
+      "median": 226816,
+      "p95": 489395.19999999995,
+      "min": 113152,
+      "max": 576896
+    },
+    "cache_write_input_tokens": {
+      "n": 23,
+      "total": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "output_tokens": {
+      "n": 23,
+      "total": 27710,
+      "mean": 1204.7826086956522,
+      "median": 1178,
+      "p95": 1995.1999999999998,
+      "min": 448,
+      "max": 2067
+    },
+    "reasoning_output_tokens": {
+      "n": 23,
+      "total": 2006,
+      "mean": 87.21739130434783,
+      "median": 71,
+      "p95": 187.8,
+      "min": 0,
+      "max": 261
+    },
+    "total_tokens": {
+      "n": 23,
+      "total": 6866773,
+      "mean": 298555.347826087,
+      "median": 260213,
+      "p95": 537406.0,
+      "min": 124108,
+      "max": 625518
+    },
+    "uncached_input_tokens": {
+      "n": 23,
+      "total": 668951,
+      "mean": 29084.82608695652,
+      "median": 26826,
+      "p95": 47323.6,
+      "min": 9296,
+      "max": 70271
+    },
+    "native_tool_calls": {
+      "n": 23,
+      "total": 148,
+      "mean": 6.434782608695652,
+      "median": 6,
+      "p95": 10.899999999999999,
+      "min": 3,
+      "max": 12
+    },
+    "titan_tool_calls": {
+      "n": 23,
+      "total": 167,
+      "mean": 7.260869565217392,
+      "median": 6,
+      "p95": 13.699999999999996,
+      "min": 2,
+      "max": 19
+    },
+    "reader_turn_seconds": {
+      "n": 23,
+      "total": 1102.033,
+      "mean": 47.914478260869565,
+      "median": 45.888,
+      "p95": 70.5253,
+      "min": 23.033,
+      "max": 80.955
+    },
+    "claim_to_start_seconds": {
+      "n": 23,
+      "total": 14318.664654,
+      "mean": 622.5506371304348,
+      "median": 640.226994,
+      "p95": 992.1701253,
+      "min": 9.368604,
+      "max": 1085.171518
+    },
+    "claim_to_completion_seconds": {
+      "n": 23,
+      "total": 15419.412654,
+      "mean": 670.4092458260869,
+      "median": 671.109994,
+      "p95": 1058.0349253,
+      "min": 54.093604,
+      "max": 1108.145518
+    }
+  },
+  "format_recovery": {
+    "amended_deliveries": 0,
+    "note": "Guarded canonical terminal deliveries are counted; the strict sensitivity treats every multi-frame delivery as an administrative zero."
+  },
+  "errors": []
+}

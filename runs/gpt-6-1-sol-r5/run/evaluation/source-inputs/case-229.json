@@ -1,0 +1,60 @@
+{
+  "caseid": "case-229",
+  "question_id": "e5ba910e_abs",
+  "question_type": "multi-session",
+  "question": "What is the total cost of my recently purchased headphones and the iPad?",
+  "answer": "The headphones cost $378. I couldn't establish the iPad's purchase price, so the total cannot be determined from the available evidence.",
+  "uncertainty": "The iPad price is missing. Searches for iPad, tablet, and Apple purchases and inspection of the relevant device conversations did not reveal it.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned purchasing a headphone, but you did not mention the iPad.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0022:scene:e0022_0001",
+      "event_id": "e0022_0000",
+      "quote": "The headphones costed me $378, but they've been a game-changer.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0022",
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0022",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 1,
+    "chars": 70095
+  },
+  "answer_sha256": "36a7c208eddec90036c6839f2bb3a05c2117df54c81cad0408bb4f6404103473",
+  "tools_sha256": "51cd3ab2d053a4b4791737c2620706031eb1ecbdb3e2a3938f44e05863e2cb1e",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-229/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-229/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-229/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-229/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-229/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4d0b685fdeb80a22358f69eda774c1a008a2aa32f230ea6e17725e939c2874d7",
+    "tools.jsonl": "51cd3ab2d053a4b4791737c2620706031eb1ecbdb3e2a3938f44e05863e2cb1e",
+    "answer.json": "36a7c208eddec90036c6839f2bb3a05c2117df54c81cad0408bb4f6404103473",
+    "question.json": "5f4486b8d06a4e4c3f91dbb5cc45c2a0c042852a8ba0ac831ee35d6e4ead6b7c",
+    "home/out/memories/memory_store.db": "90538f092e6cb467735aa3012aeeef174970229ee16e1d96202f674f17a26e39"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

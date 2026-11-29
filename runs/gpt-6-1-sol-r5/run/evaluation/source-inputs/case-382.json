@@ -1,0 +1,59 @@
+{
+  "caseid": "case-382",
+  "question_id": "08e075c7",
+  "question_type": "knowledge-update",
+  "question": "How long have I been using my Fitbit Charge 3?",
+  "answer": "You've been using your Fitbit Charge 3 for about 9 months as of September 4, 2023.",
+  "uncertainty": "You stated 9 months on September 2, 2023, two days before the reference date; an exact start date wasn't provided.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "9 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "By the way, speaking of tracking my health, I just realized I've been using my Fitbit Charge 3 for 9 months now - it's crazy how time flies!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0004",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11257
+  },
+  "answer_sha256": "d2fe009a4a6e24b1c2304ee10a1aad0d75484513ad6068ff8eaf8c10c386927e",
+  "tools_sha256": "f2f335f820410ba7ff46344b6fc66cba0b800c460da72eacb38e0764f6c56598",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-382/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-382/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-382/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-382/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-382/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f9b21f27f2fb00aa30c353c6deec2c74b5034cea867edb7f21214f054c6b8d98",
+    "tools.jsonl": "f2f335f820410ba7ff46344b6fc66cba0b800c460da72eacb38e0764f6c56598",
+    "answer.json": "d2fe009a4a6e24b1c2304ee10a1aad0d75484513ad6068ff8eaf8c10c386927e",
+    "question.json": "45b9f6c16c2093a74c049229982ab4daeb23a108ff75edc5bb8e0ed7c19bc39e",
+    "home/out/memories/memory_store.db": "c8dd21355f58a8eb851ee0bb7a6be2f108809727ac0841515e27f5a5a808de11"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

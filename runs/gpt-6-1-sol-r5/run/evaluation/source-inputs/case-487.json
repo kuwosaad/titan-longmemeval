@@ -1,0 +1,70 @@
+{
+  "caseid": "case-487",
+  "question_id": "4baee567",
+  "question_type": "single-session-assistant",
+  "question": "I was looking back at our previous chat and I wanted to confirm, how many times did the Chiefs play the Jaguars at Arrowhead Stadium?",
+  "answer": "In our previous chat, I said the Chiefs played the Jaguars 12 times at Arrowhead Stadium, counting regular-season games only.",
+  "uncertainty": "This confirms what the prior assistant stated; the actual historical count was not independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The Chiefs played the Jaguars 12 times at Arrowhead Stadium.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0037:scene:e0037_0011",
+      "event_id": "e0037_0011",
+      "quote": "Of the 23 games played between the Kansas City Chiefs and the Jacksonville Jaguars, 12 games were played at Arrowhead Stadium in Kansas City, Missouri, which is the home stadium of the Kansas City Chiefs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0011",
+      "event_id": "e0037_0011",
+      "quote": "It is worth mentioning that these statistics are based on regular season games only, not including playoffs games.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 11243
+  },
+  "answer_sha256": "33bb7b994cf328cc21a3ccc19b5bb4c5b1fd72bd3e789032d311ede850de7c5d",
+  "tools_sha256": "79d8ad52d44bfb407fe2a23c4b0af581321aed9b63f2d40a0676be548ec5a801",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-487/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-487/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-487/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-487/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-487/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "578be8240828d3a172efbc56cc1d92dae8d618bee32276e15584558b8f447474",
+    "tools.jsonl": "79d8ad52d44bfb407fe2a23c4b0af581321aed9b63f2d40a0676be548ec5a801",
+    "answer.json": "33bb7b994cf328cc21a3ccc19b5bb4c5b1fd72bd3e789032d311ede850de7c5d",
+    "question.json": "c5180deaee9c088543a40cf4d9de30f98fe3a19180f18dc13c32c088a5935277",
+    "home/out/memories/memory_store.db": "8643e001d40edd2aaf827e33614d2e3f015a69180dfb28819fff4ead63c18ce8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

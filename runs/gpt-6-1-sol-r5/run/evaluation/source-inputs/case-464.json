@@ -1,0 +1,58 @@
+{
+  "caseid": "case-464",
+  "question_id": "8aef76bc",
+  "question_type": "single-session-assistant",
+  "question": "I'm going back to our previous conversation about DIY home decor projects using recycled materials. Can you remind me what sealant you recommended for the newspaper flower vase?",
+  "answer": "I recommended Mod Podge (or another sealant) to make the newspaper flower vase water-resistant.",
+  "uncertainty": "None; the original recommendation explicitly names Mod Podge.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Mod Podge or another sealant",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0000:scene:e0000_0001",
+      "event_id": "e0000_0001",
+      "quote": "Seal the vase with Mod Podge or another sealant to make it water-resistant.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0000"
+  ],
+  "gold_original_sessions": [
+    "conversation0000"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 7338
+  },
+  "answer_sha256": "f884346acaa78a4a553696bb446ba94ed890efa279f7477cabd3e4f04e2871f0",
+  "tools_sha256": "561665b2ea96256aacdafe4f34d7fa85fe3fd4cc5f3a046d2a8d69797858e64a",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-464/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-464/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-464/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-464/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-464/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "23878010b080d5a7c59a2cb6ed05958a05d095860c3b99629d1e92b124d23103",
+    "tools.jsonl": "561665b2ea96256aacdafe4f34d7fa85fe3fd4cc5f3a046d2a8d69797858e64a",
+    "answer.json": "f884346acaa78a4a553696bb446ba94ed890efa279f7477cabd3e4f04e2871f0",
+    "question.json": "b064d83daf83853c809243f5fa51cbc82e1ffd8c33f80f27f75d25ae96783dda",
+    "home/out/memories/memory_store.db": "24acfca76bc19efc8356c41b567fe43ae4e4b9676e9a67aed9a9c126e1002949"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

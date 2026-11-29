@@ -1,0 +1,59 @@
+{
+  "caseid": "case-408",
+  "question_id": "7e974930",
+  "question_type": "knowledge-update",
+  "question": "How much did I earn at the Downtown Farmers Market on my most recent visit?",
+  "answer": "You earned $420 at the Downtown Farmers Market on your most recent visit.",
+  "uncertainty": "Low. Explicitly reported on September 30, 2023; no later earnings update was found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$420",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0044:scene:e0044_0007",
+      "event_id": "e0044_0006",
+      "quote": "By the way, speaking of recent sales, I earned $420 at the Downtown Farmers Market on my most recent visit.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0014",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 29384
+  },
+  "answer_sha256": "0a31fa35cf25128c8e68530c51b95c0f1ee44492110b57a0572044460265864b",
+  "tools_sha256": "c130d5e51d8028feab04a0a7648df2c94d6c302e4b705d66835468b100f69fd5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-408/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-408/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-408/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-408/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-408/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0affe9d7945b18e612086c9574f23a437b4f1de8f424f8426f922b6abd472809",
+    "tools.jsonl": "c130d5e51d8028feab04a0a7648df2c94d6c302e4b705d66835468b100f69fd5",
+    "answer.json": "0a31fa35cf25128c8e68530c51b95c0f1ee44492110b57a0572044460265864b",
+    "question.json": "9bc9fe0f3bc7583d7b11eb450c287eccd8b791ba76782f39af1ed95c5135280c",
+    "home/out/memories/memory_store.db": "9fb68dddd5c28c9c241e3aad14d005146b961d96167de8b459162d2729887244"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

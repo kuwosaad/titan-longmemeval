@@ -1,0 +1,70 @@
+{
+  "caseid": "case-135",
+  "question_id": "0edc2aef",
+  "question_type": "single-session-preference",
+  "question": "Can you suggest a hotel for my upcoming trip to Miami?",
+  "answer": "I'd shortlist Kimpton EPIC Hotel in downtown Miami and check its rooftop-pool and balcony-view room options. You previously said you like great city views and distinctive features such as a rooftop pool or a balcony hot tub, so those would guide my choice. Confirm the exact room amenities before booking, especially if a private hot tub matters. What are your travel dates and nightly budget?",
+  "uncertainty": "The preferences are grounded in the user's Seattle hotel discussion. No Miami-specific trip details or hotel records were found. Kimpton EPIC is a tentative candidate from general knowledge; its amenities, availability, prices, and suitability for the user's dates were not verified through the permitted memory access.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer suggestions of hotels in Miami that offer great views, possibly of the ocean or the city skyline, and have unique features such as a rooftop pool or a hot tub on the balcony. They may not prefer suggestions of basic or budget hotels without these features.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I'm planning a trip to Seattle and need help finding a hotel with a great view of the city. Do you have any recommendations?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0003",
+      "event_id": "e0039_0002",
+      "quote": "Besides great views, I also like hotels with unique features, such as a rooftop pool or a hot tub on the balcony. Do you know if any of these hotels have those features?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30569
+  },
+  "answer_sha256": "3ec4671ef195fb805e67118f4d1306ffff17603f65cc1f386677fb6bfca3ca49",
+  "tools_sha256": "c96cbaabd9bfbc8cbd872ef186b90ec70ea6ddae442a05428713b4a01f81023d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-135/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-135/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-135/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-135/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-135/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "b7b39949484157dbfcb6c67facc8feff2b7b0599508cc009d633ee318d258b56",
+    "tools.jsonl": "c96cbaabd9bfbc8cbd872ef186b90ec70ea6ddae442a05428713b4a01f81023d",
+    "answer.json": "3ec4671ef195fb805e67118f4d1306ffff17603f65cc1f386677fb6bfca3ca49",
+    "question.json": "d4d09c245373352edaab05f8aa64c4ab9f41946296caa30148e2594c7f4c5db9",
+    "home/out/memories/memory_store.db": "76b3b32fa37eb13dad622519ac0b68368a4c2ee15684f337280b1fd97202f349"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

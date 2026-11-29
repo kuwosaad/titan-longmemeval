@@ -1,0 +1,72 @@
+{
+  "caseid": "case-417",
+  "question_id": "f685340e",
+  "question_type": "knowledge-update",
+  "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+  "answer": "Previously, you played tennis with your friends once a week. Now, as of July 31, 2023, you play every other week at the local park.",
+  "uncertainty": "The exact date the frequency changed is not stated.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "reminds me of my own weekly tennis sessions with friends.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 2,
+    "recent": 0,
+    "chars": 23173
+  },
+  "answer_sha256": "40c2822c0fb13c848174995bc451fb7d5c5d71b8ea8702c46094681feb1aaab2",
+  "tools_sha256": "e2873856abfc4e005ed5984b73c14a6ad66bd830744f8302e1c0da9451dd1ebc",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-417/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-417/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-417/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-417/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-417/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "aeba85c10801199e5356ff5166a9244178d47b3af9b40a62b4bdeadb89b6e06a",
+    "tools.jsonl": "e2873856abfc4e005ed5984b73c14a6ad66bd830744f8302e1c0da9451dd1ebc",
+    "answer.json": "40c2822c0fb13c848174995bc451fb7d5c5d71b8ea8702c46094681feb1aaab2",
+    "question.json": "1380f4bb419820b02a39f4e7243c4acee27a95c5f0b4d6dbf77e2a7a9bac238a",
+    "home/out/memories/memory_store.db": "9b160ab9ce512c300ca98fc5999de42357aa1edbb3699e4f00449c1d5686f459"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

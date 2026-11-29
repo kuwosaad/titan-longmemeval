@@ -1,0 +1,58 @@
+{
+  "caseid": "case-016",
+  "question_id": "66f24dbb",
+  "question_type": "single-session-user",
+  "question": "What did I buy for my sister's birthday gift?",
+  "answer": "You bought your sister a yellow dress and a matching pair of earrings for her birthday.",
+  "uncertainty": "None; explicitly stated in the original user message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a yellow dress",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0005",
+      "event_id": "e0019_0004",
+      "quote": "For my sister's birthday, I got her a yellow dress and a pair of earrings to match.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019"
+  ],
+  "gold_original_sessions": [
+    "conversation0019"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 8140
+  },
+  "answer_sha256": "84fe56c1a8345535af347cc0237c0e8f63808510681e8ae9c5678ad1c4ed620a",
+  "tools_sha256": "34c036c3808ad2c3d4d10123cf7810e38dac55811ade13273dc1785ed4fbc154",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-016/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-016/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-016/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-016/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-016/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6a61fc8bc2d2360936eff45b9d676f2bc59e300b7ed159c5a26731f2607d0f07",
+    "tools.jsonl": "34c036c3808ad2c3d4d10123cf7810e38dac55811ade13273dc1785ed4fbc154",
+    "answer.json": "84fe56c1a8345535af347cc0237c0e8f63808510681e8ae9c5678ad1c4ed620a",
+    "question.json": "ade539fd42ad5a84d3199d8f779c79593f0e67c77f3bba29199eeadb75677b7d",
+    "home/out/memories/memory_store.db": "d716f5328c447ee5c405ac9e99f60c00f5b56eb07c3fab80f771356b3b19aa49"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

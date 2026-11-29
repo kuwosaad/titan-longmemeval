@@ -1,0 +1,110 @@
+{
+  "caseid": "case-247",
+  "question_id": "gpt4_7f6b06db",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of the three trips I took in the past three months, from earliest to latest?",
+  "answer": "The likely order is: Muir Woods National Monument day hike with family (March 10) → Big Sur and Monterey road trip with friends (April 20) → solo camping trip to Yosemite National Park (May 15). Yosemite's precise timing and completion are inconsistent in the source, so this ordering is qualified.",
+  "uncertainty": "The March and April trips have clear same-day return statements. The May 15 conversation first says Yosemite ended that day, then later says it started that day. April 20 also mentions an already-completed Yosemite solo trip. Thus the proposed three-trip order follows the dated March, April, and May reports, but the records do not establish an unambiguous chronology of exactly three completed trips.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0009",
+      "event_id": "e0030_0008",
+      "quote": "By the way, I just got back from a day hike to Muir Woods National Monument with my family today, and it was amazing!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "By the way, I just got back from a road trip with friends to Big Sur and Monterey today, and it was amazing!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0001",
+      "event_id": "e0044_0000",
+      "quote": "I just got back from a solo camping trip to Yosemite National Park today, and I'm looking for something similar.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0044:scene:e0044_0003",
+      "event_id": "e0044_0002",
+      "quote": "I started my solo camping trip to Yosemite National Park today, but for this Eastern Sierra trip I'm looking for something a bit more secluded.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "I recently got back from a solo camping trip to Yosemite and realized I need to upgrade some of my equipment.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0030",
+    "conversation0039",
+    "conversation0044"
+  ],
+  "gold_original_sessions": [
+    "conversation0030",
+    "conversation0039",
+    "conversation0044"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 4,
+    "scene": 3,
+    "recent": 0,
+    "chars": 72599
+  },
+  "answer_sha256": "45f139b2b86bdb78a1fc016221dbcca4253f14a077dc875fb34fff593c3b41c9",
+  "tools_sha256": "8bf9723efa95f3fc584f56110e7a1c76c31f90f2cb08c15600dc508ca34b5a50",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-247/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-247/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-247/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-247/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-247/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0964c9d5c4ab73fe6f0ec76b2928a5d4f0fc3c5c9cf62b0292fa705d518a35fd",
+    "tools.jsonl": "8bf9723efa95f3fc584f56110e7a1c76c31f90f2cb08c15600dc508ca34b5a50",
+    "answer.json": "45f139b2b86bdb78a1fc016221dbcca4253f14a077dc875fb34fff593c3b41c9",
+    "question.json": "b2eccaf0daddaa326bd744cdb471d45a31e0be263b3e8d68af40b626513e839b",
+    "home/out/memories/memory_store.db": "726763b9e9d45908cf212cb8fe023fb4b0a66244f0a50fabe15a3a2ed91d5ab8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

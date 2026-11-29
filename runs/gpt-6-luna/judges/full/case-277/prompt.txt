@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: How many days ago did I launch my website when I signed a contract with my first client?
+
+Correct Answer: 19 days ago. 20 days (including the last day) is also acceptable.
+
+Model Response: The website launch was mentioned 19 days before you signed with your first client (February 10 to March 1, 2023). From the March 25 reference date, the launch mention was 43 days earlier.
+
+Uncertainty: The messages establish when you mentioned the launch and the signing, but not the website’s exact launch date; it may have launched before February 10.
+
+Is the model response correct? Answer yes or no only.

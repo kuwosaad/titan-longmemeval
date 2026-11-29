@@ -1,0 +1,58 @@
+{
+  "caseid": "case-019",
+  "question_id": "dccbc061",
+  "question_type": "single-session-user",
+  "question": "What was my previous stance on spirituality?",
+  "answer": "You previously described yourself as a staunch atheist. By May 24, 2023, you were exploring other spiritual possibilities and reading extensively about Buddhism.",
+  "uncertainty": "None material; your previous stance is explicitly stated in your own message.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "A staunch atheist",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0017:scene:e0017_0001",
+      "event_id": "e0017_0000",
+      "quote": "I've been reading a lot about Buddhism lately, which is a big shift from my previous stance on spirituality - I used to be a staunch atheist, but I've been exploring other possibilities.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0017"
+  ],
+  "gold_original_sessions": [
+    "conversation0017"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 12322
+  },
+  "answer_sha256": "477858176cc5681d957c45f907caa578db18e35c17e47d51358dd24ba1b4c6ad",
+  "tools_sha256": "7a6f7285039aef0126425d896e1b73dfc5eaa3ec3686d2b7cef37cc521509d7d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-019/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-019/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-019/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-019/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-019/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "fcfa182f4b2910100487b39c066b2474fbbc7e943b9b55aafd9d47e7bdefdb5e",
+    "tools.jsonl": "7a6f7285039aef0126425d896e1b73dfc5eaa3ec3686d2b7cef37cc521509d7d",
+    "answer.json": "477858176cc5681d957c45f907caa578db18e35c17e47d51358dd24ba1b4c6ad",
+    "question.json": "91e1a3ddb2eb8bf31616b118e99151bafa0e5775b61305a21a6dbe35995e8866",
+    "home/out/memories/memory_store.db": "90efcdf279596e94eb3ebb85abd861d72796893a5552dee69446ee5657012ae0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,72 @@
+{
+  "caseid": "case-130",
+  "question_id": "edced276_abs",
+  "question_type": "multi-session",
+  "question": "How many days did I spend in total traveling in Hawaii and in Seattle?",
+  "answer": "The combined total cannot be determined from the available evidence. Your Hawaii trip lasted 10 days; I could not establish the length of a Seattle trip.",
+  "uncertainty": "Seattle searches and related travel-source inspection did not establish a Seattle duration. The separately verified five-day trip was to New York City, so it cannot supply the missing Seattle operand.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned traveling for 10 days in Hawaii but did not mention abything about the trip to Seattle.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0009:scene:e0009_0001",
+      "event_id": "e0009_0000",
+      "quote": "By the way, I just got back from an amazing island-hopping trip to Hawaii with my family and it got me thinking about this.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0009:scene:e0009_0003",
+      "event_id": "e0009_0002",
+      "quote": "With my family, we had to plan everything out for the 10-day so far in advance, and it was hard to make changes on the fly.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0009",
+    "conversation0018"
+  ],
+  "gold_original_sessions": [
+    "conversation0009",
+    "conversation0018"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 6,
+    "scene": 3,
+    "recent": 1,
+    "chars": 80617
+  },
+  "answer_sha256": "d17a5ab5da62bc003370e0b3ee157400982b4a022f9455de12fcb21451b95f86",
+  "tools_sha256": "d8c359218a4442ef780cc8e55f40e744600b9f47cec0d80ac1ea1d9f2b4b688d",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-130/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-130/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-130/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-130/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-130/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "97a75382dd7e42d172037d31aa0308be899f7579ddfc7d778c1a48ba49536a8d",
+    "tools.jsonl": "d8c359218a4442ef780cc8e55f40e744600b9f47cec0d80ac1ea1d9f2b4b688d",
+    "answer.json": "d17a5ab5da62bc003370e0b3ee157400982b4a022f9455de12fcb21451b95f86",
+    "question.json": "6db82c3720aff8957e9d5b43f6d939dd99bc986b880a877e1b00b6e82bfa348f",
+    "home/out/memories/memory_store.db": "fcad1ca736cc0c080c159086b3e52aa63e7623effd0f5851fabad6e522452252"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

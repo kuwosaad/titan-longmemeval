@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e376-0ea5-7690-8ded-c0f2d92f9a5c"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b0248f58faa-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b09cd018faa-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b134d57bb2c-DEL)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b2259b559f3-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51b3af8e38f92-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"You set up the smart thermostat first: you said it was set up a month ago, while the mesh network system was upgraded three weeks ago.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    {\n      \"timestamp\": \"2023-05-25T19:02:00+00:00\",\n      \"quote\": \"since I set up my smart thermostat a month ago\"\n    },\n    {\n      \"timestamp\": \"2023-05-25T01:12:00+00:00\",\n      \"quote\": \"I've recently upgraded my home Wi-Fi router 3 weeks ago\"\n    }\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":127471,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":630,"reasoning_output_tokens":478}}

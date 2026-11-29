@@ -1,0 +1,72 @@
+{
+  "caseid": "case-273",
+  "question_id": "gpt4_21adecb5",
+  "question_type": "temporal-reasoning",
+  "question": "How many months passed between the completion of my undergraduate degree and the submission of my master's thesis?",
+  "answer": "Approximately 6 months passed, from completing your undergraduate degree around November 2022 to submitting your master's thesis on May 15, 2023.",
+  "uncertainty": "The undergraduate completion was reported on November 17, 2022 as 'just completed'; its exact date was not stated. Six months is therefore approximate.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "6 months",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0024:scene:e0024_0001",
+      "event_id": "e0024_0000",
+      "quote": "By the way, I just completed my undergraduate degree in computer science, so I have a solid foundation in CS concepts.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0037:scene:e0037_0001",
+      "event_id": "e0037_0000",
+      "quote": "I just submitted my master's thesis on computer science today, and I'm looking to stay up-to-date with the latest developments in the field.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0024",
+    "conversation0037"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0037"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 15192
+  },
+  "answer_sha256": "a9ed4c3169f1935cfd91460e01692861a84179328f72783ef33fc30ddb058217",
+  "tools_sha256": "9714a615f47a99b08c1186a37ff747e77fc9ddac54843db4a83ebbff1cbef83d",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-273/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-273/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-273/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-273/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-273/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "e65ca55c9ef861501d2b7c3c87e32dec61d6a59079142a7144c21e3d099ac222",
+    "tools.jsonl": "9714a615f47a99b08c1186a37ff747e77fc9ddac54843db4a83ebbff1cbef83d",
+    "answer.json": "a9ed4c3169f1935cfd91460e01692861a84179328f72783ef33fc30ddb058217",
+    "question.json": "20158aa0e5683c823c1bc72d6ddd5686629050d1b33d3f8ad7c6e1b9010b8251",
+    "home/out/memories/memory_store.db": "e9892f5f99bb33590fab1283f21b378cae175b81e09e159780fe9b7ee6ecb2be"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

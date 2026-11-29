@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e379-eabe-7141-9914-f6cf0a32f542"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5212eaff18f9a-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b52135ff868fac-KNU)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521411fa78fb0-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b521515c348f9e-KNU)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b5216c0dfb8f8c-KNU"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"answer\":\"6 women.\",\"uncertainty\":null,\"citations\":[\"2023-07-20: The user said Rachel’s team has “6 women out of 10 people,” updating the earlier count.\",\"2023-01-18: The user had earlier said 5 of Rachel’s 10 team members were women.\"],\"tool_failure_status\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":130714,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":450,"reasoning_output_tokens":370}}

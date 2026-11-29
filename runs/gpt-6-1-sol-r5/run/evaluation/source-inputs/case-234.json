@@ -1,0 +1,86 @@
+{
+  "caseid": "case-234",
+  "question_id": "gpt4_f49edff3",
+  "question_type": "temporal-reasoning",
+  "question": "Which three events happened in the order from first to last: the day I helped my friend prepare the nursery, the day I helped my cousin pick out stuff for her baby shower, and the day I ordered a customized phone case for my friend's birthday?",
+  "answer": "First, you helped your friend prepare the nursery (February 5, 2023). Next, you helped your cousin pick out items for her baby shower (reported February 10, 2023). Last, you ordered a customized phone case for your friend's birthday (February 20, 2023).",
+  "uncertainty": "The nursery and phone-case events explicitly happened on their report dates. The cousin-shopping event was described as 'just' completed on February 10, so its precise day is inferred; the supported chronological order is nursery, baby-shower shopping, phone-case order.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0019:scene:e0019_0001",
+      "event_id": "e0019_0000",
+      "quote": "By the way, I just helped my friend prepare a nursery today, and we spent an entire Sunday afternoon shopping for baby supplies and decorations at Buy Buy Baby.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "By the way, I just helped my cousin pick out some stuff for her baby shower, and we ended up getting diapers, wipes, and a baby monitor at Target.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "By the way, I just ordered a customized phone case for my friend's birthday today, which she really loves.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0019",
+    "conversation0040",
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0040",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 2,
+    "scene": 3,
+    "recent": 0,
+    "chars": 26664
+  },
+  "answer_sha256": "bee0d7944dea27aab18bf9fef1439b25ced8991865f6cecb0153ed8401e98860",
+  "tools_sha256": "1001f5b45a93092f484b727b425706db3e8e65952149c4658c1981470ec468fd",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-234/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-234/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-234/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-234/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-234/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "7cae743aa42ddbebcd1eea49e6b5f0c19da01d27fd9cd3bdf4daf8b5713a97df",
+    "tools.jsonl": "1001f5b45a93092f484b727b425706db3e8e65952149c4658c1981470ec468fd",
+    "answer.json": "bee0d7944dea27aab18bf9fef1439b25ced8991865f6cecb0153ed8401e98860",
+    "question.json": "ed2c0af13c4c973dc67b4ce0531fd80fc7ee07ecd96e517b03b22fe04dfaa15a",
+    "home/out/memories/memory_store.db": "227a25ba27f05a73b5a8cb4142e5b8135ac20f9e9d1e9c6fae2a5306f188f52a"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

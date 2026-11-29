@@ -1,0 +1,59 @@
+{
+  "caseid": "case-395",
+  "question_id": "6a27ffc2",
+  "question_type": "knowledge-update",
+  "question": "How many videos of Corey Schafer's Python programming series have I completed so far?",
+  "answer": "You had completed 30 videos of Corey Schafer's Python programming series.",
+  "uncertainty": "The latest explicit progress report found was May 26, 2023; no later update was found before the June 9 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "30",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "I've completed 30 videos of Corey Schafer's Python series, and I'm excited to apply my Python skills to NLP tasks.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0019",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 30451
+  },
+  "answer_sha256": "d688ec8bbcc66392fb37302dd239730c62cd169c627b143c63a5dae584da6b9d",
+  "tools_sha256": "836af0363c9ce63c04232aeb3a8dc76f37d6571b479c6b62697cde8d168f103c",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-395/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-395/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-395/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-395/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-395/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "8035d15fdf15e62cb05031eeeb41a3b4290add10469ccc2c65d6265edc5ec0a0",
+    "tools.jsonl": "836af0363c9ce63c04232aeb3a8dc76f37d6571b479c6b62697cde8d168f103c",
+    "answer.json": "d688ec8bbcc66392fb37302dd239730c62cd169c627b143c63a5dae584da6b9d",
+    "question.json": "835eaf903792a7a55649f8771a3e8e2289ce908e1f66ce4d409f444a6a42c12d",
+    "home/out/memories/memory_store.db": "c72d120415df58de57db9d769153d532c4bae1adb59c8f814ea0eff6cd6908ab"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

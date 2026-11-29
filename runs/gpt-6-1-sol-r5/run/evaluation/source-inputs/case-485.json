@@ -1,0 +1,58 @@
+{
+  "caseid": "case-485",
+  "question_id": "41275add",
+  "question_type": "single-session-assistant",
+  "question": "I wanted to follow up on our previous conversation about YouTube videos for workplace posture. Can you remind me of the Mayo Clinic video you recommended?",
+  "answer": "I recommended “How to Sit Properly at a Desk to Avoid Back Pain” by the Mayo Clinic: https://www.youtube.com/watch?v=UfOvNlX9Hh0",
+  "uncertainty": "The prior recommendation is confirmed in the conversation; the video's title, publisher, and link have not been independently verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The video is 'How to Sit Properly at a Desk to Avoid Back Pain' and the link is https://www.youtube.com/watch?v=UfOvNlX9Hh0.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0001",
+      "quote": "1. \"How to Sit Properly at a Desk to Avoid Back Pain\" by the Mayo Clinic: <https://www.youtube.com/watch?v=UfOvNlX9Hh0>",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0025"
+  ],
+  "gold_original_sessions": [
+    "conversation0025"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 3597
+  },
+  "answer_sha256": "aaea7437db4c0d9b4fdfb56ea359af32dd603d6462494a4ccc14834c119465f7",
+  "tools_sha256": "a0110401c013bd090b77cd7f9a8fd9adb80e8fe2f3d03c7b51b52688e0df5024",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-485/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-485/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-485/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-485/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-485/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f2bda72a87835a32e2d5a90155a259e99d5d2d024935521f7828e49f9362cb38",
+    "tools.jsonl": "a0110401c013bd090b77cd7f9a8fd9adb80e8fe2f3d03c7b51b52688e0df5024",
+    "answer.json": "aaea7437db4c0d9b4fdfb56ea359af32dd603d6462494a4ccc14834c119465f7",
+    "question.json": "8db5a644d2a659a0658041cac927429328e0d8aec39e1447ed3fdddfa597ac84",
+    "home/out/memories/memory_store.db": "b7b99e4d6730724728dd7b69a007de0d3fc73d911a40cc257033ed009fc31504"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

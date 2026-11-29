@@ -1,0 +1,72 @@
+{
+  "caseid": "case-311",
+  "question_id": "08f4fc43",
+  "question_type": "temporal-reasoning",
+  "question": "How many days had passed between the Sunday mass at St. Mary's Church and the Ash Wednesday service at the cathedral?",
+  "answer": "30 days passed, from January 2 to February 1, using the dates stated in the conversations.",
+  "uncertainty": "The year is unstated, and the service labels do not align with the 2023 calendar. The interval follows the explicitly stated month and day dates.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "30 days. 31 days (including the last day) is also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "I recently attended the Sunday mass at St. Mary's Church on January 2nd",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0007",
+      "event_id": "e0023_0006",
+      "quote": "Since I attended the Ash Wednesday service at the cathedral on February 1st",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023",
+    "conversation0027"
+  ],
+  "gold_original_sessions": [
+    "conversation0023",
+    "conversation0027"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 13729
+  },
+  "answer_sha256": "32a6d0f8dd6586785aea3e0af09cad87dbba931b0c4e3dae534339522e5d5eea",
+  "tools_sha256": "52067e413e81269644b809c1a3a9c5b6e988f3ecda2b6512a0af281d50fd2f95",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-311/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-311/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-311/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-311/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-311/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2e8e0f9cf607aca69383404b74e41de7752f2d56e0ba25335eea7c57718880f5",
+    "tools.jsonl": "52067e413e81269644b809c1a3a9c5b6e988f3ecda2b6512a0af281d50fd2f95",
+    "answer.json": "32a6d0f8dd6586785aea3e0af09cad87dbba931b0c4e3dae534339522e5d5eea",
+    "question.json": "394530864a39bd8c069f405c0530cd8094fcb414ff25abdfe8697c5c3d536981",
+    "home/out/memories/memory_store.db": "96bb153f188b5e84805821aff287aab1258ac800670ba84c5687ccf2ae46a4c0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

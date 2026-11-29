@@ -1,0 +1,11 @@
+I will give you a question, a correct answer, and a response from a model. Please answer yes if the response contains the correct answer. Otherwise, answer no. If the response is equivalent to the correct answer or contains all the intermediate steps to get the correct answer, you should also answer yes. If the response only contains a subset of the information required by the answer, answer no. In addition, do not penalize off-by-one errors for the number of days. If the question asks for the number of days/weeks/months, etc., and the model makes off-by-one errors (e.g., predicting 19 days when the answer is 18), the model's response is still correct. 
+
+Question: What is the order of the three events: 'I signed up for the rewards program at ShopRite', 'I used a Buy One Get One Free coupon on Luvs diapers at Walmart', and 'I redeemed $12 cashback for a $10 Amazon gift card from Ibotta'?
+
+Correct Answer: First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.
+
+Model Response: Earliest to latest: used the Buy One Get One Free coupon on Luvs diapers at Walmart (2023-04-01); redeemed $12 Ibotta cashback for a $10 Amazon gift card (2023-04-10); signed up for the ShopRite rewards program (2023-04-15).
+
+Uncertainty: Low: search returned source passages and timestamps for all three events. Scene opening is not exposed, so the scenes could not be opened for direct verification.
+
+Is the model response correct? Answer yes or no only.

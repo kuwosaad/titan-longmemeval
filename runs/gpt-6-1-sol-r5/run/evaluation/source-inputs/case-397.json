@@ -1,0 +1,71 @@
+{
+  "caseid": "case-397",
+  "question_id": "18bc8abd",
+  "question_type": "knowledge-update",
+  "question": "What brand of BBQ sauce am I currently obsessed with?",
+  "answer": "Kansas City Masterpiece BBQ sauce.",
+  "uncertainty": "Low; explicit user statements from June 30, 2023 support this preference before the July 15 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Kansas City Masterpiece",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0001",
+      "event_id": "e0043_0000",
+      "quote": "I'm currently obsessed with Kansas City Masterpiece BBQ sauce on my ribs.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "Currently, my favourite is Kansas City Masterpiece BBQ sauce, but I'm open to trying other options.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0043"
+  ],
+  "gold_original_sessions": [
+    "conversation0017",
+    "conversation0043"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 14369
+  },
+  "answer_sha256": "11a8b09006b32554a3b667d728dc2ef2c20b7bae2219586ff73748c222931edb",
+  "tools_sha256": "e6746e7b534faa9667aa0d9a457e36ca42cf8b055db6aea75fa46370056b306b",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-397/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-397/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-397/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-397/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-397/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "a0fa215ff20451214d56a38b30acd5e3b59e10bad25d814d51a2e4689f46e04c",
+    "tools.jsonl": "e6746e7b534faa9667aa0d9a457e36ca42cf8b055db6aea75fa46370056b306b",
+    "answer.json": "11a8b09006b32554a3b667d728dc2ef2c20b7bae2219586ff73748c222931edb",
+    "question.json": "dbf26e7875c43838395dc6bb6f8a7233798d9024842c782f6e07203705c7e1ff",
+    "home/out/memories/memory_store.db": "b7d7993598d9463d0bda8e13d7bd88af47fbc4eb90d80aebc89b776090724fd0"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

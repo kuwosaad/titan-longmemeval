@@ -1,0 +1,69 @@
+{
+  "caseid": "case-440",
+  "question_id": "0ddfec37_abs",
+  "question_type": "knowledge-update",
+  "question": "How many autographed football have I added to my collection in the first three months of collection?",
+  "answer": "The football count is not established. If you meant autographed baseballs, you added 15 in your first three months of collecting.",
+  "uncertainty": "The sources refer to baseballs, not footballs. The later total of 20 does not specify the first three months; 15 explicitly does.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You mentioned collecting autographed baseball but not football.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "that's 15 autographed baseballs since I started collecting three months ago!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0038:scene:e0038_0001",
+      "event_id": "e0038_0000",
+      "quote": "I've added 20 autographed baseballs to my collection in the past few months",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0018",
+    "conversation0038"
+  ],
+  "gold_original_sessions": [
+    "conversation0018",
+    "conversation0038"
+  ],
+  "annotated_turn_header_recall": null,
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 32725
+  },
+  "answer_sha256": "8633a8b772617264c046d99fa702e9afe375698a3aeff83b96c7cff4e66df90e",
+  "tools_sha256": "2778a354bb177297d020c00d68c42a3f0209686bf0ead678a5f7dbbade35b7ba",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-440/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-440/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-440/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-440/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-440/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4a87c5b211f018fa0b2161af6f55ed181d346834615feec093cc2b70ffbf534c",
+    "tools.jsonl": "2778a354bb177297d020c00d68c42a3f0209686bf0ead678a5f7dbbade35b7ba",
+    "answer.json": "8633a8b772617264c046d99fa702e9afe375698a3aeff83b96c7cff4e66df90e",
+    "question.json": "7bcce22e639bb652b2d38612643508445fb3ec1c3b74e104ddf1178bb0fa7c4b",
+    "home/out/memories/memory_store.db": "1c7ea99cd0b3cff1ce68b595f6e528a8ef73d1be2a7b61023a49b611c96cbee2"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

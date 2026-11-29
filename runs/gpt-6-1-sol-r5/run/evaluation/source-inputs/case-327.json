@@ -1,0 +1,59 @@
+{
+  "caseid": "case-327",
+  "question_id": "gpt4_4edbafa2",
+  "question_type": "temporal-reasoning",
+  "question": "What was the date on which I attended the first BBQ event in June?",
+  "answer": "June 3, 2023, at your colleague's backyard BBQ party.",
+  "uncertainty": "The date is explicit; this is the earliest June BBQ attendance found. The year is inferred from the 2023 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "June 3rd",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I attended a backyard BBQ party at my colleague's house on the 3rd of June, and they had an amazing selection of BBQ sauces.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0032",
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 20521
+  },
+  "answer_sha256": "98b61d3bb0fb218f755bbe368401efc346cfb9196c260f113f57a9c53c2e4581",
+  "tools_sha256": "e8aef81c294c14ab0037d2b0b2bde0b5cc3ce55612764a357071c03eadeb47b8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-327/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-327/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-327/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-327/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-327/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "323832f77a36d469686934687bf3db5b1c08eb6882c4233f2bbedcb4a1f12f04",
+    "tools.jsonl": "e8aef81c294c14ab0037d2b0b2bde0b5cc3ce55612764a357071c03eadeb47b8",
+    "answer.json": "98b61d3bb0fb218f755bbe368401efc346cfb9196c260f113f57a9c53c2e4581",
+    "question.json": "1af78c28de9bddce31529ee8d38559f87a61abeec3930c96111dea5dfc730bfe",
+    "home/out/memories/memory_store.db": "9860e90ce32800028cf19ac80b326a2632fc07d65e6f9193267b830822c49a12"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

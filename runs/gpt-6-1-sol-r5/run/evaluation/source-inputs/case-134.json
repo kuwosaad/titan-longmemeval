@@ -1,0 +1,80 @@
+{
+  "caseid": "case-134",
+  "question_id": "75832dbd",
+  "question_type": "single-session-preference",
+  "question": "Can you recommend some recent publications or conferences that I might find interesting?",
+  "answer": "Given your interest in multi-agent and multimodal reinforcement learning, robotics, and environmental sustainability, I’d prioritize ICLR, ICML, and NeurIPS and their recent proceedings. Look for work on cooperative agents, multimodal learning, and reinforcement learning for autonomous systems. CVPR and ICCV are also strong matches for your computer-vision work, particularly detecting plastic waste from aerial images and helping robots perceive their environment. These recommendations follow the conferences you already identified as publication goals.",
+  "uncertainty": "The recommendations are grounded in your stated interests as of May 30, 2023. The available memory does not verify particular recent paper titles, conference schedules, or proceedings availability.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer suggestions related to recent research papers, articles, or conferences that focus on artificial intelligence in healthcare, particularly those that involve deep learning for medical image analysis. They would not be interested in general AI topics or those unrelated to healthcare.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "I realised multi agent and multi modal reinforcement learning interests me the most and would help me in achieving my dream of creating autonomous agents than can help in maintaining a sustainable planet.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "Also I would like to publish papers in peer reviewed Ai conferences such as NeurIPS, CVPR, ICML, ICLR, ICCV etc.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "For example I developed a deep learning model that can detect plastic waste from aerial images with an accuracy above 85%.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [],
+  "gold_original_sessions": [
+    "conversation0007"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 0,
+    "total": 1
+  },
+  "usage": {
+    "search": 4,
+    "scene": 2,
+    "recent": 0,
+    "chars": 54196
+  },
+  "answer_sha256": "b1f03833a8e750bdeecc3382b6a0a03e65d0342f1c3e2fa3b0ca12688c1493ef",
+  "tools_sha256": "4ff6ae1e65ad48756753fedf0f695128180999274da7f71f875bf61e9af75da5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-134/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-134/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-134/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-134/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-134/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "f54d81ae1392bacaf109b40e41fdd5f6f54b727c33cafbc66bd84d494ca4aaba",
+    "tools.jsonl": "4ff6ae1e65ad48756753fedf0f695128180999274da7f71f875bf61e9af75da5",
+    "answer.json": "b1f03833a8e750bdeecc3382b6a0a03e65d0342f1c3e2fa3b0ca12688c1493ef",
+    "question.json": "999ac2bd74d982732cb411f4f1010f58e35d600dc1da17c072c50efecab47e07",
+    "home/out/memories/memory_store.db": "0f625f37bcc7528d3fe3bedf31250d896687df2ff24805ef01f74d3d90c58b83"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

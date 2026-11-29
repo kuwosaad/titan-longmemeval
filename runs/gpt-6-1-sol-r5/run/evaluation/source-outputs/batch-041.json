@@ -1,0 +1,27 @@
+[
+  {
+    "caseid": "case-205",
+    "status": "supported_success",
+    "reason": "Opened events e0004_0002 and e0004_0004 establish Mike's BBQ about May 7 and Alex's potluck on May 20; e0008_0000 establishes Sarah's Italian feast during the preceding week. These are three distinct dinner parties within the month before May 30. The separately opened conversation0015 describes a recent BBQ but does not establish another distinct dinner party; the answer appropriately preserves that limitation. All three quotations match the original and canonical saved events and their actually opened event IDs."
+  },
+  {
+    "caseid": "case-206",
+    "status": "supported_success",
+    "reason": "Opened e0013_0006 establishes the sister's Tiffany's necklace cost around $200, and e0051_0000 establishes the previous spa gift card cost $100. Approximately $200 + $100 = approximately $300. Conversation0013's prospective customized necklace concerns the niece, while conversation0051's spa day and essential-oil set remain future plans, correctly excluded. Both quotations match the original and canonical saved events and the specific events opened."
+  },
+  {
+    "caseid": "case-207",
+    "status": "supported_conditional",
+    "reason": "Opened e0005_0004 records departure at 7 AM for Monday's appointment; opened e0044_0000, reported ten days later, says the previous clinic trip took two hours. Their sum is 9 AM, but the later event does not explicitly identify that previous trip as the Monday appointment. The reader expressly conditions its inference on this event linkage, so the reference's unconditional 9 AM cannot remove that material uncertainty. Both quotations are exact in original, canonical saved, and actually opened events."
+  },
+  {
+    "caseid": "case-208",
+    "status": "supported_success",
+    "reason": "Opened e0009_0000 records a recently purchased 50-pound batch of layer feed, and e0010_0000 records another recent purchase of 20 pounds of organic scratch grains for the chickens. Both reports are dated May 22, eight days before the question, supporting the requested recent-feed total of 70 pounds. The answer accurately discloses that exact purchase dates were unstated and includes scratch grains as chicken feed. Both quotations match original, canonical saved, and actually opened events."
+  },
+  {
+    "caseid": "case-209",
+    "status": "supported_conditional",
+    "reason": "Opened e0006_0002 reports 20 leadership positions occupied by women on May 21; opened e0042_0000 reports 100 total leadership positions on May 30. The arithmetic 20/100 × 100 = 20% is correct, but the reader explicitly conditions the current percentage on the earlier numerator remaining unchanged. The later session supplies no renewed female count, so that stated temporal condition is preserved rather than promoted to unconditional success. Both quotations match original and canonical saved text in the specific events opened."
+  }
+]

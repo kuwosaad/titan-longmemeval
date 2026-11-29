@@ -1,0 +1,72 @@
+{
+  "caseid": "case-341",
+  "question_id": "993da5e2",
+  "question_type": "temporal-reasoning",
+  "question": "How long had I been using the new area rug when I rearranged my living room furniture?",
+  "answer": "About one week: you got the area rug a month before May 26 and rearranged the furniture three weeks before May 26.",
+  "uncertainty": "Approximate: inferred from the relative durations 'a month ago' and 'three weeks ago,' both reported on May 26, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "One week. Answers ranging from 7 days to 10 days are also acceptable.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0027:scene:e0027_0001",
+      "event_id": "e0027_0000",
+      "quote": "By the way, I recently got a new area rug for my living room a month ago, and it's really brought the whole room together.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0041:scene:e0041_0001",
+      "event_id": "e0041_0000",
+      "quote": "Since I recently rearranged the furniture three weeks ago, I want to make sure whatever I get complements the new layout.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0027",
+    "conversation0041"
+  ],
+  "gold_original_sessions": [
+    "conversation0027",
+    "conversation0041"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 12981
+  },
+  "answer_sha256": "230c7f3d0742fa5327c249e4edd720aa936b4fe0a86ea9e7f1c30e5f876ddcef",
+  "tools_sha256": "6fef52ac17ff0678fada7e224294a158cd69c82fd32345334d5f089afabff6d5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-341/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-341/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-341/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-341/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-341/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3b8e9db16be10e37e00ef4ae05d5698d1d64c245d2f56de2bf5563ad086d6a3d",
+    "tools.jsonl": "6fef52ac17ff0678fada7e224294a158cd69c82fd32345334d5f089afabff6d5",
+    "answer.json": "230c7f3d0742fa5327c249e4edd720aa936b4fe0a86ea9e7f1c30e5f876ddcef",
+    "question.json": "89db9fe966c4056d7216906e082f3b49edd5f1c59e9e39ebf554ce4ffd47fde3",
+    "home/out/memories/memory_store.db": "e0942619cae3827ff7d232e9b9c95e1b3684132ba12dfc29550c952fafadb685"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-045",
+  "question_id": "b320f3f8",
+  "question_type": "single-session-user",
+  "question": "What type of action figure did I buy from a thrift store?",
+  "answer": "A rare blue Snaggletooth action figure.",
+  "uncertainty": "None; directly stated in the user's source conversation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "a blue Snaggletooth",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0039:scene:e0039_0001",
+      "event_id": "e0039_0000",
+      "quote": "just got a rare blue Snaggletooth action figure from a thrift store a few weeks ago.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0039"
+  ],
+  "gold_original_sessions": [
+    "conversation0039"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9437
+  },
+  "answer_sha256": "7095eca592e8caa9cbef93c2ea33931111eba16e35d742d977d638fb1e295c3c",
+  "tools_sha256": "f4e5fe87666edd7fd6d3e8697ef65165ff43d73c6783b4e350fc879d161b3137",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-045/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-045/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-045/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-045/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-045/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "5b61844e3677f3bd114991897f3e5cd12a6ef0610054254148149bd8a81b1169",
+    "tools.jsonl": "f4e5fe87666edd7fd6d3e8697ef65165ff43d73c6783b4e350fc879d161b3137",
+    "answer.json": "7095eca592e8caa9cbef93c2ea33931111eba16e35d742d977d638fb1e295c3c",
+    "question.json": "15db9ef0fc05591bf5f008c103d8b44aecd81bb7e68a66f77dfd7ca8905f0698",
+    "home/out/memories/memory_store.db": "ff4304c77e772845bdd1343bb57aaf5836a97eab28dbdc11decb2dfb254e60c9"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

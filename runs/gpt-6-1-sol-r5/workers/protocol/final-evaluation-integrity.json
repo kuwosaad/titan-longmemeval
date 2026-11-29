@@ -1,0 +1,12 @@
+{
+  "status": "pass_with_recorded_evidence_limits",
+  "freeze_sha256": {
+    "rubric_input": "2a60590adba63261ff9291c4c5449bc4142b66a616bf7eb2ee70fcd058b053d4",
+    "rubric_label": "3fdf01f57fac6293e70e002dcb39c92e3bfe10109a68262826e0114de6a6cbe2",
+    "source_input": "e79e00289410adc663ba1d908c1684628a803026bee361dbf72f3d5c2e86141c",
+    "source_label": "520965cdedc13dea8bf7dc471083637354c10c12cb599fbdf1ac5ebb5b620ef4"
+  },
+  "counts": {"rubric_input_files": 51, "rubric_label_files": 51, "source_input_files": 603, "source_label_files": 101, "packet_source_hashes": 2500, "rubric_cases": 500, "source_cases": 500, "unique_judges": 150, "dispatcher_parents": 10, "source_exec_calls": 1018, "sqlite_connect_occurrences": 261, "administrative_zeros": 0, "packet_checked_quotations": 992, "same_turn_judge_compactions": 1},
+  "results": {"rubric_yes": 477, "source_supported_success": 409, "source_supported_quote_error": 1, "source_credit": 410, "strict_single_frame_rubric": 477, "strict_single_frame_source": 410, "vs_r4_rubric_gains_losses": [4, 2], "vs_r4_source_gains_losses": [9, 9], "vs_r2_rubric": [477, 477], "vs_r2_rubric_gains_losses": [3, 3], "vs_r2_source": [408, 410], "vs_r2_source_gains_losses": [13, 11]},
+  "limitations": ["Source batch 026 has one normal same-turn native compaction and two identical context records, with one final and completion.", "Packet citation flags reflect the frozen packet checks; this audit did not independently open databases or recheck each quote.", "Static inspection and dated native logs cannot prove absence of unrecorded operations, hidden provider behavior, or semantic correctness.", "Zero administrative failures does not imply the absence of transport warnings.", "Paired results reflect a targeted development treatment, not a held-out estimate or proof of causal answer improvement."]
+}

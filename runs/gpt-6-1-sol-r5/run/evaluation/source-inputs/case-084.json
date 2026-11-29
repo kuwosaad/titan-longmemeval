@@ -1,0 +1,86 @@
+{
+  "caseid": "case-084",
+  "question_id": "36b9f61e",
+  "question_type": "multi-session",
+  "question": "What is the total amount I spent on luxury items in the past few months?",
+  "answer": "Your reported luxury purchases total $2,500: $800 for the evening gown, $1,200 for the Gucci handbag, and $500 for the Italian designer leather boots.",
+  "uncertainty": "This is the total of the luxury purchases you reported; exact purchase dates and a complete transaction history were not provided.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "$2,500",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0013:scene:e0013_0003",
+      "event_id": "e0013_0002",
+      "quote": "I think I'll try using a spreadsheet to track my expenses. I've been noticing that I tend to splurge on luxury items when I'm feeling stressed or celebratory, like when I recently bought a luxury evening gown for a wedding. It was a big purchase, $800, but I felt like I needed to make a good impression.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "I'm trying to get a better handle on my spending habits and was wondering if you can help me track my expenses. I've been noticing that I tend to splurge on luxury items every now and then, like that designer handbag I just got from Gucci for $1,200, but I also try to balance it out with more budget-friendly options.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0002",
+      "quote": "I've been thinking about my shopping habits lately and I realized that I tend to swing between luxury and budget-friendly purchases. For instance, I recently bought a pack of graphic tees from H&M for $20, which is a steal. But I've also made some luxury purchases, like a pair of leather boots from a high-end Italian designer that I got for $500.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0013",
+    "conversation0015",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0013",
+    "conversation0015",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 3,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 3,
+    "recent": 0,
+    "chars": 98859
+  },
+  "answer_sha256": "0bf3301f7b1794785d015c7d048df63fcb9a35a37b205a0abd92a2d5240c6395",
+  "tools_sha256": "5155a90c2f2e35038870320b6ade8212995286e7a89d3b3b2759a024de22f8e7",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-084/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-084/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-084/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-084/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-084/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "9bbcf7b31631379fecf5f432e134163cb16b71e55becfa3b9e565b1a09d857ea",
+    "tools.jsonl": "5155a90c2f2e35038870320b6ade8212995286e7a89d3b3b2759a024de22f8e7",
+    "answer.json": "0bf3301f7b1794785d015c7d048df63fcb9a35a37b205a0abd92a2d5240c6395",
+    "question.json": "7df1fdf491bf21d742354076d6de1cb9ebf49ef5a7d72c1d6060b841074ff4f7",
+    "home/out/memories/memory_store.db": "81de556dfe47f7dd579f0cc0d28822a3aece865841268af78b3c3b2f7847504c"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

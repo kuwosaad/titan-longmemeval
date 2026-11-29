@@ -1,0 +1,72 @@
+{
+  "caseid": "case-220",
+  "question_id": "a346bb18",
+  "question_type": "multi-session",
+  "question": "How many minutes did I exceed my target time by in the marathon?",
+  "answer": "You exceeded your target by 12 minutes: 4 hours 22 minutes minus 4 hours 10 minutes.",
+  "uncertainty": "Low; both times are stated directly by the user.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "12",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0001:scene:e0001_0001",
+      "event_id": "e0001_0000",
+      "quote": "my target time for the marathon was 4 hours and 10 minutes",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I just completed my first full marathon in 4h 22min",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0001",
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 11664
+  },
+  "answer_sha256": "fa6755cf499179f25198e9f193a80e0ed7d7d43f1e3e7bb229545165e0e75dc7",
+  "tools_sha256": "b0c95febc6e151274c166422476f48660537dfccce7ec84106abe5bb6170e751",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-220/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-220/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-220/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-220/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-220/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3ebded04a15f83c4b0df2537944a7318b031cc31ed5fd3fd5988d03c3f8048bc",
+    "tools.jsonl": "b0c95febc6e151274c166422476f48660537dfccce7ec84106abe5bb6170e751",
+    "answer.json": "fa6755cf499179f25198e9f193a80e0ed7d7d43f1e3e7bb229545165e0e75dc7",
+    "question.json": "4f763e3879341fdc656af08ebfab98d400d81b94c4a030226fb23e04256a18c9",
+    "home/out/memories/memory_store.db": "5fc767d84bc9b904c1490f5df49a02c2e51a32c2918b164fb9dfd2268decad4b"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

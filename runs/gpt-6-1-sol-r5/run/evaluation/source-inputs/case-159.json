@@ -1,0 +1,106 @@
+{
+  "caseid": "case-159",
+  "question_id": "07b6f563",
+  "question_type": "single-session-preference",
+  "question": "Can you suggest some useful accessories for my phone?",
+  "answer": "For your iPhone 13 Pro, I'd prioritize a replacement screen protector, since your current one is cracked, and a wallet case for carrying cards. You were considering OtterBox; compare its protection and bulk with slimmer cases. A wireless charging power bank could also suit your interest in cable-free charging, but it's an optional upgrade—you already have a Best Buy power bank that works well. Check iPhone compatibility, safety certification, capacity, and case compatibility before choosing.",
+  "uncertainty": "These priorities are grounded in your May 27 conversation. I found no confirmation that you subsequently bought a screen protector, wallet case, or wireless power bank. Specific product availability and specifications were not verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer suggestions of accessories that are compatible with an iPhone 13 Pro, such as high-quality screen protectors, durable cases, portable power banks, or phone wallet cases. They may not prefer suggestions of accessories that are not compatible with Apple products or do not enhance the functionality or protection of their phone.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0001",
+      "event_id": "e0040_0000",
+      "quote": "I'm looking for a new screen protector to replace the cracked one on my iPhone 13 Pro.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0003",
+      "event_id": "e0040_0002",
+      "quote": "I'm also looking for a phone wallet case.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0005",
+      "event_id": "e0040_0004",
+      "quote": "What do you think about the OtterBox wallet case? I've heard good things about their products, but I'm not sure if it's the right fit for me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0009",
+      "event_id": "e0040_0008",
+      "quote": "I actually already have a portable power bank from Best Buy, and it's been working great for me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0040:scene:e0040_0013",
+      "event_id": "e0040_0012",
+      "quote": "I think I'll consider getting a wireless charging power bank. It seems like it would be really convenient to just place my iPhone 13 Pro on the power bank and have it charge without having to deal with cables.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 50200
+  },
+  "answer_sha256": "cb2ca574d69b99880520631fde9308e75bf7c1d29e7ee809b101dc1582ce4e3e",
+  "tools_sha256": "24a6895562eac3f9812f37fef1b766b2d5cf1222682527747c015cb47770a053",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-159/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-159/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-159/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-159/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-159/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "922284a9a293f815a3d0dedf4a12879be79ab380062c56e5a942df08d9b229e1",
+    "tools.jsonl": "24a6895562eac3f9812f37fef1b766b2d5cf1222682527747c015cb47770a053",
+    "answer.json": "cb2ca574d69b99880520631fde9308e75bf7c1d29e7ee809b101dc1582ce4e3e",
+    "question.json": "470abd0db61a5e1797f83ba327ee23746de644314dd984e8cfadbb688c52ff89",
+    "home/out/memories/memory_store.db": "2b6172deec5125de753ac37310e6c07a5c3e487a17739c7e504a9a9e9442f2e8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

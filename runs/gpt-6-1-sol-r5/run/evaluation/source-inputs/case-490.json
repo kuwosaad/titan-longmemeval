@@ -1,0 +1,70 @@
+{
+  "caseid": "case-490",
+  "question_id": "ac031881",
+  "question_type": "single-session-assistant",
+  "question": "I'm trying to recall what the designation on my jumpsuit was that helped me find the file number in the records room?",
+  "answer": "The designation was “LIV,” with a square around it. LIV is the Roman numeral for 54, which led you to file number 54 in the records room.",
+  "uncertainty": "None material; both the designation and its connection to the file number are explicit in the source conversation.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The designation on your jumpsuit was 'LIV'.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0005",
+      "event_id": "e0005_0005",
+      "quote": "I look down at my jumpsuit and see the designation \"LIV\" and a square around it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0011",
+      "event_id": "e0005_0011",
+      "quote": "I realize that LIV is actually the Roman numeral for 54. With this new information, I start searching for file number 54 in the records room.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005"
+  ],
+  "gold_original_sessions": [
+    "conversation0005"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 2,
+    "recent": 0,
+    "chars": 9699
+  },
+  "answer_sha256": "5608e591065ba37c0b6ab76cb3e8010363a3ef55e98f4e7d2f4c9133bf9db940",
+  "tools_sha256": "4d5f3cef9df82fbe0841456eca5f176691326ed3b09203c8136761ba86daad72",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-490/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-490/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-490/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-490/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-490/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "0b4c153aa4e4e42e8e38ad14567df2220723ee12de7b304f3f96a463af6872c5",
+    "tools.jsonl": "4d5f3cef9df82fbe0841456eca5f176691326ed3b09203c8136761ba86daad72",
+    "answer.json": "5608e591065ba37c0b6ab76cb3e8010363a3ef55e98f4e7d2f4c9133bf9db940",
+    "question.json": "f7bc1f8eb46f31f31cdcc29865ebc46667648cd01fe4885eeeae67ef879d2347",
+    "home/out/memories/memory_store.db": "88266ba20626d473a3460e3a837075e65043895f66d45e92c165c3bcff13b0d5"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

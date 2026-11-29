@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1e377-bf7d-7321-b697-9634f3428fda"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51dc54f2c8fa4-KNU)"}
+{"type":"error","message":"Reconnecting... 3/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51dcccf5358bb-DEL)"}
+{"type":"error","message":"Reconnecting... 4/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51dd95e3b8fa1-KNU)"}
+{"type":"error","message":"Reconnecting... 5/5 (unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51de9adde551c-DEL)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. unexpected status 403 Forbidden: Unknown error, url: wss://chatgpt.com/backend-api/codex/responses, cf-ray: a5b51e01aa4c91bc-DEL"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"answer\": \"You wore 2 of the 5 pairs you packed, which is 40%.\",\n  \"uncertainty\": null,\n  \"citations\": [\n    \"2023-05-29 17:24: The user said, “Since I packed 5 pairs of shoes” on their last trip.\",\n    \"2023-05-20 07:46: The user said they “ended up only wearing two” shoes: sneakers and sandals.\"\n  ],\n  \"tool_failure_status\": null\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":129037,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":347,"reasoning_output_tokens":230}}

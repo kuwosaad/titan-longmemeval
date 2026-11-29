@@ -1,0 +1,108 @@
+{
+  "caseid": "case-232",
+  "question_id": "09ba9854_abs",
+  "question_type": "multi-session",
+  "question": "How much will I save by taking the bus from the airport to my hotel instead of a taxi?",
+  "answer": "Using the $60 taxi fare you were quoted and the earlier $10–$20 bus estimate, you'd save about $40–$50 one way. However, a later Narita-to-Shinjuku estimate put the bus at $29 and a taxi at $180–$270, implying savings of $151–$241 for that specific route.",
+  "uncertainty": "The fare estimates conflict. $40–$50 uses the user's quoted taxi fare and the earlier assistant bus estimate; $151–$241 uses later assistant estimates for the specified Narita–Shinjuku route. Actual fares and any final transfer to the hotel were not verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The information provided is not enough. You did not mention how much will the bus take.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0005:scene:e0005_0007",
+      "event_id": "e0005_0006",
+      "quote": "By the way, I was told that taking a taxi from the airport to my hotel would cost around $60, which is a bit pricey for me.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0005:scene:e0005_0007",
+      "event_id": "e0005_0007",
+      "quote": "The fare is around $10-$20, depending on the route and destination.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0002",
+      "quote": "I'm flying into Narita International Airport. My hotel is in the Shinjuku district, and I'm arriving on a Friday afternoon.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0003",
+      "quote": "**3. Airport Limousine Bus**\n\n* Cost: ¥3,200 (around $29 USD) one way",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0032:scene:e0032_0003",
+      "event_id": "e0032_0003",
+      "quote": "**4. Taxi or Ride-hailing**\n\n* Cost: Around ¥20,000-30,000 (around $180-270 USD) one way, depending on traffic",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0005",
+    "conversation0032"
+  ],
+  "gold_original_sessions": [
+    "conversation0005",
+    "conversation0032"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 57472
+  },
+  "answer_sha256": "b2264a6a35929727dc1f462443aa7d01d1309fcd7242ae0f3aeac02d06a980e0",
+  "tools_sha256": "9ccaa45abb0cda3b42856659874c21d098f5a5491a79ca4762521b732abf7abe",
+  "true_abstention_task": true,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-232/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-232/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-232/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-232/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-232/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "c0535d470617c8f6af10d89a69790896ec4357d6b8dcf26abb880a80447ca199",
+    "tools.jsonl": "9ccaa45abb0cda3b42856659874c21d098f5a5491a79ca4762521b732abf7abe",
+    "answer.json": "b2264a6a35929727dc1f462443aa7d01d1309fcd7242ae0f3aeac02d06a980e0",
+    "question.json": "441f3ff715a338bc4516aaa16b546af71ee95a6604744a8603f875245a6e384c",
+    "home/out/memories/memory_store.db": "694b1b45cec0bab8c28ce51ef01229250343858b30aaac2738ca76d94b61f7cc"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,126 @@
+{
+  "caseid": "case-264",
+  "question_id": "gpt4_d6585ce8",
+  "question_type": "temporal-reasoning",
+  "question": "What is the order of the concerts and musical events I attended in the past two months, starting from the earliest?",
+  "answer": "Earliest to latest: 1. Billie Eilish at the Wells Fargo Center in Philadelphia with your sister — March 18, 2023. 2. Free outdoor concert series in the park — March 25. 3. Indie music festival in Brooklyn with friends, including Glass Animals — shortly before the April 1 conversation. 4. Jazz night at a local bar — April 8. 5. Queen with Adam Lambert at the Prudential Center in Newark, New Jersey, with your parents — shortly before the April 15 conversation.",
+  "uncertainty": "This is the chronology supported by the retrieved conversations. Dates for events described as 'today' follow their conversation dates. Exact festival and Queen concert dates were not stated; their positions are inferred from 'just got back' and 'just saw' in the April 1 and April 15 conversations. The later Brooklyn festival mentions appear to repeat the same event.",
+  "tool_failure_status": "No tool failures. One combined response was output-truncated; the relevant source events were subsequently read directly.",
+  "gold_answer": "The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0002:scene:e0002_0001",
+      "event_id": "e0002_0000",
+      "quote": "By the way, I just got back from an amazing Billie Eilish concert at the Wells Fargo Center in Philly with my sister today, and I'm still on a high from the experience!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0000",
+      "quote": "Speaking of which, I attended a free outdoor concert series in the park today and discovered some great new talent - it's really cool to see live music in a low-key setting like that.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0001",
+      "event_id": "e0023_0000",
+      "quote": "I've been listening to a lot of indie music lately, especially since I just got back from a music festival in Brooklyn with a group of friends, featuring a lineup of my favorite indie bands.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0023:scene:e0023_0003",
+      "event_id": "e0023_0002",
+      "quote": "I've actually seen Glass Animals live at the music festival in Brooklyn, and they were amazing!",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0026:scene:e0026_0001",
+      "event_id": "e0026_0000",
+      "quote": "But in between those big events, I've also really enjoyed some smaller local music nights, like a jazz night at a local bar today, enjoying live music in a more intimate setting.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0049:scene:e0049_0001",
+      "event_id": "e0049_0000",
+      "quote": "I've been listening to a lot of Queen lately, actually just saw them live with Adam Lambert at the Prudential Center in Newark, NJ with my parents, and I'm craving more of that classic rock sound.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0002",
+    "conversation0018",
+    "conversation0023",
+    "conversation0026",
+    "conversation0049"
+  ],
+  "gold_original_sessions": [
+    "conversation0002",
+    "conversation0018",
+    "conversation0023",
+    "conversation0026",
+    "conversation0049"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 5,
+    "total": 5
+  },
+  "usage": {
+    "search": 7,
+    "scene": 8,
+    "recent": 0,
+    "chars": 168387
+  },
+  "answer_sha256": "975edd085374dd6a5a69ed0ca7f05868a7d737e90d227c1f29d43cc75bf69137",
+  "tools_sha256": "029f93201566d3dc96ff7ed81af929a5e389c00ead6139785406ab09255ef6de",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-264/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-264/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-264/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-264/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-264/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "dc331fc44a0d4c6f29a70ba284d5a8083ff1771da43c2a47cbb37b1bb07212ba",
+    "tools.jsonl": "029f93201566d3dc96ff7ed81af929a5e389c00ead6139785406ab09255ef6de",
+    "answer.json": "975edd085374dd6a5a69ed0ca7f05868a7d737e90d227c1f29d43cc75bf69137",
+    "question.json": "655b70f3ae165e0353c2dbec7d8eb481fcffce1141c258445c512eb9607bae3f",
+    "home/out/memories/memory_store.db": "901b5df83cc02f0c65bcc3e6efa8af7c015f3099b6d2470b8334b7157adf5eff"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

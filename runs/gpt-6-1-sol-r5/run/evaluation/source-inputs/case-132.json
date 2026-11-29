@@ -1,0 +1,82 @@
+{
+  "caseid": "case-132",
+  "question_id": "8a2466db",
+  "question_type": "single-session-preference",
+  "question": "Can you recommend some resources where I can learn more about video editing?",
+  "answer": "Since you enjoy Adobe Premiere Pro and have been exploring advanced settings and Lumetri color grading, start with Adobe’s official Premiere Pro documentation and tutorials. For video lessons, try Premiere Bro, Video Copilot, and Adobe Creative Cloud on YouTube. For structured courses, explore Udemy, LinkedIn Learning, or Skillshare. For questions and feedback, use Adobe’s Premiere Pro forum and Reddit’s r/premierepro. Focus first on Lumetri Color, Color Match, and combining the Creative and Curves panels, then practice on a short project.",
+  "uncertainty": "These resources were recommended in the May 21 conversation. Their current availability and individual course quality were not independently verified through the case-local memory tools.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that suggest resources specifically tailored to Adobe Premiere Pro, especially those that delve into its advanced settings. They might not prefer general video editing resources or resources related to other video editing software.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0000",
+      "quote": "I'm trying to learn more about some advanced settings for video editing with Adobe Premiere Pro, which I enjoy to use. Can you give me some tips on where to start?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0001",
+      "event_id": "e0008_0001",
+      "quote": "* Adobe Premiere Pro's official documentation and tutorials\n* YouTube channels like Premiere Bro, Video Copilot, and Adobe Creative Cloud\n* Online courses on platforms like Udemy, LinkedIn Learning, and Skillshare\n* Premiere Pro communities and forums, such as Reddit's r/premierepro and Adobe's Premiere Pro forum",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    },
+    {
+      "scene_id": "conversation0008:scene:e0008_0011",
+      "event_id": "e0008_0010",
+      "quote": "I'd like to know more about using the Lumetri Color Panel for color grading. Can you give me some tips on how to use the Creative panel and the Curves panel together to create a cohesive look for my video?",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0008"
+  ],
+  "gold_original_sessions": [
+    "conversation0008"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 41384
+  },
+  "answer_sha256": "bc704ab66a804f720495c24cf13ad5e6154e1a34058f4d8587786086d707278c",
+  "tools_sha256": "1e5f7d4b3248b44fd8aa778993757335c29c94df65bda6020081c04edf37c2a5",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-132/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-132/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-132/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-132/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-132/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "4dc6e91a94d93df7da3a557fe82bb3b5211053dab7f71c7907154edfa7b4f4e2",
+    "tools.jsonl": "1e5f7d4b3248b44fd8aa778993757335c29c94df65bda6020081c04edf37c2a5",
+    "answer.json": "bc704ab66a804f720495c24cf13ad5e6154e1a34058f4d8587786086d707278c",
+    "question.json": "cfe7d47cba24509610ecb89fb7ad7e760cb65558526a9e16aa914ead404e6301",
+    "home/out/memories/memory_store.db": "4baedb3bf58cec215c2e38d8826fa1d6a6025e4d31694dd82ff99d275f2309e8"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

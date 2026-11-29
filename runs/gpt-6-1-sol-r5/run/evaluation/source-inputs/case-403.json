@@ -1,0 +1,59 @@
+{
+  "caseid": "case-403",
+  "question_id": "8fb83627",
+  "question_type": "knowledge-update",
+  "question": "How many issues of National Geographic have I finished reading?",
+  "answer": "You have finished five issues of National Geographic, according to your latest recorded update on July 15, 2023.",
+  "uncertainty": "No later update was found through the reference date of August 14, 2023.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "Five",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0042:scene:e0042_0007",
+      "event_id": "e0042_0006",
+      "quote": "I've been reading about the Amazon rainforest and its indigenous communities in National Geographic, and I just finished my fifth issue.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0042"
+  ],
+  "gold_original_sessions": [
+    "conversation0024",
+    "conversation0042"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 3
+  },
+  "usage": {
+    "search": 3,
+    "scene": 2,
+    "recent": 0,
+    "chars": 44675
+  },
+  "answer_sha256": "d6c01aa734b9ccf955d4e9bf05e738c95bf18f90c85d3f0dc5b9b2b132cce81a",
+  "tools_sha256": "ee41f0ff911a1aded1484909ebccd68823929e0c985a800f79ef148738341fdc",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-403/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-403/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-403/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-403/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-403/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "44bd004d15b193ef56db8b9af75613c51605afddc41607cc2a6aeb0ac9478c7f",
+    "tools.jsonl": "ee41f0ff911a1aded1484909ebccd68823929e0c985a800f79ef148738341fdc",
+    "answer.json": "d6c01aa734b9ccf955d4e9bf05e738c95bf18f90c85d3f0dc5b9b2b132cce81a",
+    "question.json": "38978cfa7392a5009beb8c5ca8b835bc10e55baba250f3d90ea9df916b964845",
+    "home/out/memories/memory_store.db": "0b784a338000b5a771338be969e07f9a00944d2457e45ebdfc42d4fec1fd43e7"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

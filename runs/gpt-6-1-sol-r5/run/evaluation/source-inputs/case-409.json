@@ -1,0 +1,59 @@
+{
+  "caseid": "case-409",
+  "question_id": "603deb26",
+  "question_type": "knowledge-update",
+  "question": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?",
+  "answer": "10 times.",
+  "uncertainty": "Low; directly stated on November 30, 2023, with no later update found before the reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "10",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0001",
+      "event_id": "e0046_0000",
+      "quote": "I've tried making it at home 10 times now since my friend Emma showed me how to make it.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0001",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 38662
+  },
+  "answer_sha256": "663843454b786be5959997c368d76dfca7390ed9d41efae9a1efe55d3075a69c",
+  "tools_sha256": "6e810ccf39b2ac3472af3f8422d998bff0b27f174a6dc89f2d8b71a68960cef8",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-409/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-409/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-409/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-409/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-409/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "46c3bd9e14143b781580b1e42e79e46e9573b60bb1345606486898c4ccb7e797",
+    "tools.jsonl": "6e810ccf39b2ac3472af3f8422d998bff0b27f174a6dc89f2d8b71a68960cef8",
+    "answer.json": "663843454b786be5959997c368d76dfca7390ed9d41efae9a1efe55d3075a69c",
+    "question.json": "ee26aa7a7ffa6d723c1c06405c136ab59842331162a1aec8cff8e84eb26205bc",
+    "home/out/memories/memory_store.db": "f14b34fdd3672c3aedad515a857888e65b2438b486edbde47cc1d7ca5fc3f098"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

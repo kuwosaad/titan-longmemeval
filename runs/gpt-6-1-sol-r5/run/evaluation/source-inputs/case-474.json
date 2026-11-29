@@ -1,0 +1,58 @@
+{
+  "caseid": "case-474",
+  "question_id": "d596882b",
+  "question_type": "single-session-assistant",
+  "question": "I'm planning another trip to New York City and I was wondering if you could remind me of that vegan eatery you recommended last time, the one with multiple locations throughout the city?",
+  "answer": "It was By Chloe, the plant-based eatery I recommended with multiple locations throughout New York City. It offered vegan burgers, salads, pastas, and baked goods.",
+  "uncertainty": "The prior recommendation is confirmed; current locations and menu were not verified.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "By Chloe",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0023:scene:e0023_0005",
+      "event_id": "e0023_0005",
+      "quote": "Check out By Chloe, a popular plant-based eatery with multiple locations throughout the city. They offer vegan burgers, salads, pastas, and baked goods.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0023"
+  ],
+  "gold_original_sessions": [
+    "conversation0023"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 1
+  },
+  "usage": {
+    "search": 1,
+    "scene": 1,
+    "recent": 0,
+    "chars": 9203
+  },
+  "answer_sha256": "61e8d81975ae96bbbb5dd0495a77b4993c62307784c9ac0f424070f45f3edce1",
+  "tools_sha256": "ff46407513e2bde2e18add8dbef8e84d9e0a16ef8c6d01b19c07622ba3e9cb09",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-474/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-474/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-474/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-474/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-474/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "3ea75c13aeb19b93eb3606a656820e5c69c010321f2987634a3bfd263f5d4942",
+    "tools.jsonl": "ff46407513e2bde2e18add8dbef8e84d9e0a16ef8c6d01b19c07622ba3e9cb09",
+    "answer.json": "61e8d81975ae96bbbb5dd0495a77b4993c62307784c9ac0f424070f45f3edce1",
+    "question.json": "6c8e120346c3d7e018538a301d818f799fe4da17974d017e5767116e2ee0e358",
+    "home/out/memories/memory_store.db": "c9e4f4836224d290f0831a783d1e35449bbf1b112df6da5659743b45b103b372"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

@@ -1,0 +1,58 @@
+{
+  "caseid": "case-158",
+  "question_id": "1d4e3b97",
+  "question_type": "single-session-preference",
+  "question": "I noticed my bike seems to be performing even better during my Sunday group rides. Could there be a reason for this?",
+  "answer": "Yes—you replaced your old bike’s chain and cassette on February 1st, and you previously said this improved its performance. That is a supported explanation for the improvement you’re noticing on your Sunday rides.",
+  "uncertainty": "The replacement and reported improvement are directly documented. The evidence does not establish an additional cause specific to Sunday group rides.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "The user would prefer responses that reference specific details from their previous interactions, such as the replacement of the bike's chain and cassette, and the use of a new Garmin bike computer. They might prefer explanations that connect these details to the observed improvement in bike performance. The user may not prefer responses that fail to acknowledge these specific details or provide vague, general explanations for the improvement.",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0040:scene:e0040_0005",
+      "event_id": "e0040_0004",
+      "quote": "I replaced the old bike's chain and cassette on February 1st, which has contributed to an improvement in the bike's performance.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0040"
+  ],
+  "gold_original_sessions": [
+    "conversation0040"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 2,
+    "total": 2
+  },
+  "usage": {
+    "search": 3,
+    "scene": 1,
+    "recent": 0,
+    "chars": 39034
+  },
+  "answer_sha256": "5aa2de063584af0809a076eb3119f71acdd11e91e9436251079987f65cc9cb3f",
+  "tools_sha256": "a5c425e932e6dde392c670b6c0cfe393a153be622b2c09f82fad08a666b036a2",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-158/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-158/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-158/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-158/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-158/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "6e671a5b6c7ebe7bca1c039828a047e20e626ddb928152434e459eb8344df110",
+    "tools.jsonl": "a5c425e932e6dde392c670b6c0cfe393a153be622b2c09f82fad08a666b036a2",
+    "answer.json": "5aa2de063584af0809a076eb3119f71acdd11e91e9436251079987f65cc9cb3f",
+    "question.json": "f071048ed90caf01557cbd21ae9f729f9f686a4b96551938feec788d251c8027",
+    "home/out/memories/memory_store.db": "b4e7997758d2f0e6220ab6b53a105a6ce194d344668de112cf4af0780c95c8dd"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}

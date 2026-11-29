@@ -1,0 +1,59 @@
+{
+  "caseid": "case-367",
+  "question_id": "6aeb4375",
+  "question_type": "knowledge-update",
+  "question": "How many Korean restaurants have I tried in my city?",
+  "answer": "You’ve tried four Korean restaurants in your city.",
+  "uncertainty": "The latest explicit count found was four, stated September 30, 2023; no later update was found before the October 22 reference date.",
+  "tool_failure_status": "No tool failures.",
+  "gold_answer": "four",
+  "citation_checks": [
+    {
+      "scene_id": "conversation0046:scene:e0046_0003",
+      "event_id": "e0046_0002",
+      "quote": "I think I'll go with kimchi and bokkeumbap. By the way, have you tried any good Korean restaurants in my city lately? I've tried four different ones so far, and I'm always looking for new recommendations.",
+      "valid_native_scene_event_link": true,
+      "quote_in_original_event": true,
+      "quote_in_saved_event": true,
+      "quote_in_opened_scene": true,
+      "quote_in_opened_cited_event": true,
+      "native_sanitizer_changed_source": false,
+      "event_header_opened": true
+    }
+  ],
+  "opened_original_gold_sessions": [
+    "conversation0046"
+  ],
+  "gold_original_sessions": [
+    "conversation0035",
+    "conversation0046"
+  ],
+  "annotated_turn_header_recall": {
+    "opened": 1,
+    "total": 2
+  },
+  "usage": {
+    "search": 2,
+    "scene": 1,
+    "recent": 0,
+    "chars": 24476
+  },
+  "answer_sha256": "7e7185ed0667c743fc04dd551d6a3b49575ba58871c2ca7126e658f4c18936ee",
+  "tools_sha256": "0251ba91dfb29721768db5badcc2d681dbb5b06248a4598a2c2888564dfe7253",
+  "true_abstention_task": false,
+  "source_paths": {
+    "histories.json": "<workspace>/titan-repair-round5/run/case-367/histories.json",
+    "tools.jsonl": "<workspace>/titan-repair-round5/run/case-367/tools.jsonl",
+    "answer.json": "<workspace>/titan-repair-round5/run/case-367/answer.json",
+    "question.json": "<workspace>/Titan-Memory-Study/archive/investigation500-native-terra-xhigh/case-367/question.json",
+    "home/out/memories/memory_store.db": "<workspace>/titan-repair-round5/run/case-367/home/out/memories/memory_store.db"
+  },
+  "source_sha256": {
+    "histories.json": "2901d79522241cddda1d92809331dc5f2d3c9a13d42c322f5d81792322aea960",
+    "tools.jsonl": "0251ba91dfb29721768db5badcc2d681dbb5b06248a4598a2c2888564dfe7253",
+    "answer.json": "7e7185ed0667c743fc04dd551d6a3b49575ba58871c2ca7126e658f4c18936ee",
+    "question.json": "6eb3fdf641d8ac41edc0606dd0e51a970e45f3579d1c98d93d6dbfe0429b47ab",
+    "home/out/memories/memory_store.db": "734e6fa68e0b04cd204638080647ba1a0dd5fdb06227da66b428055d277671ca"
+  },
+  "notes": "Reference answer and gold-session pointers guide verification; neither is proof. Rubric labels intentionally omitted."
+}
