@@ -1,12 +1,26 @@
-# Titan Memory on LongMemEval-S
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/titan-logo-white.svg">
+    <img src="assets/titan-logo-dark.svg" alt="Titan" width="72">
+  </picture>
+</p>
 
-**One memory. Any model. Up to 97.2%.**
+<h1 align="center">Titan Memory on LongMemEval-S</h1>
+
+<p align="center"><b>One memory. Any model. Up to 97.2%.</b></p>
+
+<p align="center">
+  <a href="docs/titan-system-card.pdf">📄 System card (PDF)</a> ·
+  <a href="#titan-with-every-model">All eleven models</a> ·
+  <a href="#how-titan-works">How Titan works</a> ·
+  <a href="#check-it-yourself">Check it yourself</a>
+</p>
 
 Titan gives AI agents long-term memory. To test it, we built Titan memory for every one of the 500 LongMemEval-S questions once, froze it, and then handed it to **eleven different models from five AI labs**. Each model answered every question using nothing but Titan.
 
 **Every model scored between 89.6% and 97.2%.** Claude Opus 5.5 with Titan answered **486 of 500** correctly.
 
-Nothing here is a screenshot or a summary. Every answer, every memory lookup and every grade for all 5,500 model answers is in this repo, so you can check any of them yourself.
+These aren't just headline numbers. Every answer, every memory lookup and every grade for all 5,500 model answers is in this repo, so you can check any of them yourself.
 
 ---
 
@@ -20,9 +34,18 @@ Claude Opus 5.5 + Titan answered 486/500 questions correctly (97.2%). It needed 
 
 The same frozen Titan memory was read by Claude, GPT, Gemini, DeepSeek and GLM models. None of them needed any changes to Titan, and every one landed in a narrow 89.6–97.2% band. Titan is not tuned to one model. The memory is the constant, and any capable model can use it.
 
+<p align="center"><img src="assets/titan-finds-model-decides.png" alt="Titan finds, the model decides" width="820"></p>
+
+Titan's job is to find the right evidence quickly. How a model investigates is up to the model. Claude Opus 5.5 works narrowly and in sequence, while Gemini 4 Neon fans out in parallel. Both reach the top two scores on the same memory.
+
+<p align="center"><img src="assets/two-ways-to-investigate.png" alt="Two ways to investigate: narrow sequential vs broad parallel" width="820"></p>
+
 ### 3. Write once, read anywhere
 
 The memories were extracted by **DeepSeek V4.1 Flash and GPT-6 Luna**. Claude Opus 5.5, Gemini 4 Neon, GPT-6.2 Astra and others then read those memories, and several scored higher than DeepSeek itself. Of the 500 stores, DeepSeek alone wrote 231. On those stores, **six models that never wrote a single memory read them better than DeepSeek did**, and Claude Opus 5.5 scored 98.7%. The writer gets no home advantage. A memory saved through one agent is usable by every other agent.
+
+<p align="center"><img src="assets/write-once-read-anywhere.png" alt="Write once, read anywhere: two writer models, 500 frozen stores, six readers" width="860"></p>
+<p align="center"><sub>From the system card: the six-reader core analysis on the same frozen stores (135,191 memories, 124,340 verbatim scenes).</sub></p>
 
 ### 4. Small models get strong memory
 
@@ -39,6 +62,24 @@ Same model (GPT-6 Luna), same judge, same 500 questions:
 | Titan, but without access to the original conversations | 446/500 (89.2%) |
 
 Titan matched, and slightly beat, giving the model everything, even though the model read only what it retrieved. Letting the model open the exact original conversation behind a memory added **19 correct answers**. That is Titan's core design: compact memories that point back to the verbatim source. → [All three setups](runs/gpt-6-luna/)
+
+---
+
+## How Titan works
+
+Titan keeps two layers for every conversation. It stores **verbatim scenes**, the original conversation saved word for word with no model rewriting it. On top of those it keeps **compact memories** extracted from them, and each memory links back to the scene it came from.
+
+<p align="center"><img src="assets/save-path.png" alt="Save path: conversation scenes, capture side details, create memories, keep source links" width="640"></p>
+
+When an agent searches, Titan returns memories *and* raw passages as leads. The agent then opens the original evidence instead of trusting a summary.
+
+<p align="center"><img src="assets/retrieval.png" alt="Search candidates lead to source scenes, then to the original evidence" width="640"></p>
+
+**Retrieval wasn't the bottleneck.** For all 470 answerable questions, Titan surfaced the gold evidence to at least one reader. In the system card's six-reader analysis of questions where readers disagreed, 116 of the 134 wrong answers came from a model that already had all the evidence in hand. Most errors happen after retrieval, in the model's reasoning.
+
+<p align="center"><img src="assets/evidence-to-answer.png" alt="From evidence to answer: 470/470 gold evidence surfaced; errors happen after retrieval" width="820"></p>
+
+The full methodology, per-model analysis and more diagrams are in the [system card](docs/titan-system-card.pdf).
 
 ---
 
