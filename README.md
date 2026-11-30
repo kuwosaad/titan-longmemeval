@@ -85,6 +85,9 @@ The full methodology, per-model analysis and more diagrams are in the [system ca
 
 ## Titan with every model
 
+<p align="center"><img src="assets/leaderboard-rubric-vs-strict.png" alt="Leaderboard bar chart of rubric accuracy versus strict delivery: Claude Opus 5.5 97.2%, Gemini 4 Neon 96.0%, Claude Sonnet 5.5 93.6% (strict 80.4%), DeepSeek V4.1 Flash 91.8%, GLM 5.3 91.6% (strict 24.0%), Claude Haiku 5.5 91.0%; GPT-6.1 Sol 95.4% shown as a reference graded by a different judge" width="860"></p>
+<p align="center"><sub>From the system card (Figure 1): the six-reader core analysis on one judge. Teal marks show strict delivery, which counts answers that needed format recovery as wrong.</sub></p>
+
 | Model with Titan | Lab | Correct | Time / question | Memory lookups / question | Full run |
 |---|---|---:|---:|---:|---|
 | Claude Opus 5.5 | Anthropic | **486/500 · 97.2%** | 18 s | 5.0 | [open](runs/claude-opus-5-5/) |
