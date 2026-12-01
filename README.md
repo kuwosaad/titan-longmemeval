@@ -10,7 +10,7 @@
 <p align="center"><b>One memory. Any model. Up to 97.8%.</b></p>
 
 <p align="center">
-  <a href="docs/titan-system-card.pdf">📄 System card (PDF)</a> ·
+  <a href="docs/titan-system-card.pdf">📄 System card (41-page PDF)</a> ·
   <a href="#titan-with-every-model">All eleven models</a> ·
   <a href="#how-titan-works">How Titan works</a> ·
   <a href="#check-it-yourself">Check it yourself</a>
@@ -19,6 +19,8 @@
 Titan gives AI agents long-term memory. To test it, we built Titan memory for every one of the 500 LongMemEval-S questions once, froze it, and then handed it to **eleven different models from five AI labs**. Each model answered every question using nothing but Titan.
 
 **New published high score.** Claude Opus 5.5 answered **489 of 500 (97.8%)** with Titan’s newer cards read layer. Compact memory cards, short scene transcripts, and a read cache reduced the text Titan returned by about **72%**, reader input tokens by **40%**, and reader cost by **46%**. The three-question gain over 97.2% is within the roughly ±3–4-question run-to-run variation. [Open the cards run](runs/claude-opus-5-5-cards/)
+
+Page 7 of the updated system card shows what changed in the cards read layer and how the new run compares. [Read the system card](docs/titan-system-card.pdf)
 
 The original eleven-model comparison scored between **89.6% and 97.2%**. Every answer, memory lookup, and grade from that comparison and the new run is available here.
 
