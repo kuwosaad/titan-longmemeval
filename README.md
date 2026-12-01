@@ -7,7 +7,7 @@
 
 <h1 align="center">Titan Memory on LongMemEval-S</h1>
 
-<p align="center"><b>One memory. Any model. Up to 97.2%.</b></p>
+<p align="center"><b>One memory. Any model. Up to 97.8%.</b></p>
 
 <p align="center">
   <a href="docs/titan-system-card.pdf">📄 System card (PDF)</a> ·
@@ -18,15 +18,15 @@
 
 Titan gives AI agents long-term memory. To test it, we built Titan memory for every one of the 500 LongMemEval-S questions once, froze it, and then handed it to **eleven different models from five AI labs**. Each model answered every question using nothing but Titan.
 
-**Every model scored between 89.6% and 97.2%.** Claude Opus 5.5 with Titan answered **486 of 500** correctly.
+**New published high score.** Claude Opus 5.5 answered **489 of 500 (97.8%)** with Titan’s newer cards read layer. Compact memory cards, short scene transcripts, and a read cache reduced the text Titan returned by about **72%**, reader input tokens by **40%**, and reader cost by **46%**. The three-question gain over 97.2% is within the roughly ±3–4-question run-to-run variation. [Open the cards run](runs/claude-opus-5-5-cards/)
 
-These aren't just headline numbers. Every answer, every memory lookup and every grade for all 5,500 model answers is in this repo, so you can check any of them yourself.
+The original eleven-model comparison scored between **89.6% and 97.2%**. Every answer, memory lookup, and grade from that comparison and the new run is available here.
 
 ---
 
 ## What the runs show
 
-### 1. High accuracy: 97.2% with Claude Opus 5.5
+### 1. Claude Opus 5.5 on the original read layer
 
 Claude Opus 5.5 + Titan answered 486/500 questions correctly (97.2%). It needed about **5 memory lookups and 18 seconds per question**. → [See all 500 answers](runs/claude-opus-5-5/)
 
@@ -84,6 +84,14 @@ The full methodology, per-model analysis and more diagrams are in the [system ca
 ---
 
 ## Titan with every model
+
+### Newer Titan read layer
+
+| Model with Titan | Lab | Correct | Time / question | Memory lookups / question | Full run |
+|---|---|---:|---:|---:|---|
+| Claude Opus 5.5 (cards read layer) | Anthropic | **489/500 · 97.8%** | 16.5 s | 5.2 | [open](runs/claude-opus-5-5-cards/) |
+
+### Original Titan read layer
 
 <p align="center"><img src="assets/leaderboard-rubric-vs-strict.png" alt="Leaderboard bar chart of rubric accuracy versus strict delivery: Claude Opus 5.5 97.2%, Gemini 4 Neon 96.0%, Claude Sonnet 5.5 93.6% (strict 80.4%), DeepSeek V4.1 Flash 91.8%, GLM 5.3 91.6% (strict 24.0%), Claude Haiku 5.5 91.0%; GPT-6.1 Sol 95.4% shown as a reference graded by a different judge" width="860"></p>
 <p align="center"><sub>From the system card (Figure 1): the six-reader core analysis on one judge. Teal marks show strict delivery, which counts answers that needed format recovery as wrong.</sub></p>
@@ -146,8 +154,8 @@ More statistics, including significance tests and answer-format details, are in 
 
 - **Benchmark:** LongMemEval-S, all 500 questions. Each question comes with about 40 earlier chat sessions to remember.
 - **Memory:** one Titan store per question, built once and then frozen and hash-verified. Every model read the same stores through the same three tools: `search`, `scene` (open the original conversation) and `recent`.
-- **No answer retries:** each question got one answer attempt. There were no reruns to improve scores, and every question counts.
-- **Grading:** the official LongMemEval rubric. Nine runs share one judge, GPT-6.2 Sol at high effort. The two earlier runs marked † used GPT-6 Astra (GPT-6.1 Sol) and GPT-6.1 Terra (GPT-6 Luna).
+- **Answer attempts:** each question got one answer attempt within each run, and every question counts. The cards comparison repeats the benchmark as a separate run.
+- **Grading:** the LongMemEval rubric. Nine original runs and the cards run share one judge, GPT-6.2 Sol at high effort. The two earlier runs marked † used GPT-6 Astra (GPT-6.1 Sol) and GPT-6.1 Terra (GPT-6 Luna).
 
 **Being upfront about the limits:**
 

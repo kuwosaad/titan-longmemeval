@@ -1,0 +1,17 @@
+{
+  "answer": "It was 6S. In our conversation on May 27, 2023, I said that 6S (Second Simulation of a Satellite Signal in the Solar Spectrum) is the one implemented in the SIAC_GEE tool. 6S is a radiative transfer model. The other two were tied to their own software: MAJA to the MAJA software from CNES (the French space agency), and Sen2Cor to the Sen2Cor software from ESA (the European Space Agency). Just before that, when you asked how SIAC_GEE differs from Sen2Cor, I had also said that SIAC_GEE uses the 6S radiative transfer model.",
+  "citations": [
+    {
+      "scene_id": "conversation0030:scene:e0030_0013",
+      "event_id": "e0030_0013",
+      "quote": "6S (Second Simulation of a Satellite Signal in the Solar Spectrum) algorithm, is a radiative transfer model that simulates the interactions between electromagnetic radiation and the Earth's atmosphere, land, and water surfaces. It is implemented in the SIAC\\_GEE (Sentinel-2 Image Atmospheric Correction in Google Earth Engine) tool."
+    },
+    {
+      "scene_id": "conversation0030:scene:e0030_0011",
+      "event_id": "e0030_0011",
+      "quote": "Algorithm: SIAC\\_GEE uses the 6S radiative transfer model for atmospheric correction, while Sen2Cor uses the L2A\\_Process algorithm."
+    }
+  ],
+  "uncertainty": "I'm sure this is what our past conversation said. I didn't check it against any outside source. The same earlier replies made some other claims you shouldn't rely on without checking: that Sen2Cor is commercial software that needs a license, and that it processes Level-1A images.",
+  "tool_failure_status": "none"
+}
