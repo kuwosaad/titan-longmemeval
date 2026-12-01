@@ -1,0 +1,17 @@
+{
+  "answer": "Your average GPA across the two degrees is 3.83 out of 4.0.\n- Undergraduate: 3.86 out of 4.0, for Computer Science at the University of Mumbai. You said you finished with First-Class distinction and 83% overall, which you gave as equal to a 3.86 GPA.\n- Master's: 3.8 out of 4.0, for Data Science at the University of Illinois at Urbana-Champaign.\n(3.86 + 3.8) / 2 = 3.83, a simple average of the two GPAs.",
+  "citations": [
+    {
+      "scene_id": "conversation0043:scene:e0043_0011",
+      "event_id": "e0043_0010",
+      "quote": "I graduated with a First-Class distinction in Computer Science from the University of Mumbai, with an overall percentage of 83%, equivalent to a GPA of 3.86 out of 4.0."
+    },
+    {
+      "scene_id": "conversation0015:scene:e0015_0001",
+      "event_id": "e0015_0000",
+      "quote": "I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign, where I maintained a GPA of 3.8 out of 4.0."
+    }
+  ],
+  "uncertainty": "The 3.86 undergraduate GPA is a conversion from your 83% that you stated yourself. It isn't an official GPA. The average is a plain mean of the two GPAs and doesn't weight them by credit hours.",
+  "tool_failure_status": "none"
+}

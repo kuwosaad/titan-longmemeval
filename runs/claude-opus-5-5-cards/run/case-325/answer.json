@@ -1,0 +1,17 @@
+{
+  "answer": "About 5 months ago. You stayed at the Haight-Ashbury Airbnb for your best friend's wedding trip, and you said that trip was \"exactly two months ago.\" You also said you had to book the Airbnb three months before that stay. Adding the two gives 2 + 3 = 5 months before 2023/05/21, which is around December 2022.",
+  "citations": [
+    {
+      "scene_id": "conversation0025:scene:e0025_0001",
+      "event_id": "e0025_0000",
+      "quote": "I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+    },
+    {
+      "scene_id": "conversation0034:scene:e0034_0001",
+      "event_id": "e0034_0000",
+      "quote": "I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+    }
+  ],
+  "uncertainty": "The 5 months is worked out from two separate statements (booked three months ahead, trip two months ago), not a booking date you gave directly. It also assumes \"three months in advance\" means three months before the trip started. Both conversations are stamped 2023-05-21, the same day as the reference date (one is stamped a bit later in the day), so they're treated as current as of the reference date. In one of those conversations you speak of staying in Haight-Ashbury as if it were still ahead, which is a little unclear. This answer takes the past-tense statements as the reliable ones.",
+  "tool_failure_status": "none"
+}

@@ -1,0 +1,22 @@
+{
+  "answer": "Emma graduated first, Rachel second and Alex third.\n\n1. **Emma** (your niece, high school): on 2022-05-28 you said she \"just graduated yesterday.\" That puts it around May 27, 2022.\n2. **Rachel** (your friend, master's degree): on 2022-06-22 you said you had been at her graduation ceremony \"yesterday.\" That puts it around June 21, 2022.\n3. **Alex** (your cousin, engineering degree): on 2022-07-15 you said he graduated \"about two weeks ago.\" That puts it around July 1, 2022.",
+  "citations": [
+    {
+      "scene_id": "conversation0014:scene:e0014_0001",
+      "event_id": "e0014_0000",
+      "quote": "My niece Emma just graduated yesterady, and I'm thinking of getting her something special to commemorate the occasion."
+    },
+    {
+      "scene_id": "conversation0020:scene:e0020_0001",
+      "event_id": "e0020_0000",
+      "quote": "I just got back from my friend Rachel's master's degree graduation ceremony yesterday"
+    },
+    {
+      "scene_id": "conversation0052:scene:e0052_0001",
+      "event_id": "e0052_0000",
+      "quote": "my cousin Alex, who graduated with a degree in engineering from college about two weeks ago."
+    }
+  ],
+  "uncertainty": "The dates are estimates worked out from relative phrases (\"yesterday,\" \"about two weeks ago\") and the dates you said them. Alex's date is the roughest, but the order doesn't change: there are several weeks between each graduation. One small mismatch: a stored summary says Emma's ceremony was on a Saturday in late May, while \"yesterday\" from May 28, 2022 points to Friday the 27th. Either way, she still graduated first.",
+  "tool_failure_status": "none"
+}

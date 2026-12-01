@@ -1,0 +1,55 @@
+{
+  "caseid": "case-181",
+  "requested_model": "claude-opus-5-5",
+  "effort": "high",
+  "error": null,
+  "retryable": false,
+  "turns": 8,
+  "tool_calls": 6,
+  "delivery": "structured",
+  "models_seen": [
+    "claude-opus-5-5"
+  ],
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 8810,
+    "cache_read_input_tokens": 30903,
+    "output_tokens": 1503,
+    "output_tokens_details": {
+      "thinking_tokens": 25
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8810,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 582,
+        "cache_read_input_tokens": 9769,
+        "cache_creation_input_tokens": 564,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 564
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "cost_usd": 0.1071548,
+  "wall_seconds": 18.94,
+  "original_error": "RuntimeError: Unexpected tools used: ['StructuredOutput', 'mcp__titan__StructuredOutput', 'mcp__titan__scene', 'mcp__titan__search']",
+  "recovered_from_trace": true,
+  "invented_tools": [
+    "mcp__titan__StructuredOutput"
+  ],
+  "subtype": "success"
+}

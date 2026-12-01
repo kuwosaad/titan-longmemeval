@@ -1,0 +1,22 @@
+{
+  "answer": "Your past chats say you work in deep learning for medical image analysis. You told me \"Skip the basics as I am working in the field.\" You were especially interested in explainable AI (XAI): ways to visualize and interpret deep learning models. You also wanted to go deeper into combining different imaging types (multimodal fusion), transfer learning and domain adaptation. Here's what I'd suggest as of late May 2023. The event names and dates below come from my general knowledge, not from your past chats, so please check them on the official sites.\n\n**Conferences**\n- **MICCAI 2023** (Vancouver, about Oct 8–12). This is the main conference for your field. Look at its workshops, especially **iMIMIC**, which covers how to interpret machine learning in medical imaging. Its domain adaptation and multimodal workshops are also relevant.\n- **IPMI 2023** (Bariloche, Argentina, mid/late June) and **MIDL 2023** (Nashville, July). Both are smaller and more methods-focused.\n- **ISBI**, the main biomedical imaging symposium. The 2023 meeting was in April, so its proceedings are already out.\n- **CVPR 2023** (Vancouver, June) and **NeurIPS 2023** (December). Their medical-imaging and interpretability workshops are worth a look.\n- **Journals to follow:** *Medical Image Analysis*, *IEEE Transactions on Medical Imaging*, and *Nature Machine Intelligence*.\n\n**Recent publications**\n- **Foundation models:** \"Segment Anything\" (Kirillov et al., April 2023), and medical versions of it such as **MedSAM** (Ma & Wang, 2023 preprint). Also \"Foundation models for generalist medical artificial intelligence\" (Moor et al., *Nature*, 2023) and BiomedCLIP (2023).\n- **XAI:** \"Explainable artificial intelligence (XAI) in deep learning-based medical image analysis\" (van der Velden et al., *Medical Image Analysis*, 2022). This is a good review that connects to the papers we discussed before: Grad-CAM, saliency maps, LIME and SHAP.\n- **Other areas you asked about:** recent surveys on diffusion models in medical imaging (e.g., Kazerouni et al.) and on self-supervised pretraining. For multimodal fusion and domain adaptation, the MICCAI 2023 papers and workshops are the best place to look.\n\nIf you're still interested in reinforcement learning with multiple agents or multiple data types, robotics, and AI for sustainability, I could also point you to venues like CoRL, ICRA and AAMAS. Those interests came from a statement of purpose you asked me to rewrite.",
+  "citations": [
+    {
+      "scene_id": "conversation0007:scene:e0007_0001",
+      "event_id": "e0007_0000",
+      "quote": "Can you give me an overview of the recent advancements in this field of deep learning for medical image analysis? Skip the basics as I am working in the field."
+    },
+    {
+      "scene_id": "conversation0007:scene:e0007_0011",
+      "event_id": "e0007_0010",
+      "quote": "I'd like to explore some more research papers and articles on the topic of explainable AI in medical image analysis, specifically on techniques for visualizing and interpreting deep learning models."
+    },
+    {
+      "scene_id": "conversation0018:scene:e0018_0001",
+      "event_id": "e0018_0001",
+      "quote": "I have been following research and publications in multi-agent and multimodal reinforcement learning"
+    }
+  ],
+  "uncertainty": "Your past chats clearly show your interest in medical imaging and XAI. But the conferences, dates and papers I listed come from my general knowledge as of May 2023, not from your chats, so they should be checked. The statement-of-purpose chat doesn't make clear whether the interests in reinforcement learning with multiple agents and multiple data types, and in sustainability, are still current, or whether that statement was even yours.",
+  "tool_failure_status": "none"
+}
