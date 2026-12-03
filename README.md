@@ -26,6 +26,8 @@ The original eleven-model comparison scored between **89.6% and 97.2%**. Every a
 
 ---
 
+A follow-up on the same 500 questions measured how compact reads changed the amount of text Titan sends, along with accuracy, token use, and cost. [See the compact read results](docs/compact-reads.md).
+
 ## What the runs show
 
 ### 1. Claude Opus 5.5 on the original read layer
