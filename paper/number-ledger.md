@@ -1,6 +1,6 @@
 # Number ledger: *Memories Are Pointers, Not Truth*
 
-This file traces every number in the paper *Memories Are Pointers, Not Truth: Source-Linked, Cross-Model Agent Memory with Titan* (Mohammad Saad, December 2026) to where it comes from.
+This file traces every number in the paper *Memories Are Pointers, Not Truth* (Mohammad Saad, December 2026) to where it comes from.
 
 ## How to use it
 
@@ -212,7 +212,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 125 | Case 002, $5 coupon, Target | §5.3, Table 6 | System Card v7.8 p.22; Multi-Model Card p.21 [20] |  | |
 | 126 | Case 002 split by reader (Opus, Sonnet, GLM correct; Neon, DeepSeek, Haiku wrong) | §5.3, Table 6 | Multi-Model Card | p.21 [20] | |
 | 127 | 13.8-point gap | §5.3, Table 6 | derived |  | 95.4 − 81.6 |
-| 128 | later run on the frozen stores: 477/500 rubric, 410/500 (82.0%) source credit | §5.3, Table 6 | `runs/gpt-6-1-sol-r5/README.md` ; `runs/gpt-6-1-sol-r5/RESULTS.md` lines 3–10 (final round 477 / 410; 'Previous best R2' (development round 2) 477 / 408) | Headline: "credits 410 / 500 (82.0%): 409 supported successes plus one supported answer with a quotation error" | **Known discrepancy** with System Card v7.8 (408 = 406 + 2; 54 conditional, 33 underspecified) vs `runs/gpt-6-1-sol-r5/README.md` (410 = 409 + 1; 55 conditional, 31 underspecified). Resolved: System Card v7.8's 408 audit is the earlier run of 12 Nov 2026 (System Card v7.8 p.26 'Titan result source … from the 12 November 2026 run'; RESULTS.md shows 408 = previous best, round 2). The paper labels Table 6, §4.3, §6.1 and §6.2 numbers as that earlier single-reader evaluation on an earlier code/store snapshot, and names 410/500 as the later run on the frozen stores |
+| 128 | later run on the frozen stores: 477/500 rubric, 410/500 (82.0%) source credit | §5.3, Table 6 | `runs/gpt-6-1-sol-r5/README.md` ; `runs/gpt-6-1-sol-r5/RESULTS.md` lines 3–10 (final round 477 / 410; 'Previous best R2' (development round 2) 477 / 408) | Headline: "credits 410 / 500 (82.0%): 409 supported successes plus one supported answer with a quotation error" | **Known discrepancy** with System Card v7.8 (408 = 406 + 2; 54 conditional, 33 underspecified) vs `runs/gpt-6-1-sol-r5/README.md` (410 = 409 + 1; 55 conditional, 31 underspecified). Resolved: System Card v7.8's 408 audit is the earlier run of 12 Nov 2026 (System Card v7.8 p.26 'Titan result source … from the 12 November 2026 run'; RESULTS.md shows 408 = previous best, round 2). The paper labels Table 6, §3.3 and §§5.1–5.3 numbers as that earlier single-reader evaluation on an earlier code/store snapshot, and names 410/500 as the later run on the frozen stores |
 
 ## §6 Discussion
 
