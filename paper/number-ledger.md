@@ -4,7 +4,7 @@ This file traces every number in the paper *Memories Are Pointers, Not Truth* (M
 
 ## How to use it
 
-1. Find the number in the paper, then find its row here. Rows are numbered 1–183 and grouped by section; the last group collects rows that span several sections. The **Where in paper** column gives the section, table or figure.
+1. Find the number in the paper, then find its row here. Rows are numbered 1–192 and grouped by section; the last group collects rows that span several sections. The **Where in paper** column gives the section, table or figure.
 2. Open the source. Paths in backticks are files in this repository (`kuwosaad/titan-longmemeval`). Per-question results for each reader are in `runs/<reader>/results.csv`, and run summaries are in each run's `README.md` and `summary.json`.
 3. Check the value. Page numbers are 1-based PDF page indices. Where a system card prints a different page label, that label is in brackets, so `p.17 [16]` means PDF page 17, printed page 16.
 4. **Derived** rows show the arithmetic from sourced inputs, so you can recompute them.
@@ -38,7 +38,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 6 | 97.8% (489/500) | Abstract | Multi-Model Card | p.7 | also `runs/claude-opus-5-5-cards/README.md` line 3 |
 | 7 | 72% less memory text | Abstract | Multi-Model Card | p.7 | "−72% memory text read 29,812 → 8,453" |
 | 8 | 46% lower cost | Abstract | Multi-Model Card | p.7 | "−46% cost per question $0.156 → $0.084" |
-| 9 | about 1% (0.81% and 1.26%) | Abstract | System Card v7.8 p.3, p.14; Neon Card p.2 |  | 0.81% Sol/high; 1.26% Neon |
+| 9 | under 4% of active reader time (0.75%–3.68% across seven timed readers; 0.81% of full turn time in earlier single-reader run) | Abstract | Multi-Model Card p.25 [24]; System Card v8.0 p.13; System Card v7.8 p.3, p.14 |  | Supersedes earlier "about 1%" summary; distinct active-time vs. full-turn denominators |
 | 10 | 91.72% cache reuse | Abstract | System Card v7.8 | p.3, p.23–25 | |
 | 11 | 996 of 997 quotations exact | Abstract | System Card v7.8 | p.21 | "996 / 997 Exact quotations, 99.9% quotation fidelity" |
 
@@ -47,10 +47,10 @@ Numbers that could not be traced to a source were removed from the paper before 
 | # | Number in paper | Where in paper | Source | Source location | Note |
 |---|---|---|---|---|---|
 | 12 | three tools (search, scene, recent) | §1 | Multi-Model Card | p.35 [34] | "Tools Titan search, scene, recent" |
-| 13 | 72% / 40% / 46%; strict 466→485; 489/500 | §1 | Multi-Model Card | p.7 | also `runs/claude-opus-5-5-cards/README.md` table |
+| 13 | 72% (Opus) & 81% (Sol) returned text; 46% Opus CLI cost; 485/500 strict, 489/500 rubric (within run variation) | §1 | Multi-Model Card p.7; `runs/claude-opus-5-5-cards/README.md` |  | 40% input tokens and 466→485 delta detailed in §4.4 Table 4 |
 | 14 | eight readers, five labs, 7.6-point band (89.6–97.2%) | §1 | Opus 5.5 Card p.4 |  | 7.6 derived: 97.2 − 89.6 |
-| 15 | 470/470; only 6 wrong answers from evidence never surfaced across seven attributed readers | §1 | Multi-Model Card p.17 [16]; System Card v8.0 p.6–7 |  | Multi-Model Card: "6 answers were wrong because the gold evidence never surfaced: GLM 5.3 (3), Haiku (2), Sonnet (1)"; System Card v8.0 adds GPT-6.2 Sol = 0 |
-| 16 | 0.81%, 1.26% | §1 | System Card v7.8 p.14; Neon Card p.2 |  | |
+| 15 | 470/470; six wrong answers with no gold evidence surfaced across seven attributed readers | §1 | Multi-Model Card p.17 [16]; System Card v8.0 p.6–7 |  | GLM 5.3 (3), Haiku (2), Sonnet (1); four attributed readers (Opus, Neon, Sol, DeepSeek) had 0 |
+| 16 | 0.75%–3.68% active time (seven timed readers); 0.81% full turn time (earlier single-reader run) | §1 | Multi-Model Card p.25 [24]; System Card v8.0 p.13; System Card v7.8 p.14 |  | Distinct denominators |
 | 17 | 91.72%; 85.4% | §1 | System Card v7.8 | p.25 | |
 | 18 | 996/997 | §1 | System Card v7.8 | p.21 | |
 
@@ -58,13 +58,13 @@ Numbers that could not be traced to a source were removed from the paper before 
 
 | # | Number in paper | Where in paper | Source | Source location | Note |
 |---|---|---|---|---|---|
-| 19 | Recallium 98.4% | §7 | System Card v7.8 | p.27 | vendor benchmark, Claude Opus 5.5 reader, GPT-4o judge |
-| 20 | Exabase M-1 96.4% | §7 | System Card v7.8 | p.27 | |
-| 21 | Maximem Synap 95.6% (478/500) | §7 | System Card v7.8 | p.27 | |
-| 22 | Hindsight 94.6% (473/500) | §7 | System Card v7.8 | p.27 | reader/judge unverified per card |
-| 23 | Mastra 93.6% (468/500); published 94.87% macro average | §7 | System Card v7.8 | p.2, p.27 | |
-| 24 | Zep 90.2% (451/500) | §7 | System Card v7.8 | p.27 | |
-| 25 | Mem0 94.4% and 93.4% | §7 | System Card v7.8 | p.27 | "protocol details remain unresolved" |
+| 19 | Recallium 98.4% | §7 | `https://recallium.ai/benchmarks`; System Card v7.8 p.27 (offline card copy) |  | vendor benchmark, Claude Opus 5.5 reader, GPT-4o judge |
+| 20 | Exabase M-1 96.4% | §7 | `https://exabase.io/research/exabase-achieves-state-of-the-art-on-longmemeval-benchmark`; System Card v7.8 p.27 |  | top-50 retrieval-depth setting, Gemini 3 Flash |
+| 21 | Maximem Synap 95.6% (478/500) | §7 | `https://github.com/maximem-ai/eval_benchmark_runs_output/blob/main/RESULTS.md`; System Card v7.8 p.27 |  | |
+| 22 | Hindsight 94.6% (473/500) | §7 | `https://github.com/vectorize-io/agent-memory-benchmark/blob/main/results-manifest.json`; System Card v7.8 p.27 |  | split S (`outputs/longmemeval/hindsight/rag/s.json`) |
+| 23 | Mastra 93.6% (468/500); published 94.87% macro average | §7 | `https://mastra.ai/research/observational-memory`; System Card v7.8 p.2, p.27 |  | micro from published category counts; unweighted macro 94.8696% |
+| 24 | Zep 90.2% (451/500) | §7 | `https://www.getzep.com/research/memory-benchmarks/`; System Card v7.8 p.27 |  | |
+| 25 | Mem0 93.4% (April) and 94.4% (updated), both top-200 | §7 | `https://mem0.ai/blog/the-token-efficient-memory-algorithm-now-has-temporal-reasoning`; System Card v7.8 p.27 |  | clarifies both top-200 algorithm variants |
 | 26 | 500 cases; sources reviewed 16 November 2026 | §7 | System Card v7.8 | p.27 | |
 | 27 | ICLR 2025; arXiv:2410.10813 | §7 | System Card v7.8 | p.26 refs [1],[2] | |
 | 28 | Other citation years / arXiv IDs (MemGPT 2310.08560, Mem0 2504.19413, Zep 2501.13956, A-MEM 2502.12110, RAG 2020, Lost-in-the-middle TACL 2024, LoCoMo ACL 2024, RAPTOR ICLR 2024, MemoryBank AAAI 2024) | §7 | bibliographic | — | Standard public citations, not results; full entries are in the paper's References |
@@ -92,10 +92,10 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 40 | 135,191 memories, 124,340 scenes | §3 | Multi-Model Card | p.5, p.35 [34] | |
 | 41 | no memory written by Anthropic, Google or Zhipu | §3 | Multi-Model Card | p.11 [10] | |
 | 42 | Development-set paragraph: LongMemEval-S used during development; reported as development-set results | §3 | System Card v8.0 p.22; Opus 5.5 Card p.15; Neon Card p.15 |  | cards: stores and harness were tuned on these 500 questions |
-| 43 | Quoted contract constraint "only generic operation changes; no answer-conditioned rules, new feature/tool/agent pass or benchmark-specific vocabulary" | §3 | `runs/gpt-6-1-sol-r5/experiment-contract.json` | line 70 (`constraints`) | verbatim |
+| 43 | Historical contract constraint quote (removed from final paper prose) | — (historical) | `runs/gpt-6-1-sol-r5/experiment-contract.json` | line 70 (`constraints`) | retained for historical provenance; not quoted verbatim in final paper |
 | 44 | final round reader GPT-6.1 Sol; judge GPT-6 Astra | §3 | `runs/gpt-6-1-sol-r5/experiment-contract.json` | `reader`, `rubric_judge` fields (lines ~46–58) | |
 | 45 | five readers from three labs with no part in that round or in writing stores | §3 | Multi-Model Card p.15 [14] ("Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 (Anthropic), Gemini 4 Neon (Google) and GLM 5.3 (Zhipu) had zero write involvement"); `runs/gpt-6-1-sol-r5/experiment-contract.json` (reviewer/advisor/coding/reader/judge are all OpenAI models) |  | DeepSeek excluded because it wrote stores; GPT-6.2 Sol and Terra excluded as same lab as the development reader |
-| 46 | 89.6%–97.2% | §3 | Opus 5.5 Card p.4 |  | |
+| 46 | 89.6%–97.2% (all eight readers) | §4.1, Table 1, Fig. 3 | Opus 5.5 Card p.4 |  | Five uninvolved-lab readers in §3.1 span 91.0%–97.2% (row 179) |
 | 47 | cards −72% (Opus), −81% (GPT-6.2 Sol) | §3 | Multi-Model Card p.7 |  | |
 | 48 | eight readers; routes; high effort / High thinking | §3 | Opus 5.5 Card p.3–4; System Card v8.0 p.3; Multi-Model Card p.31 [30]; `COMPARISON.md` speed and search-depth table |  | Terra and Sol route `codex exec` from `COMPARISON.md` speed table |
 | 49 | judge GPT-6.2 Sol, reasoning high; 50 batches of 10 | §3 | Multi-Model Card | p.35 [34] | also System Card v8.0 p.23 |
@@ -120,7 +120,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 63 | Haiku $0.0083; ~19× cheaper than Opus $0.156; within 6.2 points; DeepSeek 91.8, GLM 91.6 | §4.1, Table 1, Fig. 3 | Multi-Model Card | p.4, p.27 [26] | |
 | 64 | DeepSeek wrote 340 stores (231 + 109) | §4.1, Table 1, Fig. 3 | Multi-Model Card | p.15 [14] | |
 | 65 | DeepSeek-only stores: DeepSeek 5th of 6, 93.9%; Opus 98.7, Neon 96.5, GLM 95.7, Sonnet 95.2; Haiku 91.3 | §4.1, Table 1, Fig. 3 | Multi-Model Card | p.12–13 [11–12] | six-reader analysis |
-| 66 | ceiling 0.0 to 0.6 points | §4.1, Table 1, Fig. 3 | Multi-Model Card | p.15 [14] | |
+| 66 | incomplete gold surfacing on 0 of Neon's errors and 3 of Opus's answerable errors (0.6 pp of 500) | §4.1 | Multi-Model Card | p.15 [14] | describes observed tool outputs, not a counterfactual causal bound |
 | 67 | Figure 3 axis 75–100% | §4.1, Table 1, Fig. 3 | Opus 5.5 Card | p.4 | chart spec |
 
 ## §4.2 Where the spread lives (Table 2, Figure 4)
@@ -147,7 +147,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 80 | per reader 446 to 470 | §4.3, Table 3, Fig. 5 | Multi-Model Card | p.17 [16] | Sol (463) is within range |
 | 81 | four readers had none | §4.3, Table 3, Fig. 5 | derived |  | Opus, Neon, Sol, DeepSeek |
 | 82 | Neon 20 errors, 0 from missing evidence | §4.3, Table 3, Fig. 5 | Neon Card | p.2, p.7 | |
-| 83 | Opus 14 errors: 9 full, 3 partial, 2 abstention; at most 3 (0.6 pp) | §4.3, Table 3, Fig. 5 | Multi-Model Card | p.15 [14] | |
+| 83 | Opus 12 answerable errors (9 full, 3 partial, 0 none) + 2 abstention errors | §4.3, Table 3 | Multi-Model Card | p.15 [14], p.36 [35] | observed tool outputs (see also row 183) |
 | 84 | 116 of 134 losing answers (86.6%) in split questions | §4.3, Table 3, Fig. 5 | Multi-Model Card | p.19 [18] | six-reader split set (83 questions) |
 | 85 | Opus 5.0 calls; 450/470; Neon ~20 calls, 470; Opus right on 17 of 20 | §4.3, Table 3, Fig. 5 | Opus 5.5 Card | p.2, p.6 | |
 
@@ -157,19 +157,19 @@ Numbers that could not be traced to a source were removed from the paper before 
 |---|---|---|---|---|---|
 | 86 | Rubric 486 (97.2) → 489 (97.8) | §4.4, Table 4, Fig. 3 (diamond), Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | also Multi-Model Card p.7 |
 | 87 | Strict 466 (93.2) → 485 (97.0) | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | |
-| 88 | Format recoveries 21 → 4 | §4.4, Table 4, Fig. 6 | Multi-Model Card | p.7 | "only 4 answers needed format recovery, down from 21" |
+| 88 | Format recoveries 21 → 4 | §4.4, Table 4 | Multi-Model Card | p.7 | "only 4 answers needed format recovery, down from 21" |
 | 89 | Characters 29,812 → 8,453 (−72%) | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` / Multi-Model Card p.7 |  | |
 | 90 | Input tokens 49,595 → 29,627 (−40%) | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` / Multi-Model Card p.7 |  | |
 | 91 | Cost $0.156 → $0.084 (−46%) | §4.4, Table 4, Fig. 6 | Multi-Model Card | p.7 | `runs/claude-opus-5-5-cards/README.md` gives $0.1560 → $0.0844 |
-| 92 | Wall 18.1 s → 16.5 s | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | −1.6 s derived |
-| 93 | Titan calls 5.0 → 5.2 | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | +0.2 derived; `runs/claude-opus-5-5-cards/summary.json` mean_titan_tool_calls 5.214 |
-| 94 | +3, +19, −17 | §4.4, Table 4, Fig. 6 | derived |  | 489−486; 485−466; 4−21 |
-| 95 | Cards per category SSU 70, SSA 56, SSP 30, KU 78, MS 124, TR 131 | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | "How it was scored" table | also `runs/claude-opus-5-5-cards/summary.json` by_category |
-| 96 | 9 gains, 6 losses, McNemar p = 0.607 | §4.4, Table 4, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | paragraph after table | |
+| 92 | Wall 18.1 s → 16.5 s | §4.4, Table 4 | `runs/claude-opus-5-5-cards/README.md` | table | −1.6 s is difference of displayed rounded values (−1.65 s from full-precision receipts 18.121 → 16.469 s) |
+| 93 | Titan calls 5.0 → 5.2 | §4.4, Table 4 | `runs/claude-opus-5-5-cards/README.md`; Titan logs | table | Titan timed logs: 2,515 → 2,604 over 500 (5.030 → 5.208/q); native receipt calls incl. detours: 5.034 → 5.214/q |
+| 94 | +3, +19 (§4.4, Table 4, Fig. 6); −17 recoveries (Table 4 only) | §4.4, Table 4 (Fig. 6: +3, +19 only) | derived |  | 489−486; 485−466; 4−21 |
+| 95 | Cards per category SSU 70, SSA 56, SSP 30, KU 78, MS 124, TR 131 | §4.4 | `runs/claude-opus-5-5-cards/README.md` | "How it was scored" table | also `runs/claude-opus-5-5-cards/summary.json` by_category |
+| 96 | 9 gains, 6 losses, McNemar p = 0.607 | §4.4 | `runs/claude-opus-5-5-cards/README.md` | paragraph after table | |
 | 97 | ±3–4 questions run-to-run | §4.4, Table 4, Fig. 6 | Multi-Model Card | p.7 | |
-| 98 | sibling 490/500 (98.0%) with 463 strict | §4.4, Table 4, Fig. 6 | Multi-Model Card p.7; `runs/claude-opus-5-5-cards/README.md` |  | 463 strict from `runs/claude-opus-5-5-cards/README.md` "An earlier cards pass scored 490/500 with 463 strict" |
-| 99 | GPT-6.2 Sol cards: −81% (155,316 → 28,921 chars) | §4.4, Table 4, Fig. 6 | Multi-Model Card | p.7 | |
-| 100 | search 124 → 83 ms; saves 11.6 s → 8.0 s | §4.4, Table 4, Fig. 6 | Multi-Model Card | p.7 | |
+| 98 | sibling 490/500 (98.0%) with 463/500 strict | §4.4 | Multi-Model Card p.7; `runs/claude-opus-5-5-cards/README.md` |  | prose only (not in Fig. 6); see row 184 for 30 recoveries and 1 infra failure |
+| 99 | GPT-6.2 Sol cards: −81% (155,316 → 28,921 chars) | §4.4 | Multi-Model Card | p.7 | prose only (not in Fig. 6); see row 186 for 463/500 score and wall time |
+| 100 | search 124 → 83 ms; saves 11.6 s → 8.0 s | §2.3, §4.4 | Multi-Model Card | p.7 | prose only (not in Fig. 6); see row 187 for PR #13 exact replay means |
 
 ## §5.1 Internal Titan timing
 
@@ -204,7 +204,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 |---|---|---|---|---|---|
 | 118 | 406 supported; 2 citation defects; 408 (81.6%) | §5.3, Table 6 | System Card v7.8 | p.21 | |
 | 119 | 54 conditional (49 passed, 5 not); 33 underspecified; 5 technical (3 omissions, 1 timeline, 1 stale) | §5.3, Table 6 | System Card v7.8 | p.21 | |
-| 120 | 477 (95.4%) rubric | §5.3, Table 6 | System Card v7.8 | p.3, p.21 | |
+| 120 | 477 (95.4%) rubric | §5.3, Table 6, Fig. 3 | System Card v7.8 (offline card copy) | p.3, p.21 | Earlier 12 Nov 2026 GPT-6.1 Sol/high run, earlier store snapshot, GPT-6 Astra/high judge |
 | 121 | 996/997 (99.9%) | §5.3, Table 6 | System Card v7.8 | p.21 | |
 | 122 | 405 both, 72 rubric only, 3 source only, 20 failed both | §5.3, Table 6 | System Card v7.8 | p.22 | |
 | 123 | 92 uncredited; 87 ambiguous/conditional; 71 agreed, 16 missed; 5 technical | §5.3, Table 6 | System Card v7.8 | p.22 | |
@@ -254,7 +254,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 152 | Input tokens: Opus 49,595; Neon 337,839; Sonnet 60,435; DeepSeek 247,963; GLM 74,328; Haiku 89,498 | Appendix A, Table A1 | Multi-Model Card | p.26 [25] | |
 | 153 | Sol 164,731 input | Appendix A, Table A1 | System Card v8.0 | p.15 | |
 | 154 | Costs: Opus $0.156; Neon $0.374 modeled; Sonnet $0.084; DeepSeek/GLM $0 reported; Haiku $0.0083; Sol not priced | Appendix A, Table A1 | Multi-Model Card p.38 [37]; System Card v8.0 p.16 |  | |
-| 155 | Terra timing/cost omitted | Appendix A, Table A1 | — | `COMPARISON.md` lists Terra mean time 21.3 s but no Titan timer or cost on the same basis, so it is omitted | |
+| 155 | Terra timing/cost note | §5.1, Appendix A, Table A1 | `runs/gpt-6-1-terra/` traces & receipts |  | Same-wrapper timing is available using mean reader wall time as the denominator (row 189: 5.99 actions, 505.82 ms, 21.31 s wall = 2.37%, 120,258 input tokens). Comparable spend is unavailable |
 
 ## Appendix B
 
@@ -279,7 +279,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 167 | GLM 125 clean answers, 120 strict-correct | §6.1 | `COMPARISON.md` delivery table / Multi-Model Card p.29 [28] |  | derived 500 − 370 − 5 = 125 |
 | 168 | Opus AUROC 0.949 on 434 answerable questions with parseable level | §6.2 | Opus 5.5 Card | p.10 | "n = 434" |
 | 169 | Case 002: GPT-6.2 Sol and GPT-6.1 Terra graded correct; five of eight correct | §5.3 | `runs/gpt-6-2-sol/results.csv` and `runs/gpt-6-1-terra/results.csv`, line 4 (`claude_label` = yes) |  | plus Opus, Sonnet, GLM from Multi-Model Card p.21 [20] |
-| 170 | cards configuration included a tool-description change; 4 recoveries from an invented output tool | §2.3, §4.4 | `runs/claude-opus-5-5-cards/README.md` | paragraph after table; "How it was scored" | |
+| 170 | cards configuration included a tool-description change; 4 recoveries: 3 invented output-tool names (cases 002, 166, 181) and 1 malformed search-tool name (case 079) | §2.3, §4.4 | `runs/claude-opus-5-5-cards/run/case-*/{delivery-provenance.json,events.jsonl.gz}` |  | Supersedes earlier README note; see row 184 for full early (30) vs. final (4) recovery breakdown |
 | 171 | Neon review trigger is "a review trigger, not an auto-abstain" | §6.2 | Neon Card | p.12 | |
 | 172 | Neon quote-match 90.3% vs 91.4% measured against Titan output (heuristic) | §6.3 | Neon Card | p.11 | |
 | 173 | Sonnet 5 empty finals after non-existent tool calls, 2 malformed | §6.1 | Multi-Model Card | p.32 [31] | |
@@ -293,8 +293,21 @@ Numbers that could not be traced to a source were removed from the paper before 
 | 181 | 91%+ (lightweight models) | §4.1 | Opus 5.5 Card p.16; Multi-Model Card p.4, p.27 [26] |  | Haiku 91.0%, GLM 91.6%, DeepSeek 91.8% |
 | 182 | 5.26 ms search-latency difference (earlier Sol vs. Neon) | §5.1 | derived from System Card v7.8 p.14 (108.71 ms) & Multi-Model Card p.38 [37] (113.97 ms) |  | Scoped strictly to those two runs |
 | 183 | Opus 12 answerable errors (9 full, 3 partial, 0 none) + 2 abstention errors | §4.3 | Multi-Model Card p.15 [14], p.36 [35] |  | Separates answerable attribution from abstention misses |
+| 184 | Opus cards earlier pass: 490/500 rubric, 463/500 strict, 30 recoveries, 1 reader infra failure; final cards pass: 489/500, 485/500 strict, 0 infra failures, 4 recoveries (3 invented output-tool, 1 malformed search-tool), ABS 28/30 | §4.4 | `runs/claude-opus-5-5-cards/results.csv`, `runs/claude-opus-5-5-cards/run/case-*/{delivery-provenance.json,events.jsonl.gz}` & private local archive `opus-cards-early/` (not in public repo) |  | Cases 002, 166, 181 invented output tool; case 079 malformed search tool |
+| 185 | Supplemental GPT-6.2 Astra: 468/500 (93.6%) rubric & strict, 0 recoveries, 25.03 s mean, 5.45 calls/q; vs. Opus 24/6, exact McNemar p = 0.0014 | Abstract, §4.1, §9 | `runs/gpt-6-2-astra/{README.md,results.csv}`, `runs/gpt-6-2-astra/run/case-*/delivery-provenance.json` |  | Same 500 frozen stores, GPT-6.2 Sol/high judge (exact p = 0.0014309) |
+| 186 | Paired GPT-6.2 Sol cards: 463/500 (92.6%) rubric & strict vs. 467/500 original (8 gains, 12 losses, p = 0.503); wall time 35.7 → 26.5 s; returned text 155,316 → 28,921 (−81%) | §4.4 | Private local archive `sol-cards/` (not in public repo) & `runs/gpt-6-2-sol/results.csv`; Multi-Model Card p.7 |  | Companion accuracy & timing for Sol cards text reduction |
+| 187 | PR #13 combined release replay timings: save 11.561 → 8.049 s (11.6 → 8.0 s); first search 123.9 → 82.7 ms (124 → 83 ms) | §2.3, §4.4 | `https://github.com/kuwosaad/titan-pi-memory/pull/13`; private local `save-lab/combined/results/timing_summary.json` (not in public repo) |  | 10 save-replay cases (2 alternating repeats/arm); 50 warmed first searches/arm; combined changes: cards default, ledger read cache, save-time passage index |
+| 188 | Judge sensitivity regrade of final GPT-6.1 Sol answers under GPT-6.2 Sol/high: 469/500 (93.8%) vs. 477/500 (95.4%) under GPT-6 Astra/high; vs. Opus 21/4, p = 0.0009 | §8 | `runs/claude-opus-5-5/r5-rejudge/labels.json`, judge receipts; Opus Card p.4 |  | Exact p = 0.00091052; same-answer judge sensitivity |
+| 189 | GPT-6.1 Terra trace-derived internal timing: 5.99 actions, 505.82 ms internal time/q, 21.31 s wall time (2.37% of wall), 120,258 receipt input tokens/q | §5.1, Appendix A | `runs/gpt-6-1-terra/` gzip tool logs & receipts (matching wrapper manifest) |  | Wall-time denominator; comparable spend unavailable |
+| 190 | Mem0 93.4% (April algorithm) and 94.4% (updated algorithm), both at top-200; seven first-party vendor URLs | §7, References | `https://mem0.ai/blog/the-token-efficient-memory-algorithm-now-has-temporal-reasoning` & vendor URLs |  | First-party vendor links listed in References |
+| 191 | Earlier GPT-6.1 Sol/high (12 Nov 2026, GPT-6 Astra/high judge) category rubric scores: SSA 56/56 (100.0%), SSU 69/70 (98.6%), SSP 29/30 (96.7%), KU 75/78 (96.2%), TR 127/133 (95.5%), MS 121/133 (91.0%); all 6/6 > 90% | §5.3 | System Card v7.8 (offline card copy) | p.4 | Category sum = 477/500 (95.4%) |
+| 192 | Earlier GPT-6.1 Sol/high total cumulative recorded tokens/q: 194,576 (193,782 input + 794 output) | §5.2 | System Card v7.8 (offline card copy) | p.3, p.24 | Cumulative across 5.45 model responses per question |
 
 ## Known source discrepancies
 
 - **Strict source credit, 408 vs 410.** System Card v7.8 reports 408/500 (406 supported + 2 citation defects; 54 conditional, 33 underspecified) for the earlier single-reader run of 12 November 2026. `runs/gpt-6-1-sol-r5/README.md` and `runs/gpt-6-1-sol-r5/RESULTS.md` report 410/500 (409 + 1; 55 conditional, 31 underspecified) for a later run on the frozen stores, where the earlier 408 appears as the previous best. The paper labels Table 6 and the related text as the earlier evaluation and names 410/500 as the later run (row 128).
 - **Sol/high reader time.** System Card v7.8 p.3 gives 33.44 s mean native reader turn and 4.44 Titan actions; `runs/gpt-6-1-sol-r5/README.md` gives 31.95 s mean reader time and 4.27 search/scene/recent calls, derived from a different file (`runs/gpt-6-1-sol-r5/usage/per-question.csv`). The paper uses System Card v7.8's definitions and values throughout.
+
+## Public archive reproducibility note
+
+The public cards archive omits the SQLite stores. Comparing the public bytes against the original input freeze marks `rubric-inputs/batch-046.json` and `rubric-ledger.json` as changed after redaction; they are two files, of which one is a judge-input batch.
