@@ -1,0 +1,624 @@
+{
+  "model": "gpt-4o-2024-08-06",
+  "pilot": {
+    "correct": 10,
+    "n": 10,
+    "percent": 100.0,
+    "by_category": {
+      "single-session-user": {
+        "n": 2,
+        "correct": 2,
+        "percent": 100.0
+      },
+      "multi-session": {
+        "n": 2,
+        "correct": 2,
+        "percent": 100.0
+      },
+      "single-session-preference": {
+        "n": 1,
+        "correct": 1,
+        "percent": 100.0
+      },
+      "temporal-reasoning": {
+        "n": 3,
+        "correct": 3,
+        "percent": 100.0
+      },
+      "knowledge-update": {
+        "n": 1,
+        "correct": 1,
+        "percent": 100.0
+      },
+      "single-session-assistant": {
+        "n": 1,
+        "correct": 1,
+        "percent": 100.0
+      }
+    },
+    "both_yes": 10,
+    "both_no": 0,
+    "yes_to_no": 0,
+    "no_to_yes": 0,
+    "administrative_zeros": 0,
+    "cost_usd": 0.0076725
+  },
+  "projected_cost_usd": {
+    "claude-opus-5-5-cards": 0.4039091106689691,
+    "claude-opus-5-5": 0.4365553994293866,
+    "gemini-4-neon": 0.45545985415571744,
+    "claude-sonnet-5-5": 0.3887231023350101,
+    "gpt-6-2-sol": 0.2731684203018245,
+    "deepseek-v4-1-flash": 0.5553728669569787,
+    "glm-5-3": 0.4969912423980779,
+    "claude-haiku-5-5": 0.47192470849913654,
+    "gpt-6-1-terra": 0.26798045311209545,
+    "gpt-6-2-astra": 0.265194642615812,
+    "gpt-6-luna-full": 0.2794998601621743,
+    "gpt-6-luna-baseline": 0.2427791219310759,
+    "gpt-6-luna-no_scene": 0.292509526053007
+  },
+  "projected_all_runs_usd": 4.830068308619265,
+  "runs": {
+    "claude-opus-5-5-cards": {
+      "correct": 491,
+      "n": 500,
+      "percent": 98.2,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 69,
+          "percent": 98.57142857142857
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 128,
+          "percent": 96.2406015037594
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 30,
+          "percent": 100.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 131,
+          "percent": 98.49624060150376
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 78,
+          "percent": 100.0
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 487,
+      "both_no": 7,
+      "yes_to_no": 2,
+      "no_to_yes": 4,
+      "administrative_zeros": 0,
+      "cost_usd": 0.4069625
+    },
+    "claude-opus-5-5": {
+      "correct": 488,
+      "n": 500,
+      "percent": 97.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 69,
+          "percent": 98.57142857142857
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 127,
+          "percent": 95.48872180451127
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 30,
+          "percent": 100.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 130,
+          "percent": 97.74436090225564
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 76,
+          "percent": 97.43589743589743
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 56,
+          "percent": 100.0
+        }
+      },
+      "both_yes": 482,
+      "both_no": 8,
+      "yes_to_no": 4,
+      "no_to_yes": 6,
+      "administrative_zeros": 0,
+      "cost_usd": 0.439155
+    },
+    "gemini-4-neon": {
+      "correct": 482,
+      "n": 500,
+      "percent": 96.4,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 67,
+          "percent": 95.71428571428571
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 125,
+          "percent": 93.98496240601504
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 28,
+          "percent": 93.33333333333333
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 129,
+          "percent": 96.99248120300751
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 78,
+          "percent": 100.0
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 477,
+      "both_no": 15,
+      "yes_to_no": 3,
+      "no_to_yes": 5,
+      "administrative_zeros": 0,
+      "cost_usd": 0.450265
+    },
+    "claude-sonnet-5-5": {
+      "correct": 473,
+      "n": 500,
+      "percent": 94.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 69,
+          "percent": 98.57142857142857
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 120,
+          "percent": 90.22556390977444
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 28,
+          "percent": 93.33333333333333
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 128,
+          "percent": 96.2406015037594
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 73,
+          "percent": 93.58974358974359
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 464,
+      "both_no": 23,
+      "yes_to_no": 4,
+      "no_to_yes": 9,
+      "administrative_zeros": 7,
+      "cost_usd": 0.38919
+    },
+    "gpt-6-2-sol": {
+      "correct": 469,
+      "n": 500,
+      "percent": 93.8,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 68,
+          "percent": 97.14285714285714
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 116,
+          "percent": 87.21804511278195
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 29,
+          "percent": 96.66666666666667
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 122,
+          "percent": 91.72932330827068
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 78,
+          "percent": 100.0
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 56,
+          "percent": 100.0
+        }
+      },
+      "both_yes": 461,
+      "both_no": 25,
+      "yes_to_no": 6,
+      "no_to_yes": 8,
+      "administrative_zeros": 1,
+      "cost_usd": 0.2668375
+    },
+    "deepseek-v4-1-flash": {
+      "correct": 463,
+      "n": 500,
+      "percent": 92.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 67,
+          "percent": 95.71428571428571
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 120,
+          "percent": 90.22556390977444
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 24,
+          "percent": 80.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 123,
+          "percent": 92.4812030075188
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 74,
+          "percent": 94.87179487179488
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 455,
+      "both_no": 33,
+      "yes_to_no": 4,
+      "no_to_yes": 8,
+      "administrative_zeros": 4,
+      "cost_usd": 0.5551975
+    },
+    "glm-5-3": {
+      "correct": 461,
+      "n": 500,
+      "percent": 92.2,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 70,
+          "percent": 100.0
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 115,
+          "percent": 86.46616541353383
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 27,
+          "percent": 90.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 121,
+          "percent": 90.97744360902256
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 73,
+          "percent": 93.58974358974359
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 453,
+      "both_no": 34,
+      "yes_to_no": 5,
+      "no_to_yes": 8,
+      "administrative_zeros": 5,
+      "cost_usd": 0.4939825
+    },
+    "claude-haiku-5-5": {
+      "correct": 448,
+      "n": 500,
+      "percent": 89.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 68,
+          "percent": 97.14285714285714
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 107,
+          "percent": 80.45112781954887
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 18,
+          "percent": 60.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 125,
+          "percent": 93.98496240601504
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 75,
+          "percent": 96.15384615384616
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 439,
+      "both_no": 36,
+      "yes_to_no": 16,
+      "no_to_yes": 9,
+      "administrative_zeros": 1,
+      "cost_usd": 0.4745625
+    },
+    "gpt-6-1-terra": {
+      "correct": 453,
+      "n": 500,
+      "percent": 90.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 67,
+          "percent": 95.71428571428571
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 107,
+          "percent": 80.45112781954887
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 28,
+          "percent": 93.33333333333333
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 122,
+          "percent": 91.72932330827068
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 75,
+          "percent": 96.15384615384616
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 54,
+          "percent": 96.42857142857143
+        }
+      },
+      "both_yes": 441,
+      "both_no": 40,
+      "yes_to_no": 7,
+      "no_to_yes": 12,
+      "administrative_zeros": 3,
+      "cost_usd": 0.258795
+    },
+    "gpt-6-2-astra": {
+      "correct": 467,
+      "n": 500,
+      "percent": 93.4,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 67,
+          "percent": 95.71428571428571
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 117,
+          "percent": 87.96992481203007
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 27,
+          "percent": 90.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 125,
+          "percent": 93.98496240601504
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 76,
+          "percent": 97.43589743589743
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 55,
+          "percent": 98.21428571428571
+        }
+      },
+      "both_yes": 455,
+      "both_no": 20,
+      "yes_to_no": 13,
+      "no_to_yes": 12,
+      "administrative_zeros": 0,
+      "cost_usd": 0.2604225
+    },
+    "gpt-6-luna-full": {
+      "correct": 459,
+      "n": 500,
+      "percent": 91.8,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 69,
+          "percent": 98.57142857142857
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 114,
+          "percent": 85.71428571428571
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 26,
+          "percent": 86.66666666666667
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 119,
+          "percent": 89.47368421052632
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 75,
+          "percent": 96.15384615384616
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 56,
+          "percent": 100.0
+        }
+      },
+      "both_yes": 452,
+      "both_no": 28,
+      "yes_to_no": 13,
+      "no_to_yes": 7,
+      "administrative_zeros": 0,
+      "cost_usd": 0.271835
+    },
+    "gpt-6-luna-baseline": {
+      "correct": 464,
+      "n": 500,
+      "percent": 92.8,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 69,
+          "percent": 98.57142857142857
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 114,
+          "percent": 85.71428571428571
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 26,
+          "percent": 86.66666666666667
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 126,
+          "percent": 94.73684210526316
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 73,
+          "percent": 93.58974358974359
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 56,
+          "percent": 100.0
+        }
+      },
+      "both_yes": 453,
+      "both_no": 28,
+      "yes_to_no": 8,
+      "no_to_yes": 11,
+      "administrative_zeros": 2,
+      "cost_usd": 0.23719
+    },
+    "gpt-6-luna-no_scene": {
+      "correct": 438,
+      "n": 500,
+      "percent": 87.6,
+      "by_category": {
+        "single-session-user": {
+          "n": 70,
+          "correct": 67,
+          "percent": 95.71428571428571
+        },
+        "multi-session": {
+          "n": 133,
+          "correct": 109,
+          "percent": 81.95488721804512
+        },
+        "single-session-preference": {
+          "n": 30,
+          "correct": 21,
+          "percent": 70.0
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "correct": 116,
+          "percent": 87.21804511278195
+        },
+        "knowledge-update": {
+          "n": 78,
+          "correct": 73,
+          "percent": 93.58974358974359
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "correct": 52,
+          "percent": 92.85714285714286
+        }
+      },
+      "both_yes": 431,
+      "both_no": 47,
+      "yes_to_no": 15,
+      "no_to_yes": 7,
+      "administrative_zeros": 3,
+      "cost_usd": 0.2811525
+    }
+  },
+  "total_cost_usd": 4.7855475
+}
