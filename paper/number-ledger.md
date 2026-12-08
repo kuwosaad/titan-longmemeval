@@ -155,7 +155,7 @@ Numbers that could not be traced to a source were removed from the paper before 
 
 | # | Number in paper | Where in paper | Source | Source location | Note |
 |---|---|---|---|---|---|
-| 86 | Rubric 486 (97.2) → 489 (97.8) | §4.2 Table 2, §5.1 Table 5, Fig. 3 (diamond), Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | also Multi-Model Card p.7 |
+| 86 | Rubric 486 (97.2) → 489 (97.8) | §4.2 Table 2, §5.1 Table 5, Fig. 3 (GPT-6.2 Sol dot), Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | also Multi-Model Card p.7 |
 | 87 | Strict 466 (93.2) → 485 (97.0) | §4.2 Table 2, §5.1 Table 5, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` | table | |
 | 88 | Format recoveries 21 → 4 | §5.1, Table 5 | Multi-Model Card | p.7 | "only 4 answers needed format recovery, down from 21" |
 | 89 | Characters 29,812 → 8,453 (−72%) | §5.1, Table 5, Fig. 6 | `runs/claude-opus-5-5-cards/README.md` / Multi-Model Card p.7 |  | |
